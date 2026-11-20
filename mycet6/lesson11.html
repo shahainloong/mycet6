@@ -46,11 +46,11 @@ canvas{width:100%;height:auto;margin-top:16px;border-radius:12px;background:var(
 .rbar{display:flex;gap:12px;flex-wrap:wrap}
 .rbar button{flex:1;min-width:104px;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--panel);font-size:15px;cursor:pointer}
 .rbar #hAgain{background:var(--hdr);color:#fff;border-color:var(--hdr);font-weight:600}
-aside{position:sticky;top:24px;min-width:0}
+aside{position:sticky;top:24px;min-width:0;display:flex;flex-direction:column;max-height:calc(100vh - 112px)}.bar,.note{flex:none}
 .bar{display:flex;justify-content:space-between;align-items:center;margin:0 0 12px}
 .bar b{font-size:18px}
 .lnk{border:0;background:none;color:var(--acc);cursor:pointer;min-height:44px;padding:0;font-weight:600;font-size:14px}
-ul{list-style:none;margin:0;padding:0;background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+ul{list-style:none;margin:0;padding:0;background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow-y:auto;overflow-x:hidden;flex:1 1 auto;min-height:0;position:relative;overscroll-behavior:contain}
 li{display:flex;align-items:center;min-height:52px;border-top:1px solid var(--line)}
 li:first-child{border-top:0}
 li.cur{background:var(--mark)}
@@ -61,7 +61,7 @@ li .s{border:0;background:none;font-size:20px;min-width:48px;min-height:48px;cur
 li .s.on{color:#C47F0E}
 li .b{font-size:12px;color:var(--acc);font-weight:600;padding-right:4px}
 .note{color:var(--mute);font-size:13px;line-height:1.6;margin:12px 2px 0}
-@media (max-width:900px){.top{padding:0 16px}.top span{display:none}main{grid-template-columns:1fr;padding:16px;gap:16px}.col{gap:16px}aside{position:static}.panel{padding:24px 16px}.sets,.res{padding:20px 16px}.res .top2{gap:16px}.res .n{font-size:52px;min-width:70px}.opts{gap:10px}}
+@media (max-width:900px){.top{padding:0 16px}.top span{display:none}main{grid-template-columns:1fr;padding:16px;gap:16px}.col{gap:16px}aside{position:static;max-height:none}ul{max-height:60vh;flex:none}.panel{padding:24px 16px}.sets,.res{padding:20px 16px}.res .top2{gap:16px}.res .n{font-size:52px;min-width:70px}.opts{gap:10px}}
 </style></head><body><header class="top"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#7FD6C6" stroke-width="2" stroke-linecap="round"><path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 11v2"/></svg><b>单词跟读</b><span>Lesson 11</span></header>
 <main>
 <div class="col">
@@ -309,4 +309,7 @@ render();
     buf=await ctx.decodeAudioData(u.buffer);render();
   }catch(e){$("#meta").textContent="音频加载失败，请刷新页面重试"}
 })();
-</script></body></html>
+</script><script>
+(function(){let last=null;const o=render;render=function(){o.apply(this,arguments);try{const u=document.querySelector("#list"),c=u&&u.querySelector("li.cur");if(!c)return;const id=c.textContent;if(id===last)return;last=id;u.scrollTop=c.offsetTop-u.clientHeight/2+c.offsetHeight/2}catch(e){}}})();
+</script>
+</body></html>
