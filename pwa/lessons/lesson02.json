@@ -1,0 +1,945 @@
+{
+  "lesson": 2,
+  "title": "Lesson 02",
+  "audio": "lesson02.mp3",
+  "duration": 113.75,
+  "words": [
+    {
+      "id": "02-001",
+      "word": "aggregate",
+      "start": 0.0,
+      "end": 1.11,
+      "ipa": {
+        "uk": "ˈæɡrɪɡət",
+        "us": "ˈæɡrəɡət"
+      },
+      "pos": [
+        "noun",
+        "adjective",
+        "verb"
+      ],
+      "en": "something formed by adding together several amounts or things; small stones used in building; total",
+      "zh": "聚集体；集成体；总数；合计；骨料；集料"
+    },
+    {
+      "id": "02-002",
+      "word": "aggregate",
+      "start": 1.61,
+      "end": 2.95,
+      "ipa": {
+        "uk": "ˈæɡrɪɡət",
+        "us": "ˈæɡrəɡət"
+      },
+      "pos": [
+        "noun",
+        "adjective",
+        "verb"
+      ],
+      "en": "something formed by adding together several amounts or things; small stones used in building; total",
+      "zh": "聚集体；集成体；总数；合计；骨料；集料"
+    },
+    {
+      "id": "02-003",
+      "word": "aggressive",
+      "start": 3.45,
+      "end": 5.11,
+      "ipa": {
+        "uk": "əˈɡresɪv",
+        "us": "əˈɡresɪv"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "showing anger and a willingness to attack other people; determined to win or succeed and using forceful action to do this; An aggressive condition is one that is serious and quickly spreads in the body or gets worse.",
+      "zh": "好斗的；富于攻击性的；挑衅的；积极进取的；有冲劲的；雄心勃勃的"
+    },
+    {
+      "id": "02-004",
+      "word": "agony",
+      "start": 5.61,
+      "end": 6.83,
+      "ipa": {
+        "uk": "ˈæɡəni",
+        "us": "ˈæɡəni"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "extreme physical or mental pain or suffering",
+      "zh": "（肉体或精神的）极度痛苦"
+    },
+    {
+      "id": "02-005",
+      "word": "agreeable",
+      "start": 7.33,
+      "end": 8.74,
+      "ipa": {
+        "uk": "əˈɡriːəbəl",
+        "us": "əˈɡriːəbəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "pleasant or pleasing; able to be accepted by everyone; willing to do or accept something",
+      "zh": "令人愉悦的；惬意的；宜人的；可以接受的；适合的；欣然同意的"
+    },
+    {
+      "id": "02-006",
+      "word": "aid",
+      "start": 9.24,
+      "end": 10.29,
+      "ipa": {
+        "uk": "eɪd",
+        "us": "eɪd"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "help or support; a piece of equipment that helps you to do something; help in the form of food, money, medical supplies, or weapons that is given by a richer country to a poorer country",
+      "zh": "帮助；支持；辅助物；辅助设施；辅助工具；（向贫弱国家提供的食品、金钱、医疗物资、武器等）援助"
+    },
+    {
+      "id": "02-007",
+      "word": "air-conditioning",
+      "start": 10.79,
+      "end": 12.07,
+      "ipa": {
+        "uk": "ˈeə kənˌdɪʃənɪŋ",
+        "us": "ˈer kənˌdɪʃənɪŋ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the system used for keeping the air in a building or vehicle cool",
+      "zh": "空调系统"
+    },
+    {
+      "id": "02-008",
+      "word": "aisle",
+      "start": 12.57,
+      "end": 13.95,
+      "ipa": {
+        "uk": "aɪl",
+        "us": "aɪl"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a long, narrow space between rows of seats in an aircraft, cinema, or church; a long, narrow space between the rows of shelves in a large shop",
+      "zh": "（客机、电影院或教堂座席间的）走廊；过道；（商店货架间的）通道"
+    },
+    {
+      "id": "02-009",
+      "word": "alarm",
+      "start": 14.45,
+      "end": 15.46,
+      "ipa": {
+        "uk": "əˈlɑːm",
+        "us": "əˈlɑːrm"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a warning of danger, usually a loud noise or flashing light; a device that makes a loud noise to warn of danger; an alarm clock",
+      "zh": "警报；警报器；警报装置；闹钟；令某人担心或害怕"
+    },
+    {
+      "id": "02-010",
+      "word": "album",
+      "start": 15.96,
+      "end": 16.81,
+      "ipa": {
+        "uk": "ˈælbəm",
+        "us": "ˈælbəm"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a collection of several pieces of music, made available as a single item on a CD, the internet, etc.; a book with plain pages, used for collecting together and protecting stamps, photographs, etc.",
+      "zh": "（CD或唱片上的）音乐专辑；集邮册；像册；影集"
+    },
+    {
+      "id": "02-011",
+      "word": "alcohol",
+      "start": 17.31,
+      "end": 18.51,
+      "ipa": {
+        "uk": "ˈælkəhɒl",
+        "us": "ˈælkəhɑːl"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a clear liquid that can make you drunk, also used as a solvent (= a substance that dissolves another) and in fuel and medicines",
+      "zh": "酒；酒精；乙醇"
+    },
+    {
+      "id": "02-012",
+      "word": "alert",
+      "start": 19.01,
+      "end": 20.03,
+      "ipa": {
+        "uk": "əˈlɜːt",
+        "us": "əˈlɝːt"
+      },
+      "pos": [
+        "adjective",
+        "noun",
+        "verb"
+      ],
+      "en": "quick to see, understand, and act in a particular situation; a warning to people to be prepared to deal with something dangerous; to warn someone of a possibly dangerous situation",
+      "zh": "机警的；机敏的；敏捷的；警报；使警觉；使警惕"
+    },
+    {
+      "id": "02-013",
+      "word": "alien",
+      "start": 20.53,
+      "end": 21.72,
+      "ipa": {
+        "uk": "ˈeɪliən",
+        "us": "ˈeɪliən"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "relating to creatures from another planet; strange and not familiar; coming from a different country, race, or group",
+      "zh": "外星人（或生物）的；怪异的；截然不同的；不熟悉的；外国的；异域的"
+    },
+    {
+      "id": "02-014",
+      "word": "alienate",
+      "start": 22.22,
+      "end": 23.58,
+      "ipa": {
+        "uk": "ˈeɪliəneɪt",
+        "us": "ˈeɪliəneɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to cause someone or a group of people to stop supporting and agreeing with you; to make someone feel that they are different and not part of a group",
+      "zh": "离间；使背离；使不友好；使格格不入；使疏远"
+    },
+    {
+      "id": "02-015",
+      "word": "allege",
+      "start": 24.08,
+      "end": 25.38,
+      "ipa": {
+        "uk": "əˈledʒ",
+        "us": "əˈledʒ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to say that someone has done something illegal or wrong without giving proof",
+      "zh": "（未经证实地）指责；宣称；指控"
+    },
+    {
+      "id": "02-016",
+      "word": "alleviate",
+      "start": 25.88,
+      "end": 27.43,
+      "ipa": {
+        "uk": "əˈliːvieɪt",
+        "us": "əˈliːvieɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to make something bad such as pain or problems less severe",
+      "zh": "减轻；缓和；缓解"
+    },
+    {
+      "id": "02-017",
+      "word": "alliance",
+      "start": 27.93,
+      "end": 29.44,
+      "ipa": {
+        "uk": "əˈlaɪəns",
+        "us": "əˈlaɪəns"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a group of countries, political parties, or people who have agreed to work together because of shared interests or aims; an agreement to work with someone else to try to achieve the same thing",
+      "zh": "结盟国家（或团体）；同盟国家（或团体）；联盟；结盟；同盟"
+    },
+    {
+      "id": "02-018",
+      "word": "allocate",
+      "start": 29.94,
+      "end": 31.39,
+      "ipa": {
+        "uk": "ˈæləkeɪt",
+        "us": "ˈæləkeɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to give something to someone as their share of a total amount, to use in a particular way",
+      "zh": "分配；分派；拨给；划拨"
+    },
+    {
+      "id": "02-019",
+      "word": "allowance",
+      "start": 31.89,
+      "end": 33.3,
+      "ipa": {
+        "uk": "əˈlaʊəns",
+        "us": "əˈlaʊəns"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "money that you are given regularly, especially to pay for a particular thing; an amount of something that you are allowed; an amount of money that parents regularly give to their child to spend as they choose",
+      "zh": "（尤指为特定事项支付的）定期补贴；津贴；定量；限额；父母给孩子的钱"
+    },
+    {
+      "id": "02-020",
+      "word": "alloy",
+      "start": 33.8,
+      "end": 34.78,
+      "ipa": {
+        "uk": "ˈælɔɪ",
+        "us": "ˈælɔɪ"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a metal that is made by mixing two or more metals, or a metal and another substance; to mix with and change something, often in a way that makes it worse or less valuable",
+      "zh": "合金；损坏；使（价值）降低；影响"
+    },
+    {
+      "id": "02-021",
+      "word": "alloy",
+      "start": 35.28,
+      "end": 36.38,
+      "ipa": {
+        "uk": "əˈlɔɪ",
+        "us": "əˈlɔɪ"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a metal that is made by mixing two or more metals, or a metal and another substance; to mix with and change something, often in a way that makes it worse or less valuable",
+      "zh": "合金；损坏；使（价值）降低；影响"
+    },
+    {
+      "id": "02-022",
+      "word": "alter",
+      "start": 36.88,
+      "end": 38.33,
+      "ipa": {
+        "uk": "ˈɒltər",
+        "us": "ˈɑːltɚ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to change something, usually slightly, or to cause the characteristics of something to change; to change the size of clothes so that they fit better; polite word for castrate or spay",
+      "zh": "（通常指轻微地）改动；修改；改变；（使）变化；改动（衣服使其更合身）；阉割"
+    },
+    {
+      "id": "02-023",
+      "word": "alternate",
+      "start": 38.83,
+      "end": 40.5,
+      "ipa": {
+        "uk": "ˈɒltəneɪt",
+        "us": "ˈɑːltɚneɪt"
+      },
+      "pos": [
+        "verb",
+        "adjective",
+        "noun"
+      ],
+      "en": "to happen or exist one after the other repeatedly; to make something happen or exist one after the other repeatedly; with first one thing, then another thing, and then the first thing again",
+      "zh": "轮流；交替；使轮流；使交替；轮流的；交替的"
+    },
+    {
+      "id": "02-024",
+      "word": "alternate",
+      "start": 41.0,
+      "end": 42.31,
+      "ipa": {
+        "uk": "ɒlˈtɜːnət",
+        "us": "ˈɑːltɝːnət"
+      },
+      "pos": [
+        "verb",
+        "adjective",
+        "noun"
+      ],
+      "en": "to happen or exist one after the other repeatedly; to make something happen or exist one after the other repeatedly; with first one thing, then another thing, and then the first thing again",
+      "zh": "轮流；交替；使轮流；使交替；轮流的；交替的"
+    },
+    {
+      "id": "02-025",
+      "word": "alternative",
+      "start": 42.81,
+      "end": 44.4,
+      "ipa": {
+        "uk": "ɒlˈtɜːnətɪv",
+        "us": "ɑːlˈtɝːnət̬ɪv"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "An alternative plan or method is one that you can use if you do not want to use another one.; Alternative things are considered to be unusual and often have a small but enthusiastic group of people who support them.; something that is different from something else, especially from what is usual, and offering the possibility of choice",
+      "zh": "（计划或方法）可替代的；可供选择的；非传统的；另类的；（尤指不同于平常事物的）可供选择的事物；可供选择的解决办法"
+    },
+    {
+      "id": "02-026",
+      "word": "ambiguous",
+      "start": 44.9,
+      "end": 46.37,
+      "ipa": {
+        "uk": "æmˈbɪɡjuəs",
+        "us": "æmˈbɪɡjuəs"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "having or expressing more than one possible meaning, sometimes intentionally",
+      "zh": "含糊不清的；引起歧义的；模棱两可的；不明确的"
+    },
+    {
+      "id": "02-027",
+      "word": "ambition",
+      "start": 46.87,
+      "end": 48.14,
+      "ipa": {
+        "uk": "æmˈbɪʃən",
+        "us": "æmˈbɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a strong wish to achieve something; a strong wish to be successful, powerful, rich, etc.",
+      "zh": "抱负；志向；雄心；野心"
+    },
+    {
+      "id": "02-028",
+      "word": "ambitious",
+      "start": 48.64,
+      "end": 50.13,
+      "ipa": {
+        "uk": "æmˈbɪʃəs",
+        "us": "æmˈbɪʃəs"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "having a strong wish to be successful, powerful, or rich; If a plan or idea is ambitious, it needs a great amount of skill and effort to be successful or be achieved.",
+      "zh": "有抱负的；志向远大的；雄心勃勃的；（计划、想法）要求过高的；需要极大努力及才干的；费劲的"
+    },
+    {
+      "id": "02-029",
+      "word": "amend",
+      "start": 50.63,
+      "end": 51.74,
+      "ipa": {
+        "uk": "əˈmend",
+        "us": "əˈmend"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to change the words of a text, especially a law or a legal document",
+      "zh": "修订；修正；修改（法律文件等）"
+    },
+    {
+      "id": "02-030",
+      "word": "ammunition",
+      "start": 52.24,
+      "end": 53.95,
+      "ipa": {
+        "uk": "ˌæmjəˈnɪʃən",
+        "us": "ˌæmjəˈnɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "objects that can be shot from a weapon, such as bullets or bombs; facts that can be used to support an argument",
+      "zh": "弹药；军火；（指可用来支持自己论点的）信息；事实"
+    },
+    {
+      "id": "02-031",
+      "word": "amplify",
+      "start": 54.45,
+      "end": 56.06,
+      "ipa": {
+        "uk": "ˈæmplɪfaɪ",
+        "us": "ˈæmpləfaɪ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to make something louder; to increase the size or effect of something",
+      "zh": "扩大；放大（声音）；增强"
+    },
+    {
+      "id": "02-032",
+      "word": "analogous",
+      "start": 56.56,
+      "end": 58.11,
+      "ipa": {
+        "uk": "əˈnæləɡəs",
+        "us": "əˈnæləɡəs"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "having similar features to another thing and therefore able to be compared with it",
+      "zh": "相似的；类似的；可比拟的"
+    },
+    {
+      "id": "02-033",
+      "word": "analogy",
+      "start": 58.61,
+      "end": 60.09,
+      "ipa": {
+        "uk": "əˈnælədʒi",
+        "us": "əˈnælədʒi"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a comparison between things that have similar features, often used to help explain a principle or idea",
+      "zh": "类似；类比；比拟；类推"
+    },
+    {
+      "id": "02-034",
+      "word": "analyse",
+      "start": 60.59,
+      "end": 61.94,
+      "ipa": {
+        "uk": "ˈænəlaɪz",
+        "us": "ˈænəlaɪz"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to examine a substance, especially by separating it into its parts, in order to discover what it is or contains",
+      "zh": "分析"
+    },
+    {
+      "id": "02-035",
+      "word": "analysis",
+      "start": 62.44,
+      "end": 64.18,
+      "ipa": {
+        "uk": "əˈnæləsɪs",
+        "us": "əˈnæləsɪs"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the act of studying or examining something in detail, in order to discover or understand more about it, or your opinion and judgment after doing this",
+      "zh": "分析"
+    },
+    {
+      "id": "02-036",
+      "word": "ancestor",
+      "start": 64.68,
+      "end": 66.07,
+      "ipa": {
+        "uk": "ˈænsestər",
+        "us": "ˈænsestɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a person related to you who lived a long time ago; a plant, animal, or object that is related to one existing at a later point in time",
+      "zh": "祖先；祖宗；（动植物）原种；（物体）原型"
+    },
+    {
+      "id": "02-037",
+      "word": "ancient",
+      "start": 66.57,
+      "end": 67.86,
+      "ipa": {
+        "uk": "ˈeɪnʃənt",
+        "us": "ˈeɪnʃənt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "of or from a long time ago, having lasted for a very long time; very old; used to refer to the period in European history from the earliest known societies to the end of the Roman Empire",
+      "zh": "古代的；古老的；年代久远的；非常老旧的；（指欧洲历史上罗马帝国灭亡以前的）古代的"
+    },
+    {
+      "id": "02-038",
+      "word": "anniversary",
+      "start": 68.36,
+      "end": 69.93,
+      "ipa": {
+        "uk": "ˌænɪˈvɜːsəri",
+        "us": "ˌænəˈvɝːsɚi"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the day on which an important event happened in a previous year",
+      "zh": "周年纪念；周年纪念日"
+    },
+    {
+      "id": "02-039",
+      "word": "annoy",
+      "start": 70.43,
+      "end": 71.63,
+      "ipa": {
+        "uk": "əˈnɔɪ",
+        "us": "əˈnɔɪ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to make someone angry",
+      "zh": "烦扰；打搅；使烦恼"
+    },
+    {
+      "id": "02-040",
+      "word": "annual",
+      "start": 72.13,
+      "end": 73.22,
+      "ipa": {
+        "uk": "ˈænjuəl",
+        "us": "ˈænjuəl"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "happening once every year; relating to a period of one year; a book or magazine published once a year, especially for children, with the same title and style but different contents",
+      "zh": "一年一度的；每年的；一年的；年刊；年报；（尤指）儿童年册"
+    },
+    {
+      "id": "02-041",
+      "word": "anonymous",
+      "start": 73.72,
+      "end": 74.84,
+      "ipa": {
+        "uk": "əˈnɒnɪməs",
+        "us": "əˈnɑːnəməs"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "made or done by someone whose name is not known or not made public; having no unusual or interesting features",
+      "zh": "匿名的；不知姓名的；名字不公开的；无特色的；无个性特征的"
+    },
+    {
+      "id": "02-042",
+      "word": "anticipate",
+      "start": 75.34,
+      "end": 76.87,
+      "ipa": {
+        "uk": "ænˈtɪsɪpeɪt",
+        "us": "ænˈtɪsəpeɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to imagine or expect that something will happen; to take action in preparation for something that you think will happen",
+      "zh": "预期；期望；预料；采取行动来防止；先发制人"
+    },
+    {
+      "id": "02-043",
+      "word": "antique",
+      "start": 77.37,
+      "end": 78.67,
+      "ipa": {
+        "uk": "ænˈtiːk",
+        "us": "ænˈtiːk"
+      },
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "en": "something made in an earlier period that is collected and considered to have value because it is beautiful, rare, old, or of high quality; made in an earlier period and considered to have value because of being beautiful, rare, old, or of high quality; trading or relating to antiques",
+      "zh": "古物；古器；古董；古玩；古物的；古器的"
+    },
+    {
+      "id": "02-044",
+      "word": "anxiety",
+      "start": 79.17,
+      "end": 80.65,
+      "ipa": {
+        "uk": "æŋˈzaɪəti",
+        "us": "æŋˈzaɪət̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an uncomfortable feeling of nervousness or worry about something that is happening or might happen in the future; something that causes a feeling of fear and worry; eagerness to do something",
+      "zh": "焦虑；不安；担心；令人焦虑的事；焦虑的原因；渴望"
+    },
+    {
+      "id": "02-045",
+      "word": "apartment",
+      "start": 81.15,
+      "end": 82.6,
+      "ipa": {
+        "uk": "əˈpɑːtmənt",
+        "us": "əˈpɑːrtmənt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a set of rooms for living in, especially on one floor of a building; a set of large rooms with expensive furniture and decoration in, for example, a public building or castle",
+      "zh": "公寓套房"
+    },
+    {
+      "id": "02-046",
+      "word": "apology",
+      "start": 83.1,
+      "end": 84.57,
+      "ipa": {
+        "uk": "əˈpɒlədʒi",
+        "us": "əˈpɑːlədʒi"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an act of saying that you are sorry for something wrong you have done; a message politely telling someone that you cannot be present at their meeting or party; a formal explanation or defence of a belief or system, especially one that is unpopular",
+      "zh": "道歉；认错；谢罪；（尤指对不受欢迎的政治信仰或制度的）辩护；辩解"
+    },
+    {
+      "id": "02-047",
+      "word": "apparatus",
+      "start": 85.07,
+      "end": 86.82,
+      "ipa": {
+        "uk": "ˌæpəˈreɪtəs",
+        "us": "ˌæpəˈræt̬əs"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a set of equipment or tools or a machine that is used for a particular purpose; an organization or system, especially a political one",
+      "zh": "设备；仪器；装置；用具；（尤指政治）机构；组织"
+    },
+    {
+      "id": "02-048",
+      "word": "appeal",
+      "start": 87.32,
+      "end": 88.6,
+      "ipa": {
+        "uk": "əˈpiːl",
+        "us": "əˈpiːl"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a request to the public for money, information, or help; a request made to a court of law or to someone in authority to change a previous decision; the quality in someone or something that makes him, her, or it attractive or interesting",
+      "zh": "（尤指向公众的）呼吁；吁请；求助；恳求；（尤指为了改变法律或官方裁决而提出的）诉请；异议"
+    },
+    {
+      "id": "02-049",
+      "word": "appearance",
+      "start": 89.1,
+      "end": 90.65,
+      "ipa": {
+        "uk": "əˈpɪərəns",
+        "us": "əˈpɪrəns"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an occasion when someone appears in public; an occasion when someone goes to court to be officially involved in a trial; a public performance by an entertainer",
+      "zh": "（公开）露面；出庭；（艺人的）公开露面"
+    },
+    {
+      "id": "02-050",
+      "word": "appease",
+      "start": 91.15,
+      "end": 92.49,
+      "ipa": {
+        "uk": "əˈpiːz",
+        "us": "əˈpiːz"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to prevent further disagreement or fighting by letting the opposing side have something that they want",
+      "zh": "平息；抚慰；绥靖；姑息"
+    },
+    {
+      "id": "02-051",
+      "word": "appendix",
+      "start": 92.99,
+      "end": 94.51,
+      "ipa": {
+        "uk": "əˈpendɪks",
+        "us": "əˈpendɪks"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a small tube-shaped part that is joined to the intestines on the right side of the body and has no use in humans; a separate part at the end of a book or magazine that gives extra information",
+      "zh": "阑尾；（书或杂志的）附录"
+    },
+    {
+      "id": "02-052",
+      "word": "applaud",
+      "start": 95.01,
+      "end": 96.06,
+      "ipa": {
+        "uk": "əˈplɔːd",
+        "us": "əˈplɑːd"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to show enjoyment or approval of something such as a performance or speech by clapping the hands repeatedly to make a noise; to say that you admire and agree with a person's action or decision",
+      "zh": "鼓掌；赞许；称赞；赞成"
+    },
+    {
+      "id": "02-053",
+      "word": "appliance",
+      "start": 96.56,
+      "end": 98.11,
+      "ipa": {
+        "uk": "əˈplaɪəns",
+        "us": "əˈplaɪəns"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a device, machine, or piece of equipment, especially an electrical one that is used in the house, such as a cooker or washing machine",
+      "zh": "装置；器械；（尤指）家用电器"
+    },
+    {
+      "id": "02-054",
+      "word": "application",
+      "start": 98.61,
+      "end": 100.1,
+      "ipa": {
+        "uk": "ˌæplɪˈkeɪʃən",
+        "us": "ˌæpləˈkeɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an official request for something, usually in writing; a computer program that is designed for a particular purpose; a way in which something can be used for a particular purpose",
+      "zh": "（通常指书面的）申请；请求；应用软件；用途；用法；应用"
+    },
+    {
+      "id": "02-055",
+      "word": "apply",
+      "start": 100.6,
+      "end": 101.84,
+      "ipa": {
+        "uk": "əˈplaɪ",
+        "us": "əˈplaɪ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to request something, usually officially, especially in writing or by sending in a form; (especially of rules or laws) to have a connection or be important; to make use of something or use it for a practical purpose",
+      "zh": "（尤指通过书面或表格形式）申请；请求；（尤指规章法律）适用；有关；涉及；使用"
+    },
+    {
+      "id": "02-056",
+      "word": "appraisal",
+      "start": 102.34,
+      "end": 103.67,
+      "ipa": {
+        "uk": "əˈpreɪzəl",
+        "us": "əˈpreɪzəl"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the act of examining someone or something in order to judge their qualities, success, or needs; a meeting in which an employee discusses his or her progress, aims, and needs at work with his or her manager or employer",
+      "zh": "评定；鉴定；估价；评价；（工作／业绩）鉴定"
+    },
+    {
+      "id": "02-057",
+      "word": "approach",
+      "start": 104.17,
+      "end": 105.69,
+      "ipa": {
+        "uk": "əˈprəʊtʃ",
+        "us": "əˈproʊtʃ"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to come near or nearer to something or someone in space, time, quality, or amount; to deal with something; to speak to, write to, or visit someone in order to do something such as make a request or business agreement",
+      "zh": "靠近；接近；临近；着手处理；对付；接洽"
+    },
+    {
+      "id": "02-058",
+      "word": "appropriate",
+      "start": 106.19,
+      "end": 107.8,
+      "ipa": {
+        "uk": "əˈprəʊpriət",
+        "us": "əˈproʊpriət"
+      },
+      "pos": [
+        "adjective",
+        "verb"
+      ],
+      "en": "suitable or right for a particular situation or occasion; to take something for your own use, usually without permission; to keep an amount of money to use for a particular purpose",
+      "zh": "适当的；恰当的；合适的；挪用；占用；盗用"
+    },
+    {
+      "id": "02-059",
+      "word": "appropriation",
+      "start": 108.3,
+      "end": 109.94,
+      "ipa": {
+        "uk": "əˌprəʊpriˈeɪʃən",
+        "us": "əˌproʊpriˈeɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the act of taking something for your own use, usually without permission; an amount of money to be used for a particular purpose",
+      "zh": "据为己有；挪用；拨款"
+    },
+    {
+      "id": "02-060",
+      "word": "approval",
+      "start": 110.44,
+      "end": 111.72,
+      "ipa": {
+        "uk": "əˈpruːvəl",
+        "us": "əˈpruːvəl"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the feeling of having a positive opinion of someone or something; If you buy something on approval, you can return it without payment if it is not satisfactory; official permission",
+      "zh": "赞成；同意；称许；批准；核准；认可"
+    },
+    {
+      "id": "02-061",
+      "word": "approve",
+      "start": 112.22,
+      "end": 113.75,
+      "ipa": {
+        "uk": "əˈpruːv",
+        "us": "əˈpruːv"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to have a positive opinion of someone or something; to accept, allow, or officially agree to something",
+      "zh": "赞成；同意；称许；批准；核准；认可"
+    }
+  ],
+  "retired": []
+}

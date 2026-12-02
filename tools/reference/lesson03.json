@@ -1,0 +1,246 @@
+{
+  "lesson": 3,
+  "note": "proofread in Claude session 2026-11/12 (whole-file + per-segment ASR, packed English check)",
+  "words": [
+    {
+      "word": "apt",
+      "src_start": 2.94,
+      "src_end": 3.88
+    },
+    {
+      "word": "arbitrary",
+      "src_start": 14.89,
+      "src_end": 16.24
+    },
+    {
+      "word": "arc",
+      "src_start": 20.85,
+      "src_end": 21.82
+    },
+    {
+      "word": "arena",
+      "src_start": 28.62,
+      "src_end": 29.69
+    },
+    {
+      "word": "argue",
+      "src_start": 36.07,
+      "src_end": 37.04
+    },
+    {
+      "word": "armour",
+      "src_start": 45.48,
+      "src_end": 46.53
+    },
+    {
+      "word": "arouse",
+      "src_start": 52.09,
+      "src_end": 53.51
+    },
+    {
+      "word": "arrange",
+      "src_start": 59.14,
+      "src_end": 60.25
+    },
+    {
+      "word": "arrangement",
+      "src_start": 65.34,
+      "src_end": 66.88
+    },
+    {
+      "word": "array",
+      "src_start": 73.71,
+      "src_end": 74.78
+    },
+    {
+      "word": "arrest",
+      "src_start": 93.75,
+      "src_end": 94.85
+    },
+    {
+      "word": "arrogant",
+      "src_start": 108.01,
+      "src_end": 109.07
+    },
+    {
+      "word": "artery",
+      "src_start": 113.37,
+      "src_end": 114.71
+    },
+    {
+      "word": "articulate",
+      "src_start": 120.14,
+      "src_end": 121.34
+    },
+    {
+      "word": "articulate",
+      "src_start": 128.47,
+      "src_end": 129.78
+    },
+    {
+      "word": "artificial",
+      "src_start": 137.06,
+      "src_end": 138.18
+    },
+    {
+      "word": "artillery",
+      "src_start": 145.79,
+      "src_end": 147.13
+    },
+    {
+      "word": "ascend",
+      "src_start": 152.55,
+      "src_end": 153.82
+    },
+    {
+      "word": "ascertain",
+      "src_start": 161.0,
+      "src_end": 162.18
+    },
+    {
+      "word": "ascribe",
+      "src_start": 167.51,
+      "src_end": 168.7
+    },
+    {
+      "word": "aspect",
+      "src_start": 173.65,
+      "src_end": 174.61
+    },
+    {
+      "word": "aspiration",
+      "src_start": 183.52,
+      "src_end": 184.84
+    },
+    {
+      "word": "assassination",
+      "src_start": 190.18,
+      "src_end": 191.69
+    },
+    {
+      "word": "assault",
+      "src_start": 195.63,
+      "src_end": 196.7
+    },
+    {
+      "word": "assemble",
+      "src_start": 201.56,
+      "src_end": 203.11
+    },
+    {
+      "word": "assert",
+      "src_start": 210.96,
+      "src_end": 212.04
+    },
+    {
+      "word": "assertive",
+      "src_start": 221.03,
+      "src_end": 222.34
+    },
+    {
+      "word": "assess",
+      "src_start": 226.77,
+      "src_end": 227.81
+    },
+    {
+      "word": "asset",
+      "src_start": 233.39,
+      "src_end": 234.23
+    },
+    {
+      "word": "assign",
+      "src_start": 242.06,
+      "src_end": 243.1
+    },
+    {
+      "word": "assignment",
+      "src_start": 250.46,
+      "src_end": 251.8
+    },
+    {
+      "word": "assimilate",
+      "src_start": 258.28,
+      "src_end": 259.38
+    },
+    {
+      "word": "assimilation",
+      "src_start": 269.34,
+      "src_end": 270.82
+    },
+    {
+      "word": "assistance",
+      "src_start": 276.61,
+      "src_end": 277.91
+    },
+    {
+      "word": "associate",
+      "src_start": 281.52,
+      "src_end": 282.82
+    },
+    {
+      "word": "associate",
+      "src_start": 291.82,
+      "src_end": 293.38
+    },
+    {
+      "word": "association",
+      "src_start": 298.46,
+      "src_end": 299.98
+    },
+    {
+      "word": "assume",
+      "src_start": 307.04,
+      "src_end": 308.34
+    },
+    {
+      "word": "assumption",
+      "src_start": 317.51,
+      "src_end": 318.9
+    },
+    {
+      "word": "assurance",
+      "src_start": 325.34,
+      "src_end": 326.42
+    },
+    {
+      "word": "assure",
+      "src_start": 337.47,
+      "src_end": 338.4
+    },
+    {
+      "word": "athlete",
+      "src_start": 344.55,
+      "src_end": 345.64
+    },
+    {
+      "word": "atlas",
+      "src_start": 349.66,
+      "src_end": 350.75
+    },
+    {
+      "word": "atmosphere",
+      "src_start": 353.32,
+      "src_end": 354.43
+    },
+    {
+      "word": "attach",
+      "src_start": 361.35,
+      "src_end": 362.33
+    },
+    {
+      "word": "attack",
+      "src_start": 377.12,
+      "src_end": 378.21
+    },
+    {
+      "word": "attain",
+      "src_start": 383.58,
+      "src_end": 384.78
+    },
+    {
+      "word": "attempt",
+      "src_start": 389.68,
+      "src_end": 390.74
+    }
+  ]
+}

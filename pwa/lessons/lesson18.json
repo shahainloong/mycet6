@@ -1,0 +1,1260 @@
+{
+  "lesson": 18,
+  "title": "Lesson 18",
+  "audio": "lesson18.mp3",
+  "duration": 153.13,
+  "words": [
+    {
+      "id": "18-001",
+      "word": "inhibit",
+      "start": 0.0,
+      "end": 1.22,
+      "ipa": {
+        "uk": "ɪnˈhɪbɪt",
+        "us": "ɪnˈhɪbɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to prevent someone from doing something by making them feel nervous or embarrassed; to slow down a process or the growth of something",
+      "zh": "使…拘谨；使…有顾忌；抑制；约束"
+    },
+    {
+      "id": "18-002",
+      "word": "initial",
+      "start": 1.72,
+      "end": 3.06,
+      "ipa": {
+        "uk": "ɪˈnɪʃəl",
+        "us": "ɪˈnɪʃəl"
+      },
+      "pos": [
+        "adjective",
+        "noun",
+        "verb"
+      ],
+      "en": "of or at the beginning; the first letter of a name, especially when used to represent the whole name; to write your initials on something",
+      "zh": "开始的；最初的；（姓名的）首字母；在…上签署姓名的首字母"
+    },
+    {
+      "id": "18-003",
+      "word": "initiate",
+      "start": 3.56,
+      "end": 4.95,
+      "ipa": {
+        "uk": "ɪˈnɪʃieɪt",
+        "us": "ɪˈnɪʃieɪt"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to cause something to begin; to teach someone about an area of knowledge, or to allow someone into a group by a special ceremony; a person who has recently joined a group and has been taught its secrets",
+      "zh": "开始；创始；向（某人）传授专门知识；（通过某种仪式）接纳（新会员）；新入会的人；新成员"
+    },
+    {
+      "id": "18-004",
+      "word": "initiative",
+      "start": 5.45,
+      "end": 6.92,
+      "ipa": {
+        "uk": "ɪˈnɪʃətɪv",
+        "us": "ɪˈnɪʃət̬ɪv"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a new plan or process to achieve something or solve a problem; the ability to use your judgment to make decisions and do things without needing to be told what to do; If you do something on your own initiative, you plan it and decide to do it yourself without anyone telling you what to do",
+      "zh": "倡议；新措施；主动性；自主决断行事的能力"
+    },
+    {
+      "id": "18-005",
+      "word": "inject",
+      "start": 7.42,
+      "end": 8.55,
+      "ipa": {
+        "uk": "ɪnˈdʒekt",
+        "us": "ɪnˈdʒekt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to use a needle and syringe (= small tube) to put a liquid such as a drug into a person's body; to introduce something new that is necessary or helpful to a situation or process",
+      "zh": "注射；给…注射；投入；增添；引入；带来"
+    },
+    {
+      "id": "18-006",
+      "word": "inland",
+      "start": 9.05,
+      "end": 10.11,
+      "ipa": {
+        "uk": "ˈɪnlənd",
+        "us": "ˈɪnlənd"
+      },
+      "pos": [
+        "adjective",
+        "adverb"
+      ],
+      "en": "in the middle of a country, away from the sea; towards the middle of a country, away from the sea",
+      "zh": "内陆的；内地的；向（或在）内陆；向（或在）内内地"
+    },
+    {
+      "id": "18-007",
+      "word": "inland",
+      "start": 10.61,
+      "end": 11.65,
+      "ipa": {
+        "uk": "ˈɪnlænd",
+        "us": "ˈɪnlænd"
+      },
+      "pos": [
+        "adjective",
+        "adverb"
+      ],
+      "en": "in the middle of a country, away from the sea; towards the middle of a country, away from the sea",
+      "zh": "内陆的；内地的；向（或在）内陆；向（或在）内内地"
+    },
+    {
+      "id": "18-008",
+      "word": "inlet",
+      "start": 12.15,
+      "end": 13.37,
+      "ipa": {
+        "uk": "ˈɪnlet",
+        "us": "ˈɪnlet"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a narrow strip of water that goes from a sea or lake into the land or between islands; the part of a machine through which liquid or gas enters",
+      "zh": "水湾；小港（海、湖延伸入陆地或岛屿间的狭长水域）；（机器上液体或气体的）入口；进口"
+    },
+    {
+      "id": "18-009",
+      "word": "innovation",
+      "start": 13.87,
+      "end": 15.32,
+      "ipa": {
+        "uk": "ˌɪnəˈveɪʃən",
+        "us": "ˌɪnəˈveɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a new idea or method",
+      "zh": "新观念；新方法；（新观念或方法的）创造；使用"
+    },
+    {
+      "id": "18-010",
+      "word": "innumerable",
+      "start": 15.82,
+      "end": 17.22,
+      "ipa": {
+        "uk": "ɪˈnjuːmərəbəl",
+        "us": "ɪˈnuːmɚəbəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "too many to be counted",
+      "zh": "无数的；数不清的"
+    },
+    {
+      "id": "18-011",
+      "word": "input",
+      "start": 17.72,
+      "end": 19.15,
+      "ipa": {
+        "uk": "ˈɪnpʊt",
+        "us": "ˈɪnpʊt"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "something such as energy, money, or information that is put into a system, organization, or machine so that it can operate; the part that carries information to a machine, or the place where this is connected; to put information into a computer or other piece of electronic equipment",
+      "zh": "（能源、资金或信息的）投入；输入；信息输入端；（将信息）输入；录入（电脑或其他电子设备）"
+    },
+    {
+      "id": "18-012",
+      "word": "insane",
+      "start": 19.65,
+      "end": 20.81,
+      "ipa": {
+        "uk": "ɪnˈseɪn",
+        "us": "ɪnˈseɪn"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "mentally ill; extremely unreasonable or stupid; mentally ill people",
+      "zh": "疯癫的；精神失常的；疯狂的；荒唐的；精神病患者"
+    },
+    {
+      "id": "18-013",
+      "word": "insect",
+      "start": 21.31,
+      "end": 22.58,
+      "ipa": {
+        "uk": "ˈɪnsekt",
+        "us": "ˈɪnsekt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a type of very small animal with six legs, a body divided into three parts and usually two pairs of wings, or, more generally, any similar very small animal",
+      "zh": "昆虫"
+    },
+    {
+      "id": "18-014",
+      "word": "insert",
+      "start": 23.08,
+      "end": 24.13,
+      "ipa": {
+        "uk": "ɪnˈsɜːt",
+        "us": "ɪnˈsɝːt"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to put something inside something else; to add writing to a text, form, etc.; something that is made to go inside or into something else",
+      "zh": "插入；添写（文字、表格等）；插入物"
+    },
+    {
+      "id": "18-015",
+      "word": "insight",
+      "start": 24.63,
+      "end": 25.91,
+      "ipa": {
+        "uk": "ˈɪnsaɪt",
+        "us": "ˈɪnsaɪt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "(the ability to have) a clear, deep, and sometimes sudden understanding of a complicated problem or situation",
+      "zh": "洞察力；深刻见解"
+    },
+    {
+      "id": "18-016",
+      "word": "insist",
+      "start": 26.41,
+      "end": 27.88,
+      "ipa": {
+        "uk": "ɪnˈsɪst",
+        "us": "ɪnˈsɪst"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to say firmly or demand forcefully, especially when others disagree with or oppose what you say",
+      "zh": "坚持说；强调；坚决要求"
+    },
+    {
+      "id": "18-017",
+      "word": "inspiration",
+      "start": 28.38,
+      "end": 29.95,
+      "ipa": {
+        "uk": "ˌɪnspɪˈreɪʃən",
+        "us": "ˌɪnspəˈreɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "someone or something that gives you ideas for doing something; a sudden good idea; someone that people admire and want to be like",
+      "zh": "给人以灵感的人（或物）；灵感；突然想出的好主意；鼓舞人心的人"
+    },
+    {
+      "id": "18-018",
+      "word": "inspire",
+      "start": 30.45,
+      "end": 31.87,
+      "ipa": {
+        "uk": "ɪnˈspaɪər",
+        "us": "ɪnˈspaɪr"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to make someone feel that they want to do something and can do it; to make someone have a particular strong feeling or reaction; to give someone an idea for a book, film, product, etc.",
+      "zh": "激励；鼓舞；唤起；激起；赋予灵感；激发（想法）"
+    },
+    {
+      "id": "18-019",
+      "word": "install",
+      "start": 32.37,
+      "end": 33.59,
+      "ipa": {
+        "uk": "ɪnˈstɔːl",
+        "us": "ɪnˈstɑːl"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to put furniture, a machine, or a piece of equipment into position and make it ready to use; to put a computer program onto a computer so that the computer can use it; to put someone in an important job or position",
+      "zh": "安装；把…安装到计算机上；正式任命；使正式就职"
+    },
+    {
+      "id": "18-020",
+      "word": "installment",
+      "start": 34.09,
+      "end": 35.37,
+      "ipa": {
+        "uk": "ɪnˈstɔːlmənt ˌplæn",
+        "us": "ɪnˈstɑːlmənt ˌplæn"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a method of paying for something in which the buyer pays part of the cost immediately and then makes small regular payments until the debt is completely paid",
+      "zh": "分期付款"
+    },
+    {
+      "id": "18-021",
+      "word": "instance",
+      "start": 35.87,
+      "end": 37.33,
+      "ipa": {
+        "uk": "ˈɪnstəns",
+        "us": "ˈɪnstəns"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a particular situation, event, or fact, especially an example of something that happens generally; to give something as an example",
+      "zh": "实例；情况；引证；举例"
+    },
+    {
+      "id": "18-022",
+      "word": "instantaneous",
+      "start": 37.83,
+      "end": 39.78,
+      "ipa": {
+        "uk": "ˌɪnstənˈteɪniəs",
+        "us": "ˌɪnstənˈteɪniəs"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "happening immediately, without any delay",
+      "zh": "瞬间的；即刻的"
+    },
+    {
+      "id": "18-023",
+      "word": "instinct",
+      "start": 40.28,
+      "end": 41.62,
+      "ipa": {
+        "uk": "ˈɪnstɪŋkt",
+        "us": "ˈɪnstɪŋkt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the way people or animals naturally react or behave, without having to think or learn about it",
+      "zh": "本能；直觉"
+    },
+    {
+      "id": "18-024",
+      "word": "institute",
+      "start": 42.12,
+      "end": 43.7,
+      "ipa": {
+        "uk": "ˈɪnstɪtʃuːt",
+        "us": "ˈɪnstətuːt"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "an organization where people do a particular type of scientific, educational, or social work, or the buildings that it uses; to start or cause a system, rule, legal action, etc. to exist",
+      "zh": "研究所；学院；建立；制定；开始"
+    },
+    {
+      "id": "18-025",
+      "word": "institution",
+      "start": 44.2,
+      "end": 45.71,
+      "ipa": {
+        "uk": "ˌɪnstɪˈtʃuːʃən",
+        "us": "ˌɪnstəˈtuːʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a large and important organization, such as a university or bank; a building where people are sent to be cared for, especially a hospital or prison; a custom or tradition that has existed for a long time and is accepted as an important part of a particular society",
+      "zh": "（大学、银行等）机构；团体；社会收容机构（尤指医院或监狱）；制度；习俗"
+    },
+    {
+      "id": "18-026",
+      "word": "instruct",
+      "start": 46.21,
+      "end": 47.55,
+      "ipa": {
+        "uk": "ɪnˈstrʌkt",
+        "us": "ɪnˈstrʌkt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to order or tell someone to do something, especially in a formal way; to employ a lawyer to represent you in court; When a judge instructs a jury, he or she tells it what the law means and how to use it.",
+      "zh": "（尤指正式地）指示；命令；吩咐；委托（律师）；（法官就法律适用要点）向（陪审团）作说明"
+    },
+    {
+      "id": "18-027",
+      "word": "instructional",
+      "start": 48.05,
+      "end": 49.43,
+      "ipa": {
+        "uk": "ɪnˈstrʌkʃənəl",
+        "us": "ɪnˈstrʌkʃənəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "(of an activity, book, etc.) designed to teach someone how to do something",
+      "zh": "教学的；指导性的；教学用的"
+    },
+    {
+      "id": "18-028",
+      "word": "instrument",
+      "start": 49.93,
+      "end": 51.23,
+      "ipa": {
+        "uk": "ˈɪnstrəmənt",
+        "us": "ˈɪnstrəmənt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an object, such as a piano, guitar, or drum, that is played to produce musical sounds; a tool or other device, especially one without electrical power, used for performing a particular piece of work; a device used for measuring speed, height, etc. in vehicles, especially aircraft",
+      "zh": "乐器；器械；（尤指飞机上的）仪器；仪表"
+    },
+    {
+      "id": "18-029",
+      "word": "instrumental",
+      "start": 51.73,
+      "end": 53.09,
+      "ipa": {
+        "uk": "ˌɪnstrəˈmentəl",
+        "us": "ˌɪnstrəˈment̬əl"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "If someone or something is instrumental in a process, plan, or system, that person or thing is one of the most important influences in causing it to happen.; involving only musical instruments, and no singing; a piece of music without singing",
+      "zh": "起作用的；有帮助的；用乐器演奏的；器乐的；器乐曲"
+    },
+    {
+      "id": "18-030",
+      "word": "insulate",
+      "start": 53.59,
+      "end": 55.15,
+      "ipa": {
+        "uk": "ˈɪnsjəleɪt",
+        "us": "ˈɪnsəleɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to cover and surround something with a material or substance in order to stop heat, sound, or electricity from escaping or entering; to protect someone or something from harmful experiences or influences",
+      "zh": "使隔热；使隔音；使绝缘；使隔绝；使隔离"
+    },
+    {
+      "id": "18-031",
+      "word": "insulation",
+      "start": 55.65,
+      "end": 57.13,
+      "ipa": {
+        "uk": "ˌɪnsjəˈleɪʃən",
+        "us": "ˌɪnsəˈleɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the act of covering something to stop heat, sound, or electricity from escaping or entering, or the fact that something is covered in this way; material that is used to stop heat, sound, or electricity from escaping or entering",
+      "zh": "隔热；隔音；绝缘；隔热（或隔音、绝缘）材料"
+    },
+    {
+      "id": "18-032",
+      "word": "insurance",
+      "start": 57.63,
+      "end": 59.29,
+      "ipa": {
+        "uk": "ɪnˈʃɔːrəns",
+        "us": "ɪnˈʃɜrəns"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an agreement in which you pay a company money and they pay your costs if you have an accident, injury, etc.",
+      "zh": "保险"
+    },
+    {
+      "id": "18-033",
+      "word": "intact",
+      "start": 59.79,
+      "end": 61.02,
+      "ipa": {
+        "uk": "ɪnˈtækt",
+        "us": "ɪnˈtækt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "complete and in the original state; not damaged or destroyed",
+      "zh": "完整无缺的；未经触动的；未受损伤的"
+    },
+    {
+      "id": "18-034",
+      "word": "integral",
+      "start": 61.52,
+      "end": 62.82,
+      "ipa": {
+        "uk": "ˈɪntɪɡrəl",
+        "us": "ˈɪnt̬əɡrəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "necessary and important as a part of a whole; contained within something; not separate",
+      "zh": "构成整体所必需的；内置的"
+    },
+    {
+      "id": "18-035",
+      "word": "integrity",
+      "start": 63.32,
+      "end": 64.9,
+      "ipa": {
+        "uk": "ɪnˈteɡrəti",
+        "us": "ɪnˈteɡrət̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the quality of being honest and having strong moral principles that you refuse to change; someone's high artistic standards or standards of doing their job, and that person's determination not to lower those standards; the quality of being whole and complete",
+      "zh": "正直；诚实；完整"
+    },
+    {
+      "id": "18-036",
+      "word": "intellect",
+      "start": 65.4,
+      "end": 67.02,
+      "ipa": {
+        "uk": "ˈɪntəlekt",
+        "us": "ˈɪnt̬əekt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the ability to understand and to think in an intelligent way; a very educated person whose interests are studying and other activities that involve careful thinking",
+      "zh": "智力；理解力；才智；知识分子"
+    },
+    {
+      "id": "18-037",
+      "word": "intellectual",
+      "start": 67.52,
+      "end": 69.04,
+      "ipa": {
+        "uk": "ˌɪntəlˈektʃuəl",
+        "us": "ˌɪnt̬əlˈektʃuəl"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "relating to your ability to think and understand things, especially complicated ideas; a very educated person who is interested in complicated ideas and enjoys studying and careful thinking",
+      "zh": "智力的；脑力的；知识分子；脑力劳动者"
+    },
+    {
+      "id": "18-038",
+      "word": "intelligent",
+      "start": 69.54,
+      "end": 71.08,
+      "ipa": {
+        "uk": "ɪnˈtelɪdʒənt",
+        "us": "ɪnˈtelədʒənt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "showing intelligence, or able to learn and understand things easily",
+      "zh": "有才智的；聪颖的；理解力强的"
+    },
+    {
+      "id": "18-039",
+      "word": "intelligible",
+      "start": 71.58,
+      "end": 73.1,
+      "ipa": {
+        "uk": "ɪnˈtelɪdʒəbəl",
+        "us": "ɪnˈtelədʒəbəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "(of speech and writing) clear enough to be understood",
+      "zh": "（言语、文章）明白易懂的"
+    },
+    {
+      "id": "18-040",
+      "word": "intense",
+      "start": 73.6,
+      "end": 75.07,
+      "ipa": {
+        "uk": "ɪnˈtens",
+        "us": "ɪnˈtens"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "extreme and forceful or (of a feeling) very strong; Intense people are very serious, and usually have strong emotions or opinions.",
+      "zh": "强烈的；极度的；认真的；热切的；有强烈情感的；尖锐的"
+    },
+    {
+      "id": "18-041",
+      "word": "intensify",
+      "start": 75.57,
+      "end": 77.02,
+      "ipa": {
+        "uk": "ɪnˈtensɪfaɪ",
+        "us": "ɪnˈtensəfaɪ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to become greater, more serious, or more extreme, or to make something do this",
+      "zh": "加强；增强；强化"
+    },
+    {
+      "id": "18-042",
+      "word": "intensive",
+      "start": 77.52,
+      "end": 79.19,
+      "ipa": {
+        "uk": "ɪnˈtensɪv",
+        "us": "ɪnˈtensɪv"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "involving a lot of effort or activity in a short period of time",
+      "zh": "密集的；集中的；加强的；深入的"
+    },
+    {
+      "id": "18-043",
+      "word": "intent",
+      "start": 79.69,
+      "end": 81.22,
+      "ipa": {
+        "uk": "ɪnˈtent",
+        "us": "ɪnˈtent"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "giving all your attention to something; to be determined to do or achieve something; the fact that you want and plan to do something",
+      "zh": "专心致志的；专注的；意图；目的"
+    },
+    {
+      "id": "18-044",
+      "word": "interact",
+      "start": 81.72,
+      "end": 83.18,
+      "ipa": {
+        "uk": "ˌɪntəˈrækt",
+        "us": "ˌɪnt̬ɚˈækt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to communicate with or react to",
+      "zh": "交流；交往；互相作用；互相影响"
+    },
+    {
+      "id": "18-045",
+      "word": "interaction",
+      "start": 83.68,
+      "end": 85.17,
+      "ipa": {
+        "uk": "ˌɪntəˈrækʃən",
+        "us": "ˌɪnt̬ɚˈrækʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an occasion when two or more people or things communicate with or react to each other",
+      "zh": "交流；交往；相互作用；相互影响"
+    },
+    {
+      "id": "18-046",
+      "word": "intercourse",
+      "start": 85.67,
+      "end": 87.03,
+      "ipa": {
+        "uk": "ˈɪntəkɔːs",
+        "us": "ˈɪnt̬ɚkɔːrs"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the act of having sex; conversation and social activity between people",
+      "zh": "性交；交媾；交流；往来"
+    },
+    {
+      "id": "18-047",
+      "word": "interfere",
+      "start": 87.53,
+      "end": 88.88,
+      "ipa": {
+        "uk": "ˌɪntəˈfɪər",
+        "us": "ˌɪnt̬ɚˈfɪr"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to involve yourself in a situation when your involvement is not wanted or is not helpful",
+      "zh": "干涉；干预"
+    },
+    {
+      "id": "18-048",
+      "word": "interim",
+      "start": 89.38,
+      "end": 90.85,
+      "ipa": {
+        "uk": "ˈɪntərɪm",
+        "us": "ˈɪnt̬ɚɪm"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "temporary and intended to be used or accepted until something permanent exists; used to describe part of a company's business year, rather than the whole year; in the time between two particular periods or events",
+      "zh": "暂时的；过渡时期的；期中的"
+    },
+    {
+      "id": "18-049",
+      "word": "intermittent",
+      "start": 91.35,
+      "end": 92.79,
+      "ipa": {
+        "uk": "ˌɪntəˈmɪtənt",
+        "us": "ˌɪnt̬ɚˈmɪtənt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "not happening regularly or continuously; stopping and starting repeatedly or with periods in between",
+      "zh": "间歇的；断断续续的"
+    },
+    {
+      "id": "18-050",
+      "word": "internal",
+      "start": 93.29,
+      "end": 94.7,
+      "ipa": {
+        "uk": "ɪnˈtɜːnəl",
+        "us": "ɪnˈtɝːnəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "inside the body",
+      "zh": "体内的；内部的；国内的"
+    },
+    {
+      "id": "18-051",
+      "word": "interpersonal",
+      "start": 95.2,
+      "end": 96.76,
+      "ipa": {
+        "uk": "ˌɪntəˈpɜːsənəl",
+        "us": "ˌɪnt̬ɚˈpɝːsənəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "connected with relationships between people",
+      "zh": "人际的"
+    },
+    {
+      "id": "18-052",
+      "word": "interpret",
+      "start": 97.26,
+      "end": 98.62,
+      "ipa": {
+        "uk": "ɪnˈtɜːprɪt",
+        "us": "-ˈtɝː-"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to decide what the intended meaning of something is; to express your own ideas about the intended meaning of a play or a piece of music when performing it; to change what someone is saying into another language",
+      "zh": "理解；解释；阐释；（表演者根据本人对作品的理解）表演；演绎；翻译"
+    },
+    {
+      "id": "18-053",
+      "word": "interrupt",
+      "start": 99.12,
+      "end": 100.43,
+      "ipa": {
+        "uk": "ˌɪntəˈrʌpt",
+        "us": "ˌɪnt̬əˈrʌpt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to stop a person from speaking for a short period by something you say or do; to stop something from happening for a short period",
+      "zh": "打断（其他人说话）；短暂中止"
+    },
+    {
+      "id": "18-054",
+      "word": "intersection",
+      "start": 100.93,
+      "end": 102.38,
+      "ipa": {
+        "uk": "ˌɪntəˈsekʃən",
+        "us": "ˌɪnt̬ɚˈsekʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an occasion when two lines cross, or the place where this happens; the place where two or more roads join or cross each other",
+      "zh": "（两条线的）相交；交点；交叉路口；十字路口"
+    },
+    {
+      "id": "18-055",
+      "word": "intervene",
+      "start": 102.88,
+      "end": 104.06,
+      "ipa": {
+        "uk": "ˌɪntəˈviːn",
+        "us": "ˌɪnt̬ɚˈviːn"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to intentionally become involved in a difficult situation in order to improve it or prevent it from getting worse; to happen between two times or between other events or activities",
+      "zh": "干涉；干预；调停；发生于其间"
+    },
+    {
+      "id": "18-056",
+      "word": "intimate",
+      "start": 104.56,
+      "end": 105.85,
+      "ipa": {
+        "uk": "ˈɪntɪmət",
+        "us": "ˈɪntəmət"
+      },
+      "pos": [
+        "adjective",
+        "noun",
+        "verb"
+      ],
+      "en": "having, or being likely to cause, a very close friendship or personal or sexual relationship; (of knowledge or understanding) detailed, and obtained from a lot of studying or experience; a friend you know very well",
+      "zh": "亲密的；有性关系的；宜于密切关系的；谙熟的；精通的；至交"
+    },
+    {
+      "id": "18-057",
+      "word": "intimate",
+      "start": 106.35,
+      "end": 107.6,
+      "ipa": {
+        "uk": "ˈɪntɪmət",
+        "us": "ˈɪntəmət"
+      },
+      "pos": [
+        "adjective",
+        "noun",
+        "verb"
+      ],
+      "en": "having, or being likely to cause, a very close friendship or personal or sexual relationship; (of knowledge or understanding) detailed, and obtained from a lot of studying or experience; a friend you know very well",
+      "zh": "亲密的；有性关系的；宜于密切关系的；谙熟的；精通的；至交"
+    },
+    {
+      "id": "18-058",
+      "word": "intimidate",
+      "start": 108.1,
+      "end": 109.46,
+      "ipa": {
+        "uk": "ɪnˈtɪmɪdeɪt",
+        "us": "ɪnˈtɪmədeɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to frighten or threaten someone, usually in order to persuade them to do something that you want them to do",
+      "zh": "恫吓；恐吓"
+    },
+    {
+      "id": "18-059",
+      "word": "intricacy",
+      "start": 109.96,
+      "end": 111.9,
+      "ipa": {
+        "uk": "ˈɪntrɪkəsi",
+        "us": "ˈɪntrəkəsi"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "complicated details; the quality of having a lot of complicated small parts or details",
+      "zh": "错综复杂"
+    },
+    {
+      "id": "18-060",
+      "word": "intricate",
+      "start": 112.4,
+      "end": 113.73,
+      "ipa": {
+        "uk": "ˈɪntrɪkət",
+        "us": "ˈɪntrəkət"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "having a lot of small parts that are arranged in a complicated or delicate way",
+      "zh": "错综复杂的；复杂精细的；难理解的；难解决的"
+    },
+    {
+      "id": "18-061",
+      "word": "intrigue",
+      "start": 114.23,
+      "end": 115.5,
+      "ipa": {
+        "uk": "ɪnˈtriːɡ",
+        "us": "ɪnˈtriːɡ"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to interest someone a lot, especially by being strange, unusual, or mysterious; (the making of) a secret plan to do something, especially something that will harm another person",
+      "zh": "（尤指因奇怪、不寻常或神秘而）使很感兴趣；迷住；（尤指伤害他人的）密谋；阴谋；诡计"
+    },
+    {
+      "id": "18-062",
+      "word": "intrinsic",
+      "start": 116.0,
+      "end": 117.38,
+      "ipa": {
+        "uk": "ɪnˈtrɪnzɪk",
+        "us": "ɪnˈtrɪnzɪk"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "being an extremely important and basic characteristic of a person or thing",
+      "zh": "固有的；本质的；根本的"
+    },
+    {
+      "id": "18-063",
+      "word": "intuition",
+      "start": 117.88,
+      "end": 119.09,
+      "ipa": {
+        "uk": "ˌɪntʃuːˈɪʃən",
+        "us": "ˌɪntuːˈɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "(knowledge from) an ability to understand or know something immediately based on your feelings rather than facts",
+      "zh": "直觉；直觉力"
+    },
+    {
+      "id": "18-064",
+      "word": "invalid",
+      "start": 119.59,
+      "end": 120.57,
+      "ipa": {
+        "uk": "ɪnˈvælɪd",
+        "us": "ɪnˈvælɪd"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "An invalid document, ticket, law, etc. is not legally or officially acceptable.; An invalid opinion, argument, etc. is not correct, usually because it is not logical or not based on correct information.; someone who is sick and unable to take care of himself or herself, especially for a long time",
+      "zh": "（文件、票、法律等）无效的；不合法的；官方不承认的；（观点、论点等）站不住脚的；（常指需要他人长期照料的）病人"
+    },
+    {
+      "id": "18-065",
+      "word": "invaluable",
+      "start": 121.07,
+      "end": 122.17,
+      "ipa": {
+        "uk": "ɪnˈvæljəbəl",
+        "us": "ɪnˈvæljəbəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "extremely useful",
+      "zh": "极有用的；宝贵的"
+    },
+    {
+      "id": "18-066",
+      "word": "inventory",
+      "start": 122.67,
+      "end": 124.1,
+      "ipa": {
+        "uk": "ˈɪnvəntəri",
+        "us": "ˈɪnvəntɔːri"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a detailed list of all the things in a place; the amount of goods a shop has, or the value of them; the counting of all the goods, materials, etc. kept in a place such as a shop",
+      "zh": "（某处的）物品清单；（商店的）存货；存货价值；盘点；清点存货"
+    },
+    {
+      "id": "18-067",
+      "word": "invert",
+      "start": 124.6,
+      "end": 125.89,
+      "ipa": {
+        "uk": "ɪnˈvɜːt",
+        "us": "ɪnˈvɝːt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to turn something upside down or change the order of two things",
+      "zh": "使倒置；使颠倒"
+    },
+    {
+      "id": "18-068",
+      "word": "invest",
+      "start": 126.39,
+      "end": 127.82,
+      "ipa": {
+        "uk": "ɪnˈvest",
+        "us": "ɪnˈvest"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to put money, effort, time, etc. into something to make a profit or get an advantage",
+      "zh": "投（资）；投入"
+    },
+    {
+      "id": "18-069",
+      "word": "investigate",
+      "start": 128.32,
+      "end": 129.97,
+      "ipa": {
+        "uk": "ɪnˈvestɪɡeɪt",
+        "us": "ɪnˈvestəɡeɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to examine a crime, problem, statement, etc. carefully, especially to discover the truth",
+      "zh": "（尤指为揭开真相）调查；审查"
+    },
+    {
+      "id": "18-070",
+      "word": "invisible",
+      "start": 130.47,
+      "end": 131.71,
+      "ipa": {
+        "uk": "ɪnˈvɪzəbəl",
+        "us": "ɪnˈvɪzəbəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "impossible to see; used to refer to money that is added to a country's economy by activities such as the service and financial industries rather than the production of goods in factories",
+      "zh": "看不见的；隐形的；（指服务业、金融业等所产生的收入）无形的"
+    },
+    {
+      "id": "18-071",
+      "word": "involve",
+      "start": 132.21,
+      "end": 133.63,
+      "ipa": {
+        "uk": "ɪnˈvɒlv",
+        "us": "ɪnˈvɑːlv"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "If an activity, situation, etc. involves something, that thing is a part of the activity, etc.; If a situation involves someone or something, he, she, or it is affected by it.; to include someone in something, or to make them take part in or feel part of it",
+      "zh": "包括；包含；涉及；使参与；牵涉"
+    },
+    {
+      "id": "18-072",
+      "word": "involvement",
+      "start": 134.13,
+      "end": 135.43,
+      "ipa": {
+        "uk": "ɪnˈvɒlvmənt",
+        "us": "ɪnˈvɑːlvmənt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the act or process of taking part in something; a romantic or sexual relationship",
+      "zh": "参与；风流韵事；性关系"
+    },
+    {
+      "id": "18-073",
+      "word": "irony",
+      "start": 135.93,
+      "end": 137.16,
+      "ipa": {
+        "uk": "ˈaɪrəni",
+        "us": "ˈaɪrəni"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a situation in which something which was intended to have a particular result has the opposite or a very different result; the use of words that are the opposite of what you mean, as a way of being funny",
+      "zh": "具有讽刺意味的情况；出乎意料的情况；令人啼笑皆非的事情；反语；讽刺"
+    },
+    {
+      "id": "18-074",
+      "word": "irrespective",
+      "start": 137.66,
+      "end": 139.0,
+      "ipa": {
+        "uk": "ˌɪrɪˈspektɪv",
+        "us": "ˌɪrəˈspektɪv"
+      },
+      "pos": [
+        "adverb"
+      ],
+      "en": "without considering; not needing to allow for",
+      "zh": "不考虑地；不顾地"
+    },
+    {
+      "id": "18-075",
+      "word": "irrigation",
+      "start": 139.5,
+      "end": 140.94,
+      "ipa": {
+        "uk": "ˌɪrɪˈɡeɪʃən",
+        "us": "ˌɪrəˈɡeɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the practice of supplying land with water so that crops and plants will grow",
+      "zh": "灌溉"
+    },
+    {
+      "id": "18-076",
+      "word": "irritate",
+      "start": 141.44,
+      "end": 142.99,
+      "ipa": {
+        "uk": "ˈɪrɪteɪt",
+        "us": "ˈɪrəteɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to make someone angry or annoyed; to make a part of your body sore or painful",
+      "zh": "激怒；使恼火；使发炎；使疼痛"
+    },
+    {
+      "id": "18-077",
+      "word": "isle",
+      "start": 143.49,
+      "end": 144.5,
+      "ipa": {
+        "uk": "aɪl",
+        "us": "aɪl"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "(used especially in place names) an island",
+      "zh": "（尤用于地名）岛"
+    },
+    {
+      "id": "18-078",
+      "word": "isolate",
+      "start": 145.0,
+      "end": 146.25,
+      "ipa": {
+        "uk": "ˈaɪsəleɪt",
+        "us": "ˈaɪsəleɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to separate something from other things with which it is connected or mixed; to keep a person or animal separate from other people or animals by putting them in a different place; to put a person, country, or organization in a situation where they are seen as being separate",
+      "zh": "隔离；孤立；分离；隔离（人或动物）；孤立（人、国家或组织）"
+    },
+    {
+      "id": "18-079",
+      "word": "issue",
+      "start": 146.75,
+      "end": 148.09,
+      "ipa": {
+        "uk": "ˈɪʃuː",
+        "us": "ˈɪʃuː"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a subject or problem that people are thinking and talking about; most important in what is being discussed; to make something seem more important than it should be, or to argue about it",
+      "zh": "问题；议题；发行；发布；颁发"
+    },
+    {
+      "id": "18-080",
+      "word": "item",
+      "start": 148.59,
+      "end": 149.64,
+      "ipa": {
+        "uk": "ˈaɪtəm",
+        "us": "ˈaɪt̬əm"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "something that is part of a list or group of things; one of several subjects to be considered; a piece of news on television or radio, or in a newspaper",
+      "zh": "条；项目；（电视、广播或报纸上的一条）新闻"
+    },
+    {
+      "id": "18-081",
+      "word": "ivory",
+      "start": 150.14,
+      "end": 151.29,
+      "ipa": {
+        "uk": "ˈaɪvəri",
+        "us": "ˈaɪvɚi"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the hard yellowish-white substance that forms the tusks of some animals such as elephants, used especially in the past to make decorative objects; an object made from ivory",
+      "zh": "象牙；象牙制品"
+    },
+    {
+      "id": "18-082",
+      "word": "jeopardize",
+      "start": 151.79,
+      "end": 153.13,
+      "ipa": {
+        "uk": "ˈdʒepədaɪz",
+        "us": "ˈdʒepɚdaɪz"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to put something such as a plan or system in danger of being harmed or damaged",
+      "zh": "使处于危险境地；危及；损害"
+    }
+  ],
+  "retired": []
+}

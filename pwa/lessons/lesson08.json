@@ -1,0 +1,833 @@
+{
+  "lesson": 8,
+  "title": "Lesson 08",
+  "audio": "lesson08.mp3",
+  "duration": 103.67,
+  "words": [
+    {
+      "id": "08-001",
+      "word": "complement",
+      "start": 0.0,
+      "end": 1.42,
+      "ipa": {
+        "uk": "ˈkɒmplɪment",
+        "us": "ˈkɑːmpləment"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to make something else seem better or more attractive when combining with it; a part of a clause that usually follows the verb in English and adds more information about the subject or object",
+      "zh": "补充；补足；使完善；为…增色；补语"
+    },
+    {
+      "id": "08-002",
+      "word": "complement",
+      "start": 1.92,
+      "end": 3.56,
+      "ipa": {
+        "uk": "ˈkɒmplɪment",
+        "us": "ˈkɑːmpləment"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to make something else seem better or more attractive when combining with it; a part of a clause that usually follows the verb in English and adds more information about the subject or object",
+      "zh": "补充；补足；使完善；为…增色；补语"
+    },
+    {
+      "id": "08-003",
+      "word": "complex",
+      "start": 4.06,
+      "end": 5.27,
+      "ipa": {
+        "uk": "ˈkɒmpleks",
+        "us": "kɑːmˈpleks"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "involving a lot of different but related parts; difficult to understand or find an answer to because of having many different parts; a large building with various connected rooms or a related group of buildings",
+      "zh": "由许多相关的不同部分组成的；构造复杂的；难懂的；费解的；错综复杂的；综合大楼"
+    },
+    {
+      "id": "08-004",
+      "word": "complexion",
+      "start": 5.77,
+      "end": 7.18,
+      "ipa": {
+        "uk": "kəmˈplekʃən",
+        "us": "kəmˈplekʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the natural appearance of the skin on a person's face, especially its colour or quality; the general character of something",
+      "zh": "（天然的）面色；肤色；气色；一般特征；性质"
+    },
+    {
+      "id": "08-005",
+      "word": "complicated",
+      "start": 7.68,
+      "end": 9.31,
+      "ipa": {
+        "uk": "ˈkɒmplɪkeɪtɪd",
+        "us": "ˈkɑːmpləkeɪt̬ɪd"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "involving a lot of different parts, in a way that is difficult to understand",
+      "zh": "复杂的；麻烦的；费解的"
+    },
+    {
+      "id": "08-006",
+      "word": "complication",
+      "start": 9.81,
+      "end": 11.47,
+      "ipa": {
+        "uk": "ˌkɒmplɪˈkeɪʃən",
+        "us": "ˌkɑːmpləˈkeɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "something that makes a situation more difficult, or the act of doing this; an extra medical problem that makes it more difficult to treat an existing illness",
+      "zh": "使情况复杂化的事物；复杂化；并发症"
+    },
+    {
+      "id": "08-007",
+      "word": "compliment",
+      "start": 11.97,
+      "end": 13.35,
+      "ipa": {
+        "uk": "ˈkɒmplɪmənt",
+        "us": "ˈkɑːmpləmənt"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a remark that expresses approval, admiration, or respect; an action that expresses approval or respect; an expression of your admiration or respect",
+      "zh": "恭维话；赞扬话；奉承话；赞扬；致敬；致意"
+    },
+    {
+      "id": "08-008",
+      "word": "comply",
+      "start": 13.85,
+      "end": 15.0,
+      "ipa": {
+        "uk": "kəmˈplaɪ",
+        "us": "kəmˈplaɪ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to act according to an order, set of rules, or request",
+      "zh": "服从；遵守；依从"
+    },
+    {
+      "id": "08-009",
+      "word": "component",
+      "start": 15.5,
+      "end": 17.0,
+      "ipa": {
+        "uk": "kəmˈpəʊnənt",
+        "us": "kəmˈpoʊnənt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a part that combines with other parts to form something bigger",
+      "zh": "组成部分；成分；零部件"
+    },
+    {
+      "id": "08-010",
+      "word": "compose",
+      "start": 17.5,
+      "end": 18.95,
+      "ipa": {
+        "uk": "kəmˈpəʊz",
+        "us": "kəmˈpoʊz"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to produce music, poetry, or formal writing; to be formed from various things; to be the parts that something is made of",
+      "zh": "作曲；创作（乐曲、诗歌）；著（书）；组成；构成"
+    },
+    {
+      "id": "08-011",
+      "word": "composite",
+      "start": 19.45,
+      "end": 20.93,
+      "ipa": {
+        "uk": "ˈkɒmpəzɪt",
+        "us": "ˈkɑːmpəzɪt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "something that is made of various different parts; a material made up of more than one substance that is used for building things",
+      "zh": "（由不同部分组成的）混合物；合成物；综合体；复合材料；混合材料"
+    },
+    {
+      "id": "08-012",
+      "word": "compound",
+      "start": 21.43,
+      "end": 22.85,
+      "ipa": {
+        "uk": "ˈkɒmpaʊnd",
+        "us": "ˈkɑːmpaʊnd"
+      },
+      "pos": [
+        "noun",
+        "verb",
+        "adjective"
+      ],
+      "en": "a chemical that combines two or more elements; something consisting of two or more different parts; a word that combines two or more different words. Often, the meaning of the compound cannot be discovered by knowing the meaning of the different words that form it. Compounds may be written either as one word or as separate words",
+      "zh": "化合物；复合物；混合物；（语法中的）复合词；使加重；使加剧"
+    },
+    {
+      "id": "08-013",
+      "word": "comprehension",
+      "start": 23.35,
+      "end": 24.97,
+      "ipa": {
+        "uk": "ˌkɒmprɪˈhenʃən",
+        "us": "ˌkɑːmprəˈhenʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the ability to understand completely and be familiar with a situation, facts, etc.; a test to find out how well students understand written or spoken language",
+      "zh": "理解力；领悟能力；理解力测试"
+    },
+    {
+      "id": "08-014",
+      "word": "comprehensive",
+      "start": 25.47,
+      "end": 27.03,
+      "ipa": {
+        "uk": "ˌkɒmprɪˈhensɪv",
+        "us": "ˌkɑːmprəˈhensɪv"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "complete and including everything that is necessary",
+      "zh": "全面的；综合的；包罗万象的；详尽的"
+    },
+    {
+      "id": "08-015",
+      "word": "compromise",
+      "start": 27.53,
+      "end": 29.34,
+      "ipa": {
+        "uk": "ˈkɒmprəmaɪz",
+        "us": "ˈkɑːmprəmaɪz"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "an agreement in an argument in which the people involved reduce their demands or change their opinion in order to agree; to accept that you will reduce your demands or change your opinion in order to reach an agreement with someone; to allow your principles to be less strong or your standards or morals to be lower",
+      "zh": "妥协；折中；让步；和解；放弃；背离"
+    },
+    {
+      "id": "08-016",
+      "word": "compute",
+      "start": 29.84,
+      "end": 31.43,
+      "ipa": {
+        "uk": "kəmˈpjuːt",
+        "us": "kəmˈpjuːt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to calculate an answer or amount by using a machine",
+      "zh": "（用机器）计算"
+    },
+    {
+      "id": "08-017",
+      "word": "concede",
+      "start": 31.93,
+      "end": 33.34,
+      "ipa": {
+        "uk": "kənˈsiːd",
+        "us": "kənˈsiːd"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to admit, often unwillingly, that something is true; to admit that you have lost in a competition; to allow someone to have something, even if you do not want to",
+      "zh": "（常指不情愿地）承认；认输；承认（失败）；（不情愿地）让步；答应给；让与"
+    },
+    {
+      "id": "08-018",
+      "word": "conceive",
+      "start": 33.84,
+      "end": 35.41,
+      "ipa": {
+        "uk": "kənˈsiːv",
+        "us": "kənˈsiːv"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to imagine something; to invent a plan or an idea; to become pregnant, or to cause a baby to begin to form",
+      "zh": "想象；想出；构想；设想出（计划或主意）；怀孕；受孕"
+    },
+    {
+      "id": "08-019",
+      "word": "concentrate",
+      "start": 35.91,
+      "end": 37.3,
+      "ipa": {
+        "uk": "ˈkɒnsəntreɪt",
+        "us": "ˈkɑːnsəntreɪt"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to direct your attention or your efforts towards a particular activity, subject, or problem; to bring or come together in a large number or amount in one particular area; to make a liquid or substance stronger and reduce its size by removing water from it",
+      "zh": "专注；专心；全神贯注；集中（注意力）；集中；聚集"
+    },
+    {
+      "id": "08-020",
+      "word": "concentration",
+      "start": 37.8,
+      "end": 39.48,
+      "ipa": {
+        "uk": "ˌkɒnsənˈtreɪʃən",
+        "us": "ˌkɑːnsənˈtreɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the ability to think carefully about something you are doing and nothing else; a large number or amount of something in the same place; the exact amount of one particular substance that is found in another substance",
+      "zh": "专注；专心；集中；聚集；汇集；浓度"
+    },
+    {
+      "id": "08-021",
+      "word": "concept",
+      "start": 39.98,
+      "end": 41.33,
+      "ipa": {
+        "uk": "ˈkɒnsept",
+        "us": "ˈkɑːnsept"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a principle or idea; to not understand about something",
+      "zh": "原则；概念；观念；想法"
+    },
+    {
+      "id": "08-022",
+      "word": "conception",
+      "start": 41.83,
+      "end": 43.43,
+      "ipa": {
+        "uk": "kənˈsepʃən",
+        "us": "kənˈsepʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an idea of what something or someone is like, or a basic understanding of a situation or a principle; the process of a male and a female sex cell joining and causing a baby to start to form",
+      "zh": "观念；概念；见解；构想；受孕；怀孕"
+    },
+    {
+      "id": "08-023",
+      "word": "concern",
+      "start": 43.93,
+      "end": 45.07,
+      "ipa": {
+        "uk": "kənˈsɜːn",
+        "us": "kənˈsɝːn"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to cause worry to someone; to be important to someone or to involve someone directly; If a story, film, or article concerns a particular subject, person, etc., it is about that person or subject.",
+      "zh": "使担忧；使挂念；使焦虑；对…很重要；与…相关；涉及到…"
+    },
+    {
+      "id": "08-024",
+      "word": "concise",
+      "start": 45.57,
+      "end": 46.79,
+      "ipa": {
+        "uk": "kənˈsaɪs",
+        "us": "kənˈsaɪs"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "short and clear, expressing what needs to be said without unnecessary words",
+      "zh": "简洁的；简明的；简练的；简明扼要的"
+    },
+    {
+      "id": "08-025",
+      "word": "conclude",
+      "start": 47.29,
+      "end": 48.8,
+      "ipa": {
+        "uk": "kənˈkluːd",
+        "us": "kənˈkluːd"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to end a speech, meeting, or piece of writing; to complete an official agreement or task, or arrange a business deal; to judge or decide something after thinking carefully about it",
+      "zh": "（以…）结束（讲话、会议、文章等）；缔结；达成；议定；断定；决定"
+    },
+    {
+      "id": "08-026",
+      "word": "conclusive",
+      "start": 49.3,
+      "end": 50.49,
+      "ipa": {
+        "uk": "kənˈkluːsɪv",
+        "us": "kənˈkluːsɪv"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "proving that something is true, or ending any doubt",
+      "zh": "无可置疑的；确实的；决定性的；结论性的"
+    },
+    {
+      "id": "08-027",
+      "word": "condemn",
+      "start": 50.99,
+      "end": 52.25,
+      "ipa": {
+        "uk": "kənˈdem",
+        "us": "kənˈdem"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to criticize something or someone strongly, usually for moral reasons",
+      "zh": "（通常指出于道义而）谴责；指责"
+    },
+    {
+      "id": "08-028",
+      "word": "condense",
+      "start": 52.75,
+      "end": 54.07,
+      "ipa": {
+        "uk": "kənˈdens",
+        "us": "kənˈdens"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to reduce something, such as a speech or piece of writing, in length; to make a liquid thicker by removing some of the water; to change or make something change from a gas to a liquid or solid state",
+      "zh": "压缩；缩短（讲话或文章）；使（液体）浓缩；（使气体）变成液体或固体；（使）凝固；（使）凝结"
+    },
+    {
+      "id": "08-029",
+      "word": "conduct",
+      "start": 54.57,
+      "end": 55.73,
+      "ipa": {
+        "uk": "kənˈdʌkt",
+        "us": "kənˈdʌkt"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to organize and perform a particular activity; to behave in a particular way, especially in a public or formal situation, or to organize the way in which you live in a particular way; to lead someone to a particular place",
+      "zh": "组织；实施；进行；处理；（尤指在公共或正式场合中）举止；表现"
+    },
+    {
+      "id": "08-030",
+      "word": "conduct",
+      "start": 56.23,
+      "end": 57.63,
+      "ipa": {
+        "uk": "ˈkɒndʌkt",
+        "us": "ˈkɑːndʌkt"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to organize and perform a particular activity; to behave in a particular way, especially in a public or formal situation, or to organize the way in which you live in a particular way; to lead someone to a particular place",
+      "zh": "组织；实施；进行；处理；（尤指在公共或正式场合中）举止；表现"
+    },
+    {
+      "id": "08-031",
+      "word": "confer",
+      "start": 58.13,
+      "end": 59.47,
+      "ipa": {
+        "uk": "kənˈfɜːr",
+        "us": "kənˈfɝː"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to exchange ideas on a particular subject, often in order to reach a decision on what action to take; to give an official title, honour, or advantage to someone",
+      "zh": "（常指为达成行动决议而）商讨；商议；协商；授予（称号、荣誉）；赋予（优势）"
+    },
+    {
+      "id": "08-032",
+      "word": "conference",
+      "start": 59.97,
+      "end": 61.58,
+      "ipa": {
+        "uk": "ˈkɒnfərəns",
+        "us": "ˈkɑːnfɚəns"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an event, sometimes lasting a few days, at which there is a group of talks on a particular subject, or a meeting in which especially business matters are discussed formally; to be in a meeting",
+      "zh": "会议；大会；讨论会；协商会"
+    },
+    {
+      "id": "08-033",
+      "word": "confidence",
+      "start": 62.08,
+      "end": 63.59,
+      "ipa": {
+        "uk": "ˈkɒnfɪdəns",
+        "us": "ˈkɑːnfədəns"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the quality of being certain of your abilities or of having trust in people, plans, or the future; a secret that you tell someone; If you tell something to someone in confidence, you do not want them to tell anyone else",
+      "zh": "自信；信心；把握；信赖；信任；秘密"
+    },
+    {
+      "id": "08-034",
+      "word": "confident",
+      "start": 64.09,
+      "end": 65.39,
+      "ipa": {
+        "uk": "ˈkɒnfɪdənt",
+        "us": "ˈkɑːnfədənt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "being certain of your abilities or having trust in people, plans, or the future",
+      "zh": "自信的；有信心的；确信的；有把握的；信任的"
+    },
+    {
+      "id": "08-035",
+      "word": "confidential",
+      "start": 65.89,
+      "end": 67.53,
+      "ipa": {
+        "uk": "ˌkɒnfɪˈdenʃəl",
+        "us": "ˌkɑːnfəˈdenʃəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "secret or private, often in a formal, business, or military situation",
+      "zh": "秘密的；机密的"
+    },
+    {
+      "id": "08-036",
+      "word": "configuration",
+      "start": 68.03,
+      "end": 69.63,
+      "ipa": {
+        "uk": "kənˌfɪɡəˈreɪʃən",
+        "us": "kənˌfɪɡjəˈreɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the particular arrangement or pattern of a group of related things; the way in which all the equipment that makes up a computer system is set to operate",
+      "zh": "布局；构造；结构；格局；（计算机的）配置"
+    },
+    {
+      "id": "08-037",
+      "word": "confine",
+      "start": 70.13,
+      "end": 71.47,
+      "ipa": {
+        "uk": "kənˈfaɪn",
+        "us": "kənˈfaɪn"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to limit an activity, person, or problem in some way; to keep someone closed in a place, often by force; to exist only in a particular area or group of people",
+      "zh": "把…局限在；限制；（常指强制）关押；监禁；禁闭"
+    },
+    {
+      "id": "08-038",
+      "word": "confirm",
+      "start": 71.97,
+      "end": 73.27,
+      "ipa": {
+        "uk": "kənˈfɜːm",
+        "us": "kənˈfɝːm"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to make an arrangement or meeting certain, often by phone or writing; to prove that a belief or an opinion that was previously not completely certain is true; to accept someone formally as a full member of the Christian Church at a special ceremony",
+      "zh": "确认；确定（安排或会议）；确定；证实；肯定；（基督教中）给…施坚信礼"
+    },
+    {
+      "id": "08-039",
+      "word": "conflict",
+      "start": 73.77,
+      "end": 75.11,
+      "ipa": {
+        "uk": "ˈkɒnflɪkt",
+        "us": "ˈkɑːnflɪkt"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "an active disagreement between people with opposing opinions or principles; fighting between two or more groups of people or countries; If beliefs, needs, or facts, etc. conflict, they are very different and cannot easily exist together or both be true.",
+      "zh": "冲突；分歧；争论；战斗；战争；不一致"
+    },
+    {
+      "id": "08-040",
+      "word": "conform",
+      "start": 75.61,
+      "end": 76.74,
+      "ipa": {
+        "uk": "kənˈfɔːm",
+        "us": "kənˈfɔːrm"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to behave according to the usual standards of behaviour that are expected by a group or society",
+      "zh": "顺从；遵从；随大流；顺应习俗"
+    },
+    {
+      "id": "08-041",
+      "word": "confront",
+      "start": 77.24,
+      "end": 78.64,
+      "ipa": {
+        "uk": "kənˈfrʌnt",
+        "us": "kənˈfrʌnt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to face, meet, or deal with a difficult situation or person",
+      "zh": "面对；面临；遭遇；直面；正视"
+    },
+    {
+      "id": "08-042",
+      "word": "confusion",
+      "start": 79.14,
+      "end": 80.68,
+      "ipa": {
+        "uk": "kənˈfjuːʒən",
+        "us": "kənˈfjuːʒən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a situation in which people do not understand what is happening, what they should do or who someone or something is; a situation, often with a lot of activity and noise, in which people do not know what to do",
+      "zh": "困惑；糊涂；迷惑不解；混淆；混乱状态"
+    },
+    {
+      "id": "08-043",
+      "word": "congress",
+      "start": 81.18,
+      "end": 82.7,
+      "ipa": {
+        "uk": "ˈkɒŋɡres",
+        "us": "ˈkɑːŋɡres"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a large formal meeting of representatives from countries or societies at which ideas are discussed and information is exchanged; the elected group of politicians in the US who are responsible for making the law, consisting of the Senate and the House of Representatives",
+      "zh": "代表大会；（美国）国会"
+    },
+    {
+      "id": "08-044",
+      "word": "connection",
+      "start": 83.2,
+      "end": 84.48,
+      "ipa": {
+        "uk": "kəˈnekʃən",
+        "us": "kəˈnekʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the state of being related to someone or something else; on the subject of something; the people you know and who can help you",
+      "zh": "（与某人或某事的）联系"
+    },
+    {
+      "id": "08-045",
+      "word": "conscientious",
+      "start": 84.98,
+      "end": 86.71,
+      "ipa": {
+        "uk": "ˌkɒnʃiˈenʃəs",
+        "us": "ˌkɑːnʃiˈenʃəs"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "putting a lot of effort into your work",
+      "zh": "认真的；尽心尽责的；一丝不苟的"
+    },
+    {
+      "id": "08-046",
+      "word": "conscious",
+      "start": 87.21,
+      "end": 88.7,
+      "ipa": {
+        "uk": "ˈkɒnʃəs",
+        "us": "ˈkɑːnʃəs"
+      },
+      "pos": [
+        "adjective",
+        "suffix"
+      ],
+      "en": "to notice that a particular thing or person exists or is present; awake, thinking, and knowing what is happening around you; determined and intentional",
+      "zh": "有意识的；神志清醒的；有知觉的；故意的；存心的；刻意的"
+    },
+    {
+      "id": "08-047",
+      "word": "consecutive",
+      "start": 89.2,
+      "end": 90.73,
+      "ipa": {
+        "uk": "kənˈsekjətɪv",
+        "us": "kənˈsekjət̬ɪv"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "Consecutive events, numbers, etc. follow one after another without an interruption.",
+      "zh": "连续的；连贯的；不间断的"
+    },
+    {
+      "id": "08-048",
+      "word": "consensus",
+      "start": 91.23,
+      "end": 92.06,
+      "ipa": {
+        "uk": "kənˈsensəs",
+        "us": "kənˈsensəs"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a generally accepted opinion or decision among a group of people",
+      "zh": "一致的意见；共识"
+    },
+    {
+      "id": "08-049",
+      "word": "consent",
+      "start": 92.56,
+      "end": 93.96,
+      "ipa": {
+        "uk": "kənˈsent",
+        "us": "kənˈsent"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "permission or agreement; most people agree; to agree to do something, or to allow someone to do something",
+      "zh": "许可；允许；同意；答应"
+    },
+    {
+      "id": "08-050",
+      "word": "consequence",
+      "start": 94.46,
+      "end": 95.89,
+      "ipa": {
+        "uk": "ˈkɒnsɪkwəns",
+        "us": "ˈkɑːnsəkwəns"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a result of a particular action or situation, often one that is bad or not convenient; not important",
+      "zh": "（常指不好或不利的）结果；后果"
+    },
+    {
+      "id": "08-051",
+      "word": "consequent",
+      "start": 96.39,
+      "end": 97.49,
+      "ipa": {
+        "uk": "ˈkɒnsɪkwənt",
+        "us": "ˈkɑːnsəkwənt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "happening as a result of something",
+      "zh": "作为结果的；随之而来的；由此引起的"
+    },
+    {
+      "id": "08-052",
+      "word": "consequently",
+      "start": 97.99,
+      "end": 99.32,
+      "ipa": {
+        "uk": "ˈkɒnsɪkwəntli",
+        "us": "ˈkɑːnsəkwəntli"
+      },
+      "pos": [
+        "adverb"
+      ],
+      "en": "as a result",
+      "zh": "因此；所以"
+    },
+    {
+      "id": "08-053",
+      "word": "conservation",
+      "start": 99.82,
+      "end": 101.59,
+      "ipa": {
+        "uk": "ˌkɒnsəˈveɪʃən",
+        "us": "ˌkɑːnsɚˈveɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the protection of plants and animals, natural areas, and interesting and important structures and buildings, especially from the damaging effects of human activity; carefully using valuable natural substances that exist in limited amounts in order to make certain that they will be available for as long a time as possible",
+      "zh": "（对动植物、自然地区、历史建筑等的）保护；（对自然资源等的）保护；保存；节约"
+    },
+    {
+      "id": "08-054",
+      "word": "conservative",
+      "start": 102.09,
+      "end": 103.67,
+      "ipa": {
+        "uk": "kənˈsɜːvətɪv",
+        "us": "kənˈsɝːvət̬ɪv"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "not usually liking or trusting change, especially sudden change; If you are conservative in your appearance, you usually do not like fashionable or modern clothes or hairstyles.; A conservative guess or calculation is likely to be less than the real amount.",
+      "zh": "保守的；守旧的；（外表上）保守的；传统的；不赶潮流的；（猜测、计算）保守的"
+    }
+  ],
+  "retired": []
+}

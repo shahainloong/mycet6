@@ -1,0 +1,1478 @@
+{
+  "lesson": 24,
+  "title": "Lesson 24",
+  "audio": "lesson24.mp3",
+  "duration": 174.66,
+  "words": [
+    {
+      "id": "24-001",
+      "word": "probe",
+      "start": 0.0,
+      "end": 1.3,
+      "ipa": {
+        "uk": "prəʊb",
+        "us": "proʊb"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to try to discover information that other people do not want you to know, by asking questions carefully and not directly; to examine something with a tool, especially in order to find something that is hidden; an attempt to discover information by asking a lot of questions",
+      "zh": "盘问；追问；探究；（用工具）探查；探测；探索"
+    },
+    {
+      "id": "24-002",
+      "word": "procedure",
+      "start": 1.8,
+      "end": 2.94,
+      "ipa": {
+        "uk": "prəˈsiːdʒər",
+        "us": "prəˈsiːdʒɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a set of actions that is the official or accepted way of doing something; a medical operation; a set of instructions in a computer program that does a particular task",
+      "zh": "程序；步骤；常规；医疗处理；手术；（计算机的）应用程序"
+    },
+    {
+      "id": "24-003",
+      "word": "proceeding",
+      "start": 3.44,
+      "end": 4.82,
+      "ipa": {
+        "uk": "prəˈsiːd",
+        "us": "proʊˈsiːd"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to continue as planned; to do something after you have done something else; to move forward or travel in a particular direction",
+      "zh": "继续进行；继续做；（朝特定方向）前进"
+    },
+    {
+      "id": "24-004",
+      "word": "process",
+      "start": 5.32,
+      "end": 6.21,
+      "ipa": {
+        "uk": "ˈprəʊses",
+        "us": "ˈprɑːses"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a series of actions that you take in order to achieve a result; a series of changes that happen naturally; a method of producing goods in a factory by treating natural substances",
+      "zh": "过程；步骤；变化过程；进程；制作方法；加工方法"
+    },
+    {
+      "id": "24-005",
+      "word": "processing",
+      "start": 6.71,
+      "end": 8.62,
+      "ipa": {
+        "uk": "ˈprəʊsesɪŋ",
+        "us": "ˈprɑːsesɪŋ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the act of dealing with documents or people in an official way; (of a computer) the act of performing a particular series of operations on information, such as a set of calculations; the act of preparing, changing, or treating food or natural substances as a part of an industrial operation",
+      "zh": "处理|审批；（电脑的）信息处理；（食物或自然产品的）处理"
+    },
+    {
+      "id": "24-006",
+      "word": "proclaim",
+      "start": 9.12,
+      "end": 10.3,
+      "ipa": {
+        "uk": "prəˈkleɪm",
+        "us": "proʊˈkleɪm"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to announce something publicly or officially, especially something positive; to show something or make it clear",
+      "zh": "宣布；声明；表明；显示"
+    },
+    {
+      "id": "24-007",
+      "word": "productive",
+      "start": 10.8,
+      "end": 12.33,
+      "ipa": {
+        "uk": "prəˈdʌktɪv",
+        "us": "prəˈdʌktɪv"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "resulting in or providing a large amount or supply of something; having positive results; relating to the ability to produce language, rather than just understand it",
+      "zh": "多产的；富饶的；富有成效的；（语言能力）产出性的"
+    },
+    {
+      "id": "24-008",
+      "word": "productivity",
+      "start": 12.83,
+      "end": 14.51,
+      "ipa": {
+        "uk": "ˌprɒdʌkˈtɪvəti",
+        "us": "ˌproʊdəkˈtɪvət̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the rate at which a company or country makes goods, usually judged in connection with the number of people and the amount of materials necessary to produce the goods",
+      "zh": "生产率"
+    },
+    {
+      "id": "24-009",
+      "word": "profess",
+      "start": 15.01,
+      "end": 16.47,
+      "ipa": {
+        "uk": "prəˈfes",
+        "us": "prəˈfes"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to state something, sometimes in a way that is not sincere",
+      "zh": "声称；自称；谎称"
+    },
+    {
+      "id": "24-010",
+      "word": "profession",
+      "start": 16.97,
+      "end": 18.3,
+      "ipa": {
+        "uk": "prəˈfeʃən",
+        "us": "prəˈfeʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "any type of work that needs special training or a particular skill, often one that is respected because it involves a high level of education; the people who do a particular type of work, considered as a group; jobs that need special training and skill, such as being a doctor or lawyer, but not work in business or industry",
+      "zh": "（尤指需要特殊训练或专业技能的）职业；某职业的全体人员；同行；同业；（医生或律师等需特殊培训或技能的）职业"
+    },
+    {
+      "id": "24-011",
+      "word": "professional",
+      "start": 18.8,
+      "end": 20.32,
+      "ipa": {
+        "uk": "prəˈfeʃənəl",
+        "us": "prəˈfeʃənəl"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "relating to work that needs special training or education; having the qualities that you connect with trained and skilled people, such as effectiveness, skill, organization, and seriousness of manner; used to describe someone who does a job that people usually do as a hobby",
+      "zh": "职业的；专业的；非常内行的；极为称职的；把（别人通常作为爱好的活动）作为职业的；专业人员"
+    },
+    {
+      "id": "24-012",
+      "word": "proficiency",
+      "start": 20.82,
+      "end": 22.17,
+      "ipa": {
+        "uk": "prəˈfɪʃənsi",
+        "us": "prəˈfɪʃənsi"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the fact of having the skill and experience for doing something",
+      "zh": "熟练；精通"
+    },
+    {
+      "id": "24-013",
+      "word": "profitable",
+      "start": 22.67,
+      "end": 24.01,
+      "ipa": {
+        "uk": "ˈprɒfɪtəbəl",
+        "us": "ˈprɑːfɪt̬əbəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "making or likely to make a profit",
+      "zh": "有盈利的；有益的"
+    },
+    {
+      "id": "24-014",
+      "word": "profound",
+      "start": 24.51,
+      "end": 25.89,
+      "ipa": {
+        "uk": "prəˈfaʊnd",
+        "us": "prəˈfaʊnd"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "felt or experienced very strongly or in an extreme way; showing a clear and deep understanding of serious matters",
+      "zh": "强烈的；深沉的；极度的；造诣深的；思想深邃的"
+    },
+    {
+      "id": "24-015",
+      "word": "progressive",
+      "start": 26.39,
+      "end": 27.92,
+      "ipa": {
+        "uk": "prəˈɡresɪv",
+        "us": "prəˈɡresɪv"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "developing or happening gradually; Progressive ideas or systems are new and modern, encouraging change in society or in the way that things are done.; A progressive tax system is one in which the rate of tax is higher on larger amounts of money.",
+      "zh": "逐渐的；渐进的；（指思想或体制）进步的；先进的；累进（税）的；支持进步政策者"
+    },
+    {
+      "id": "24-016",
+      "word": "prohibit",
+      "start": 28.42,
+      "end": 29.57,
+      "ipa": {
+        "uk": "prəˈhɪbɪt",
+        "us": "prəˈhɪbɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to officially refuse to allow something; to prevent a particular activity by making it impossible",
+      "zh": "禁止；阻止；妨碍；使不可能"
+    },
+    {
+      "id": "24-017",
+      "word": "project",
+      "start": 30.07,
+      "end": 31.48,
+      "ipa": {
+        "uk": "ˈprɒdʒekt",
+        "us": "ˈprɑːdʒekt"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a piece of planned work or an activity that is finished over a period of time and intended to achieve a particular purpose; a study of a particular subject done over a period of time, especially by students; to calculate an amount or number expected in the future from information already known",
+      "zh": "项目；方案；工程；（尤指学生做的）课题；研究；预计"
+    },
+    {
+      "id": "24-018",
+      "word": "project",
+      "start": 31.98,
+      "end": 33.11,
+      "ipa": {
+        "uk": "prəˈdʒekt",
+        "us": "prəˈdʒekt"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a piece of planned work or an activity that is finished over a period of time and intended to achieve a particular purpose; a study of a particular subject done over a period of time, especially by students; to calculate an amount or number expected in the future from information already known",
+      "zh": "项目；方案；工程；（尤指学生做的）课题；研究；预计"
+    },
+    {
+      "id": "24-019",
+      "word": "prolong",
+      "start": 33.61,
+      "end": 34.83,
+      "ipa": {
+        "uk": "prəˈlɒŋ",
+        "us": "prəˈlɑːŋ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to make something last a longer time",
+      "zh": "延长；拖延"
+    },
+    {
+      "id": "24-020",
+      "word": "prominent",
+      "start": 35.33,
+      "end": 36.7,
+      "ipa": {
+        "uk": "ˈprɒmɪnənt",
+        "us": "ˈprɑːmənənt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "very well known and important; sticking out from a surface; Something that is in a prominent position can easily be seen or noticed.",
+      "zh": "著名的；重要的；凸出的；突出的；显眼的"
+    },
+    {
+      "id": "24-021",
+      "word": "promising",
+      "start": 37.2,
+      "end": 38.54,
+      "ipa": {
+        "uk": "ˈprɒmɪsɪŋ",
+        "us": "ˈprɑːmɪsɪŋ"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "Something that is promising shows signs that it is going to be successful or enjoyable.",
+      "zh": "有希望的；有出息的；有前途的"
+    },
+    {
+      "id": "24-022",
+      "word": "promote",
+      "start": 39.04,
+      "end": 40.05,
+      "ipa": {
+        "uk": "prəˈməʊt",
+        "us": "prəˈmoʊt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to encourage people to like, buy, use, do, or support something; to raise someone to a higher or more important position or rank; to move a sports team to a higher group",
+      "zh": "促进；促销；推销；推广；提升；晋升"
+    },
+    {
+      "id": "24-023",
+      "word": "prone",
+      "start": 40.55,
+      "end": 41.59,
+      "ipa": {
+        "uk": "prəʊn",
+        "us": "proʊn"
+      },
+      "pos": [
+        "adjective",
+        "suffix"
+      ],
+      "en": "likely to show a particular characteristic, usually a negative one, or to be affected by something bad, such as damage or an illness; lying face down; likely to experience a particular problem more often than is usual",
+      "zh": "俯卧的；趴着的；较常碰到…问题的"
+    },
+    {
+      "id": "24-024",
+      "word": "proof",
+      "start": 42.09,
+      "end": 43.44,
+      "ipa": {
+        "uk": "pruːf",
+        "us": "pruːf"
+      },
+      "pos": [
+        "noun",
+        "adjective",
+        "verb",
+        "suffix"
+      ],
+      "en": "a fact or piece of information that shows that something exists or is true; a printed copy of something that is examined and corrected before the final copies are printed; of the stated alcoholic strength, a higher number meaning a greater amount of alcohol",
+      "zh": "证据；证物；证明；校样；标准酒精度的；耐…的"
+    },
+    {
+      "id": "24-025",
+      "word": "propaganda",
+      "start": 43.94,
+      "end": 45.46,
+      "ipa": {
+        "uk": "ˌprɒpəˈɡændə",
+        "us": "ˌprɑːpəˈɡændə"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "information, ideas, opinions, or images, often only giving one part of an argument, that are broadcast, published, or in some other way spread with the intention of influencing people's opinions",
+      "zh": "宣传；鼓吹"
+    },
+    {
+      "id": "24-026",
+      "word": "propagate",
+      "start": 45.96,
+      "end": 47.51,
+      "ipa": {
+        "uk": "ˈprɒpəɡeɪt",
+        "us": "ˈprɑːpəɡeɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to produce a new plant using a parent plant; (of a plant or animal) to produce young plants or animals; to spread opinions, lies, or beliefs among a lot of people",
+      "zh": "（使）（植物）繁殖；（动植物）繁殖；繁衍；传播；散播；宣传"
+    },
+    {
+      "id": "24-027",
+      "word": "property",
+      "start": 48.01,
+      "end": 49.18,
+      "ipa": {
+        "uk": "ˈprɒpəti",
+        "us": "ˈprɑːpɚt̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an object or objects that belong to someone; a building or area of land, or both together; the legal right to own and use something",
+      "zh": "所有物；财产；资产；房产；地产；房地产"
+    },
+    {
+      "id": "24-028",
+      "word": "prophet",
+      "start": 49.68,
+      "end": 51.0,
+      "ipa": {
+        "uk": "ˈprɒfɪt",
+        "us": "ˈprɑːfɪt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a person who is believed to have a special power that allows them to say what a god wishes to tell people, especially about things that will happen in the future; a person who supports a new system of beliefs and principles; Mohammed, the man who made Islam known to the world through the Koran",
+      "zh": "预言家；先知；宣扬者；倡导者；穆罕默德（伊斯兰教创始人）"
+    },
+    {
+      "id": "24-029",
+      "word": "proposition",
+      "start": 51.5,
+      "end": 52.79,
+      "ipa": {
+        "uk": "ˌprɒpəˈzɪʃən",
+        "us": "ˌprɑːpəˈzɪʃən"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "an offer or suggestion, usually in business; an idea or opinion; a statement or problem that must be solved or proved to be true or not true",
+      "zh": "（通常指商业上的）提议；建议；主张；观点；见解；命题：需要求解的题目或需通过论证而得出真值的陈述句"
+    },
+    {
+      "id": "24-030",
+      "word": "prose",
+      "start": 53.29,
+      "end": 54.41,
+      "ipa": {
+        "uk": "prəʊz",
+        "us": "proʊz"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "written language in its ordinary form rather than poetry",
+      "zh": "散文"
+    },
+    {
+      "id": "24-031",
+      "word": "prosecute",
+      "start": 54.91,
+      "end": 56.58,
+      "ipa": {
+        "uk": "ˈprɒsɪkjuːt",
+        "us": "ˈprɑːsəkjuːt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to officially accuse someone of committing a crime in a law court, or (of a lawyer) to try to prove that a person accused of committing a crime is guilty of that crime; to continue to take part in a planned group of activities, especially a war",
+      "zh": "起诉；检举；把…进行到底；继续参与（尤指战争）"
+    },
+    {
+      "id": "24-032",
+      "word": "prospect",
+      "start": 57.08,
+      "end": 58.33,
+      "ipa": {
+        "uk": "ˈprɒspekt",
+        "us": "ˈprɑːspekt"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "the possibility that something good might happen in the future; the possibility of being successful, especially at work; the idea of something that will or might happen in the future",
+      "zh": "（发生好事情的）可能；可能性；机会；前景；展望；设想"
+    },
+    {
+      "id": "24-033",
+      "word": "prospective",
+      "start": 58.83,
+      "end": 60.24,
+      "ipa": {
+        "uk": "prəˈspektɪv",
+        "us": "prəˈspektɪv"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "people who are expected to buy something, employ someone, become parents, etc.",
+      "zh": "潜在的客户／可能成为雇主的人／即将为人父母者等"
+    },
+    {
+      "id": "24-034",
+      "word": "prosperous",
+      "start": 60.74,
+      "end": 62.1,
+      "ipa": {
+        "uk": "ˈprɒspərəs",
+        "us": "ˈprɑːspɚəs"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "successful, usually by earning a lot of money",
+      "zh": "繁荣的；富裕的"
+    },
+    {
+      "id": "24-035",
+      "word": "protein",
+      "start": 62.6,
+      "end": 63.85,
+      "ipa": {
+        "uk": "ˈprəʊtiːn",
+        "us": "ˈproʊtiːn"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "one of the many substances found in food such as meat, cheese, fish, or eggs, that is necessary for the body to grow and be strong",
+      "zh": "蛋白质"
+    },
+    {
+      "id": "24-036",
+      "word": "protest",
+      "start": 64.35,
+      "end": 65.72,
+      "ipa": {
+        "uk": "ˈprəʊtest",
+        "us": "ˈproʊtest"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a strong complaint expressing disagreement, disapproval, or opposition; an occasion when people show that they disagree with something by standing somewhere, shouting, carrying signs, etc.; If something is done under protest, it is done unwillingly.",
+      "zh": "抗议；反对；抗议活动；抗议游行；不情愿地；声言"
+    },
+    {
+      "id": "24-037",
+      "word": "prototype",
+      "start": 66.22,
+      "end": 67.75,
+      "ipa": {
+        "uk": "ˈprəʊtətaɪp",
+        "us": "ˈproʊt̬ətaɪp"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the first example of something, such as a machine or other industrial product, from which all later forms are developed",
+      "zh": "原型"
+    },
+    {
+      "id": "24-038",
+      "word": "provided",
+      "start": 68.25,
+      "end": 69.58,
+      "ipa": {
+        "uk": "prəˈvaɪd",
+        "us": "prəˈvaɪd"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to give someone something that they need; (of a law or decision) to say that something must happen if particular conditions exist",
+      "zh": "提供；供给；（法律或裁决）规定"
+    },
+    {
+      "id": "24-039",
+      "word": "provision",
+      "start": 70.08,
+      "end": 71.34,
+      "ipa": {
+        "uk": "prəˈvɪʒən",
+        "us": "prəˈvɪʒən"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "the act of providing something; supplies of food and other necessary things; a statement within an agreement or a law that a particular thing must happen or be done, especially before another can happen or be done",
+      "zh": "提供；供给；准备；粮食；给养；物资"
+    },
+    {
+      "id": "24-040",
+      "word": "provocative",
+      "start": 71.84,
+      "end": 73.25,
+      "ipa": {
+        "uk": "prəˈvɒkətɪv",
+        "us": "prəˈvɑːkət̬ɪv"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "causing thought about interesting subjects; causing an angry reaction, usually intentionally; If behaviour or clothing is provocative, it is intended to cause sexual desire.",
+      "zh": "引发思考的；启发性的；（通常指故意地）使人生气的；挑衅的；煽动的；（行为或衣服）挑逗性的"
+    },
+    {
+      "id": "24-041",
+      "word": "provoke",
+      "start": 73.75,
+      "end": 75.18,
+      "ipa": {
+        "uk": "prəˈvəʊk",
+        "us": "prəˈvoʊk"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to cause a reaction, especially a negative one; to make or try to make a person or an animal angry",
+      "zh": "激起；引起（尤指负面反应）；激怒；挑衅"
+    },
+    {
+      "id": "24-042",
+      "word": "proximity",
+      "start": 75.68,
+      "end": 77.19,
+      "ipa": {
+        "uk": "prɒkˈsɪməti",
+        "us": "prɑːkˈsɪmət̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the state of being near in space or time",
+      "zh": "接近；邻近；临近"
+    },
+    {
+      "id": "24-043",
+      "word": "prune",
+      "start": 77.69,
+      "end": 78.96,
+      "ipa": {
+        "uk": "pruːn",
+        "us": "pruːn"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to cut off branches from a tree, bush, or plant, especially so that it will grow better in the future; to reduce something by removing things that are not necessary; a dried plum",
+      "zh": "修剪（树枝）；删除；删节；西梅干；洋李脯"
+    },
+    {
+      "id": "24-044",
+      "word": "psychiatrist",
+      "start": 79.46,
+      "end": 81.16,
+      "ipa": {
+        "uk": "saɪˈkaɪətrɪst",
+        "us": "saɪˈkaɪətrɪst"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a doctor who is also trained in psychiatry",
+      "zh": "精神病医生"
+    },
+    {
+      "id": "24-045",
+      "word": "psychological",
+      "start": 81.66,
+      "end": 83.43,
+      "ipa": {
+        "uk": "ˌsaɪkəlˈɒdʒɪkəl",
+        "us": "ˌsaɪkəˈlɑːdʒɪkəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "relating to the human mind and feelings; (of an illness or other physical problem) caused by worry or sadness; A psychological film or book is one in which there is a lot of attention given to the way people influence each other's behaviour.",
+      "zh": "心理的；心理学的；由焦虑（或悲伤）引起的；存在于心理上的；（电影或书籍）心理的；心理分析的"
+    },
+    {
+      "id": "24-046",
+      "word": "pudding",
+      "start": 83.93,
+      "end": 85.08,
+      "ipa": {
+        "uk": "ˈpʊdɪŋ",
+        "us": "ˈpʊdɪŋ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a sweet and usually hot dish made with pastry, flour, bread, or rice, and often fruit; a sweet, soft food made from milk, sugar, eggs, and flavouring, eaten cold; the final part of a meal, when a sweet dish is eaten",
+      "zh": "布丁（通常由油酥面团、面粉、面包或大米加上水果制成的热甜食）；布丁（由牛奶、糖、鸡蛋和调味料制成的松软的冷甜食）；（一餐中的最后一道菜）甜点"
+    },
+    {
+      "id": "24-047",
+      "word": "pumpkin",
+      "start": 85.58,
+      "end": 87.03,
+      "ipa": {
+        "uk": "ˈpʌmpkɪn",
+        "us": "ˈpʌmpkɪn"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a large, round vegetable with hard, yellow or orange flesh",
+      "zh": "南瓜"
+    },
+    {
+      "id": "24-048",
+      "word": "purchase",
+      "start": 87.53,
+      "end": 88.83,
+      "ipa": {
+        "uk": "ˈpɜːtʃəs",
+        "us": "ˈpɝːtʃəs"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to buy something; something that you buy; the act of buying something",
+      "zh": "购买；购买物；采购；紧握；抓住"
+    },
+    {
+      "id": "24-049",
+      "word": "purify",
+      "start": 89.33,
+      "end": 90.51,
+      "ipa": {
+        "uk": "ˈpjʊərɪfaɪ",
+        "us": "ˈpjʊrəfaɪ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to remove bad substances from something to make it pure; to remove immoral thoughts or acts from something",
+      "zh": "使纯净；净化；净化思想（或行为）"
+    },
+    {
+      "id": "24-050",
+      "word": "purity",
+      "start": 91.01,
+      "end": 91.9,
+      "ipa": {
+        "uk": "ˈpjʊərəti",
+        "us": "ˈpjʊrət̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the state of not being mixed with anything else; the clear and perfect quality of a sound; the fact of being clean or free from harmful substances",
+      "zh": "纯净；纯粹；（声音的）纯净；清晰；纯正；洁净"
+    },
+    {
+      "id": "24-051",
+      "word": "pursue",
+      "start": 92.4,
+      "end": 93.57,
+      "ipa": {
+        "uk": "pəˈsjuː",
+        "us": "pɚˈsuː"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to follow someone or something, usually to try to catch him, her, or it; to try very hard to persuade someone to accept a job; to try to discover information about a subject",
+      "zh": "追赶；追捕；追击；力劝（某人）接受聘用；追问；追查"
+    },
+    {
+      "id": "24-052",
+      "word": "pursuit",
+      "start": 94.07,
+      "end": 95.33,
+      "ipa": {
+        "uk": "pəˈsjuːt",
+        "us": "pɚˈsuːt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an activity that you spend time doing, usually when you are not working; the act of following someone or something to try to catch him, her, or it; the act of trying to achieve a plan, activity, or situation, usually over a long period of time",
+      "zh": "嗜好；消遣；娱乐；追踪；追击；追求"
+    },
+    {
+      "id": "24-053",
+      "word": "qualitative",
+      "start": 95.83,
+      "end": 97.6,
+      "ipa": {
+        "uk": "ˈkwɒlɪtətɪv",
+        "us": "ˈkwɑːləteɪt̬ɪv"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "relating to how good or bad something is; relating to what something or someone is like",
+      "zh": "质量的；性质的；质的；性质上的"
+    },
+    {
+      "id": "24-054",
+      "word": "quantify",
+      "start": 98.1,
+      "end": 99.4,
+      "ipa": {
+        "uk": "ˈkwɒntɪfaɪ",
+        "us": "ˈkwɑːnt̬əfaɪ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to measure or judge the size or amount of something",
+      "zh": "确定…的大小（或数量）"
+    },
+    {
+      "id": "24-055",
+      "word": "quantitative",
+      "start": 99.9,
+      "end": 101.88,
+      "ipa": {
+        "uk": "ˈkwɒntɪtətɪv",
+        "us": "ˈkwɑːnt̬əteɪt̬ɪv"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "relating to numbers or amounts",
+      "zh": "定量的"
+    },
+    {
+      "id": "24-056",
+      "word": "quartz",
+      "start": 102.38,
+      "end": 103.46,
+      "ipa": {
+        "uk": "ˈkwɔːts",
+        "us": "ˈkwɔːrts"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a hard, transparent mineral substance, used in making electronic equipment and accurate watches and clocks",
+      "zh": "石英"
+    },
+    {
+      "id": "24-057",
+      "word": "queer",
+      "start": 103.96,
+      "end": 105.21,
+      "ipa": {
+        "uk": "kwɪər",
+        "us": "kwɪr"
+      },
+      "pos": [
+        "adjective",
+        "noun",
+        "verb"
+      ],
+      "en": "strange, unusual, or not expected; a person whose gender identity or sexuality does not fit society's traditional ideas about gender or sexuality; to spoil a chance or an opportunity for someone, often intentionally",
+      "zh": "怪异的；古怪的；异常的；同性恋；（尤指）男同性恋；（故意）破坏（某人的）机会"
+    },
+    {
+      "id": "24-058",
+      "word": "quench",
+      "start": 105.71,
+      "end": 106.78,
+      "ipa": {
+        "uk": "kwentʃ",
+        "us": "kwentʃ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to drink liquid so that you stop being thirsty; to use water to put out a fire; to satisfy a need or wish",
+      "zh": "解渴；扑灭；熄灭；满足"
+    },
+    {
+      "id": "24-059",
+      "word": "questionnaire",
+      "start": 107.28,
+      "end": 108.89,
+      "ipa": {
+        "uk": "ˌkwestʃəˈneər",
+        "us": "ˌkwestʃəˈner"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a list of questions that several people are asked so that information can be collected about something",
+      "zh": "问卷；情况调查表"
+    },
+    {
+      "id": "24-060",
+      "word": "quiver",
+      "start": 109.39,
+      "end": 110.59,
+      "ipa": {
+        "uk": "ˈkwɪvər",
+        "us": "ˈkwɪvɚ"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to shake slightly, often because of strong emotion; a long, thin container for carrying arrows; a slight shake, often because of strong emotion",
+      "zh": "（常指因激动而）颤抖；发抖；箭筒；箭囊"
+    },
+    {
+      "id": "24-061",
+      "word": "quota",
+      "start": 111.09,
+      "end": 112.17,
+      "ipa": {
+        "uk": "ˈkwəʊtə",
+        "us": "ˈkwoʊt̬ə"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a fixed, limited amount or number that is officially allowed",
+      "zh": "定额；限额；配额"
+    },
+    {
+      "id": "24-062",
+      "word": "racial",
+      "start": 112.67,
+      "end": 113.93,
+      "ipa": {
+        "uk": "ˈreɪʃəl",
+        "us": "ˈreɪʃəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "happening between people of different races; relating to race or to someone's perceived race",
+      "zh": "种族的；种族间的；种族关系的；人种的；作为人种（或种族、民族）特点的"
+    },
+    {
+      "id": "24-063",
+      "word": "racket",
+      "start": 114.43,
+      "end": 115.73,
+      "ipa": {
+        "uk": "ˈrækɪt",
+        "us": "ˈrækɪt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an object used for hitting the ball in various sports, consisting of a net fixed tightly to a round frame with a long handle; an unpleasant loud continuous noise; a dishonest or illegal activity that makes money",
+      "zh": "球拍；喧哗；吵闹声；连续不断的喧嚷；勒索；诈骗"
+    },
+    {
+      "id": "24-064",
+      "word": "radiant",
+      "start": 116.23,
+      "end": 117.65,
+      "ipa": {
+        "uk": "ˈreɪdiənt",
+        "us": "ˈreɪdiənt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "obviously very happy, or very beautiful; producing heat or light",
+      "zh": "喜气洋洋的；容光焕发的；光彩照人的；（热或光）辐射的；放射的；发散的"
+    },
+    {
+      "id": "24-065",
+      "word": "radiate",
+      "start": 118.15,
+      "end": 119.57,
+      "ipa": {
+        "uk": "ˈreɪdieɪt",
+        "us": "ˈreɪdieɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to produce heat and/or light, or (of heat or light) to be produced; to show an emotion or quality, or (of an emotion or quality) to be shown or felt; to spread out in all directions from a central point",
+      "zh": "（使热或光）辐射；放射；发散；流露；显示；焕发"
+    },
+    {
+      "id": "24-066",
+      "word": "radical",
+      "start": 120.07,
+      "end": 121.28,
+      "ipa": {
+        "uk": "ˈrædɪkəl",
+        "us": "ˈrædɪkəl"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "believing or expressing the belief that there should be great or extreme social or political change; relating to the most important parts of something or someone; complete or extreme; aimed at removing all diseased tissue",
+      "zh": "激进的；过激的；极端的；根本的；彻底的；完全的"
+    },
+    {
+      "id": "24-067",
+      "word": "radioactive",
+      "start": 121.78,
+      "end": 123.45,
+      "ipa": {
+        "uk": "ˌreɪdiəʊˈæktɪv",
+        "us": "ˌreɪdioʊˈæktɪv"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "having or producing powerful and dangerous energy that comes from the breaking up of atoms",
+      "zh": "具有放射性的；有辐射性的"
+    },
+    {
+      "id": "24-068",
+      "word": "radius",
+      "start": 123.95,
+      "end": 125.28,
+      "ipa": {
+        "uk": "ˈreɪdiəs",
+        "us": "ˈreɪdiəs"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "(the length of) a straight line joining the centre of a circle to its edge or the centre of a sphere to its surface; a distance from a central point; the thicker of the two bones in the lower arm",
+      "zh": "（圆或球体的）半径；半径长度；半径距离；半径范围；周围；桡骨"
+    },
+    {
+      "id": "24-069",
+      "word": "random",
+      "start": 125.78,
+      "end": 127.01,
+      "ipa": {
+        "uk": "ˈrændəm",
+        "us": "ˈrændəm"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "happening, done, or chosen by chance rather than according to a plan; strange or unusual; unknown and unexpected in a particular situation",
+      "zh": "任意的；随机的；胡乱的；奇怪的；异常的；未知的"
+    },
+    {
+      "id": "24-070",
+      "word": "rank",
+      "start": 127.51,
+      "end": 128.69,
+      "ipa": {
+        "uk": "ræŋk",
+        "us": "ræŋk"
+      },
+      "pos": [
+        "noun",
+        "adjective",
+        "verb"
+      ],
+      "en": "a position in an organization, such as the army, showing the importance of the person having it; a particular position, higher or lower than others; the members of a group or organization",
+      "zh": "职位；官阶；军衔；等级；级别；（尤指坏事）完全的"
+    },
+    {
+      "id": "24-071",
+      "word": "rap",
+      "start": 129.19,
+      "end": 129.87,
+      "ipa": {
+        "uk": "ræp",
+        "us": "ræp"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a type of popular music with a strong rhythm in which the words are spoken, not sung; a statement accusing someone of a crime, or the punishment that someone is given for a crime; a judgment or a reaction",
+      "zh": "说唱乐；指控；罪责；判刑；看法；评价"
+    },
+    {
+      "id": "24-072",
+      "word": "rape",
+      "start": 130.37,
+      "end": 131.6,
+      "ipa": {
+        "uk": "reɪp",
+        "us": "reɪp"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to force someone to have sex when they are unwilling, using violence or threatening behaviour; (an example of) the crime of forcefully having sex with someone against their wishes; destruction of the natural world, often for profit",
+      "zh": "强奸；强暴；强奸（罪）；（为谋利而对自然环境的）破坏；损害；糟蹋"
+    },
+    {
+      "id": "24-073",
+      "word": "rarely",
+      "start": 132.1,
+      "end": 133.42,
+      "ipa": {
+        "uk": "ˈreəli",
+        "us": "ˈrerli"
+      },
+      "pos": [
+        "adverb"
+      ],
+      "en": "not often",
+      "zh": "很少；不常见；难得"
+    },
+    {
+      "id": "24-074",
+      "word": "rash",
+      "start": 133.92,
+      "end": 135.07,
+      "ipa": {
+        "uk": "ræʃ",
+        "us": "ræʃ"
+      },
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "en": "a lot of small red spots on the skin; a large number of unpleasant events of the same type; careless or unwise, without thought for what might happen or result",
+      "zh": "皮疹；疹子；轻率的；鲁莽的；毛躁的"
+    },
+    {
+      "id": "24-075",
+      "word": "rating",
+      "start": 135.57,
+      "end": 136.69,
+      "ipa": {
+        "uk": "ˈreɪtɪŋ",
+        "us": "ˈreɪt̬ɪŋ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a measurement of how good or popular someone or something is; a list of television and radio programmes showing how popular they are",
+      "zh": "等级；级别；程度"
+    },
+    {
+      "id": "24-076",
+      "word": "rational",
+      "start": 137.19,
+      "end": 138.39,
+      "ipa": {
+        "uk": "ˈræʃənəl",
+        "us": "ˈræʃənəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "based on clear thought and reason",
+      "zh": "头脑清醒的；理智的"
+    },
+    {
+      "id": "24-077",
+      "word": "reaction",
+      "start": 138.89,
+      "end": 140.16,
+      "ipa": {
+        "uk": "riˈækʃən",
+        "us": "riˈækʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "behaviour, a feeling or an action that is a direct result of something else; someone's ability to act quickly when something happens; a type of behaviour or opinion that is produced or held with the intention of being different from something else",
+      "zh": "反应；回应；（对突发事件的）反应能力；反应灵敏度；反对；抗拒"
+    },
+    {
+      "id": "24-078",
+      "word": "readily",
+      "start": 140.66,
+      "end": 141.89,
+      "ipa": {
+        "uk": "ˈredəli",
+        "us": "ˈredəli"
+      },
+      "pos": [
+        "adverb"
+      ],
+      "en": "quickly, immediately, willingly, or without any problem",
+      "zh": "迅速地；心甘情愿地；轻而易举地"
+    },
+    {
+      "id": "24-079",
+      "word": "reaffirm",
+      "start": 142.39,
+      "end": 143.73,
+      "ipa": {
+        "uk": "ˌriːəˈfɜːm",
+        "us": "ˌriːəˈfɝːm"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to give your support to a person, plan, idea, etc. for a second time; to state something as true again",
+      "zh": "重申；再次声明；加强"
+    },
+    {
+      "id": "24-080",
+      "word": "realistic",
+      "start": 144.23,
+      "end": 145.66,
+      "ipa": {
+        "uk": "ˌrɪəˈlɪstɪk",
+        "us": "ˌriːəˈlɪstɪk"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "accepting things as they are in fact and not making decisions based on unlikely hopes for the future; seeming to exist or be happening in fact",
+      "zh": "现实的；实事求是的；务实的；逼真的；栩栩如生的"
+    },
+    {
+      "id": "24-081",
+      "word": "reap",
+      "start": 146.16,
+      "end": 147.44,
+      "ipa": {
+        "uk": "riːp",
+        "us": "riːp"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to cut and collect a grain crop",
+      "zh": "收割；收获；获得"
+    },
+    {
+      "id": "24-082",
+      "word": "reassess",
+      "start": 147.94,
+      "end": 149.63,
+      "ipa": {
+        "uk": "ˌriːəˈses",
+        "us": "ˌriːəˈses"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to think again about something in order to decide if you should change the way you feel about it or deal with it",
+      "zh": "重新考虑；再次评价；重新评定"
+    },
+    {
+      "id": "24-083",
+      "word": "reassure",
+      "start": 150.13,
+      "end": 151.73,
+      "ipa": {
+        "uk": "ˌriːəˈʃɔːr",
+        "us": "ˌriːəˈʃʊr"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to comfort someone and stop them from worrying",
+      "zh": "使安心；使打消疑虑；安慰"
+    },
+    {
+      "id": "24-084",
+      "word": "rebel",
+      "start": 152.23,
+      "end": 153.37,
+      "ipa": {
+        "uk": "ˈrebəl",
+        "us": "ˈrebəl"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a person who is opposed to the political system in their country and tries to change it using force; a person who does not like rules or authority, and shows this by behaving differently from most people in society; to fight against the government",
+      "zh": "（试图武装推翻国家政治制度的）反抗者；造反者；（对抗权威或社会的）叛逆者；武力反抗；造反；反叛"
+    },
+    {
+      "id": "24-085",
+      "word": "rebellion",
+      "start": 153.87,
+      "end": 155.22,
+      "ipa": {
+        "uk": "rɪˈbeliən",
+        "us": "rɪˈbeliən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "violent action organized by a group of people who are trying to change the political system in their country; action against those in authority, against the rules, or against normal and accepted ways of behaving",
+      "zh": "反叛；造反；叛乱；叛逆；抗争；反抗"
+    },
+    {
+      "id": "24-086",
+      "word": "recall",
+      "start": 155.72,
+      "end": 156.93,
+      "ipa": {
+        "uk": "rɪˈkɔːl",
+        "us": "ˈriːkɑːl"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to bring the memory of a past event into your mind, and often to give a description of what you remember; to cause you to think of a particular event, situation, or style; to order the return of a person who belongs to an organization or of products made by a company",
+      "zh": "回忆起；回想起；记得；使联想起；使想到；勾起（联想）"
+    },
+    {
+      "id": "24-087",
+      "word": "recede",
+      "start": 157.43,
+      "end": 158.36,
+      "ipa": {
+        "uk": "rɪˈsiːd",
+        "us": "rɪˈsiːd"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to move further away into the distance, or to become less clear or less bright",
+      "zh": "逐渐远离；变得模糊；逐渐淡漠"
+    },
+    {
+      "id": "24-088",
+      "word": "receipt",
+      "start": 158.86,
+      "end": 159.91,
+      "ipa": {
+        "uk": "rɪˈsiːt",
+        "us": "rɪˈsiːt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "something such as a piece of paper or message proving that money, goods, or information have been received; the act or state of receiving money or goods; the amounts of money received during a particular period by a business",
+      "zh": "发票；收据；收条；收到；接到；收悉"
+    },
+    {
+      "id": "24-089",
+      "word": "reception",
+      "start": 160.41,
+      "end": 161.65,
+      "ipa": {
+        "uk": "rɪˈsepʃən",
+        "us": "rɪˈsepʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a formal party at which important people are welcomed; the way in which people react to something or someone; the act of welcoming someone or something",
+      "zh": "欢迎会；招待会；感受；反应；回应；接待"
+    },
+    {
+      "id": "24-090",
+      "word": "recession",
+      "start": 162.15,
+      "end": 163.28,
+      "ipa": {
+        "uk": "rɪˈseʃən",
+        "us": "rɪˈseʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a period when the economy of a country is not successful and conditions for business are bad",
+      "zh": "（经济）衰退期"
+    },
+    {
+      "id": "24-091",
+      "word": "recipe",
+      "start": 163.78,
+      "end": 164.92,
+      "ipa": {
+        "uk": "ˈresɪpi",
+        "us": "ˈresəpi"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a set of instructions telling you how to prepare and cook food, including a list of what food is needed for this",
+      "zh": "食谱；烹饪法"
+    },
+    {
+      "id": "24-092",
+      "word": "recipient",
+      "start": 165.42,
+      "end": 166.9,
+      "ipa": {
+        "uk": "rɪˈsɪpiənt",
+        "us": "rɪˈsɪpiənt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a person who receives something",
+      "zh": "接受者；领受者；承受者"
+    },
+    {
+      "id": "24-093",
+      "word": "reciprocal",
+      "start": 167.4,
+      "end": 168.85,
+      "ipa": {
+        "uk": "rɪˈsɪprəkəl",
+        "us": "rɪˈsɪprəkəl"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "A reciprocal action or arrangement involves two people or groups of people who behave in the same way or agree to help each other and give each other advantages.; a number that, when multiplied by another number, results in 1",
+      "zh": "相互的；互惠的；报答的；（数学）倒数"
+    },
+    {
+      "id": "24-094",
+      "word": "recite",
+      "start": 169.35,
+      "end": 170.84,
+      "ipa": {
+        "uk": "rɪˈsaɪt",
+        "us": "rɪˈsaɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to say a piece of writing aloud from memory, or to publicly say a list of things",
+      "zh": "背诵；朗诵；当众吟诵"
+    },
+    {
+      "id": "24-095",
+      "word": "reckless",
+      "start": 171.34,
+      "end": 172.92,
+      "ipa": {
+        "uk": "ˈrekləs",
+        "us": "ˈrekləs"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "doing something dangerous and not worrying about the risks and the possible results",
+      "zh": "鲁莽的；轻率的；不顾后果的"
+    },
+    {
+      "id": "24-096",
+      "word": "reckon",
+      "start": 173.42,
+      "end": 174.66,
+      "ipa": {
+        "uk": "ˈrekən",
+        "us": "ˈrekən"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to think or believe; to consider or have the opinion that something is as stated; to calculate an amount",
+      "zh": "想；认为；以为；把…看作；计算"
+    }
+  ],
+  "retired": []
+}

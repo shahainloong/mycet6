@@ -1,0 +1,1313 @@
+{
+  "lesson": 23,
+  "title": "Lesson 23",
+  "audio": "lesson23.mp3",
+  "duration": 125.16,
+  "words": [
+    {
+      "id": "23-001",
+      "word": "pest",
+      "start": 0.0,
+      "end": 0.8,
+      "ipa": {
+        "uk": "pest",
+        "us": "pest"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an insect or small animal that is harmful or damages crops; an annoying person, especially a child",
+      "zh": "（破坏庄稼的）有害小动物（或昆虫）；害虫；讨厌的人；（尤指孩子）讨厌鬼"
+    },
+    {
+      "id": "23-002",
+      "word": "petition",
+      "start": 1.3,
+      "end": 2.32,
+      "ipa": {
+        "uk": "pəˈtɪʃən",
+        "us": "pəˈtɪʃən"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a document signed by a large number of people demanding or asking for some action from the government or another authority; a formal letter to a law court asking for a particular legal action; to make a formal request for something, especially in a law court",
+      "zh": "请愿书；（向法院递交的）上诉书；诉状；（向法院）递交上诉书；上诉"
+    },
+    {
+      "id": "23-003",
+      "word": "petty",
+      "start": 2.82,
+      "end": 3.5,
+      "ipa": {
+        "uk": "ˈpeti",
+        "us": "ˈpet̬i"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "not important and not worth giving attention to; complaining too much about things that are not important",
+      "zh": "琐碎的；无足轻重的；过于注重琐事的；小心眼的；心胸狭窄的"
+    },
+    {
+      "id": "23-004",
+      "word": "phase",
+      "start": 4.0,
+      "end": 4.97,
+      "ipa": {
+        "uk": "feɪz",
+        "us": "feɪz"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "any stage in a series of events or in a process of development; a period of strange or difficult behaviour that will stop after a while, especially a period that a young child or person goes through; The phases of the moon are the regular changes in its shape as it appears to us on earth.",
+      "zh": "（发展或变化的）阶段；时期；时期（尤指孩童或成人经历的一段行为怪异或让人费解的时期）；（月亮的）位相；盈亏；分阶段实施"
+    },
+    {
+      "id": "23-005",
+      "word": "phenomenon",
+      "start": 5.47,
+      "end": 6.55,
+      "ipa": {
+        "uk": "fəˈnɒmɪnən",
+        "us": "fəˈnɑːmənɑːn"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "something that exists and can be seen, felt, tasted, etc., especially something unusual or interesting; someone or something that is extremely successful, often because of special qualities or abilities",
+      "zh": "（尤指不寻常的或有趣的）现象；非凡的人（或事物）；奇才；奇迹"
+    },
+    {
+      "id": "23-006",
+      "word": "physiological",
+      "start": 7.05,
+      "end": 8.29,
+      "ipa": {
+        "uk": "ˌfɪziəˈlɒdʒɪkəl",
+        "us": "ˌfɪziəˈlɑːdʒɪkəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "relating to the way in which the bodies of living things work",
+      "zh": "生理学的"
+    },
+    {
+      "id": "23-007",
+      "word": "pilgrim",
+      "start": 8.79,
+      "end": 9.63,
+      "ipa": {
+        "uk": "ˈpɪlɡrɪm",
+        "us": "ˈpɪlɡrɪm"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a person who makes a journey, often a long and difficult one, to a special place for religious reasons",
+      "zh": "朝圣者；香客"
+    },
+    {
+      "id": "23-008",
+      "word": "pirate",
+      "start": 10.13,
+      "end": 11.02,
+      "ipa": {
+        "uk": "ˈpaɪrət",
+        "us": "ˈpaɪrət"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a person who sails in a ship and attacks other ships in order to steal from them; a person who illegally copies music, films, computer programs, etc., and sells them; a radio or television station that broadcasts without official permission",
+      "zh": "海盗；非法复制者；侵犯版权者；非法复制；盗印"
+    },
+    {
+      "id": "23-009",
+      "word": "pistol",
+      "start": 11.52,
+      "end": 12.34,
+      "ipa": {
+        "uk": "ˈpɪstəl",
+        "us": "ˈpɪstəl"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a small gun that is held in and fired from one hand",
+      "zh": "手枪"
+    },
+    {
+      "id": "23-010",
+      "word": "pitch",
+      "start": 12.84,
+      "end": 13.64,
+      "ipa": {
+        "uk": "pɪtʃ",
+        "us": "pɪtʃ"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "an area painted with lines for playing particular sports, especially football; the level or degree of something; the level of a feeling",
+      "zh": "运动场地；（尤指）足球场；水平；程度；（感觉的）程度；（使）突然移动"
+    },
+    {
+      "id": "23-011",
+      "word": "plague",
+      "start": 14.14,
+      "end": 14.93,
+      "ipa": {
+        "uk": "pleɪɡ",
+        "us": "pleɪɡ"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to cause worry, pain, or difficulty to someone or something over a period of time; to annoy someone, especially by asking repeated questions; a serious disease that kills many people, often used to refer to bubonic plague, a very infectious disease caused by bacteria spread mainly by fleas (= small insects that bite) on rats or other animals, that causes swelling, fever, and usually death in humans",
+      "zh": "不断困扰；折磨；使受煎熬；（尤指因不停提问而）使烦恼；打搅；瘟疫"
+    },
+    {
+      "id": "23-012",
+      "word": "planet",
+      "start": 15.43,
+      "end": 16.35,
+      "ipa": {
+        "uk": "ˈplænɪt",
+        "us": "ˈplænɪt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an extremely large, round mass of rock and metal, such as Earth, or of gas, such as Jupiter, that moves in a circular path around the sun or another star",
+      "zh": "行星"
+    },
+    {
+      "id": "23-013",
+      "word": "planetary",
+      "start": 16.85,
+      "end": 17.81,
+      "ipa": {
+        "uk": "ˈplænɪtəri",
+        "us": "ˈplænɪteri"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "relating to planets",
+      "zh": "行星的"
+    },
+    {
+      "id": "23-014",
+      "word": "plaster",
+      "start": 18.31,
+      "end": 19.22,
+      "ipa": {
+        "uk": "ˈplɑːstər",
+        "us": "ˈplæstɚ"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a substance that becomes hard as it dries and is used especially for spreading on walls and ceilings in order to give a smooth surface; If a part of your body is in plaster, it has a plaster cast around it to protect it while a broken bone repairs itself; a small piece of sticky cloth or plastic that you use to cover and protect a cut in the skin",
+      "zh": "灰泥；灰浆；橡皮膏；创可贴；（用灰泥）抹；粉刷"
+    },
+    {
+      "id": "23-015",
+      "word": "plausible",
+      "start": 19.72,
+      "end": 20.69,
+      "ipa": {
+        "uk": "ˈplɔːzəbəl",
+        "us": "ˈplɑːzəbəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "seeming likely to be true, or able to be believed; A plausible person appears to be honest and telling the truth, even if they are not.",
+      "zh": "貌似真实（或可信）的；花言巧语的；巧舌如簧的"
+    },
+    {
+      "id": "23-016",
+      "word": "plead",
+      "start": 21.19,
+      "end": 21.91,
+      "ipa": {
+        "uk": "pliːd",
+        "us": "pliːd"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to make an urgent, emotional statement or request for something; to make a statement of what you believe to be true, especially in support of something or someone or when someone has been accused in a law court; to say something as an excuse or explanation",
+      "zh": "乞求；恳求；（尤指在法庭上）为…辩护；申辩；认（罪）；以…为解释或借口"
+    },
+    {
+      "id": "23-017",
+      "word": "plead",
+      "start": 22.41,
+      "end": 23.2,
+      "ipa": {
+        "uk": "pliːd",
+        "us": "pliːd"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to make an urgent, emotional statement or request for something; to make a statement of what you believe to be true, especially in support of something or someone or when someone has been accused in a law court; to say something as an excuse or explanation",
+      "zh": "乞求；恳求；（尤指在法庭上）为…辩护；申辩；认（罪）；以…为解释或借口"
+    },
+    {
+      "id": "23-018",
+      "word": "pledge",
+      "start": 23.7,
+      "end": 24.51,
+      "ipa": {
+        "uk": "pledʒ",
+        "us": "pledʒ"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a serious or formal promise, especially one to give money or to be a friend, or something that you give as a sign that you will keep a promise; to make a serious or formal promise to give or do something",
+      "zh": "誓言；诺言；保证；发誓"
+    },
+    {
+      "id": "23-019",
+      "word": "plunge",
+      "start": 25.01,
+      "end": 25.9,
+      "ipa": {
+        "uk": "plʌndʒ",
+        "us": "plʌndʒ"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to (cause someone or something to) move or fall suddenly and often a long way forward, down, or into something; to become lower in value or level very suddenly and quickly; a sudden movement or fall forward, down, or into something",
+      "zh": "（使）（某人或某物）骤然移动；骤然下降；（价值或程度）暴跌；骤降；跳入；下跌"
+    },
+    {
+      "id": "23-020",
+      "word": "poetry",
+      "start": 26.4,
+      "end": 27.27,
+      "ipa": {
+        "uk": "ˈpəʊɪtri",
+        "us": "ˈpoʊətri"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "poems in general as a form of literature; a very beautiful or emotional quality",
+      "zh": "（总称）诗；诗歌；诗意"
+    },
+    {
+      "id": "23-021",
+      "word": "poisonous",
+      "start": 27.77,
+      "end": 28.92,
+      "ipa": {
+        "uk": "ˈpɔɪzənəs",
+        "us": "ˈpɔɪzənəs"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "very harmful and able to cause illness or death; A poisonous animal or insect uses poison in order to defend itself.; very unpleasant and unkind",
+      "zh": "有毒的；有害的；（动物或昆虫）有毒的；令人不快的；恶意的"
+    },
+    {
+      "id": "23-022",
+      "word": "poke",
+      "start": 29.42,
+      "end": 30.27,
+      "ipa": {
+        "uk": "pəʊk",
+        "us": "poʊk"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to push a finger or other pointed object quickly into someone or something; to (cause something to) appear or stretch out from behind or through something else; to greet someone on a social networking website by leaving them a special short message",
+      "zh": "戳；刺；捅；（使）伸出来；（使）探出来；（在社交媒体上）通过留言问候对方"
+    },
+    {
+      "id": "23-023",
+      "word": "polar",
+      "start": 30.77,
+      "end": 31.53,
+      "ipa": {
+        "uk": "ˈpəʊlər",
+        "us": "ˈpoʊlɚ"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "relating to the North or South Pole or the areas around them; Polar opposites are complete opposites.",
+      "zh": "两极的；近两极的；截然相反的"
+    },
+    {
+      "id": "23-024",
+      "word": "polish",
+      "start": 32.03,
+      "end": 33.02,
+      "ipa": {
+        "uk": "ˈpɒlɪʃ",
+        "us": "ˈpɑːlɪʃ"
+      },
+      "pos": [
+        "verb",
+        "noun",
+        "adjective"
+      ],
+      "en": "to rub something using a piece of cloth or brush to clean it and make it shine; the act of cleaning something by rubbing it; a cream or other substance that you use to clean something",
+      "zh": "擦；擦亮；磨光；上光剂；擦光油；精巧"
+    },
+    {
+      "id": "23-025",
+      "word": "pollutant",
+      "start": 33.52,
+      "end": 34.75,
+      "ipa": {
+        "uk": "pəˈluːtənt",
+        "us": "pəˈluːt̬ənt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a substance that pollutes",
+      "zh": "污染物；污染物质"
+    },
+    {
+      "id": "23-026",
+      "word": "ponder",
+      "start": 35.25,
+      "end": 36.06,
+      "ipa": {
+        "uk": "ˈpɒndər",
+        "us": "ˈpɑːndɚ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to think carefully about something, especially for a noticeable length of time",
+      "zh": "沉思；默想；考虑"
+    },
+    {
+      "id": "23-027",
+      "word": "ponder",
+      "start": 36.56,
+      "end": 37.43,
+      "ipa": {
+        "uk": "ˈpɒndər",
+        "us": "ˈpɑːndɚ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to think carefully about something, especially for a noticeable length of time",
+      "zh": "沉思；默想；考虑"
+    },
+    {
+      "id": "23-028",
+      "word": "pope",
+      "start": 37.93,
+      "end": 38.81,
+      "ipa": {
+        "uk": "pəʊp",
+        "us": "poʊp"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "(the title of) the leader of the Roman Catholic Church",
+      "zh": "教皇（头衔）"
+    },
+    {
+      "id": "23-029",
+      "word": "popularity",
+      "start": 39.31,
+      "end": 40.58,
+      "ipa": {
+        "uk": "ˌpɒpjəˈlærəti",
+        "us": "ˌpɑːpjəˈlerət̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the fact that something or someone is liked, enjoyed, or supported by many people",
+      "zh": "流行"
+    },
+    {
+      "id": "23-030",
+      "word": "porch",
+      "start": 41.08,
+      "end": 42.08,
+      "ipa": {
+        "uk": "pɔːtʃ",
+        "us": "pɔːrtʃ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a covered structure in front of the entrance to a building; a raised, covered, sometimes partly closed area, often made of wood, on the front or side of a building",
+      "zh": "门廊；走廊（同 veranda）"
+    },
+    {
+      "id": "23-031",
+      "word": "pore",
+      "start": 42.58,
+      "end": 43.29,
+      "ipa": {
+        "uk": "pɔːr",
+        "us": "pɔːr"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a very small hole in the skin of people or other animals, or a similar hole on the surface of plants or rocks",
+      "zh": "毛孔；气孔；小孔"
+    },
+    {
+      "id": "23-032",
+      "word": "portrait",
+      "start": 43.79,
+      "end": 44.8,
+      "ipa": {
+        "uk": "ˈpɔːtrət",
+        "us": "ˈpɔːrtrɪt"
+      },
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "en": "a painting, photograph, drawing, etc. of a person or, less commonly, of a group of people; A film or book that is a portrait of something describes or represents that thing in a detailed way.; A portrait computer document is to be printed with the shorter side of the paper at the top and bottom.",
+      "zh": "肖像；画像；人像照片；电影（或书中）的描写；描述；表现"
+    },
+    {
+      "id": "23-033",
+      "word": "pose",
+      "start": 45.3,
+      "end": 46.13,
+      "ipa": {
+        "uk": "pəʊz",
+        "us": "poʊz"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to cause something, especially a problem or difficulty; to ask a question, especially in a formal situation such as a meeting; to move into and stay in a particular position, in order to be photographed, painted, etc.",
+      "zh": "造成；引起（尤指问题或困难）；（尤指在正式场合）提出（问题）；质询；摆好姿势（拍照）；（为拍照、画像等摆出的）样子"
+    },
+    {
+      "id": "23-034",
+      "word": "positive",
+      "start": 46.63,
+      "end": 47.87,
+      "ipa": {
+        "uk": "ˈpɒzətɪv",
+        "us": "ˈpɑːzət̬ɪv"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "full of hope and confidence, or giving cause for hope and confidence; certain and without any doubt; (of a test) showing that an illness, condition, drug, chemical, etc. is present",
+      "zh": "建设性的；积极的；怀有希望的；有把握的；确信的；肯定的"
+    },
+    {
+      "id": "23-035",
+      "word": "possess",
+      "start": 48.37,
+      "end": 49.28,
+      "ipa": {
+        "uk": "pəˈzes",
+        "us": "pəˈzes"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to have or own something, or to have a particular quality; (of a wish or an idea) to take control over a person's mind, making that person behave in a very strange way",
+      "zh": "拥有；具有；（欲望或想法）影响；控制；支配"
+    },
+    {
+      "id": "23-036",
+      "word": "posture",
+      "start": 49.78,
+      "end": 50.63,
+      "ipa": {
+        "uk": "ˈpɒstʃər",
+        "us": "ˈpɑːstʃɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the way in which someone usually holds their shoulders, neck, and back, or a particular position in which someone stands, sits, etc.; a way in which a government or other organization thinks about and/or deals with a particular matter",
+      "zh": "姿态；仪态；姿势；态度；立场；处理方式"
+    },
+    {
+      "id": "23-037",
+      "word": "potential",
+      "start": 51.13,
+      "end": 52.08,
+      "ipa": {
+        "uk": "pəˈtenʃəl",
+        "us": "poʊˈtenʃəl"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "possible when the necessary conditions exist; someone's or something's ability to develop, achieve, or succeed; the amount of electricity passing through an electric circuit, measured in volts",
+      "zh": "潜在的；可能的；潜力；潜能；电势（电路中通过的电量；以伏特为单位）"
+    },
+    {
+      "id": "23-038",
+      "word": "poverty",
+      "start": 52.58,
+      "end": 53.61,
+      "ipa": {
+        "uk": "ˈpɒvəti",
+        "us": "ˈpɑːvɚt̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the condition of being extremely poor; a lack of something or when the quality of something is extremely low",
+      "zh": "贫困；贫穷"
+    },
+    {
+      "id": "23-039",
+      "word": "practicable",
+      "start": 54.11,
+      "end": 55.37,
+      "ipa": {
+        "uk": "ˈpræktɪkəbəl",
+        "us": "ˈpræktɪkəbəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "able to be done or put into action",
+      "zh": "能实行的；可行的"
+    },
+    {
+      "id": "23-040",
+      "word": "preach",
+      "start": 55.87,
+      "end": 56.68,
+      "ipa": {
+        "uk": "priːtʃ",
+        "us": "priːtʃ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "(especially of a priest or minister in a church) to give a religious speech; to try to persuade other people to believe in a particular belief or follow a particular way of life; to give unwanted advice, especially about moral matters, in a boring way",
+      "zh": "（尤指牧师在教堂中）讲道；布道；竭力劝说；竭力鼓吹；告诫；（尤指道德）说教"
+    },
+    {
+      "id": "23-041",
+      "word": "precede",
+      "start": 57.18,
+      "end": 58.07,
+      "ipa": {
+        "uk": "prɪˈsiːd",
+        "us": "priːˈsiːd"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to be or go before something or someone in time or space",
+      "zh": "（指时间或空间上）处在…之前；先于"
+    },
+    {
+      "id": "23-042",
+      "word": "precedent",
+      "start": 58.57,
+      "end": 59.54,
+      "ipa": {
+        "uk": "ˈpresɪdənt",
+        "us": "ˈpresədent"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an action, situation, or decision that has already happened and can be used as a reason why a similar action or decision should be performed or made; the way that something has been done in the past that therefore shows that it is the correct way; a decision about a particular legal case that makes it likely that other similar cases will be decided in the same way",
+      "zh": "先例；前例；惯例；（可援引的）先例；判例"
+    },
+    {
+      "id": "23-043",
+      "word": "precious",
+      "start": 60.04,
+      "end": 61.07,
+      "ipa": {
+        "uk": "ˈpreʃəs",
+        "us": "ˈpreʃəs"
+      },
+      "pos": [
+        "adjective",
+        "adverb"
+      ],
+      "en": "of great value because of being rare, expensive, or important; behaving in a very formal and unnatural way by giving too much attention to details that are not important and trying too hard to be perfect; used to express dislike and/or anger",
+      "zh": "珍贵的；宝贵的；过分讲究的；做作的；（表示讨厌和／或恼怒）宝贝似的；极其"
+    },
+    {
+      "id": "23-044",
+      "word": "precipitate",
+      "start": 61.57,
+      "end": 62.71,
+      "ipa": {
+        "uk": "prɪˈsɪpɪteɪt",
+        "us": "prɪˈsɪpəteɪt"
+      },
+      "pos": [
+        "verb",
+        "noun",
+        "adjective"
+      ],
+      "en": "to make something happen suddenly or sooner than expected; to throw someone or something from a height with great force; If a liquid precipitates, substances in it become solid and separate from the liquid.",
+      "zh": "促成；使突如其来地发生；加速…的发生；使急落直下；使陡然下落；（使）沉淀"
+    },
+    {
+      "id": "23-045",
+      "word": "precise",
+      "start": 63.21,
+      "end": 64.19,
+      "ipa": {
+        "uk": "prɪˈsaɪs",
+        "us": "prəˈsaɪs"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "exact and accurate; very careful and accurate, especially about small details",
+      "zh": "精确的；准确的；确切的；（尤指在细节上）严谨的；细致的"
+    },
+    {
+      "id": "23-046",
+      "word": "preclude",
+      "start": 64.69,
+      "end": 65.62,
+      "ipa": {
+        "uk": "prɪˈkluːd",
+        "us": "prəˈkluːd"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to prevent something or make it impossible, or prevent someone from doing something",
+      "zh": "排除；防止；杜绝；阻碍"
+    },
+    {
+      "id": "23-047",
+      "word": "predecessor",
+      "start": 66.12,
+      "end": 67.19,
+      "ipa": {
+        "uk": "ˈpriːdɪˌsesər",
+        "us": "ˈpredəsesɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "someone who had a job or a position before someone else, or something that comes before another thing in time or in a series",
+      "zh": "前任；前辈；原有事物；前身"
+    },
+    {
+      "id": "23-048",
+      "word": "predestine",
+      "start": 67.69,
+      "end": 68.81,
+      "ipa": {
+        "uk": "ˌpriːˈdestɪn",
+        "us": "ˌpriːˈdestɪn"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to decide in advance what will happen, as if by God or fate",
+      "zh": "预先确定；注定"
+    },
+    {
+      "id": "23-049",
+      "word": "predict",
+      "start": 69.31,
+      "end": 70.18,
+      "ipa": {
+        "uk": "prɪˈdɪkt",
+        "us": "prɪˈdɪkt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to say that an event or action will happen in the future, especially as a result of knowledge or experience",
+      "zh": "预言；预料；预计"
+    },
+    {
+      "id": "23-050",
+      "word": "predominant",
+      "start": 70.68,
+      "end": 71.84,
+      "ipa": {
+        "uk": "prɪˈdɒmɪnənt",
+        "us": "prɪˈdɑːmənənt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "more noticeable or important, or larger in number, than others",
+      "zh": "占主导地位的；占绝大多数的；显着的"
+    },
+    {
+      "id": "23-051",
+      "word": "preferable",
+      "start": 72.34,
+      "end": 73.39,
+      "ipa": {
+        "uk": "ˈprefərəbəl",
+        "us": "ˈprefərəbəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "better or more suitable",
+      "zh": "更可取的；更好的；较合适的"
+    },
+    {
+      "id": "23-052",
+      "word": "preference",
+      "start": 73.89,
+      "end": 74.87,
+      "ipa": {
+        "uk": "ˈprefərəns",
+        "us": "ˈprefərəns"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the fact that you like something or someone more than another thing or person; an advantage that is given to a person or a group of people; If you choose one thing in preference to another thing, you choose it because you like or want it more than the other thing",
+      "zh": "偏爱；爱好；喜爱；优先（权）；偏袒"
+    },
+    {
+      "id": "23-053",
+      "word": "pregnancy",
+      "start": 75.37,
+      "end": 76.35,
+      "ipa": {
+        "uk": "ˈpreɡnənsi",
+        "us": "ˈpreɡnənsi"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the state of being pregnant",
+      "zh": "怀孕"
+    },
+    {
+      "id": "23-054",
+      "word": "prejudice",
+      "start": 76.85,
+      "end": 77.85,
+      "ipa": {
+        "uk": "ˈpredʒədɪs",
+        "us": "ˈpredʒədɪs"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "an unfair and unreasonable opinion or feeling, especially when formed without enough thought or knowledge; If a decision or action is made without prejudice to a right or claim, it is made without having an effect on that right or claim; Someone or something that prejudices you influences you unfairly so that you form an unreasonable opinion about something.",
+      "zh": "成见；偏见；歧视；使有成见；使有偏见；使产生歧视"
+    },
+    {
+      "id": "23-055",
+      "word": "preliminary",
+      "start": 78.35,
+      "end": 79.42,
+      "ipa": {
+        "uk": "prɪˈlɪmɪnəri",
+        "us": "prɪˈlɪməneri"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "coming before a more important action or event, especially introducing or preparing for it; an event or action that introduces or prepares for something else",
+      "zh": "初步的；起始的；预备的；开端活动；初步行动"
+    },
+    {
+      "id": "23-056",
+      "word": "premature",
+      "start": 79.92,
+      "end": 80.98,
+      "ipa": {
+        "uk": "ˈpremətʃər",
+        "us": "ˌpriːməˈtʊr"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "happening or done too soon, especially before the natural or suitable time",
+      "zh": "过早的；不成熟的；仓促的"
+    },
+    {
+      "id": "23-057",
+      "word": "premier",
+      "start": 81.48,
+      "end": 82.56,
+      "ipa": {
+        "uk": "ˈpremiər",
+        "us": "prɪˈmɪr"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "best or most important; (especially used in news reports) the leader of the government of a country, or of a large part of a country",
+      "zh": "首位的；首要的；（尤用于新闻报道）总理；首相"
+    },
+    {
+      "id": "23-058",
+      "word": "preparatory",
+      "start": 83.06,
+      "end": 84.43,
+      "ipa": {
+        "uk": "prɪˈpærətəri",
+        "us": "prɪˈperətɔːri"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "done in order to get ready for something",
+      "zh": "准备性的；预备性的；引导性的"
+    },
+    {
+      "id": "23-059",
+      "word": "prescient",
+      "start": 84.93,
+      "end": 85.98,
+      "ipa": {
+        "uk": "ˈpresiənt",
+        "us": "ˈpreʃənt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "knowing or suggesting correctly what will happen in the future",
+      "zh": "预知的；有预知能力的；有先见之明的"
+    },
+    {
+      "id": "23-060",
+      "word": "prescription",
+      "start": 86.48,
+      "end": 88.0,
+      "ipa": {
+        "uk": "prɪˈskrɪpʃən",
+        "us": "prɪˈskrɪpʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a piece of paper on which a doctor writes the details of the medicine or drugs that someone needs; the act of telling someone else what they must have or do",
+      "zh": "处方；药方；处方上开的药；建议；秘诀"
+    },
+    {
+      "id": "23-061",
+      "word": "presentation",
+      "start": 88.5,
+      "end": 90.08,
+      "ipa": {
+        "uk": "ˌprezənˈteɪʃən",
+        "us": "ˌprezənˈteɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a talk giving information about something; an occasion when prizes, qualifications, etc. are formally given to those who have won or achieved them; the way something looks when it is shown to other people, or the way someone looks",
+      "zh": "报告；演讲；陈述；授予；颁发；外观"
+    },
+    {
+      "id": "23-062",
+      "word": "preserve",
+      "start": 90.58,
+      "end": 91.72,
+      "ipa": {
+        "uk": "prɪˈzɜːv",
+        "us": "prɪˈzɝːv"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to keep something as it is, especially in order to prevent it from decaying or being damaged or destroyed; to treat food in a particular way so that it can be kept for a long time without going bad; a food made from fruit or vegetables boiled with sugar and water until it becomes a firm sauce",
+      "zh": "保护；维护；保留；保养；对…进行保鲜处理；贮存"
+    },
+    {
+      "id": "23-063",
+      "word": "preside",
+      "start": 92.22,
+      "end": 93.18,
+      "ipa": {
+        "uk": "prɪˈzaɪd",
+        "us": "prɪˈzaɪd"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to be in charge of a formal meeting, ceremony, or trial",
+      "zh": "主持（会议或仪式）"
+    },
+    {
+      "id": "23-064",
+      "word": "pressure",
+      "start": 93.68,
+      "end": 94.42,
+      "ipa": {
+        "uk": "ˈpreʃər",
+        "us": "ˈpreʃɚ"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "the force you produce when you press something; the force that a liquid or gas produces when it presses against an area; the act of trying to make someone else do something by arguing, persuading, etc.",
+      "zh": "压力；（液体或气体产生的）压力；压强；紧迫；催促；强迫"
+    },
+    {
+      "id": "23-065",
+      "word": "prestige",
+      "start": 94.92,
+      "end": 96.08,
+      "ipa": {
+        "uk": "presˈtiːʒ",
+        "us": "presˈtiːʒ"
+      },
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "en": "respect and admiration given to someone or something, usually because of a reputation for high quality, success, or social influence; causing admiration because of being connected with being rich or powerful",
+      "zh": "威信；声望；魅力；有威望的；有威信的；令人羡慕的"
+    },
+    {
+      "id": "23-066",
+      "word": "presumably",
+      "start": 96.58,
+      "end": 97.65,
+      "ipa": {
+        "uk": "prɪˈzjuːməbli",
+        "us": "prɪˈzuːməbli"
+      },
+      "pos": [
+        "adverb"
+      ],
+      "en": "used to say what you think is the likely situation",
+      "zh": "据推测；大概；可能"
+    },
+    {
+      "id": "23-067",
+      "word": "presume",
+      "start": 98.15,
+      "end": 99.03,
+      "ipa": {
+        "uk": "prɪˈzjuːm",
+        "us": "prɪˈzuːm"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to believe something to be true because it is very likely, although you are not certain; to do something although you know that you do not have a right to do it",
+      "zh": "假定；推定；认定；冒昧（做）；擅（做）；越权行事"
+    },
+    {
+      "id": "23-068",
+      "word": "pretext",
+      "start": 99.53,
+      "end": 100.65,
+      "ipa": {
+        "uk": "ˈpriːtekst",
+        "us": "ˈpriːtekst"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a pretended reason for doing something that is used to hide the real reason",
+      "zh": "借口；托词"
+    },
+    {
+      "id": "23-069",
+      "word": "prevail",
+      "start": 101.15,
+      "end": 102.05,
+      "ipa": {
+        "uk": "prɪˈveɪl",
+        "us": "prɪˈveɪl"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to get control or influence; to be common among a group of people or area at a particular time",
+      "zh": "占优势；占上风；流行；盛行"
+    },
+    {
+      "id": "23-070",
+      "word": "prevalence",
+      "start": 102.55,
+      "end": 103.58,
+      "ipa": {
+        "uk": "ˈprevələns",
+        "us": "ˈprevələns"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the fact that something is very common or happens often",
+      "zh": "流行；盛行；普遍；广泛"
+    },
+    {
+      "id": "23-071",
+      "word": "prevalent",
+      "start": 104.08,
+      "end": 105.0,
+      "ipa": {
+        "uk": "ˈprevələnt",
+        "us": "ˈprevələnt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "existing very commonly or happening often",
+      "zh": "流行的；盛行的；普遍的"
+    },
+    {
+      "id": "23-072",
+      "word": "preview",
+      "start": 105.5,
+      "end": 106.3,
+      "ipa": {
+        "uk": "ˈpriːvjuː",
+        "us": "ˈpriːvjuː"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "an opportunity to see something such as a film or a collection of works of art before it is shown to the public, or a description of something such as a television programme before it is shown to the public; short parts of a television show or film that are shown to the public in order to advertise it; to describe something or be shown before it officially begins",
+      "zh": "预观；预展；预映；（电视节目等的）预告；（电视节目或电影的）预告；预先播映（或展示）"
+    },
+    {
+      "id": "23-073",
+      "word": "previous",
+      "start": 106.8,
+      "end": 107.82,
+      "ipa": {
+        "uk": "ˈpriːviəs",
+        "us": "ˈpriːviəs"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "happening or existing before something or someone else; If someone has previous, they have been found guilty of one or more crimes in the past. Previous is short for \"previous convictions \".",
+      "zh": "以前的；先前的；犯罪前科（previous convictions的缩写）"
+    },
+    {
+      "id": "23-074",
+      "word": "prey",
+      "start": 108.32,
+      "end": 109.02,
+      "ipa": {
+        "uk": "preɪ",
+        "us": "preɪ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an animal that is hunted and killed for food by another animal",
+      "zh": "被捕食的动物；猎物"
+    },
+    {
+      "id": "23-075",
+      "word": "priest",
+      "start": 109.52,
+      "end": 110.38,
+      "ipa": {
+        "uk": "priːst",
+        "us": "priːst"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a person, usually a man, who has been trained to perform religious duties in the Christian Church, especially the Roman Catholic Church, or a person with particular duties in some other religions",
+      "zh": "神父；牧师；司铎；（基督教以外的）神职人员"
+    },
+    {
+      "id": "23-076",
+      "word": "primarily",
+      "start": 110.88,
+      "end": 111.98,
+      "ipa": {
+        "uk": "praɪˈmerəli",
+        "us": "praɪˈmerəli"
+      },
+      "pos": [
+        "adverb"
+      ],
+      "en": "mainly",
+      "zh": "主要地"
+    },
+    {
+      "id": "23-077",
+      "word": "primary",
+      "start": 112.48,
+      "end": 113.39,
+      "ipa": {
+        "uk": "ˈpraɪməri",
+        "us": "ˈpraɪmeri"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "more important than anything else; main; of or for the teaching of young children, especially those between five and eleven years old; happening first",
+      "zh": "首要的；主要的；初等教育的；小学的；最初的；起源的"
+    },
+    {
+      "id": "23-078",
+      "word": "prime",
+      "start": 113.89,
+      "end": 114.66,
+      "ipa": {
+        "uk": "praɪm",
+        "us": "praɪm"
+      },
+      "pos": [
+        "adjective",
+        "noun",
+        "verb"
+      ],
+      "en": "main or most important; of the best quality; the period in your life when you are most active or successful",
+      "zh": "首要的；主要的；基本的；质量最好的；一流的；全盛时期"
+    },
+    {
+      "id": "23-079",
+      "word": "primitive",
+      "start": 115.16,
+      "end": 116.12,
+      "ipa": {
+        "uk": "ˈprɪmɪtɪv",
+        "us": "ˈprɪmət̬ɪv"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "relating to human society at a very early stage of development, with people living in a simple way without machines or a writing system; Primitive living conditions are basic, unpleasant, and uncomfortable.",
+      "zh": "原始的；早期的；远古的；无现代设施的；简陋的"
+    },
+    {
+      "id": "23-080",
+      "word": "principal",
+      "start": 116.62,
+      "end": 117.51,
+      "ipa": {
+        "uk": "ˈprɪnsəpəl",
+        "us": "ˈprɪnsəpəl"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "first in order of importance; the person in charge of a school; the person in charge of a college or university",
+      "zh": "最重要的；（中小学或学院的）校长；（大学或学院的）校长；本金；可生息的资本"
+    },
+    {
+      "id": "23-081",
+      "word": "principle",
+      "start": 118.01,
+      "end": 118.88,
+      "ipa": {
+        "uk": "ˈprɪnsəpəl",
+        "us": "ˈprɪnsəpəl"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a basic idea or rule that explains or controls how something happens or works; If you agree with or believe something in principle, you agree with the idea in general, although you might not support it in reality or in every situation; a moral rule or standard of good behaviour",
+      "zh": "原理；原则；（行为）准则；道德；为人之道"
+    },
+    {
+      "id": "23-082",
+      "word": "priority",
+      "start": 119.38,
+      "end": 120.6,
+      "ipa": {
+        "uk": "praɪˈɒrəti",
+        "us": "praɪˈɔːrət̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "something that is very important and must be dealt with before other things",
+      "zh": "优先考虑的事"
+    },
+    {
+      "id": "23-083",
+      "word": "privacy",
+      "start": 121.1,
+      "end": 122.04,
+      "ipa": {
+        "uk": "ˈprɪvəsi",
+        "us": "ˈpraɪvəsi"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "someone's right to keep their personal matters and relationships secret; the state of being alone",
+      "zh": "隐私权；独处"
+    },
+    {
+      "id": "23-084",
+      "word": "privilege",
+      "start": 122.54,
+      "end": 123.49,
+      "ipa": {
+        "uk": "ˈprɪvəlɪdʒ",
+        "us": "ˈprɪvəlɪdʒ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an advantage that only one person or group of people has, usually because of their position or because they are rich; an opportunity to do something special or enjoyable; the way in which people who are rich, come from a high social class, or belong to a particular race or gender have more advantages in society than people who do not belong to these groups",
+      "zh": "（特定个体或群体的）特权；特别待遇；荣幸；（富人或有权势者的）特权"
+    },
+    {
+      "id": "23-085",
+      "word": "probability",
+      "start": 123.99,
+      "end": 125.16,
+      "ipa": {
+        "uk": "ˌprɒbəˈbɪləti",
+        "us": "ˌprɑːbəˈbɪlət̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the level of possibility of something happening or being true; used to mean that something is very likely",
+      "zh": "可能性"
+    }
+  ],
+  "retired": []
+}

@@ -1,0 +1,1041 @@
+{
+  "lesson": 6,
+  "title": "Lesson 06",
+  "audio": "lesson06.mp3",
+  "duration": 123.48,
+  "words": [
+    {
+      "id": "06-001",
+      "word": "cane",
+      "start": 0.0,
+      "end": 1.13,
+      "ipa": {
+        "uk": "keɪn",
+        "us": "keɪn"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "the long, hard, hollow stem of particular plants such as bamboo, sometimes used to make furniture or support other plants in the garden; a long stick used especially by old, ill, or blind people to help them walk; a long, thin stick used, especially in the past, to punish someone by hitting them",
+      "zh": "（某些植物的）茎；藤条；竹竿；（尤指老人、病人或盲人用的）手杖；拐杖；（旧时用于惩罚学生的）笞杖"
+    },
+    {
+      "id": "06-002",
+      "word": "cannon",
+      "start": 1.63,
+      "end": 2.73,
+      "ipa": {
+        "uk": "ˈkænən",
+        "us": "ˈkænən"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a large, powerful gun, usually attached to two or four wheels, that was used in the past to fire heavy stone or metal balls; a gun fastened to an aircraft; to knock or hit against someone or something forcefully and suddenly, usually at an angle",
+      "zh": "（旧时的）大炮；火炮；加农炮；（飞机上的）机关枪；突然撞上；碰撞"
+    },
+    {
+      "id": "06-003",
+      "word": "canvas",
+      "start": 3.23,
+      "end": 4.74,
+      "ipa": {
+        "uk": "ˈkænvəs",
+        "us": "ˈkænvəs"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "strong, rough cloth used for making tents, sails, bags, strong clothes, etc.; a piece of this cloth used by artists for painting on, usually with oil paints, or the painting itself; in a tent",
+      "zh": "帆布；油画布；油画"
+    },
+    {
+      "id": "06-004",
+      "word": "capable",
+      "start": 5.24,
+      "end": 6.51,
+      "ipa": {
+        "uk": "ˈkeɪpəbəl",
+        "us": "ˈkeɪpəbəl"
+      },
+      "pos": [
+        "adjective",
+        "suffix"
+      ],
+      "en": "able to do things effectively and skilfully, and to achieve results; having the ability, power, or qualities to be able to do something; added to nouns to form adjectives that mean able to use the stated thing",
+      "zh": "有能力的；熟练的；能干的；可…的；有…能力的（加在名次后形成形容词）"
+    },
+    {
+      "id": "06-005",
+      "word": "capacity",
+      "start": 7.01,
+      "end": 8.55,
+      "ipa": {
+        "uk": "kəˈpæsəti",
+        "us": "kəˈpæsət̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the total amount that can be contained or produced; a particular position or job",
+      "zh": "容积；容量；生产能力；（尤指某人或某组织的）办事能力；职位；工作"
+    },
+    {
+      "id": "06-006",
+      "word": "cape",
+      "start": 9.05,
+      "end": 10.1,
+      "ipa": {
+        "uk": "keɪp",
+        "us": "keɪp"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a very large piece of land sticking out into the sea; a type of loose coat without sleeves that is fastened at the neck and hangs from the shoulders",
+      "zh": "岬；海角；披肩；披风；斗篷"
+    },
+    {
+      "id": "06-007",
+      "word": "capsule",
+      "start": 10.6,
+      "end": 11.99,
+      "ipa": {
+        "uk": "ˈkæpsjuːl",
+        "us": "ˈkæpsəl"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a small container with medicine inside that you swallow; the part of a spacecraft in which the people on it live; a flexible (= not stiff or fixed) structure surrounding an organ, joint, or other structure in the body",
+      "zh": "胶囊；密封舱；太空舱；（包围器官、关节或其他结构的）囊；被膜"
+    },
+    {
+      "id": "06-008",
+      "word": "caption",
+      "start": 12.49,
+      "end": 13.69,
+      "ipa": {
+        "uk": "ˈkæpʃən",
+        "us": "ˈkæpʃən"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a short piece of text under a picture in a book or article that describes the picture or explains what the people in it are doing or saying; to provide a short piece of text under a picture in a book or article that describes the picture or explains what the people in it are doing or saying",
+      "zh": "（图书、杂志或报纸图片的）说明文字；图片说明"
+    },
+    {
+      "id": "06-009",
+      "word": "captive",
+      "start": 14.19,
+      "end": 15.8,
+      "ipa": {
+        "uk": "ˈkæptɪv",
+        "us": "ˈkæptɪv"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a person or animal whose ability to move or act freely is limited by being kept in a space; a prisoner, especially a person held by the enemy during a war; to keep someone as a prisoner or make someone a prisoner",
+      "zh": "囚徒；猎获物；（尤指）战俘"
+    },
+    {
+      "id": "06-010",
+      "word": "cardinal",
+      "start": 16.3,
+      "end": 17.65,
+      "ipa": {
+        "uk": "ˈkɑːdɪnəl",
+        "us": "ˈkɑːrdɪnəl"
+      },
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "en": "a priest of very high rank in the Roman Catholic Church; a number that represents amount, such as 1, 2, 3, rather than order, such as 1st, 2nd, 3rd; a North American bird, the male of which has bright red feathers",
+      "zh": "（罗马天主教会的）红衣主教；枢机主教；基数；红衣凤头鸟（见于北美；雄鸟有鲜红色的羽毛）；极重要的"
+    },
+    {
+      "id": "06-011",
+      "word": "carve",
+      "start": 18.15,
+      "end": 19.4,
+      "ipa": {
+        "uk": "kɑːv",
+        "us": "kɑːrv"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to make something by cutting into especially wood or stone, or to cut into the surface of stone, wood, etc.; to cut thin pieces from a large piece of cooked meat",
+      "zh": "（尤指在石头或木头上）雕刻；把（熟肉）切成小片"
+    },
+    {
+      "id": "06-012",
+      "word": "cast",
+      "start": 19.9,
+      "end": 21.42,
+      "ipa": {
+        "uk": "kɑːst",
+        "us": "kæst"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "the actors in a film, play, or show; an object made by pouring hot liquid into a container and leaving it to become solid; a plaster cast",
+      "zh": "（一部电影、戏剧或演出的）全体演员；铸件；铸造品；石膏绷带；石膏夹；分配…扮演（某角色）"
+    },
+    {
+      "id": "06-013",
+      "word": "casual",
+      "start": 21.92,
+      "end": 22.58,
+      "ipa": {
+        "uk": "ˈkæʒjuəl",
+        "us": "ˈkæʒuːəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "Casual clothes are not formal or not suitable for special occasions.; not taking or not seeming to take much interest; not regular or fixed",
+      "zh": "（衣服）休闲的；便装的；不在意的；不放在心上的；漫不经心的；不固定的"
+    },
+    {
+      "id": "06-014",
+      "word": "casual",
+      "start": 23.08,
+      "end": 23.74,
+      "ipa": {
+        "uk": "ˈkæʒjuəl",
+        "us": "ˈkæʒuːəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "Casual clothes are not formal or not suitable for special occasions.; not taking or not seeming to take much interest; not regular or fixed",
+      "zh": "（衣服）休闲的；便装的；不在意的；不放在心上的；漫不经心的；不固定的"
+    },
+    {
+      "id": "06-015",
+      "word": "casual",
+      "start": 24.24,
+      "end": 25.71,
+      "ipa": {
+        "uk": "ˈkæʒjuəl",
+        "us": "ˈkæʒuːəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "Casual clothes are not formal or not suitable for special occasions.; not taking or not seeming to take much interest; not regular or fixed",
+      "zh": "（衣服）休闲的；便装的；不在意的；不放在心上的；漫不经心的；不固定的"
+    },
+    {
+      "id": "06-016",
+      "word": "casualty",
+      "start": 26.21,
+      "end": 27.67,
+      "ipa": {
+        "uk": "ˈkæʒjuəlti",
+        "us": "ˈkæʒuːəlti"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a person injured or killed in a serious accident or war; a person or thing that suffers as a result of something else happening; the part of a hospital where people who are hurt in accidents or suddenly become ill are taken for urgent treatment",
+      "zh": "（严重事故或战争中的）伤亡人员；受害者；遇难者；毁坏物；急诊室；急救室"
+    },
+    {
+      "id": "06-017",
+      "word": "catastrophe",
+      "start": 28.17,
+      "end": 29.53,
+      "ipa": {
+        "uk": "kəˈtæstrəfi",
+        "us": "kəˈtæstrəfi"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a sudden event that causes very great trouble or destruction; a bad situation",
+      "zh": "大灾难；大灾祸；困境；不利的局面"
+    },
+    {
+      "id": "06-018",
+      "word": "cater",
+      "start": 30.03,
+      "end": 31.08,
+      "ipa": {
+        "uk": "ˈkeɪtər",
+        "us": "ˈkeɪt̬ɚ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to provide, and sometimes serve, food",
+      "zh": "提供饮食；承办（宴席）"
+    },
+    {
+      "id": "06-019",
+      "word": "cathedral",
+      "start": 31.58,
+      "end": 32.88,
+      "ipa": {
+        "uk": "kəˈθiːdrəl",
+        "us": "kəˈθiːdrəl"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a very large, usually stone, building for Christian worship. It is the largest and most important church of a diocese.",
+      "zh": "（一个教区内的）总教堂；大教堂"
+    },
+    {
+      "id": "06-020",
+      "word": "Catholic",
+      "start": 33.38,
+      "end": 34.94,
+      "ipa": {
+        "uk": "ˈkæθəlɪk",
+        "us": "ˈkæθəlɪk"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "including many different types of thing; Roman Catholic",
+      "zh": "广泛的；包罗万象的；天主教（徒）"
+    },
+    {
+      "id": "06-021",
+      "word": "caution",
+      "start": 35.44,
+      "end": 36.85,
+      "ipa": {
+        "uk": "ˈkɔːʃən",
+        "us": "ˈkɑːʃən"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "great care and attention; a spoken warning given by a police officer or official to someone who has broken the law; advice or a warning",
+      "zh": "谨慎；小心；慎重；（警察对违法者的）口头警告；告诫；警告"
+    },
+    {
+      "id": "06-022",
+      "word": "cautious",
+      "start": 37.35,
+      "end": 38.79,
+      "ipa": {
+        "uk": "ˈkɔːʃəs",
+        "us": "ˈkɑːʃəs"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "Someone who is cautious avoids risks.; A cautious action is careful, well considered, and sometimes slow or uncertain.; a feeling that there are some reasons to hope for a good result, even if you do not expect complete success or improvement",
+      "zh": "谨慎的；细心的；小心翼翼的；经过仔细考虑的；斟酌过的"
+    },
+    {
+      "id": "06-023",
+      "word": "cavity",
+      "start": 39.29,
+      "end": 40.56,
+      "ipa": {
+        "uk": "ˈkævəti",
+        "us": "ˈkævət̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a hole, or an empty space between two surfaces; a hole in a tooth; a hollow space in an organ or body part",
+      "zh": "空隙；洞；腔；（牙齿上的）龋洞；蛀牙洞；（身体内的）腔"
+    },
+    {
+      "id": "06-024",
+      "word": "cellar",
+      "start": 41.06,
+      "end": 42.34,
+      "ipa": {
+        "uk": "ˈselər",
+        "us": "ˈselɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a room under the ground floor of a building, usually used for storing things",
+      "zh": "（通常用于储物的）地窖；地下室"
+    },
+    {
+      "id": "06-025",
+      "word": "cemetery",
+      "start": 42.84,
+      "end": 44.0,
+      "ipa": {
+        "uk": "ˈsemətri",
+        "us": "ˈseməteri"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an area of ground in which dead bodies are buried",
+      "zh": "（尤指不靠近教堂的）公墓；墓地"
+    },
+    {
+      "id": "06-026",
+      "word": "census",
+      "start": 44.5,
+      "end": 45.89,
+      "ipa": {
+        "uk": "ˈsensəs",
+        "us": "ˈsensəs"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a count for official purposes, especially one to count the number of people living in a country and to collect information about them",
+      "zh": "（官方的）调查；统计；（尤指）人口普查"
+    },
+    {
+      "id": "06-027",
+      "word": "ceramic",
+      "start": 46.39,
+      "end": 47.89,
+      "ipa": {
+        "uk": "səˈræmɪk",
+        "us": "səˈræmɪk"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "made from clay that has been shaped and then baked until hard; clay that has been shaped and then baked until hard",
+      "zh": "陶瓷的；陶瓷"
+    },
+    {
+      "id": "06-028",
+      "word": "cereal",
+      "start": 48.39,
+      "end": 49.77,
+      "ipa": {
+        "uk": "ˈsɪəriəl",
+        "us": "ˈsɪriəl"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a plant that is grown to produce grain; a food that is made from grain and eaten with milk, especially in the morning",
+      "zh": "谷类植物；谷物；（尤指早晨加牛奶食用的）谷类食物"
+    },
+    {
+      "id": "06-029",
+      "word": "certainty",
+      "start": 50.27,
+      "end": 51.83,
+      "ipa": {
+        "uk": "ˈsɜːtənti",
+        "us": "ˈsɝːtənti"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "something that cannot be doubted; the state of being completely confident or having no doubt about something; something that is very likely to happen",
+      "zh": "确定的事情；必然的事情；肯定；确定；确实；确信"
+    },
+    {
+      "id": "06-030",
+      "word": "certify",
+      "start": 52.33,
+      "end": 53.66,
+      "ipa": {
+        "uk": "ˈsɜːtɪfaɪ",
+        "us": "ˈsɝːt̬əfaɪ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to say in a formal or official way, usually in the form of an official document, that something is true or correct; to say officially that someone is mentally ill",
+      "zh": "（通常以书面形式）证明；证实；正式证明…患有精神病"
+    },
+    {
+      "id": "06-031",
+      "word": "challenge",
+      "start": 54.16,
+      "end": 55.65,
+      "ipa": {
+        "uk": "ˈtʃælɪndʒ",
+        "us": "ˈtʃælɪndʒ"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "(the situation of being faced with) something that needs great mental or physical effort in order to be done successfully and therefore tests a person's ability; an invitation to compete or take part, especially in a game or argument; an invitation to do something difficult, funny, or embarrassing, especially on social media, often as a way of raising money for a good cause",
+      "zh": "挑战；难题；考验；（尤指比赛或辩论）挑战（书）；邀请；（尤指社交网络上的"
+    },
+    {
+      "id": "06-032",
+      "word": "champagne",
+      "start": 56.15,
+      "end": 57.65,
+      "ipa": {
+        "uk": "ʃæmˈpeɪn",
+        "us": "ʃæmˈpeɪn"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an expensive white or pink fizzy (= with bubbles) wine made in the Champagne area of Eastern France. Champagne is often drunk to celebrate something",
+      "zh": "香槟酒"
+    },
+    {
+      "id": "06-033",
+      "word": "champion",
+      "start": 58.15,
+      "end": 60.57,
+      "ipa": {
+        "uk": "ˈtʃæmpiən",
+        "us": "ˈtʃæmpiən"
+      },
+      "pos": [
+        "noun",
+        "verb",
+        "adjective",
+        "exclamation"
+      ],
+      "en": "someone or something, especially a person or animal, that has beaten all other competitors in a competition; a person who enthusiastically supports, defends, or fights for a person, belief, right, or principle; to support, defend, or fight for a person, belief, right, or principle enthusiastically",
+      "zh": "（人或动物）冠军；获胜者；拥护者；卫士；捍卫者；斗士"
+    },
+    {
+      "id": "06-034",
+      "word": "chant",
+      "start": 61.07,
+      "end": 62.19,
+      "ipa": {
+        "uk": "tʃɑːnt",
+        "us": "tʃænt"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to repeat or sing a word or phrase continuously; to sing a religious prayer or song to a simple tune; a word or phrase that is repeated many times",
+      "zh": "重复地说（或唱）；反复吟唱；反复念诵；反复地（用简单的调子）颂唱祷文；反复说（或吟唱）的词语"
+    },
+    {
+      "id": "06-035",
+      "word": "chapel",
+      "start": 62.69,
+      "end": 63.81,
+      "ipa": {
+        "uk": "ˈtʃæpəl",
+        "us": "ˈtʃæpəl"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a room that is part of a larger building and is used for Christian worship; a building used for Christian worship by Christians who do not belong to the Church of England or the Roman Catholic Church",
+      "zh": "（基督教）小教堂；礼拜堂；（非英国国教或天主教的）教堂"
+    },
+    {
+      "id": "06-036",
+      "word": "character",
+      "start": 64.31,
+      "end": 65.43,
+      "ipa": {
+        "uk": "ˈkærəktər",
+        "us": "ˈkerəktɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the particular combination of qualities in a person or place that makes them different from others; qualities that are interesting and unusual; the quality of being determined and able to deal with difficult situations",
+      "zh": "性格；个性；特征；风格；特色；特点"
+    },
+    {
+      "id": "06-037",
+      "word": "characteristic",
+      "start": 65.93,
+      "end": 67.76,
+      "ipa": {
+        "uk": "ˌkærəktəˈrɪstɪk",
+        "us": "ˌkerəktəˈrɪstɪk"
+      },
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "en": "a typical or noticeable quality of someone or something; typical of a person or thing",
+      "zh": "特色；特点；特征；特有的；典型的"
+    },
+    {
+      "id": "06-038",
+      "word": "characterize",
+      "start": 68.26,
+      "end": 69.9,
+      "ipa": {
+        "uk": "ˈkærəktəraɪz",
+        "us": "ˈkerəktɚaɪz"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "Something that characterizes another thing is typical of it.; to describe something by stating its main qualities",
+      "zh": "是…的特征；为…所特有；归纳…的特征；描述…的特性"
+    },
+    {
+      "id": "06-039",
+      "word": "charge",
+      "start": 70.4,
+      "end": 71.65,
+      "ipa": {
+        "uk": "tʃɑːdʒ",
+        "us": "tʃɑːrdʒ"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to ask an amount of money for something, especially a service or activity; to record an amount that a customer has spent for them to pay at a later time, according to an agreement between a business and the customer; (of the police) to make a formal statement saying that someone is accused of a crime",
+      "zh": "（尤指对某一服务或活动）收费；要价；开价；（警方）指控；控告；（尤指某一活动或服务的）收费"
+    },
+    {
+      "id": "06-040",
+      "word": "chase",
+      "start": 72.15,
+      "end": 73.44,
+      "ipa": {
+        "uk": "tʃeɪs",
+        "us": "tʃeɪs"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to hurry after someone or something in order to catch him, her, or it; to hurry or run in various directions; to try to get something that is difficult to get or achieve",
+      "zh": "追赶；追逐；追捕；跑来跑去；匆忙赶往；追求"
+    },
+    {
+      "id": "06-041",
+      "word": "cherish",
+      "start": 73.94,
+      "end": 75.28,
+      "ipa": {
+        "uk": "ˈtʃerɪʃ",
+        "us": "ˈtʃerɪʃ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to love, protect, and care for someone or something that is important to you; to keep hopes, memories, or ideas in your mind because they are important to you and bring you pleasure",
+      "zh": "珍爱；钟爱；爱护；珍藏；怀有（希望、记忆）；抱有（想法）"
+    },
+    {
+      "id": "06-042",
+      "word": "chief",
+      "start": 75.78,
+      "end": 76.77,
+      "ipa": {
+        "uk": "tʃiːf",
+        "us": "tʃiːf"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "most important or main; highest in rank; the person in charge of a group or organization, or the ruler of a tribe",
+      "zh": "首要的；最重要的；最主要的；最高级别的；首席的；领导人"
+    },
+    {
+      "id": "06-043",
+      "word": "chip",
+      "start": 77.27,
+      "end": 78.33,
+      "ipa": {
+        "uk": "tʃɪp",
+        "us": "tʃɪp"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a long, thin piece of potato that is fried and usually eaten hot; a very thin, often round piece of fried potato, sometimes with a flavour added, sold especially in plastic bags; a thin slice of fried maize, banana, or other food that is eaten cold",
+      "zh": "炸薯条；油炸土豆条；炸薯片；炸玉米片（或香蕉片等）；打破；弄缺"
+    },
+    {
+      "id": "06-044",
+      "word": "cholesterol",
+      "start": 78.83,
+      "end": 80.08,
+      "ipa": {
+        "uk": "kəˈlestərɒl",
+        "us": "kəˈlestərɑːl"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a substance containing a lot of fat that is found in the body tissue and blood of all animals, thought to be part of the cause of heart disease if there is too much of it",
+      "zh": "胆固醇"
+    },
+    {
+      "id": "06-045",
+      "word": "chord",
+      "start": 80.58,
+      "end": 81.77,
+      "ipa": {
+        "uk": "kɔːd",
+        "us": "kɔːrd"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "three or more musical notes played at the same time; a straight line that joins the ends of an arc (= a curved line that forms part of a circle)",
+      "zh": "（音乐的）和弦；和音；弦(连接圆上任意两点的线段)"
+    },
+    {
+      "id": "06-046",
+      "word": "chorus",
+      "start": 82.27,
+      "end": 83.57,
+      "ipa": {
+        "uk": "ˈkɔːrəs",
+        "us": "ˈkɔːrəs"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "part of a song that is repeated several times, usually after each verse (= set of lines); a piece of music written to be sung by a choir (= group of singers); a group of people who are trained to sing together",
+      "zh": "（通常在歌曲每一节后的）副歌；合唱部分；合唱曲；合唱团；歌咏队；齐声说"
+    },
+    {
+      "id": "06-047",
+      "word": "chronic",
+      "start": 84.07,
+      "end": 85.31,
+      "ipa": {
+        "uk": "ˈkrɒnɪk",
+        "us": "ˈkrɑːnɪk"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "(especially of a disease or something bad) continuing for a long time; very bad",
+      "zh": "（尤指疾病或不好的事物）慢性的；长期的；很糟的；很不好的"
+    },
+    {
+      "id": "06-048",
+      "word": "chunk",
+      "start": 85.81,
+      "end": 86.79,
+      "ipa": {
+        "uk": "tʃʌŋk",
+        "us": "tʃʌŋk"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a roughly cut piece; a part of something, especially a large part",
+      "zh": "大块；厚块；一部分；（尤指）大部分；一大块"
+    },
+    {
+      "id": "06-049",
+      "word": "circulation",
+      "start": 87.29,
+      "end": 88.99,
+      "ipa": {
+        "uk": "ˌsɜːkjəˈleɪʃən",
+        "us": "ˌsɝːkjəˈleɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the process in which something such as information, money, or goods passes from one person to another; the number of people that a newspaper or magazine is regularly sold to; the movement of blood around the body",
+      "zh": "（信息）流传；传播；（货币或商品）流通；（报纸杂志的）发行量；销售量；（血液的）循环"
+    },
+    {
+      "id": "06-050",
+      "word": "circumstance",
+      "start": 89.49,
+      "end": 91.39,
+      "ipa": {
+        "uk": "ˈsɜːkəmstɑːns",
+        "us": "ˈsɝːkəmstæns"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a fact or event that makes a situation the way it is; events that change your life, over which you have no control; how much money someone has",
+      "zh": "条件；情况；情形；形势；无法控制的因素；客观环境"
+    },
+    {
+      "id": "06-051",
+      "word": "circus",
+      "start": 91.89,
+      "end": 93.39,
+      "ipa": {
+        "uk": "ˈsɜːkəs",
+        "us": "ˈsɝːkəs"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a group of travelling performers including acrobats (= people skilled in difficult physical movements) or those who work with trained animals, or a performance by such people usually in a large tent; a lot of activity and interest caused by an event or situation; an open circular area where several roads join",
+      "zh": "马戏团；马戏演员；马戏表演；闹哄哄的情形；热闹的场面；（数条道路交汇的）圆形广场"
+    },
+    {
+      "id": "06-052",
+      "word": "cite",
+      "start": 93.89,
+      "end": 95.1,
+      "ipa": {
+        "uk": "saɪt",
+        "us": "saɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to mention something as proof for a theory or as a reason why something has happened; to speak or write words taken from a particular writer or written work; to officially name or mention someone or something in a law court, or to officially request someone to appear in a court of law",
+      "zh": "举例；引证；引用；引述；援引；传唤"
+    },
+    {
+      "id": "06-053",
+      "word": "citizenship",
+      "start": 95.6,
+      "end": 97.64,
+      "ipa": {
+        "uk": "ˈsɪtɪzənʃɪp",
+        "us": "ˈsɪt̬əzənʃɪp"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the state of being a member of a particular country and having rights because of it; the state of living in a particular area or town and behaving in a way that other people who live there expect of you",
+      "zh": "公民身份；公民资格；市民义务；公民义务"
+    },
+    {
+      "id": "06-054",
+      "word": "claim",
+      "start": 98.14,
+      "end": 99.22,
+      "ipa": {
+        "uk": "kleɪm",
+        "us": "kleɪm"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to say that something is true or is a fact, although you cannot prove it and other people might not believe it; If an organization or group claims a particular number of members, that number of people are believed to belong to it.; to ask for something of value because you think it belongs to you or because you think you have a right to it",
+      "zh": "声称；宣称；断言；主张；声称拥有（成员）；要求（拥有）"
+    },
+    {
+      "id": "06-055",
+      "word": "clamp",
+      "start": 99.72,
+      "end": 100.8,
+      "ipa": {
+        "uk": "klæmp",
+        "us": "klæmp"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a device made of wood or metal that is used to hold two things together tightly; to fasten two things together, using a clamp; If the police or another person in authority clamps a vehicle, they fix a metal device to one of its wheels, usually because it is parked illegally. The device is usually only removed when the owner pays an amount of money.",
+      "zh": "夹具；夹钳；夹子；（用夹具）夹紧；夹住；用夹锁锁住（违章停放车辆的车轮）"
+    },
+    {
+      "id": "06-056",
+      "word": "clan",
+      "start": 101.3,
+      "end": 102.29,
+      "ipa": {
+        "uk": "klæn",
+        "us": "klæn"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a group of families, especially in Scotland, who originally came from the same family and have the same name; a large family, or a group of people who share the same interest",
+      "zh": "（尤指苏格兰的）宗族；氏族；家族；（享有共同利益的）群体；集团"
+    },
+    {
+      "id": "06-057",
+      "word": "clarity",
+      "start": 102.79,
+      "end": 104.23,
+      "ipa": {
+        "uk": "ˈklærəti",
+        "us": "ˈklerət̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the quality of being clear and easy to understand; the quality of being easy to see or hear; the ability to think clearly and not be confused",
+      "zh": "清楚明了；清晰易懂；（画面或声音的）清晰；（思路）清晰；清楚"
+    },
+    {
+      "id": "06-058",
+      "word": "clash",
+      "start": 104.73,
+      "end": 106.4,
+      "ipa": {
+        "uk": "klæʃ",
+        "us": "klæʃ"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to fight or argue; If two opinions, statements, or qualities clash, they are very different from each other.; If two people or teams clash in a sports competition or race, they compete seriously against each other.",
+      "zh": "打斗；打架；发生冲突；争论；争辩；（两种意见、声明或品质）有分歧"
+    },
+    {
+      "id": "06-059",
+      "word": "clasp",
+      "start": 106.9,
+      "end": 108.26,
+      "ipa": {
+        "uk": "klɑːsp",
+        "us": "klæsp"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to hold someone or something firmly in your hands or arms; a tight hold with your hand or arms; a small metal device that is used to fasten a belt, bag, or a piece of jewellery",
+      "zh": "抱紧；握紧；抓紧；攥紧；紧抱；紧握"
+    },
+    {
+      "id": "06-060",
+      "word": "classic",
+      "start": 108.76,
+      "end": 109.94,
+      "ipa": {
+        "uk": "ˈklæsɪk",
+        "us": "ˈklæsɪk"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "having a high quality or standard against which other things are judged; extremely or unusually funny, bad, or annoying; having all the characteristics or qualities that you expect",
+      "zh": "经典的；优秀的；一流的；特别滑稽的；极坏的；极其令人讨厌的"
+    },
+    {
+      "id": "06-061",
+      "word": "classical",
+      "start": 110.44,
+      "end": 111.74,
+      "ipa": {
+        "uk": "ˈklæsɪkəl",
+        "us": "ˈklæsɪkəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "traditional in style or form, or based on methods developed over a long period of time, and considered to be of lasting value; used to describe something that is attractive because it has a simple, traditional style; used to refer to a style of music written in Europe between about 1750 and 1830",
+      "zh": "古典（派）的；传统的；（式样）简洁典雅的；欧洲古典音乐的（1750年到1830年间在欧洲创作的）"
+    },
+    {
+      "id": "06-062",
+      "word": "classification",
+      "start": 112.24,
+      "end": 113.97,
+      "ipa": {
+        "uk": "ˌklæsɪfɪˈkeɪʃən",
+        "us": "ˌklæsəfəˈkeɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the act or process of dividing things into groups according to their type; a group that something is divided into",
+      "zh": "将…分类；将…归类；把…分级；类别；等级；门类"
+    },
+    {
+      "id": "06-063",
+      "word": "clearance",
+      "start": 114.47,
+      "end": 116.17,
+      "ipa": {
+        "uk": "ˈklɪərəns",
+        "us": "ˈklɪrəns"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the process of removing waste or things you do not want from a place; an occasion when people are forced to move away from the area where they live permanently; an occasion when goods are offered for sale cheaply so that people will be encouraged to buy them and there will be space for new goods",
+      "zh": "（对废物或不要的东西的）清除；清理；清扫；排除；强迫迁离；强制驱逐（人们被迫迁离其长期居住地）"
+    },
+    {
+      "id": "06-064",
+      "word": "clerk",
+      "start": 116.67,
+      "end": 117.95,
+      "ipa": {
+        "uk": "klɑːk",
+        "us": "klɝːk"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a person who works in an office, dealing with records or performing general office duties; a person who serves customers in a shop; a hotel employee who deals with guests when they arrive",
+      "zh": "办事员；职员；售货员；店员；（酒店的）接待员；担任职员(文员或店员)"
+    },
+    {
+      "id": "06-065",
+      "word": "client",
+      "start": 118.45,
+      "end": 119.65,
+      "ipa": {
+        "uk": "ˈklaɪənt",
+        "us": "ˈklaɪənt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a customer or someone who receives services; a computer that is connected to a server (= large central computer) from which it gets information",
+      "zh": "客户；顾客；主顾；委托人；（连接在服务器上的）客户机"
+    },
+    {
+      "id": "06-066",
+      "word": "cliff",
+      "start": 120.15,
+      "end": 121.49,
+      "ipa": {
+        "uk": "klɪf",
+        "us": "klɪf"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a high area of rock with a very steep side, often on a coast",
+      "zh": "（常指海岸的）悬崖；峭壁"
+    },
+    {
+      "id": "06-067",
+      "word": "climate",
+      "start": 121.99,
+      "end": 123.48,
+      "ipa": {
+        "uk": "ˈklaɪmət",
+        "us": "ˈklaɪmət"
+      },
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "en": "the general weather conditions usually found in a particular place; the general development of a situation, or the situation, feelings, and opinions that exist at a particular time; relating to climate change",
+      "zh": "气候；形势；趋势；（某一时期的）风尚；风气；思潮"
+    }
+  ],
+  "retired": []
+}

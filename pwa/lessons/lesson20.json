@@ -1,0 +1,1273 @@
+{
+  "lesson": 20,
+  "title": "Lesson 20",
+  "audio": "lesson20.mp3",
+  "duration": 144.84,
+  "words": [
+    {
+      "id": "20-001",
+      "word": "marsh",
+      "start": 0.0,
+      "end": 1.24,
+      "ipa": {
+        "uk": "mɑːʃ",
+        "us": "mɑːrʃ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "ground near a lake, a river, or the sea that often floods and is always wet; a large area of marsh",
+      "zh": "沼泽；湿地"
+    },
+    {
+      "id": "20-002",
+      "word": "marshal",
+      "start": 1.74,
+      "end": 2.62,
+      "ipa": {
+        "uk": "ˈmɑːʃəl",
+        "us": "ˈmɑːrʃəl"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to bring together or organize people or things in order to achieve a particular aim; an official who is involved in the running of a public event; someone who is involved in a public event, especially a famous person chosen to lead a parade",
+      "zh": "集中；统率；管理；司仪；司礼官；（尤指）游行队伍的领队"
+    },
+    {
+      "id": "20-003",
+      "word": "masculine",
+      "start": 3.12,
+      "end": 4.24,
+      "ipa": {
+        "uk": "ˈmæskjəlɪn",
+        "us": "ˈmæskjəlɪn"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "having characteristics that are traditionally thought to be typical of or suitable for men; belonging to the group of nouns, pronouns, etc. that are not feminine or neuter",
+      "zh": "男性的；男子气概的；适于男子的；（名词、代词等）阳性的"
+    },
+    {
+      "id": "20-004",
+      "word": "mask",
+      "start": 4.74,
+      "end": 5.88,
+      "ipa": {
+        "uk": "mɑːsk",
+        "us": "mæsk"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a covering for all or part of the face that protects, hides, or decorates the person wearing it; appearance or behaviour that hides the truth; to prevent something from being seen or noticed",
+      "zh": "面具；面罩；掩饰；伪装；掩盖；遮蔽"
+    },
+    {
+      "id": "20-005",
+      "word": "mass",
+      "start": 6.38,
+      "end": 7.62,
+      "ipa": {
+        "uk": "mæs",
+        "us": "mæs"
+      },
+      "pos": [
+        "adjective",
+        "noun",
+        "verb"
+      ],
+      "en": "having an effect on or involving a large number of people or forming a large amount; a large amount of something that has no particular shape or arrangement; a lot",
+      "zh": "大量的；大规模的；大批的；大量；大批；众多"
+    },
+    {
+      "id": "20-006",
+      "word": "massacre",
+      "start": 8.12,
+      "end": 9.69,
+      "ipa": {
+        "uk": "ˈmæsəkər",
+        "us": "ˈmæsəkɚ"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "an act of killing a lot of people; a bad defeat, especially in sport; to kill many people in a short period of time",
+      "zh": "大屠杀；残杀；（尤指体育比赛中的）惨败；大规模屠杀；（在比赛或竞选中）彻底击败"
+    },
+    {
+      "id": "20-007",
+      "word": "massive",
+      "start": 10.19,
+      "end": 12.62,
+      "ipa": {
+        "uk": "ˈmæsɪv",
+        "us": "ˈmæsɪv"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "very large in size, amount, or number",
+      "zh": "巨大的；大量的"
+    },
+    {
+      "id": "20-008",
+      "word": "masterpiece",
+      "start": 13.12,
+      "end": 14.31,
+      "ipa": {
+        "uk": "ˈmɑːstəpiːs",
+        "us": "ˈmæstɚpiːs"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a work of art such as a painting, film, or book that is made with great skill; a skilful or impressive example of something",
+      "zh": "杰作；（个人）最杰出的作品；极好的例子"
+    },
+    {
+      "id": "20-009",
+      "word": "materialism",
+      "start": 14.81,
+      "end": 16.39,
+      "ipa": {
+        "uk": "məˈtɪəriəlɪzəm",
+        "us": "məˈtɪriəlɪzəm"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the belief that having money and possessions is the most important thing in life; the belief that only physical matter exists and the spiritual world does not",
+      "zh": "实利主义；物质主义；唯物主义；唯物论"
+    },
+    {
+      "id": "20-010",
+      "word": "mature",
+      "start": 16.89,
+      "end": 18.03,
+      "ipa": {
+        "uk": "məˈtʃʊər",
+        "us": "məˈtʊr"
+      },
+      "pos": [
+        "adjective",
+        "verb"
+      ],
+      "en": "Mature people behave like adults in a way that shows they are well developed emotionally.; A mature decision is one that is made after a lot of careful thought.; completely grown physically",
+      "zh": "成熟的；慎重的；经深思熟虑的；（身体上）发育成熟的；变成熟；酝酿成熟"
+    },
+    {
+      "id": "20-011",
+      "word": "maturity",
+      "start": 18.53,
+      "end": 19.88,
+      "ipa": {
+        "uk": "məˈtʃʊərəti",
+        "us": "məˈtʊrət̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the quality of behaving mentally and emotionally like an adult; a very advanced or developed form or state; the state of being completely grown physically",
+      "zh": "（心智）成熟；成熟阶段；完善的状态；发育成熟；长成"
+    },
+    {
+      "id": "20-012",
+      "word": "maximum",
+      "start": 20.38,
+      "end": 21.84,
+      "ipa": {
+        "uk": "ˈmæksɪməm",
+        "us": "ˈmæksəməm"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "being the largest amount or number allowed or possible; the largest amount allowed or possible",
+      "zh": "最大的；最高的；顶点的；最大限度；最大量；最大值"
+    },
+    {
+      "id": "20-013",
+      "word": "meadow",
+      "start": 22.34,
+      "end": 23.42,
+      "ipa": {
+        "uk": "ˈmedəʊ",
+        "us": "ˈmedoʊ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a field with grass and often wild flowers in it",
+      "zh": "（常指有野花的）草地；牧场"
+    },
+    {
+      "id": "20-014",
+      "word": "mechanical",
+      "start": 23.92,
+      "end": 25.14,
+      "ipa": {
+        "uk": "məˈkænɪkəl",
+        "us": "məˈkænɪkəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "operated by a machine, or connected with machines or their parts; relating to movement, or to mechanics (= the study of the effect of physical forces on objects and their movement); without thinking about what you are doing, especially because you do something often",
+      "zh": "机械的；机械部件的；习惯性的"
+    },
+    {
+      "id": "20-015",
+      "word": "mediate",
+      "start": 25.64,
+      "end": 26.96,
+      "ipa": {
+        "uk": "ˈmiːdieɪt",
+        "us": "ˈmiːdieɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to talk to two separate people or groups involved in a disagreement to try to help them to agree or find a solution to their problems",
+      "zh": "调解；调停；斡旋"
+    },
+    {
+      "id": "20-016",
+      "word": "medication",
+      "start": 27.46,
+      "end": 30.45,
+      "ipa": {
+        "uk": "ˌmedɪˈkeɪʃən",
+        "us": "ˌmedəˈkeɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a medicine, or a set of medicines or drugs, used to improve a particular condition or illness",
+      "zh": "药物；药剂"
+    },
+    {
+      "id": "20-017",
+      "word": "medieval",
+      "start": 30.95,
+      "end": 32.6,
+      "ipa": {
+        "uk": "ˌmedˈiːvəl",
+        "us": "ˌmediˈiːvəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "related to the Middle Ages (= the period in European history from about AD 600 to AD 1500)",
+      "zh": "中世纪（约公元600年至1500年间）的；中古时代的"
+    },
+    {
+      "id": "20-018",
+      "word": "medium",
+      "start": 33.1,
+      "end": 34.29,
+      "ipa": {
+        "uk": "ˈmiːdiəm",
+        "us": "ˈmiːdiəm"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "being in the middle between an upper and lower amount, size, degree, or value; (of meat) cooked so that it is no longer red in the middle; a method or way of expressing something",
+      "zh": "中间的；中等的；适中的；（肉）烧得适中的；中等熟度的；媒介"
+    },
+    {
+      "id": "20-019",
+      "word": "melody",
+      "start": 34.79,
+      "end": 35.73,
+      "ipa": {
+        "uk": "ˈmelədi",
+        "us": "ˈmelədi"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a tune, often forming part of a larger piece of music",
+      "zh": "旋律；曲调"
+    },
+    {
+      "id": "20-020",
+      "word": "melt",
+      "start": 36.23,
+      "end": 37.45,
+      "ipa": {
+        "uk": "melt",
+        "us": "melt"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to turn from something solid into something soft or liquid, or to cause something to do this; to start to feel love or sympathy, especially after feeling angry; a sandwich containing melted cheese",
+      "zh": "（使）融化；（使）熔化；（使）溶解；（尤指生气后）变得心软；（涂有融化了的奶酪的）三明治"
+    },
+    {
+      "id": "20-021",
+      "word": "memorize",
+      "start": 37.95,
+      "end": 39.46,
+      "ipa": {
+        "uk": "ˈmeməraɪz",
+        "us": "ˈmeməraɪz"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to learn something so that you will remember it exactly",
+      "zh": "记住；熟记；背熟"
+    },
+    {
+      "id": "20-022",
+      "word": "menace",
+      "start": 39.96,
+      "end": 41.29,
+      "ipa": {
+        "uk": "ˈmenɪs",
+        "us": "ˈmenəs"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "something that is likely to cause harm; a dangerous quality that makes you think someone is going to do something bad; a person, especially a child, who is very annoying",
+      "zh": "危险的事物；造成威胁的事物；威胁；威吓；讨厌的人（尤指小孩）"
+    },
+    {
+      "id": "20-023",
+      "word": "mental",
+      "start": 41.79,
+      "end": 42.99,
+      "ipa": {
+        "uk": "ˈmentəl",
+        "us": "ˈmentəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "relating to the mind, or involving the process of thinking; full of activity or excitement",
+      "zh": "精神的；思想上的；心理的；疯癫的；不正常的"
+    },
+    {
+      "id": "20-024",
+      "word": "mercury",
+      "start": 43.49,
+      "end": 44.77,
+      "ipa": {
+        "uk": "ˈmɜːkjəri",
+        "us": "ˈmɝːkjəri"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a chemical element that is a heavy, silver-coloured metal, liquid at normal temperatures; the planet closest in distance to the Sun",
+      "zh": "汞；水银；水星"
+    },
+    {
+      "id": "20-025",
+      "word": "mere",
+      "start": 45.27,
+      "end": 46.29,
+      "ipa": {
+        "uk": "mɪər",
+        "us": "mɪr"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "used to emphasize that something is not large or important; used to emphasize how strongly someone feels about something or how extreme a situation is",
+      "zh": "（用于强调不大；不重要或效果不大）只不过的；仅仅的；（用于强调感受强烈或极为重要）仅仅地"
+    },
+    {
+      "id": "20-026",
+      "word": "merely",
+      "start": 46.79,
+      "end": 47.75,
+      "ipa": {
+        "uk": "ˈmɪəli",
+        "us": "ˈmɪrli"
+      },
+      "pos": [
+        "adverb"
+      ],
+      "en": "used to emphasize that you mean exactly what you are saying and nothing more; used to emphasize that something is not large, important, or effective when compared to something else",
+      "zh": "（用于强调所说的即为所想表达的）仅仅；只；不过；（用于强调不大；不重要或效果不大）仅仅"
+    },
+    {
+      "id": "20-027",
+      "word": "merge",
+      "start": 48.25,
+      "end": 49.22,
+      "ipa": {
+        "uk": "mɜːdʒ",
+        "us": "mɝːdʒ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to combine or join together, or to cause things to do this; to join a line of moving traffic without causing other vehicles to slow down",
+      "zh": "（使）合并；（使）融合；平稳并线"
+    },
+    {
+      "id": "20-028",
+      "word": "merit",
+      "start": 49.72,
+      "end": 50.86,
+      "ipa": {
+        "uk": "ˈmerɪt",
+        "us": "ˈmerɪt"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "the quality of being good and deserving praise; the advantages something has compared to something else; according to the qualities you have or have shown, without considering any other information or comparing you to someone else",
+      "zh": "优点；价值；功绩；值得；应受"
+    },
+    {
+      "id": "20-029",
+      "word": "messenger",
+      "start": 51.36,
+      "end": 52.59,
+      "ipa": {
+        "uk": "ˈmesɪndʒər",
+        "us": "ˈmesɪndʒɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "someone who takes a message or documents from one person to another",
+      "zh": "送信人；通信员；信使"
+    },
+    {
+      "id": "20-030",
+      "word": "metabolic",
+      "start": 53.09,
+      "end": 54.37,
+      "ipa": {
+        "uk": "metəˈbɒlɪk",
+        "us": "met̬əˈbɑːlɪk"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "relating to metabolism (= the chemical processes within the body required for life)",
+      "zh": "代谢的；新陈代谢的"
+    },
+    {
+      "id": "20-031",
+      "word": "metallic",
+      "start": 54.87,
+      "end": 56.17,
+      "ipa": {
+        "uk": "məˈtælɪk",
+        "us": "məˈtælɪk"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "A metallic sound, appearance, or taste is like metal.; consisting of, or partly consisting of, metal",
+      "zh": "（声音、外形或味道）有金属特性的；像金属的；金属似的；含金属的"
+    },
+    {
+      "id": "20-032",
+      "word": "metropolitan",
+      "start": 56.67,
+      "end": 57.89,
+      "ipa": {
+        "uk": "ˌmetrəˈpɒlɪtən",
+        "us": "ˌmetrəˈpɑːlətən"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "relating to a large city",
+      "zh": "大都市的"
+    },
+    {
+      "id": "20-033",
+      "word": "midst",
+      "start": 58.39,
+      "end": 59.92,
+      "ipa": {
+        "uk": "mɪdst",
+        "us": "mɪdst"
+      },
+      "pos": [
+        "noun",
+        "preposition"
+      ],
+      "en": "the middle of a group of people or things; in the middle of an event, situation, or activity; among",
+      "zh": "中间；当中；中央；在…中；为…所环绕"
+    },
+    {
+      "id": "20-034",
+      "word": "migrant",
+      "start": 60.42,
+      "end": 61.74,
+      "ipa": {
+        "uk": "ˈmaɪɡrənt",
+        "us": "ˈmaɪɡrənt"
+      },
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "en": "a person that travels to a different country or place, often in order to find work; an animal that moves from one place to another at different times of the year; travelling to a different country or place, often in order to find work",
+      "zh": "移民；迁徙动物；迁移的；（在每一年不同时间）迁徙的"
+    },
+    {
+      "id": "20-035",
+      "word": "migrate",
+      "start": 62.24,
+      "end": 63.73,
+      "ipa": {
+        "uk": "maɪˈɡreɪt",
+        "us": "ˈmaɪɡreɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "When an animal migrates, it travels to a different place, usually when the season changes.; If people migrate, they travel in large numbers to a new place to live temporarily.; to move from one place to another",
+      "zh": "（动物）迁徙；移栖；（指人）大批外出；（暂时）移居；迁移；移动"
+    },
+    {
+      "id": "20-036",
+      "word": "mild",
+      "start": 64.23,
+      "end": 65.36,
+      "ipa": {
+        "uk": "maɪld",
+        "us": "maɪld"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "not violent, severe, or extreme; Mild weather is not very cold or not as cold as usual.; used to describe food or a food flavour that is not very strong",
+      "zh": "温和的；和缓的；轻微的；（天气）温和的；暖和的；（食物或其味道）不浓烈的"
+    },
+    {
+      "id": "20-037",
+      "word": "militant",
+      "start": 65.86,
+      "end": 67.05,
+      "ipa": {
+        "uk": "ˈmɪlɪtənt",
+        "us": "ˈmɪlətənt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "active, determined, and often willing to use force",
+      "zh": "激进的；行动积极的；好战的；好斗的"
+    },
+    {
+      "id": "20-038",
+      "word": "military",
+      "start": 67.55,
+      "end": 69.04,
+      "ipa": {
+        "uk": "ˈmɪlɪtəri",
+        "us": "ˈmɪləteri"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "relating to or belonging to the armed forces; typical of the armed forces; the armed forces",
+      "zh": "军事的；军用的；富有军队特点的；武装部队；军方"
+    },
+    {
+      "id": "20-039",
+      "word": "millionaire",
+      "start": 69.54,
+      "end": 70.84,
+      "ipa": {
+        "uk": "ˌmɪljəˈneər",
+        "us": "ˌmɪljəˈner"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a person who has money, property, etc. that is worth at least 1,000,000 dollars, pounds, euros, etc.",
+      "zh": "百万富翁；大富翁"
+    },
+    {
+      "id": "20-040",
+      "word": "mingle",
+      "start": 71.34,
+      "end": 72.3,
+      "ipa": {
+        "uk": "ˈmɪŋɡəl",
+        "us": "ˈmɪŋɡəl"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to mix or combine, or be mixed or combined; to move around and talk to other people at a social event",
+      "zh": "（使）混合；（使）相混；（在社交场合）相交往；相往来"
+    },
+    {
+      "id": "20-041",
+      "word": "miniature",
+      "start": 72.8,
+      "end": 73.76,
+      "ipa": {
+        "uk": "ˈmɪnətʃər",
+        "us": "ˈmɪniətʃɚ"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "used to describe something that is a very small copy of an object; a very small painting, usually of a person; a very small bottle of alcoholic drink",
+      "zh": "微型的；小型的；微小的；袖珍画；小画像；小瓶装的酒"
+    },
+    {
+      "id": "20-042",
+      "word": "minibus",
+      "start": 74.26,
+      "end": 75.71,
+      "ipa": {
+        "uk": "ˈmɪnibʌs",
+        "us": "ˈmɪnibʌs"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a small bus in which there are seats for about ten people",
+      "zh": "小型公共汽车；中巴车"
+    },
+    {
+      "id": "20-043",
+      "word": "minimal",
+      "start": 76.21,
+      "end": 77.49,
+      "ipa": {
+        "uk": "ˈmɪnɪməl",
+        "us": "ˈmɪnəməl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "very small in amount",
+      "zh": "极小的；极少的"
+    },
+    {
+      "id": "20-044",
+      "word": "minimize",
+      "start": 77.99,
+      "end": 79.44,
+      "ipa": {
+        "uk": "ˈmɪnɪmaɪz",
+        "us": "ˈmɪnəmaɪz"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to reduce something to the least possible level or amount; to make something seem less important or smaller than it really is; to make something small on a computer screen",
+      "zh": "使降到最低限度；使减到最少；对…轻描淡写；有意淡化；使（计算机屏幕上的）…最小化"
+    },
+    {
+      "id": "20-045",
+      "word": "minimum",
+      "start": 79.94,
+      "end": 81.12,
+      "ipa": {
+        "uk": "ˈmɪnɪməm",
+        "us": "ˈmɪnəməm"
+      },
+      "pos": [
+        "noun",
+        "adjective",
+        "adverb"
+      ],
+      "en": "the smallest amount or number allowed or possible; used to describe something that is the smallest or least allowed or possible; at the least",
+      "zh": "最小值；最少量；最低限度；最低的；最小的；最低限度的"
+    },
+    {
+      "id": "20-046",
+      "word": "minority",
+      "start": 81.62,
+      "end": 82.86,
+      "ipa": {
+        "uk": "maɪˈnɒrəti",
+        "us": "maɪˈnɔːrət̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a smaller number or part; any small group in society that is different from the rest because of their race, religion, or political beliefs, or a person who belongs to such a group",
+      "zh": "少数；少数民族；少数派；少数民族人士；少数派人士"
+    },
+    {
+      "id": "20-047",
+      "word": "misery",
+      "start": 83.36,
+      "end": 84.53,
+      "ipa": {
+        "uk": "ˈmɪzəri",
+        "us": "ˈmɪzɚi"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "great unhappiness; someone who is often very unhappy and is always complaining about things",
+      "zh": "痛苦；悲惨；常常不高兴的人；老发牢骚的人"
+    },
+    {
+      "id": "20-048",
+      "word": "misfortune",
+      "start": 85.03,
+      "end": 86.34,
+      "ipa": {
+        "uk": "ˌmɪsˈfɔːtʃuːn",
+        "us": "ˌmɪsˈfɔːrtʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "bad luck, or an unlucky event",
+      "zh": "不幸；厄运；不幸事故；灾难"
+    },
+    {
+      "id": "20-049",
+      "word": "mission",
+      "start": 86.84,
+      "end": 87.77,
+      "ipa": {
+        "uk": "ˈmɪʃən",
+        "us": "ˈmɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an important job, especially a military one, that someone is sent somewhere to do; any work that someone believes it is their duty to do; something that you say when you have finished doing something that you were told to do",
+      "zh": "（尤指军事）任务；使命；天职；完成任务"
+    },
+    {
+      "id": "20-050",
+      "word": "missionary",
+      "start": 88.27,
+      "end": 89.4,
+      "ipa": {
+        "uk": "ˈmɪʃənri",
+        "us": "ˈmɪʃeri"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a person who has been sent to a foreign country to teach their religion to the people who live there",
+      "zh": "传教士"
+    },
+    {
+      "id": "20-051",
+      "word": "mistress",
+      "start": 89.9,
+      "end": 91.28,
+      "ipa": {
+        "uk": "ˈmɪstrəs",
+        "us": "ˈmɪstrəs"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a woman who has control over or responsibility for someone or something; a female school teacher; a female owner of a dog",
+      "zh": "女主人；女能人；起主宰作用的女子；女教师；狗的女主人"
+    },
+    {
+      "id": "20-052",
+      "word": "moan",
+      "start": 91.78,
+      "end": 92.81,
+      "ipa": {
+        "uk": "məʊn",
+        "us": "moʊn"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to make a long, low sound of pain, suffering, or another strong emotion; to make a complaint in an unhappy voice, usually about something that does not seem important to other people; a long, low sound of pain, suffering, or another strong emotion",
+      "zh": "呻吟；呜咽；抱怨；发牢骚；呻吟声；呜咽声"
+    },
+    {
+      "id": "20-053",
+      "word": "mob",
+      "start": 93.31,
+      "end": 94.28,
+      "ipa": {
+        "uk": "mɒb",
+        "us": "mɑːb"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a large, angry crowd, especially one that could easily become violent; a group of people who are friends or who are similar in some way; an organization of criminals",
+      "zh": "暴民；乱民；一群人；一伙；帮派；团伙"
+    },
+    {
+      "id": "20-054",
+      "word": "mobile",
+      "start": 94.78,
+      "end": 95.94,
+      "ipa": {
+        "uk": "ˈməʊbaɪl",
+        "us": "ˈmoʊbəl"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "moving or walking around freely; able to be moved from one place to another; used to describe a service available on a mobile phone, small computer, etc.",
+      "zh": "（自由地）活动的；走动的；流动的；（可）移动的；（服务）可以在手机（或小型计算机）上提供的；手机"
+    },
+    {
+      "id": "20-055",
+      "word": "mobilize",
+      "start": 96.44,
+      "end": 97.89,
+      "ipa": {
+        "uk": "ˈməʊbɪlaɪz",
+        "us": "ˈmoʊbəlaɪz"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to organize or prepare something, such as a group of people, for a purpose; to prepare to fight, especially in a war",
+      "zh": "组织；动员；调动；（尤指战时）动员；（使）准备战斗"
+    },
+    {
+      "id": "20-056",
+      "word": "mock",
+      "start": 98.39,
+      "end": 99.32,
+      "ipa": {
+        "uk": "mɒk",
+        "us": "mɑːk"
+      },
+      "pos": [
+        "verb",
+        "adjective",
+        "noun"
+      ],
+      "en": "to laugh at someone, often by copying them in a funny but unkind way; to make something appear stupid or not effective; not real but appearing or pretending to be exactly like something",
+      "zh": "嘲笑；嘲弄；（常指为取笑而）模仿；愚弄；使徒劳；挫败"
+    },
+    {
+      "id": "20-057",
+      "word": "modest",
+      "start": 99.82,
+      "end": 101.25,
+      "ipa": {
+        "uk": "ˈmɒdɪst",
+        "us": "ˈmɑːdɪst"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "not large in size or amount, or not expensive; not usually talking about or making obvious your own abilities and achievements; used to describe something, such as a woman's clothes or behaviour, that is intended to avoid attracting sexual interest",
+      "zh": "不大（或多、贵）的；适中的；谦虚的；谦逊的；（女子的衣着、举止等）端庄的；正派的"
+    },
+    {
+      "id": "20-058",
+      "word": "modesty",
+      "start": 101.75,
+      "end": 103.16,
+      "ipa": {
+        "uk": "ˈmɒdɪsti",
+        "us": "ˈmɑːdɪsti"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the quality of not talking about or not trying to make people notice your abilities and achievements; said when you want to say something good about yourself, but do not want to seem to think you are too important; the quality, in women, of dressing or behaving in a way that is intended to avoid attracting sexual interest",
+      "zh": "谦虚；谦逊；（女子的衣着、举止等）端庄；正派；朴素"
+    },
+    {
+      "id": "20-059",
+      "word": "modify",
+      "start": 103.66,
+      "end": 104.9,
+      "ipa": {
+        "uk": "ˈmɒdɪfaɪ",
+        "us": "ˈmɑːdəfaɪ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to change something such as a plan, opinion, law, or way of behaviour slightly, usually to improve it or make it more acceptable; If a word or phrase modifies another word or phrase used with it, it limits or adds to its meaning.",
+      "zh": "（稍作）修改；更改；改造；改变；修饰；限定"
+    },
+    {
+      "id": "20-060",
+      "word": "module",
+      "start": 105.4,
+      "end": 106.5,
+      "ipa": {
+        "uk": "ˈmɒdʒuːl",
+        "us": "ˈmɑːdʒuːl"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "one of a set of separate parts that, when combined, form a complete whole; one of the units that together make a complete course, taught especially at a college or university; a part of a spacecraft that can operate independently of the other parts, especially when separate from them",
+      "zh": "组件；模块；（尤指大学课程的）单元；（航天器独立的）舱"
+    },
+    {
+      "id": "20-061",
+      "word": "molecule",
+      "start": 107.0,
+      "end": 108.22,
+      "ipa": {
+        "uk": "ˈmɒlɪkjuːl",
+        "us": "ˈmɑːlɪkjuːl"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the simplest unit of a chemical substance, usually a group of two or more atoms",
+      "zh": "分子"
+    },
+    {
+      "id": "20-062",
+      "word": "momentum",
+      "start": 108.72,
+      "end": 109.82,
+      "ipa": {
+        "uk": "məˈmentəm",
+        "us": "məˈment̬əm"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the force that keeps an object moving",
+      "zh": "动量；冲量；冲力；推动力；势头"
+    },
+    {
+      "id": "20-063",
+      "word": "monetary",
+      "start": 110.32,
+      "end": 111.49,
+      "ipa": {
+        "uk": "ˈmʌnɪtri",
+        "us": "ˈmɑːnəteri"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "relating to the money in a country",
+      "zh": "货币的；金融的"
+    },
+    {
+      "id": "20-064",
+      "word": "monitor",
+      "start": 111.99,
+      "end": 113.07,
+      "ipa": {
+        "uk": "ˈmɒnɪtər",
+        "us": "ˈmɑːnət̬ɚ"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a person who has the job of watching or noticing particular things; a machine that regularly tests something; a computer screen or a device with a screen on which words or pictures can be shown",
+      "zh": "监督员；核查员；监控器；监测器；显示器；屏幕"
+    },
+    {
+      "id": "20-065",
+      "word": "monopoly",
+      "start": 113.57,
+      "end": 114.67,
+      "ipa": {
+        "uk": "məˈnɒpəli",
+        "us": "məˈnɑːpəli"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "(an organization or group that has) complete control of something, especially an area of business, so that others have no share",
+      "zh": "垄断（机构）；专卖；独占"
+    },
+    {
+      "id": "20-066",
+      "word": "monster",
+      "start": 115.17,
+      "end": 116.23,
+      "ipa": {
+        "uk": "ˈmɒnstər",
+        "us": "ˈmɑːnstɚ"
+      },
+      "pos": [
+        "noun",
+        "adjective",
+        "verb"
+      ],
+      "en": "any imaginary frightening creature, especially one that is large and strange; a cruel person; something that is very big, or too big",
+      "zh": "（虚构的）怪物；怪兽；丧失人性的人；残忍的人；恶人；庞然大物"
+    },
+    {
+      "id": "20-067",
+      "word": "moral",
+      "start": 116.73,
+      "end": 117.94,
+      "ipa": {
+        "uk": "ˈmɒrəl",
+        "us": "ˈmɔːrəl"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "relating to the standards of good or bad behaviour, fairness, honesty, etc. that each person believes in, rather than to laws; behaving in ways considered by most people to be correct and honest; standards for good or bad character and behaviour",
+      "zh": "道德的；有道德的；品行端正的；道德教训；寓意"
+    },
+    {
+      "id": "20-068",
+      "word": "morality",
+      "start": 118.44,
+      "end": 119.75,
+      "ipa": {
+        "uk": "məˈræləti",
+        "us": "məˈrælət̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a set of personal or social standards for good or bad behaviour and character; the quality of being right, honest, or acceptable",
+      "zh": "道德体系；道德观；道德；道义"
+    },
+    {
+      "id": "20-069",
+      "word": "moreover",
+      "start": 120.25,
+      "end": 121.77,
+      "ipa": {
+        "uk": "ˌmɔːˈrəʊvər",
+        "us": "ˌmɔːrˈoʊvɚ"
+      },
+      "pos": [
+        "adverb"
+      ],
+      "en": "(used to add information) also and more importantly",
+      "zh": "而且；加之；再者；此外"
+    },
+    {
+      "id": "20-070",
+      "word": "mortal",
+      "start": 122.27,
+      "end": 123.42,
+      "ipa": {
+        "uk": "ˈmɔːtəl",
+        "us": "ˈmɔːrt̬əl"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "(of living things, especially people) unable to continue living for ever; having to die; causing death; extreme anxiety about or fear of someone or something",
+      "zh": "（尤指人）终有一死的；致死的；致命的；凡人；普通人"
+    },
+    {
+      "id": "20-071",
+      "word": "mortgage",
+      "start": 123.92,
+      "end": 125.24,
+      "ipa": {
+        "uk": "ˈmɔːɡɪdʒ",
+        "us": "ˈmɔːrɡɪdʒ"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "an agreement that allows you to borrow money from a bank or similar organization, especially in order to buy a house, or the amount of money itself; to borrow money to buy a house",
+      "zh": "（尤指购房的）按揭；抵押贷款；（房屋）做抵押贷款"
+    },
+    {
+      "id": "20-072",
+      "word": "motel",
+      "start": 125.74,
+      "end": 126.89,
+      "ipa": {
+        "uk": "məʊˈtel",
+        "us": "moʊˈtel"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a hotel for people travelling by car, usually with spaces for cars next to each room",
+      "zh": "汽车旅馆"
+    },
+    {
+      "id": "20-073",
+      "word": "motivate",
+      "start": 127.39,
+      "end": 128.83,
+      "ipa": {
+        "uk": "ˈməʊtɪveɪt",
+        "us": "ˈmoʊt̬əveɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to cause someone to behave in a particular way; to make someone want to do something well",
+      "zh": "使产生动机；激起；激励；激发…的积极性"
+    },
+    {
+      "id": "20-074",
+      "word": "motive",
+      "start": 129.33,
+      "end": 130.38,
+      "ipa": {
+        "uk": "ˈməʊtɪv",
+        "us": "ˈmoʊt̬ɪv"
+      },
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "en": "a reason for doing something; (of power or force) causing movement or action",
+      "zh": "动机；（行动的）缘由；目的；（引起）运动的；发动的；原动的"
+    },
+    {
+      "id": "20-075",
+      "word": "mourn",
+      "start": 130.88,
+      "end": 131.98,
+      "ipa": {
+        "uk": "mɔːn",
+        "us": "mɔːrn"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to feel or express great sadness, especially because of someone's death",
+      "zh": "（尤指因某人的亡故而）哀悼；悲伤"
+    },
+    {
+      "id": "20-076",
+      "word": "muddy",
+      "start": 132.48,
+      "end": 133.74,
+      "ipa": {
+        "uk": "ˈmʌdi",
+        "us": "ˈmʌdi"
+      },
+      "pos": [
+        "adjective",
+        "verb"
+      ],
+      "en": "covered by or containing mud (= wet, sticky earth); Muddy colours are dark and not bright.; to put mud (= wet, sticky earth) into something or cover something with mud",
+      "zh": "泥泞的；浑浊的；粘满烂泥的；（颜色）灰暗的；暗淡的；使粘上烂泥"
+    },
+    {
+      "id": "20-077",
+      "word": "multiple",
+      "start": 134.24,
+      "end": 135.64,
+      "ipa": {
+        "uk": "ˈmʌltɪpəl",
+        "us": "ˈmʌltəpəl"
+      },
+      "pos": [
+        "adjective",
+        "noun",
+        "prefix"
+      ],
+      "en": "very many of the same type, or of different types; a number that can be divided by a smaller number an exact number of times; a large company that has shops in many towns",
+      "zh": "多个的；多种的；倍数；连锁商店；（前缀）多-"
+    },
+    {
+      "id": "20-078",
+      "word": "multiply",
+      "start": 136.14,
+      "end": 137.55,
+      "ipa": {
+        "uk": "ˈmʌltɪplaɪ",
+        "us": "ˈmʌltəplaɪ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to increase, or to increase something, very much in number",
+      "zh": "大幅增加；乘；使相乘"
+    },
+    {
+      "id": "20-079",
+      "word": "multitude",
+      "start": 138.05,
+      "end": 139.3,
+      "ipa": {
+        "uk": "ˈmʌltɪtʃuːd",
+        "us": "ˈmʌltətuːd"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a large number of people or things; a large crowd of people; large numbers of people",
+      "zh": "人群"
+    },
+    {
+      "id": "20-080",
+      "word": "municipal",
+      "start": 139.8,
+      "end": 141.14,
+      "ipa": {
+        "uk": "mjuːˈnɪsɪpəl",
+        "us": "mjuːˈnɪsəpəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "of or belonging to a town or city",
+      "zh": "市政的；市立的"
+    },
+    {
+      "id": "20-081",
+      "word": "murmur",
+      "start": 141.64,
+      "end": 143.05,
+      "ipa": {
+        "uk": "ˈmɜːmər",
+        "us": "ˈmɝːmɚ"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to speak or say something very quietly; to complain about something that you disagree with or dislike, but not in a public way; the sound of something being said very quietly",
+      "zh": "低声说；私下抱怨；咕哝；低语声；轻柔的谈话声；低沉连续的声音"
+    },
+    {
+      "id": "20-082",
+      "word": "muscular",
+      "start": 143.55,
+      "end": 144.84,
+      "ipa": {
+        "uk": "ˈmʌskjələr",
+        "us": "ˈmʌskjəlɚ"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "related to muscles; having well-developed muscles; powerful",
+      "zh": "肌肉的；肌肉发达的；强壮的；强大的；影响力大的"
+    }
+  ],
+  "retired": []
+}

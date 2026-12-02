@@ -1,0 +1,311 @@
+{
+  "lesson": 2,
+  "note": "proofread in Claude session 2026-11/12 (whole-file + per-segment ASR, packed English check)",
+  "words": [
+    {
+      "word": "aggregate",
+      "src_start": 2.68,
+      "src_end": 3.43
+    },
+    {
+      "word": "aggregate",
+      "src_start": 10.27,
+      "src_end": 11.43
+    },
+    {
+      "word": "aggressive",
+      "src_start": 18.61,
+      "src_end": 20.09
+    },
+    {
+      "word": "agony",
+      "src_start": 27.48,
+      "src_end": 28.52
+    },
+    {
+      "word": "agreeable",
+      "src_start": 32.58,
+      "src_end": 33.81
+    },
+    {
+      "word": "aid",
+      "src_start": 41.41,
+      "src_end": 42.28
+    },
+    {
+      "word": "air-conditioning",
+      "src_start": 51.76,
+      "src_end": 53.24
+    },
+    {
+      "word": "aisle",
+      "src_start": 57.78,
+      "src_end": 58.98
+    },
+    {
+      "word": "alarm",
+      "src_start": 62.59,
+      "src_end": 63.76
+    },
+    {
+      "word": "album",
+      "src_start": 72.06,
+      "src_end": 72.73
+    },
+    {
+      "word": "alcohol",
+      "src_start": 78.13,
+      "src_end": 79.15
+    },
+    {
+      "word": "alert",
+      "src_start": 83.02,
+      "src_end": 84.09
+    },
+    {
+      "word": "alien",
+      "src_start": 98.12,
+      "src_end": 99.13
+    },
+    {
+      "word": "alienate",
+      "src_start": 112.38,
+      "src_end": 113.56
+    },
+    {
+      "word": "allege",
+      "src_start": 122.49,
+      "src_end": 123.61
+    },
+    {
+      "word": "alleviate",
+      "src_start": 128.59,
+      "src_end": 129.96
+    },
+    {
+      "word": "alliance",
+      "src_start": 134.98,
+      "src_end": 136.31
+    },
+    {
+      "word": "allocate",
+      "src_start": 139.98,
+      "src_end": 141.25
+    },
+    {
+      "word": "allowance",
+      "src_start": 147.04,
+      "src_end": 148.27
+    },
+    {
+      "word": "alloy",
+      "src_start": 153.88,
+      "src_end": 154.68
+    },
+    {
+      "word": "alloy",
+      "src_start": 157.18,
+      "src_end": 158.1
+    },
+    {
+      "word": "alter",
+      "src_start": 161.53,
+      "src_end": 162.8
+    },
+    {
+      "word": "alternate",
+      "src_start": 167.27,
+      "src_end": 168.76
+    },
+    {
+      "word": "alternate",
+      "src_start": 173.96,
+      "src_end": 175.09
+    },
+    {
+      "word": "alternative",
+      "src_start": 179.51,
+      "src_end": 180.92
+    },
+    {
+      "word": "ambiguous",
+      "src_start": 191.93,
+      "src_end": 193.22
+    },
+    {
+      "word": "ambition",
+      "src_start": 200.32,
+      "src_end": 201.73
+    },
+    {
+      "word": "ambitious",
+      "src_start": 209.06,
+      "src_end": 210.71
+    },
+    {
+      "word": "amend",
+      "src_start": 216.78,
+      "src_end": 218.11
+    },
+    {
+      "word": "ammunition",
+      "src_start": 226.06,
+      "src_end": 227.59
+    },
+    {
+      "word": "amplify",
+      "src_start": 231.5,
+      "src_end": 232.93
+    },
+    {
+      "word": "analogous",
+      "src_start": 242.2,
+      "src_end": 243.57
+    },
+    {
+      "word": "analogy",
+      "src_start": 249.28,
+      "src_end": 250.58
+    },
+    {
+      "word": "analyze",
+      "src_start": 255.23,
+      "src_end": 256.4
+    },
+    {
+      "word": "analysis",
+      "src_start": 261.24,
+      "src_end": 262.8
+    },
+    {
+      "word": "ancestor",
+      "src_start": 269.28,
+      "src_end": 270.49
+    },
+    {
+      "word": "ancient",
+      "src_start": 277.48,
+      "src_end": 278.59
+    },
+    {
+      "word": "anniversary",
+      "src_start": 286.59,
+      "src_end": 287.98
+    },
+    {
+      "word": "annoy",
+      "src_start": 290.55,
+      "src_end": 291.57
+    },
+    {
+      "word": "annual",
+      "src_start": 295.54,
+      "src_end": 296.45
+    },
+    {
+      "word": "anonymous",
+      "src_start": 305.75,
+      "src_end": 307.21
+    },
+    {
+      "word": "anticipate",
+      "src_start": 316.92,
+      "src_end": 318.27
+    },
+    {
+      "word": "antique",
+      "src_start": 327.23,
+      "src_end": 328.35
+    },
+    {
+      "word": "anxiety",
+      "src_start": 336.6,
+      "src_end": 337.9
+    },
+    {
+      "word": "apartment",
+      "src_start": 344.39,
+      "src_end": 345.66
+    },
+    {
+      "word": "apology",
+      "src_start": 349.03,
+      "src_end": 350.32
+    },
+    {
+      "word": "apparatus",
+      "src_start": 355.28,
+      "src_end": 356.85
+    },
+    {
+      "word": "appeal",
+      "src_start": 364.8,
+      "src_end": 365.9
+    },
+    {
+      "word": "appearance",
+      "src_start": 381.97,
+      "src_end": 383.34
+    },
+    {
+      "word": "appease",
+      "src_start": 389.13,
+      "src_end": 390.29
+    },
+    {
+      "word": "appendix",
+      "src_start": 396.19,
+      "src_end": 397.53
+    },
+    {
+      "word": "applaud",
+      "src_start": 401.38,
+      "src_end": 402.25
+    },
+    {
+      "word": "appliance",
+      "src_start": 412.94,
+      "src_end": 414.31
+    },
+    {
+      "word": "application",
+      "src_start": 419.32,
+      "src_end": 420.63
+    },
+    {
+      "word": "apply",
+      "src_start": 432.16,
+      "src_end": 433.22
+    },
+    {
+      "word": "appraisal",
+      "src_start": 446.13,
+      "src_end": 447.28
+    },
+    {
+      "word": "approach",
+      "src_start": 452.42,
+      "src_end": 453.76
+    },
+    {
+      "word": "appropriate",
+      "src_start": 460.78,
+      "src_end": 462.21
+    },
+    {
+      "word": "appropriation",
+      "src_start": 469.81,
+      "src_end": 471.27
+    },
+    {
+      "word": "approval",
+      "src_start": 480.16,
+      "src_end": 481.26
+    },
+    {
+      "word": "approve",
+      "src_start": 487.73,
+      "src_end": 489.08
+    }
+  ]
+}

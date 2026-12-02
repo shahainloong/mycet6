@@ -1,0 +1,1300 @@
+{
+  "lesson": 22,
+  "title": "Lesson 22",
+  "audio": "lesson22.mp3",
+  "duration": 144.6,
+  "words": [
+    {
+      "id": "22-001",
+      "word": "outcry",
+      "start": 0.0,
+      "end": 1.42,
+      "ipa": {
+        "uk": "ˈaʊtkraɪ",
+        "us": "ˈaʊtkraɪ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a strong expression of anger and disapproval about something, made by a group of people or by the public",
+      "zh": "呐喊；大声疾呼；强烈抗议"
+    },
+    {
+      "id": "22-002",
+      "word": "outfit",
+      "start": 1.92,
+      "end": 3.04,
+      "ipa": {
+        "uk": "ˈaʊtfɪt",
+        "us": "ˈaʊtfɪt"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a set of clothes worn for a particular occasion or activity; an organization, company, team, military unit, etc.; to provide someone or something with equipment or clothes",
+      "zh": "（为特定场合或活动而穿的）全套服装；装束；组织；公司；团队；军事单位"
+    },
+    {
+      "id": "22-003",
+      "word": "outline",
+      "start": 3.54,
+      "end": 4.54,
+      "ipa": {
+        "uk": "ˈaʊtlaɪn",
+        "us": "ˈaʊtlaɪn"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "the main shape or edge of something, without any details; as a shape with an edge but without any details; a description of the main facts about something",
+      "zh": "轮廓；略图；外形；大纲；概要；提要"
+    },
+    {
+      "id": "22-004",
+      "word": "output",
+      "start": 5.04,
+      "end": 6.01,
+      "ipa": {
+        "uk": "ˈaʊtpʊt",
+        "us": "ˈaʊtpʊt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an amount of something produced by a person, machine, factory, country, etc.",
+      "zh": "（人、机器、工厂、国家等的）产量"
+    },
+    {
+      "id": "22-005",
+      "word": "outrage",
+      "start": 6.51,
+      "end": 7.72,
+      "ipa": {
+        "uk": "ˈaʊtreɪdʒ",
+        "us": "ˈaʊtreɪdʒ"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a feeling of anger and shock; a shocking, morally unacceptable, and usually violent action; (especially of an unfair action or statement) to cause someone to feel very angry, shocked, or upset",
+      "zh": "愤慨；义愤；暴行；（道义上）难以接受的事情；骇人听闻的行为；（尤指不公平的行为或言论）使感到义愤"
+    },
+    {
+      "id": "22-006",
+      "word": "outset",
+      "start": 8.22,
+      "end": 9.41,
+      "ipa": {
+        "uk": "ˈaʊtset",
+        "us": "ˈaʊtset"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the beginning",
+      "zh": "开端；开始"
+    },
+    {
+      "id": "22-007",
+      "word": "outward",
+      "start": 9.91,
+      "end": 11.17,
+      "ipa": {
+        "uk": "ˈaʊtwəd",
+        "us": "ˈaʊtwɚd"
+      },
+      "pos": [
+        "adjective",
+        "adverb"
+      ],
+      "en": "relating to how people, situations, or things seem to be, rather than how they are inside; away from the centre; going towards a particular place, rather than returning from it",
+      "zh": "外表的；外面的；向外的；出发（去某地）的；向外；朝外（同 outwards）"
+    },
+    {
+      "id": "22-008",
+      "word": "overcome",
+      "start": 11.67,
+      "end": 13.19,
+      "ipa": {
+        "uk": "ˌəʊvəˈkʌm",
+        "us": "ˌoʊvɚˈkʌm"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to defeat or succeed in controlling or dealing with something; to prevent someone from being able to act or think in the usual way",
+      "zh": "克服；战胜；攻克；解决；使受不了；使无法行动（或思考）"
+    },
+    {
+      "id": "22-009",
+      "word": "overflow",
+      "start": 13.69,
+      "end": 15.13,
+      "ipa": {
+        "uk": "ˌəʊvəˈfləʊ",
+        "us": "ˌoʊvɚˈfloʊ"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "When a liquid overflows, it flows over the edges of a container, etc. because there is too much of it.; If a container or a place overflows, whatever is inside it starts coming out because it is too full.; When a place overflows, or people or things overflow from somewhere, some people or things have to come out because it cannot contain them all.",
+      "zh": "（液体）溢出；泛滥；（容器或场所）装不下；挤得太满；（场所、人或事物）挤满；满得容不下"
+    },
+    {
+      "id": "22-010",
+      "word": "overflow",
+      "start": 15.63,
+      "end": 16.83,
+      "ipa": {
+        "uk": "ˈəʊvəfləʊ",
+        "us": "ˈoʊvɚfloʊ"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "When a liquid overflows, it flows over the edges of a container, etc. because there is too much of it.; If a container or a place overflows, whatever is inside it starts coming out because it is too full.; When a place overflows, or people or things overflow from somewhere, some people or things have to come out because it cannot contain them all.",
+      "zh": "（液体）溢出；泛滥；（容器或场所）装不下；挤得太满；（场所、人或事物）挤满；满得容不下"
+    },
+    {
+      "id": "22-011",
+      "word": "overhead",
+      "start": 17.33,
+      "end": 18.27,
+      "ipa": {
+        "uk": "ˈəʊvəhed",
+        "us": "ˈoʊvɚhed"
+      },
+      "pos": [
+        "adjective",
+        "adverb",
+        "noun"
+      ],
+      "en": "above your head, usually in the sky; relating to the overheads of a business; a transparent sheet used for showing text or pictures with an overhead projector",
+      "zh": "在头顶上（的）；在空中（的）；企业日常开支的；日常经费的；幻灯片；投影片"
+    },
+    {
+      "id": "22-012",
+      "word": "overhead",
+      "start": 18.77,
+      "end": 19.86,
+      "ipa": {
+        "uk": "ˈəʊvəhed",
+        "us": "ˈoʊvɚhed"
+      },
+      "pos": [
+        "adjective",
+        "adverb",
+        "noun"
+      ],
+      "en": "above your head, usually in the sky; relating to the overheads of a business; a transparent sheet used for showing text or pictures with an overhead projector",
+      "zh": "在头顶上（的）；在空中（的）；企业日常开支的；日常经费的；幻灯片；投影片"
+    },
+    {
+      "id": "22-013",
+      "word": "overhear",
+      "start": 20.36,
+      "end": 21.65,
+      "ipa": {
+        "uk": "ˌəʊvəˈhɪər",
+        "us": "ˌoʊvɚˈhɪr"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to hear what other people are saying without intending to and without their knowledge",
+      "zh": "无意中听到；偶然听到"
+    },
+    {
+      "id": "22-014",
+      "word": "overlap",
+      "start": 22.15,
+      "end": 23.54,
+      "ipa": {
+        "uk": "ˌəʊvəˈlæp",
+        "us": "ˌoʊvɚˈlæp"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to cover something partly by going over its edge; to cover part of the same space; If two or more activities, subjects, or periods of time overlap, they have some parts that are the same.; If a football player overlaps, they pass the ball to another member of their team and then run beyond that player so that they are ready to receive the ball again.",
+      "zh": "（与…）交叠；（与…）部分重叠；叠盖；（活动、课程或时间）相互重叠；有共同之处；（足球）叠瓦式跑动"
+    },
+    {
+      "id": "22-015",
+      "word": "overlook",
+      "start": 24.04,
+      "end": 25.27,
+      "ipa": {
+        "uk": "ˌəʊvəˈlʊk",
+        "us": "ˌoʊvɚˈlʊk"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to provide a view of, especially from above; to fail to notice or consider something or someone; to forgive or pretend not to notice something",
+      "zh": "眺望；（尤指）俯瞰；俯视；忽视；忽略；没注意到"
+    },
+    {
+      "id": "22-016",
+      "word": "overpass",
+      "start": 25.77,
+      "end": 27.21,
+      "ipa": {
+        "uk": "ˈəʊvəpɑːs",
+        "us": "ˈoʊvɚpæs"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a bridge that carries a road or railway over another road",
+      "zh": "立交桥；跨线桥"
+    },
+    {
+      "id": "22-017",
+      "word": "overt",
+      "start": 27.71,
+      "end": 28.53,
+      "ipa": {
+        "uk": "əʊˈvɜːt",
+        "us": "oʊˈvɝːt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "done or shown publicly or in an obvious way and not secret",
+      "zh": "公开的；明显的；毫不隐瞒的"
+    },
+    {
+      "id": "22-018",
+      "word": "overthrow",
+      "start": 29.03,
+      "end": 30.27,
+      "ipa": {
+        "uk": "ˌəʊvəˈθrəʊ",
+        "us": "ˌoʊvɚˈθroʊ"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to defeat or remove someone from power, using force; to throw a ball past the person or object you intended to throw to; an occasion when someone or something is removed from power using force",
+      "zh": "（用武力）推翻；打倒；打败；投（球）过猛；投球超过（接手或目标）；扔得比…远"
+    },
+    {
+      "id": "22-019",
+      "word": "overturn",
+      "start": 30.77,
+      "end": 31.88,
+      "ipa": {
+        "uk": "ˌəʊvəˈtɜːn",
+        "us": "ˌoʊvɚˈtɝːn"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to (cause to) turn over; to change a legal decision; If you overturn someone's majority in an election in the UK, you defeat them.",
+      "zh": "打翻；弄翻；（使）倾覆；（使）翻倒；推翻（法律裁决）；（在英国大选中）因获得多数席位而获胜"
+    },
+    {
+      "id": "22-020",
+      "word": "overwhelm",
+      "start": 32.38,
+      "end": 33.52,
+      "ipa": {
+        "uk": "ˌəʊvəˈwelm",
+        "us": "ˌoʊvɚˈwelm"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to defeat someone or something by using a lot of force; to cause someone to feel sudden strong emotion; If water overwhelms a place, it covers it suddenly and completely.",
+      "zh": "（用武力）制服；击败；征服；（强烈的感情）充溢；使难以承受；使不知所措"
+    },
+    {
+      "id": "22-021",
+      "word": "overwhelming",
+      "start": 34.02,
+      "end": 35.21,
+      "ipa": {
+        "uk": "ˌəʊvəˈwelmɪŋ",
+        "us": "ˌoʊvɚˈwelmɪŋ"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "difficult to fight against; very great or very large",
+      "zh": "难以抵挡的；无法抗拒的；巨大的；极大的"
+    },
+    {
+      "id": "22-022",
+      "word": "owe",
+      "start": 35.71,
+      "end": 36.64,
+      "ipa": {
+        "uk": "əʊ",
+        "us": "oʊ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to need to pay or give something to someone because they have lent money to you, or in exchange for something they have done for you; to have success, happiness, a job, etc. only because of what someone has given you or done for you or because of your own efforts",
+      "zh": "欠（债）；欠（账）；该偿还；把…归功（于）；把…归因（于）"
+    },
+    {
+      "id": "22-023",
+      "word": "owl",
+      "start": 37.14,
+      "end": 38.06,
+      "ipa": {
+        "uk": "aʊl",
+        "us": "aʊl"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a bird with a flat face and large eyes that hunts small mammals at night; a person who likes to stay up late at night",
+      "zh": "猫头鹰；鸮；夜猫子（喜欢熬夜的人）"
+    },
+    {
+      "id": "22-024",
+      "word": "oxide",
+      "start": 38.56,
+      "end": 39.7,
+      "ipa": {
+        "uk": "ˈɒksaɪd",
+        "us": "ˈɑːksaɪd"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a chemical combination of oxygen and one other element",
+      "zh": "氧化物"
+    },
+    {
+      "id": "22-025",
+      "word": "oxygen",
+      "start": 40.2,
+      "end": 41.35,
+      "ipa": {
+        "uk": "ˈɒksɪdʒən",
+        "us": "ˈɑːksɪdʒən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a chemical element that is a gas with no smell or colour. Oxygen forms a large part of the air on earth, and is needed by animals and plants to live.",
+      "zh": "氧；氧气"
+    },
+    {
+      "id": "22-026",
+      "word": "ozone",
+      "start": 41.85,
+      "end": 42.81,
+      "ipa": {
+        "uk": "ˈəʊzəʊn",
+        "us": "ˈoʊzoʊn"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a poisonous form of oxygen; air that is clean and pleasant to breathe, especially near the sea",
+      "zh": "臭氧；（尤指海边的）新鲜空气"
+    },
+    {
+      "id": "22-027",
+      "word": "package",
+      "start": 43.31,
+      "end": 44.45,
+      "ipa": {
+        "uk": "ˈpækɪdʒ",
+        "us": "ˈpækɪdʒ"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "an object or set of objects wrapped in paper, usually in order to be sent by post; a small paper or plastic container in which a number of small objects are sold; a related group of things when they are offered together as a single unit",
+      "zh": "包裹；小包；一（整）套；把…打包（或装箱）；打包销售；对…进行包装"
+    },
+    {
+      "id": "22-028",
+      "word": "pact",
+      "start": 44.95,
+      "end": 45.95,
+      "ipa": {
+        "uk": "pækt",
+        "us": "pækt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a formal agreement between two people or groups of people",
+      "zh": "契约；条约；协定"
+    },
+    {
+      "id": "22-029",
+      "word": "pamphlet",
+      "start": 46.45,
+      "end": 47.92,
+      "ipa": {
+        "uk": "ˈpæmflət",
+        "us": "ˈpæmflət"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a thin book with only a few pages that gives information or an opinion about something",
+      "zh": "小册子"
+    },
+    {
+      "id": "22-030",
+      "word": "panic",
+      "start": 48.42,
+      "end": 49.64,
+      "ipa": {
+        "uk": "ˈpænɪk",
+        "us": "ˈpænɪk"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a sudden strong feeling of fear that prevents reasonable thought and action; to suddenly feel so worried or frightened that you cannot think or behave calmly or reasonably",
+      "zh": "恐慌；惊慌；（使）恐慌；（使）惊慌失措"
+    },
+    {
+      "id": "22-031",
+      "word": "paperback",
+      "start": 50.14,
+      "end": 51.39,
+      "ipa": {
+        "uk": "ˈpeɪpəbæk",
+        "us": "ˈpeɪpɚbæk"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a book with a cover made of thick paper",
+      "zh": "平装书；简装本"
+    },
+    {
+      "id": "22-032",
+      "word": "paradise",
+      "start": 51.89,
+      "end": 53.2,
+      "ipa": {
+        "uk": "ˈpærədaɪs",
+        "us": "ˈperədaɪs"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a place or condition of great happiness where everything is exactly as you would like it to be; Heaven; the garden of Eden (= the place where Adam and Eve lived, in the Bible story)",
+      "zh": "天堂；乐园；天国；伊甸园"
+    },
+    {
+      "id": "22-033",
+      "word": "paradox",
+      "start": 53.7,
+      "end": 55.04,
+      "ipa": {
+        "uk": "ˈpærədɒks",
+        "us": "ˈperədɑːks"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a situation or statement that seems impossible or is difficult to understand because it contains two opposite facts or characteristics",
+      "zh": "自相矛盾的情况；似非而是的说法；悖论"
+    },
+    {
+      "id": "22-034",
+      "word": "paragraph",
+      "start": 55.54,
+      "end": 57.1,
+      "ipa": {
+        "uk": "ˈpærəɡrɑːf",
+        "us": "ˈperəɡræf"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a short part of a text, consisting of at least one sentence and beginning on a new line. It usually deals with a single event, description, idea, etc.",
+      "zh": "（文章的）段；段落"
+    },
+    {
+      "id": "22-035",
+      "word": "parallel",
+      "start": 57.6,
+      "end": 58.85,
+      "ipa": {
+        "uk": "ˈpærəlel",
+        "us": "ˈperəlel"
+      },
+      "pos": [
+        "adjective",
+        "noun",
+        "verb",
+        "adverb"
+      ],
+      "en": "If two or more lines, streets, etc. are parallel, the distance between them is the same all along their length.; used to describe an event or situation that happens at the same time as and/or is similar to another one; sending through several bits (= units) of information at a time using a link with several channels (= wires or connections)",
+      "zh": "平行的；同时发生的；相同的；类似的；并行的；可相比拟的事物"
+    },
+    {
+      "id": "22-036",
+      "word": "paralysis",
+      "start": 59.35,
+      "end": 60.89,
+      "ipa": {
+        "uk": "pəˈræləsɪs",
+        "us": "pəˈræləsɪs"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a condition in which you are unable to move all or part of your body because of illness or injury; a situation in which you are unable to take action",
+      "zh": "麻痹；瘫痪；不知所措；（行动）瘫痪；停顿"
+    },
+    {
+      "id": "22-037",
+      "word": "parameter",
+      "start": 61.39,
+      "end": 62.56,
+      "ipa": {
+        "uk": "pəˈræmɪtər",
+        "us": "pəˈræmət̬ɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a set of facts or a fixed limit that establishes or limits how something can or must happen or be done",
+      "zh": "限定因素；界限；范围；规范"
+    },
+    {
+      "id": "22-038",
+      "word": "parasite",
+      "start": 63.06,
+      "end": 64.38,
+      "ipa": {
+        "uk": "ˈpærəsaɪt",
+        "us": "ˈperəsaɪt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an animal or plant that lives on or in another animal or plant of a different type and feeds from it; a person who is lazy and lives by other people working, giving them money, etc.",
+      "zh": "寄生生物；寄生动物；寄生植物；靠他人为生者；寄生虫"
+    },
+    {
+      "id": "22-039",
+      "word": "partial",
+      "start": 64.88,
+      "end": 66.05,
+      "ipa": {
+        "uk": "ˈpɑːʃəl",
+        "us": "ˈpɑːrʃəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "not complete; influenced by the fact that you personally prefer or approve of something, so that you do not judge fairly; having a liking for something",
+      "zh": "不完全的；部分的；偏向一方的；偏袒的；偏心的；偏爱…的"
+    },
+    {
+      "id": "22-040",
+      "word": "participant",
+      "start": 66.55,
+      "end": 67.98,
+      "ipa": {
+        "uk": "pɑːˈtɪsɪpənt",
+        "us": "pɑːrˈtɪsəpənt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a person who takes part in or becomes involved in a particular activity",
+      "zh": "参加者；参与者"
+    },
+    {
+      "id": "22-041",
+      "word": "partition",
+      "start": 68.48,
+      "end": 69.68,
+      "ipa": {
+        "uk": "pɑːˈtɪʃən",
+        "us": "pɑːrˈtɪʃən"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a vertical structure like a thin wall that separates one part of a room or building from another; the dividing of a country into separate countries or areas of government; to divide one part of a room from another with a thin wall",
+      "zh": "隔墙；隔板；（国家的）分割；分裂；分治；分隔"
+    },
+    {
+      "id": "22-042",
+      "word": "passion",
+      "start": 70.18,
+      "end": 71.3,
+      "ipa": {
+        "uk": "ˈpæʃən",
+        "us": "ˈpæʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a very powerful feeling, for example of sexual attraction, love, hate, anger, or other emotion; an extreme interest in or wish for doing something, such as a hobby, activity, etc.; very powerful feelings",
+      "zh": "激情；热情；强烈情感；耶稣受难"
+    },
+    {
+      "id": "22-043",
+      "word": "passive",
+      "start": 71.8,
+      "end": 72.79,
+      "ipa": {
+        "uk": "ˈpæsɪv",
+        "us": "ˈpæsɪv"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "The passive form of a verb is being used when the grammatical subject is the person or thing that experiences the effect of an action, rather than the person or thing that causes the effect.; not acting to influence or change a situation; allowing other people to be in control; the form of a verb used when the grammatical subject is the person or thing that experiences the effect of an action, rather than the person or thing that causes the effect",
+      "zh": "被动语态的；被动的；消极的；顺从的；被动语态"
+    },
+    {
+      "id": "22-044",
+      "word": "pastime",
+      "start": 73.29,
+      "end": 74.6,
+      "ipa": {
+        "uk": "ˈpɑːstaɪm",
+        "us": "ˈpæstaɪm"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an activity that is done for enjoyment",
+      "zh": "消遣；娱乐"
+    },
+    {
+      "id": "22-045",
+      "word": "pastry",
+      "start": 75.1,
+      "end": 76.26,
+      "ipa": {
+        "uk": "ˈpeɪstri",
+        "us": "ˈpeɪstri"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a food made from a mixture of flour, fat, and water, rolled flat and either wrapped around or put over or under other foods, and then baked; a type of sweet cake made from special pastry and usually containing something such as fruit or nuts",
+      "zh": "油酥糕点；油酥点心；茶点；点心"
+    },
+    {
+      "id": "22-046",
+      "word": "pasture",
+      "start": 76.76,
+      "end": 77.83,
+      "ipa": {
+        "uk": "ˈpɑːstʃər",
+        "us": "ˈpæstʃɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "grass or similar plants suitable for animals such as cows and sheep to eat, or an area of land covered in this",
+      "zh": "牧场"
+    },
+    {
+      "id": "22-047",
+      "word": "patent",
+      "start": 78.33,
+      "end": 79.55,
+      "ipa": {
+        "uk": "ˈpeɪtənt",
+        "us": "ˈpætənt"
+      },
+      "pos": [
+        "noun",
+        "verb",
+        "adjective"
+      ],
+      "en": "the official legal right to make or sell an invention for a particular number of years; → patent leather; to get the official legal right to make or sell an invention",
+      "zh": "专利权；（见patent leather）；申请专利；显然的；显而易见的"
+    },
+    {
+      "id": "22-048",
+      "word": "paternity",
+      "start": 80.05,
+      "end": 81.21,
+      "ipa": {
+        "uk": "pəˈtɜːnəti",
+        "us": "pəˈtɝːnət̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the fact of being a father; the origin of an idea or new product",
+      "zh": "父亲的身份；（想法或发明的）来源；出处"
+    },
+    {
+      "id": "22-049",
+      "word": "pathetic",
+      "start": 81.71,
+      "end": 82.86,
+      "ipa": {
+        "uk": "pəˈθetɪk",
+        "us": "pəˈθet̬ɪk"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "causing feelings of sadness, sympathy, or sometimes lack of respect, especially because a person or an animal is suffering; unsuccessful or showing no ability, effort, or bravery, so that people feel no respect",
+      "zh": "招人怜悯的；可怜的；无用的；差劲的；懦弱的"
+    },
+    {
+      "id": "22-050",
+      "word": "patriot",
+      "start": 83.36,
+      "end": 84.76,
+      "ipa": {
+        "uk": "ˈpætriət",
+        "us": "ˈpeɪtriɑːt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a person who loves their country and, if necessary, will fight for it",
+      "zh": "爱国者"
+    },
+    {
+      "id": "22-051",
+      "word": "patriotic",
+      "start": 85.26,
+      "end": 86.74,
+      "ipa": {
+        "uk": "ˌpætriˈɒtɪk",
+        "us": "ˌpeɪtriˈɑːt̬ɪk"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "showing love for your country and being proud of it",
+      "zh": "爱国的；有爱国心的"
+    },
+    {
+      "id": "22-052",
+      "word": "patrol",
+      "start": 87.24,
+      "end": 88.32,
+      "ipa": {
+        "uk": "pəˈtrəʊl",
+        "us": "pəˈtroʊl"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "(especially of soldiers or the police) to go around an area or a building to see if there is any trouble or danger; the act of checking that there is no trouble or danger in a building or area; a small group of soldiers or military ships, aircraft, or vehicles, especially one that patrols an area",
+      "zh": "（尤指士兵或警察）巡逻；巡查；巡逻；巡逻兵；巡逻队；巡逻艇"
+    },
+    {
+      "id": "22-053",
+      "word": "patron",
+      "start": 88.82,
+      "end": 89.97,
+      "ipa": {
+        "uk": "ˈpeɪtrən",
+        "us": "ˈpeɪtrən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a person or group that supports an activity or organization, especially by giving money; a person who uses a particular shop, restaurant, hotel, etc., especially regularly",
+      "zh": "赞助者；资助人；老顾客；老主顾"
+    },
+    {
+      "id": "22-054",
+      "word": "pattern",
+      "start": 90.47,
+      "end": 91.4,
+      "ipa": {
+        "uk": "ˈpætən",
+        "us": "ˈpæt̬ɚn"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a particular way in which something is done, is organized, or happens; any regularly repeated arrangement, especially a design made from repeated lines, shapes, or colours on a surface; something that is used as an example, especially to copy",
+      "zh": "方式；形式；模式；图案；花样；范本"
+    },
+    {
+      "id": "22-055",
+      "word": "pave",
+      "start": 91.9,
+      "end": 93.07,
+      "ipa": {
+        "uk": "peɪv",
+        "us": "peɪv"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to cover an area of ground with a hard, flat surface of pieces of stone, concrete, or bricks",
+      "zh": "铺；筑（地面）"
+    },
+    {
+      "id": "22-056",
+      "word": "peak",
+      "start": 93.57,
+      "end": 94.76,
+      "ipa": {
+        "uk": "piːk",
+        "us": "piːk"
+      },
+      "pos": [
+        "noun",
+        "adjective",
+        "verb"
+      ],
+      "en": "the highest, strongest, or best point, value, or level of skill; the pointed top of a mountain, or the mountain itself; the flat curved part of a cap that goes above the eyes of the person who is wearing it",
+      "zh": "最高点；高峰；山顶；山峰；帽檐；帽舌"
+    },
+    {
+      "id": "22-057",
+      "word": "pearl",
+      "start": 95.26,
+      "end": 96.26,
+      "ipa": {
+        "uk": "pɜːl",
+        "us": "pɝːl"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a small, round object, usually white, that forms around a grain of sand inside the shell of a sea creature, especially an oyster. Pearls are valuable and are used to make jewellery.; jewellery made from pearls; an artificially made pearl",
+      "zh": "珍珠；珍珠首饰；人造珍珠"
+    },
+    {
+      "id": "22-058",
+      "word": "peculiar",
+      "start": 96.76,
+      "end": 97.85,
+      "ipa": {
+        "uk": "pɪˈkjuːliər",
+        "us": "pɪˈkjuːljɚ"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "unusual and strange, sometimes in an unpleasant way; belonging to, relating to, or found in only particular people or things",
+      "zh": "奇怪的；古怪的；独特的；特有的"
+    },
+    {
+      "id": "22-059",
+      "word": "pedal",
+      "start": 98.35,
+      "end": 99.27,
+      "ipa": {
+        "uk": "ˈpedəl",
+        "us": "ˈpedəl"
+      },
+      "pos": [
+        "noun",
+        "adjective",
+        "verb"
+      ],
+      "en": "a small part of a machine or object that is pushed down with the foot to operate or move the machine or object; operated by a pedal or pedals; to push the pedals of a bicycle with your feet",
+      "zh": "踏板；脚蹬子；踏板的；脚踏的；骑（自行车）"
+    },
+    {
+      "id": "22-060",
+      "word": "pedestrian",
+      "start": 99.77,
+      "end": 101.23,
+      "ipa": {
+        "uk": "pəˈdestriən",
+        "us": "pəˈdestriən"
+      },
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "en": "a person who is walking, especially in an area where vehicles go; not interesting; showing very little imagination",
+      "zh": "行人；步行者；乏味的；单调的；缺乏想象力的"
+    },
+    {
+      "id": "22-061",
+      "word": "peel",
+      "start": 101.73,
+      "end": 102.69,
+      "ipa": {
+        "uk": "piːl",
+        "us": "piːl"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to remove the skin of fruit and vegetables; If a layer or covering peels, it slowly comes off, and if you peel a layer or covering, you remove it slowly and carefully.; If you peel, or part of your body or your skin peels, parts of the top layer of your skin comes off because you are burned from being in the sun.",
+      "zh": "除去；剥去（水果、蔬菜的）皮；（表层）脱落；剥落；剥去（表层）；剥去…的壳"
+    },
+    {
+      "id": "22-062",
+      "word": "peg",
+      "start": 103.19,
+      "end": 103.77,
+      "ipa": {
+        "uk": "peɡ",
+        "us": "peɡ"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a small stick or hook that sticks out from a surface and from which objects, especially clothes, can hang; a reason for discussing something further; a device used to fasten something into a particular place",
+      "zh": "小钉；挂物钉；（尤指）挂衣钩；（进一步讨论某事物的）依据；理由；（起固定作用的）钉"
+    },
+    {
+      "id": "22-063",
+      "word": "penalty",
+      "start": 104.27,
+      "end": 105.51,
+      "ipa": {
+        "uk": "ˈpenəlti",
+        "us": "ˈpenəlti"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a punishment, or the usual punishment, for doing something that is against a law; a type of punishment, often involving paying money, that is given to you if you break an agreement or do not follow rules; an advantage given in some sports to a team or player when the opposing team or player breaks a rule",
+      "zh": "刑罚；惩罚；处罚；罚金；罚款；（体育运动中对犯规者的）判罚"
+    },
+    {
+      "id": "22-064",
+      "word": "pendulum",
+      "start": 106.01,
+      "end": 107.44,
+      "ipa": {
+        "uk": "ˈpendʒələm",
+        "us": "ˈpendʒələm"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a device consisting of a weight on a stick or thread that moves from one side to the other, especially one that forms a part of some types of clocks; a change, especially from one opinion to an opposite one",
+      "zh": "摆；摆锤；（尤指）钟摆；摇摆不定的事态（或局面）；（尤指）观点的摇摆不定"
+    },
+    {
+      "id": "22-065",
+      "word": "penguin",
+      "start": 107.94,
+      "end": 109.04,
+      "ipa": {
+        "uk": "ˈpeŋɡwɪn",
+        "us": "ˈpeŋɡwɪn"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a black and white bird that cannot fly but uses its small wings to help it swim",
+      "zh": "企鹅"
+    },
+    {
+      "id": "22-066",
+      "word": "peninsula",
+      "start": 109.54,
+      "end": 111.02,
+      "ipa": {
+        "uk": "pəˈnɪnsjələ",
+        "us": "pəˈnɪnsələ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a long piece of land that sticks out from a larger area of land into the sea or into a lake",
+      "zh": "半岛"
+    },
+    {
+      "id": "22-067",
+      "word": "perception",
+      "start": 111.52,
+      "end": 112.51,
+      "ipa": {
+        "uk": "pəˈsepʃən",
+        "us": "pɚ-"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a belief or opinion, often held by many people and based on how things seem; the quality of being aware of things through the physical senses, especially sight; someone's ability to notice and understand things that are not obvious to other people",
+      "zh": "认识；观念；看法；感觉；知觉；感知"
+    },
+    {
+      "id": "22-068",
+      "word": "perfection",
+      "start": 113.01,
+      "end": 114.37,
+      "ipa": {
+        "uk": "pəˈfekʃən",
+        "us": "pɚˈfekʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the state of being complete and correct in every way; extremely well",
+      "zh": "完美；完善"
+    },
+    {
+      "id": "22-069",
+      "word": "performance",
+      "start": 114.87,
+      "end": 116.18,
+      "ipa": {
+        "uk": "pəˈfɔːməns",
+        "us": "pɚˈfɔːrməns"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "how well a person, machine, etc. does a piece of work or an activity; the action of entertaining other people by dancing, singing, acting, or playing music; an action or type of behaviour that involves a lot of attention to detail or to small matters that are not important",
+      "zh": "工作情况；业绩；表现；工作性能；表演；演出"
+    },
+    {
+      "id": "22-070",
+      "word": "perfume",
+      "start": 116.68,
+      "end": 117.88,
+      "ipa": {
+        "uk": "ˈpɜːfjuːm",
+        "us": "ˈpɝːfjuːm"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a liquid with a pleasant smell, usually made from oils taken from flowers or spices and often used on the skin; a pleasant natural smell",
+      "zh": "香水；香味；芳香"
+    },
+    {
+      "id": "22-071",
+      "word": "periodic",
+      "start": 118.38,
+      "end": 119.66,
+      "ipa": {
+        "uk": "ˌpɪəriˈɒdɪk",
+        "us": "ˌpɪriˈɑːdɪk"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "happening repeatedly over a period of time",
+      "zh": "周期（性）的；定期的"
+    },
+    {
+      "id": "22-072",
+      "word": "periodic",
+      "start": 120.16,
+      "end": 121.46,
+      "ipa": {
+        "uk": "ˌpɪəriˈɒdɪk",
+        "us": "ˌpɪriˈɑːdɪk"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "happening repeatedly over a period of time",
+      "zh": "周期（性）的；定期的"
+    },
+    {
+      "id": "22-073",
+      "word": "perish",
+      "start": 121.96,
+      "end": 123.2,
+      "ipa": {
+        "uk": "ˈperɪʃ",
+        "us": "ˈperɪʃ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to die, especially in an accident or by being killed, or to be destroyed; If material such as rubber or leather perishes, it decays and starts to break into pieces.",
+      "zh": "（尤指因事故或遇害）丧生；死亡；消亡；毁灭；（橡胶、皮革等）脆裂；老化"
+    },
+    {
+      "id": "22-074",
+      "word": "permanent",
+      "start": 123.7,
+      "end": 124.93,
+      "ipa": {
+        "uk": "ˈpɜːmənənt",
+        "us": "ˈpɝːmənənt"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "lasting for a long time or for ever; Something that is permanent exists or happens all the time.; a chemical process that makes your hair curly, or a hairstyle that is created in this way",
+      "zh": "长久的；永久的；永恒的；常在的；固定的；烫发"
+    },
+    {
+      "id": "22-075",
+      "word": "permeate",
+      "start": 125.43,
+      "end": 126.77,
+      "ipa": {
+        "uk": "ˈpɜːmieɪt",
+        "us": "ˈpɝːmieɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to spread through something and be present in every part of it",
+      "zh": "渗透；弥漫；遍布；充满"
+    },
+    {
+      "id": "22-076",
+      "word": "permissible",
+      "start": 127.27,
+      "end": 128.63,
+      "ipa": {
+        "uk": "pəˈmɪsəbəl",
+        "us": "pɚˈmɪsəbəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "allowed",
+      "zh": "允许的；许可的；准许的"
+    },
+    {
+      "id": "22-077",
+      "word": "perpetual",
+      "start": 129.13,
+      "end": 130.61,
+      "ipa": {
+        "uk": "pəˈpetʃuəl",
+        "us": "pɚˈpetʃuəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "continuing for ever in the same way; often repeated",
+      "zh": "永久的；永恒的；长期的；不断重复的；永无休止的"
+    },
+    {
+      "id": "22-078",
+      "word": "perplex",
+      "start": 131.11,
+      "end": 132.46,
+      "ipa": {
+        "uk": "pəˈpleks",
+        "us": "pɚˈpleks"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to confuse and worry someone slightly by being difficult to understand or solve",
+      "zh": "使困惑；使茫然；使担忧"
+    },
+    {
+      "id": "22-079",
+      "word": "persist",
+      "start": 132.96,
+      "end": 134.55,
+      "ipa": {
+        "uk": "pəˈsɪst",
+        "us": "pɚˈsɪst"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "If an unpleasant feeling or situation persists, it continues to exist.; to try to do or continue doing something in a determined but often unreasonable way",
+      "zh": "持续；存留；坚持不懈；执意"
+    },
+    {
+      "id": "22-080",
+      "word": "persistent",
+      "start": 135.05,
+      "end": 136.4,
+      "ipa": {
+        "uk": "pəˈsɪstənt",
+        "us": "pɚˈsɪstənt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "lasting for a long time or difficult to get rid of; Someone who is persistent continues doing something or tries to do something in a determined but often unreasonable way.",
+      "zh": "持续的；存留的；顽强存在的；坚持不懈的；执意的"
+    },
+    {
+      "id": "22-081",
+      "word": "personality",
+      "start": 136.9,
+      "end": 138.55,
+      "ipa": {
+        "uk": "ˌpɜːsənˈæləti",
+        "us": "ˌpɝːsənˈælət̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the type of person you are, shown by the way you behave, feel, and think; a famous person",
+      "zh": "个性；性格；人格；名人；名流"
+    },
+    {
+      "id": "22-082",
+      "word": "perspective",
+      "start": 139.05,
+      "end": 140.72,
+      "ipa": {
+        "uk": "pəˈspektɪv",
+        "us": "pɚˈspektɪv"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a particular way of considering something; to think about a situation or problem in a wise and reasonable way; to compare something to other things so that it can be accurately and fairly judged",
+      "zh": "（思考问题的）角度；观点；想法"
+    },
+    {
+      "id": "22-083",
+      "word": "persuasion",
+      "start": 141.22,
+      "end": 142.57,
+      "ipa": {
+        "uk": "pəˈsweɪʒən",
+        "us": "pɚˈsweɪʒən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the action of persuading someone or of being persuaded; a particular set of beliefs, especially religious ones",
+      "zh": "说服；（尤指宗教上的）信仰；信念"
+    },
+    {
+      "id": "22-084",
+      "word": "pessimistic",
+      "start": 143.07,
+      "end": 144.6,
+      "ipa": {
+        "uk": "ˌpesɪˈmɪstɪk",
+        "us": "ˌpesəˈmɪstɪk"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "thinking that bad things are more likely to happen or emphasizing the bad part of a situation",
+      "zh": "悲观的"
+    }
+  ],
+  "retired": []
+}

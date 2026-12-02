@@ -1,0 +1,296 @@
+{
+  "lesson": 4,
+  "note": "proofread in Claude session 2026-11/12 (whole-file + per-segment ASR, packed English check) | 2026-12-02: added the second reading of attribute (segment at 34.05s, recognized as Attribute on its own)",
+  "words": [
+    {
+      "word": "attendant",
+      "src_start": 2.88,
+      "src_end": 4.09
+    },
+    {
+      "word": "attitude",
+      "src_start": 12.99,
+      "src_end": 14.0
+    },
+    {
+      "word": "attract",
+      "src_start": 18.85,
+      "src_end": 19.9
+    },
+    {
+      "word": "attractive",
+      "src_start": 24.56,
+      "src_end": 25.79
+    },
+    {
+      "word": "attribute",
+      "src_start": 30.09,
+      "src_end": 31.44
+    },
+    {
+      "word": "attribute",
+      "src_start": 34.05,
+      "src_end": 35.51
+    },
+    {
+      "word": "auction",
+      "src_start": 37.53,
+      "src_end": 38.59
+    },
+    {
+      "word": "audience",
+      "src_start": 40.54,
+      "src_end": 41.84
+    },
+    {
+      "word": "authentic",
+      "src_start": 46.79,
+      "src_end": 48.01
+    },
+    {
+      "word": "author",
+      "src_start": 54.37,
+      "src_end": 55.47
+    },
+    {
+      "word": "authoritative",
+      "src_start": 59.01,
+      "src_end": 60.88
+    },
+    {
+      "word": "authority",
+      "src_start": 68.4,
+      "src_end": 70.03
+    },
+    {
+      "word": "authorize",
+      "src_start": 80.12,
+      "src_end": 81.31
+    },
+    {
+      "word": "automatic",
+      "src_start": 85.47,
+      "src_end": 86.84
+    },
+    {
+      "word": "autonomous",
+      "src_start": 94.24,
+      "src_end": 95.69
+    },
+    {
+      "word": "autonomy",
+      "src_start": 99.89,
+      "src_end": 101.21
+    },
+    {
+      "word": "avail",
+      "src_start": 108.92,
+      "src_end": 109.96
+    },
+    {
+      "word": "available",
+      "src_start": 118.95,
+      "src_end": 120.13
+    },
+    {
+      "word": "avert",
+      "src_start": 129.19,
+      "src_end": 130.27
+    },
+    {
+      "word": "aviation",
+      "src_start": 137.08,
+      "src_end": 138.53
+    },
+    {
+      "word": "avoid",
+      "src_start": 144.14,
+      "src_end": 145.19
+    },
+    {
+      "word": "award",
+      "src_start": 150.15,
+      "src_end": 151.42
+    },
+    {
+      "word": "aware",
+      "src_start": 161.95,
+      "src_end": 162.93
+    },
+    {
+      "word": "awkward",
+      "src_start": 166.93,
+      "src_end": 167.89
+    },
+    {
+      "word": "axis",
+      "src_start": 177.24,
+      "src_end": 178.2
+    },
+    {
+      "word": "background",
+      "src_start": 186.35,
+      "src_end": 187.52
+    },
+    {
+      "word": "bacteria",
+      "src_start": 196.53,
+      "src_end": 197.76
+    },
+    {
+      "word": "ballet",
+      "src_start": 200.31,
+      "src_end": 201.14
+    },
+    {
+      "word": "bamboo",
+      "src_start": 207.08,
+      "src_end": 208.31
+    },
+    {
+      "word": "band",
+      "src_start": 211.59,
+      "src_end": 212.71
+    },
+    {
+      "word": "bandage",
+      "src_start": 222.14,
+      "src_end": 223.31
+    },
+    {
+      "word": "bang",
+      "src_start": 227.71,
+      "src_end": 228.58
+    },
+    {
+      "word": "banquet",
+      "src_start": 242.67,
+      "src_end": 243.71
+    },
+    {
+      "word": "barely",
+      "src_start": 247.22,
+      "src_end": 248.4
+    },
+    {
+      "word": "bargain",
+      "src_start": 253.54,
+      "src_end": 254.61
+    },
+    {
+      "word": "barren",
+      "src_start": 262.33,
+      "src_end": 263.42
+    },
+    {
+      "word": "barricade",
+      "src_start": 274.12,
+      "src_end": 275.3
+    },
+    {
+      "word": "barrier",
+      "src_start": 283.42,
+      "src_end": 284.65
+    },
+    {
+      "word": "basis",
+      "src_start": 293.23,
+      "src_end": 294.47
+    },
+    {
+      "word": "batch",
+      "src_start": 299.73,
+      "src_end": 300.47
+    },
+    {
+      "word": "batter",
+      "src_start": 307.83,
+      "src_end": 308.86
+    },
+    {
+      "word": "beam",
+      "src_start": 315.33,
+      "src_end": 316.31
+    },
+    {
+      "word": "beforehand",
+      "src_start": 331.71,
+      "src_end": 333.04
+    },
+    {
+      "word": "behave",
+      "src_start": 336.79,
+      "src_end": 338.15
+    },
+    {
+      "word": "behaviour",
+      "src_start": 349.02,
+      "src_end": 349.98
+    },
+    {
+      "word": "belly",
+      "src_start": 355.02,
+      "src_end": 355.77
+    },
+    {
+      "word": "beneficial",
+      "src_start": 359.41,
+      "src_end": 360.73
+    },
+    {
+      "word": "benefit",
+      "src_start": 364.51,
+      "src_end": 365.68
+    },
+    {
+      "word": "betray",
+      "src_start": 376.16,
+      "src_end": 377.12
+    },
+    {
+      "word": "beverage",
+      "src_start": 388.36,
+      "src_end": 389.51
+    },
+    {
+      "word": "bewilder",
+      "src_start": 391.55,
+      "src_end": 392.7
+    },
+    {
+      "word": "beyond",
+      "src_start": 396.6,
+      "src_end": 397.59
+    },
+    {
+      "word": "bibliography",
+      "src_start": 408.11,
+      "src_end": 409.47
+    },
+    {
+      "word": "biography",
+      "src_start": 415.01,
+      "src_end": 416.45
+    },
+    {
+      "word": "bizarre",
+      "src_start": 418.62,
+      "src_end": 419.88
+    },
+    {
+      "word": "blank",
+      "src_start": 423.6,
+      "src_end": 424.78
+    },
+    {
+      "word": "blaze",
+      "src_start": 434.47,
+      "src_end": 435.74
+    },
+    {
+      "word": "bleed",
+      "src_start": 461.11,
+      "src_end": 461.84
+    }
+  ]
+}

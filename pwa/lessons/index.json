@@ -1,0 +1,214 @@
+{
+  "lessons": [
+    {
+      "file": "lesson01",
+      "title": "Lesson 01",
+      "count": 70,
+      "hash": "74783de58d",
+      "bytes": 766699
+    },
+    {
+      "file": "lesson02",
+      "title": "Lesson 02",
+      "count": 61,
+      "hash": "8afafc4d0b",
+      "bytes": 712118
+    },
+    {
+      "file": "lesson03",
+      "title": "Lesson 03",
+      "count": 48,
+      "hash": "d155a71314",
+      "bytes": 553002
+    },
+    {
+      "file": "lesson04",
+      "title": "Lesson 04",
+      "count": 58,
+      "hash": "ac2db71749",
+      "bytes": 662051
+    },
+    {
+      "file": "lesson05",
+      "title": "Lesson 05",
+      "count": 61,
+      "hash": "2ef5c5251c",
+      "bytes": 653305
+    },
+    {
+      "file": "lesson06",
+      "title": "Lesson 06",
+      "count": 67,
+      "hash": "9b3523f186",
+      "bytes": 776357
+    },
+    {
+      "file": "lesson07",
+      "title": "Lesson 07",
+      "count": 62,
+      "hash": "5fe4de824b",
+      "bytes": 716050
+    },
+    {
+      "file": "lesson08",
+      "title": "Lesson 08",
+      "count": 54,
+      "hash": "8f7652c51d",
+      "bytes": 648445
+    },
+    {
+      "file": "lesson09",
+      "title": "Lesson 09",
+      "count": 63,
+      "hash": "7c07c4bcd2",
+      "bytes": 744386
+    },
+    {
+      "file": "lesson10",
+      "title": "Lesson 10",
+      "count": 78,
+      "hash": "6453521e9f",
+      "bytes": 849206
+    },
+    {
+      "file": "lesson11",
+      "title": "Lesson 11",
+      "count": 74,
+      "hash": "82c7fd025e",
+      "bytes": 816498
+    },
+    {
+      "file": "lesson12",
+      "title": "Lesson 12",
+      "count": 101,
+      "hash": "2c6cb81ffd",
+      "bytes": 1100685
+    },
+    {
+      "file": "lesson13",
+      "title": "Lesson 13",
+      "count": 95,
+      "hash": "678b59377f",
+      "bytes": 1057547
+    },
+    {
+      "file": "lesson14",
+      "title": "Lesson 14",
+      "count": 72,
+      "hash": "044fbecb84",
+      "bytes": 796192
+    },
+    {
+      "file": "lesson15",
+      "title": "Lesson 15",
+      "count": 77,
+      "hash": "acaa0da191",
+      "bytes": 821022
+    },
+    {
+      "file": "lesson16",
+      "title": "Lesson 16",
+      "count": 75,
+      "hash": "7eae9c9b82",
+      "bytes": 823919
+    },
+    {
+      "file": "lesson17",
+      "title": "Lesson 17",
+      "count": 68,
+      "hash": "7b6d58c90f",
+      "bytes": 784495
+    },
+    {
+      "file": "lesson18",
+      "title": "Lesson 18",
+      "count": 82,
+      "hash": "42482dbb0f",
+      "bytes": 956783
+    },
+    {
+      "file": "lesson19",
+      "title": "Lesson 19",
+      "count": 88,
+      "hash": "5c9d950d28",
+      "bytes": 944353
+    },
+    {
+      "file": "lesson20",
+      "title": "Lesson 20",
+      "count": 82,
+      "hash": "52fab68dc3",
+      "bytes": 907202
+    },
+    {
+      "file": "lesson21",
+      "title": "Lesson 21",
+      "count": 80,
+      "hash": "3f76be1efe",
+      "bytes": 869807
+    },
+    {
+      "file": "lesson22",
+      "title": "Lesson 22",
+      "count": 84,
+      "hash": "0efd5003ed",
+      "bytes": 908107
+    },
+    {
+      "file": "lesson23",
+      "title": "Lesson 23",
+      "count": 85,
+      "hash": "4de25fa060",
+      "bytes": 792036
+    },
+    {
+      "file": "lesson24",
+      "title": "Lesson 24",
+      "count": 96,
+      "hash": "8a026c8eee",
+      "bytes": 1093497
+    },
+    {
+      "file": "lesson25",
+      "title": "Lesson 25",
+      "count": 105,
+      "hash": "ece3877484",
+      "bytes": 1289949
+    },
+    {
+      "file": "lesson26",
+      "title": "Lesson 26",
+      "count": 91,
+      "hash": "dab8152361",
+      "bytes": 1098865
+    },
+    {
+      "file": "lesson27",
+      "title": "Lesson 27",
+      "count": 93,
+      "hash": "fb165125dd",
+      "bytes": 1061241
+    },
+    {
+      "file": "lesson28",
+      "title": "Lesson 28",
+      "count": 91,
+      "hash": "810e7b51c1",
+      "bytes": 1067029
+    },
+    {
+      "file": "lesson29",
+      "title": "Lesson 29",
+      "count": 74,
+      "hash": "70f51e1399",
+      "bytes": 844655
+    },
+    {
+      "file": "lesson30",
+      "title": "Lesson 30",
+      "count": 103,
+      "hash": "f518cc2290",
+      "bytes": 1116223
+    }
+  ]
+}

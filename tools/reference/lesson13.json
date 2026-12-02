@@ -1,0 +1,481 @@
+{
+  "lesson": 13,
+  "note": "proofread in Claude session 2026-11/12 (whole-file + per-segment ASR, packed English check)",
+  "words": [
+    {
+      "word": "elevate",
+      "src_start": 3.32,
+      "src_end": 4.56
+    },
+    {
+      "word": "elicit",
+      "src_start": 15.23,
+      "src_end": 16.37
+    },
+    {
+      "word": "eligible",
+      "src_start": 20.11,
+      "src_end": 21.36
+    },
+    {
+      "word": "eliminate",
+      "src_start": 29.15,
+      "src_end": 30.27
+    },
+    {
+      "word": "elite",
+      "src_start": 36.78,
+      "src_end": 37.93
+    },
+    {
+      "word": "eloquent",
+      "src_start": 47.79,
+      "src_end": 48.94
+    },
+    {
+      "word": "embark",
+      "src_start": 56.95,
+      "src_end": 57.86
+    },
+    {
+      "word": "embarrass",
+      "src_start": 64.89,
+      "src_end": 66.27
+    },
+    {
+      "word": "embed",
+      "src_start": 70.05,
+      "src_end": 70.81
+    },
+    {
+      "word": "embody",
+      "src_start": 79.13,
+      "src_end": 79.97
+    },
+    {
+      "word": "emerge",
+      "src_start": 88.46,
+      "src_end": 89.38
+    },
+    {
+      "word": "emergency",
+      "src_start": 94.1,
+      "src_end": 95.29
+    },
+    {
+      "word": "emotion",
+      "src_start": 99.74,
+      "src_end": 100.69
+    },
+    {
+      "word": "emphasis",
+      "src_start": 105.55,
+      "src_end": 106.87
+    },
+    {
+      "word": "emphasize",
+      "src_start": 111.86,
+      "src_end": 113.2
+    },
+    {
+      "word": "empirical",
+      "src_start": 116.97,
+      "src_end": 118.2
+    },
+    {
+      "word": "employment",
+      "src_start": 124.95,
+      "src_end": 126.09
+    },
+    {
+      "word": "enclosure",
+      "src_start": 130.22,
+      "src_end": 131.31
+    },
+    {
+      "word": "encounter",
+      "src_start": 138.99,
+      "src_end": 139.72
+    },
+    {
+      "word": "encourage",
+      "src_start": 144.25,
+      "src_end": 145.44
+    },
+    {
+      "word": "endeavour",
+      "src_start": 152.03,
+      "src_end": 152.87
+    },
+    {
+      "word": "endow",
+      "src_start": 157.54,
+      "src_end": 158.37
+    },
+    {
+      "word": "endurance",
+      "src_start": 167.36,
+      "src_end": 168.57
+    },
+    {
+      "word": "endure",
+      "src_start": 174.07,
+      "src_end": 174.93
+    },
+    {
+      "word": "energetic",
+      "src_start": 180.98,
+      "src_end": 182.4
+    },
+    {
+      "word": "enforce",
+      "src_start": 187.03,
+      "src_end": 188.06
+    },
+    {
+      "word": "engage",
+      "src_start": 196.4,
+      "src_end": 197.52
+    },
+    {
+      "word": "engagement",
+      "src_start": 207.86,
+      "src_end": 209.49
+    },
+    {
+      "word": "engine",
+      "src_start": 213.98,
+      "src_end": 214.93
+    },
+    {
+      "word": "enhance",
+      "src_start": 219.84,
+      "src_end": 221.06
+    },
+    {
+      "word": "enlighten",
+      "src_start": 225.88,
+      "src_end": 227.15
+    },
+    {
+      "word": "enlightenment",
+      "src_start": 230.63,
+      "src_end": 231.74
+    },
+    {
+      "word": "enormous",
+      "src_start": 237.75,
+      "src_end": 239.01
+    },
+    {
+      "word": "enrich",
+      "src_start": 242.9,
+      "src_end": 243.7
+    },
+    {
+      "word": "enroll",
+      "src_start": 251.47,
+      "src_end": 252.41
+    },
+    {
+      "word": "ensue",
+      "src_start": 258.6,
+      "src_end": 259.48
+    },
+    {
+      "word": "entail",
+      "src_start": 265.56,
+      "src_end": 266.46
+    },
+    {
+      "word": "entertainment",
+      "src_start": 271.89,
+      "src_end": 273.18
+    },
+    {
+      "word": "enthusiasm",
+      "src_start": 282.74,
+      "src_end": 284.27
+    },
+    {
+      "word": "enthusiastic",
+      "src_start": 290.46,
+      "src_end": 292.08
+    },
+    {
+      "word": "entitle",
+      "src_start": 298.15,
+      "src_end": 299.09
+    },
+    {
+      "word": "entity",
+      "src_start": 306.11,
+      "src_end": 307.22
+    },
+    {
+      "word": "entrepreneur",
+      "src_start": 312.84,
+      "src_end": 314.6
+    },
+    {
+      "word": "environment",
+      "src_start": 317.05,
+      "src_end": 318.31
+    },
+    {
+      "word": "envisage",
+      "src_start": 323.1,
+      "src_end": 324.26
+    },
+    {
+      "word": "epoch",
+      "src_start": 327.74,
+      "src_end": 329.27
+    },
+    {
+      "word": "equality",
+      "src_start": 333.03,
+      "src_end": 334.17
+    },
+    {
+      "word": "equator",
+      "src_start": 339.13,
+      "src_end": 340.16
+    },
+    {
+      "word": "equip",
+      "src_start": 343.04,
+      "src_end": 344.03
+    },
+    {
+      "word": "equivalent",
+      "src_start": 350.79,
+      "src_end": 352.05
+    },
+    {
+      "word": "erect",
+      "src_start": 358.63,
+      "src_end": 359.74
+    },
+    {
+      "word": "erosion",
+      "src_start": 366.5,
+      "src_end": 367.76
+    },
+    {
+      "word": "erroneous",
+      "src_start": 375.41,
+      "src_end": 376.92
+    },
+    {
+      "word": "erupt",
+      "src_start": 380.98,
+      "src_end": 381.83
+    },
+    {
+      "word": "escort",
+      "src_start": 392.91,
+      "src_end": 393.8
+    },
+    {
+      "word": "essence",
+      "src_start": 400.06,
+      "src_end": 401.04
+    },
+    {
+      "word": "essential",
+      "src_start": 408.17,
+      "src_end": 409.02
+    },
+    {
+      "word": "establish",
+      "src_start": 414.94,
+      "src_end": 416.19
+    },
+    {
+      "word": "estate",
+      "src_start": 422.05,
+      "src_end": 423.35
+    },
+    {
+      "word": "esthetic",
+      "src_start": 426.96,
+      "src_end": 428.2
+    },
+    {
+      "word": "estimate",
+      "src_start": 434.85,
+      "src_end": 435.88
+    },
+    {
+      "word": "estimate",
+      "src_start": 439.29,
+      "src_end": 440.41
+    },
+    {
+      "word": "eternal",
+      "src_start": 445.33,
+      "src_end": 446.33
+    },
+    {
+      "word": "ethnic",
+      "src_start": 454.95,
+      "src_end": 456.17
+    },
+    {
+      "word": "evaluate",
+      "src_start": 458.53,
+      "src_end": 459.78
+    },
+    {
+      "word": "evidence",
+      "src_start": 463.84,
+      "src_end": 464.86
+    },
+    {
+      "word": "evident",
+      "src_start": 469.37,
+      "src_end": 470.44
+    },
+    {
+      "word": "evil",
+      "src_start": 474.35,
+      "src_end": 475.19
+    },
+    {
+      "word": "evoke",
+      "src_start": 479.88,
+      "src_end": 480.63
+    },
+    {
+      "word": "evolution",
+      "src_start": 486.53,
+      "src_end": 487.75
+    },
+    {
+      "word": "exaggerate",
+      "src_start": 492.5,
+      "src_end": 493.74
+    },
+    {
+      "word": "exaggeration",
+      "src_start": 497.26,
+      "src_end": 498.58
+    },
+    {
+      "word": "exceed",
+      "src_start": 502.82,
+      "src_end": 503.67
+    },
+    {
+      "word": "exceedingly",
+      "src_start": 508.48,
+      "src_end": 509.62
+    },
+    {
+      "word": "exception",
+      "src_start": 513.12,
+      "src_end": 513.97
+    },
+    {
+      "word": "exceptional",
+      "src_start": 517.58,
+      "src_end": 518.63
+    },
+    {
+      "word": "excess",
+      "src_start": 526.13,
+      "src_end": 527.11
+    },
+    {
+      "word": "excess",
+      "src_start": 531.38,
+      "src_end": 532.42
+    },
+    {
+      "word": "excessive",
+      "src_start": 536.48,
+      "src_end": 537.5
+    },
+    {
+      "word": "exchange",
+      "src_start": 540.84,
+      "src_end": 541.89
+    },
+    {
+      "word": "exclaim",
+      "src_start": 546.49,
+      "src_end": 547.51
+    },
+    {
+      "word": "exclude",
+      "src_start": 551.04,
+      "src_end": 552.42
+    },
+    {
+      "word": "exclusive",
+      "src_start": 555.6,
+      "src_end": 557.03
+    },
+    {
+      "word": "excursion",
+      "src_start": 567.17,
+      "src_end": 568.35
+    },
+    {
+      "word": "execute",
+      "src_start": 572.72,
+      "src_end": 573.84
+    },
+    {
+      "word": "execution",
+      "src_start": 578.27,
+      "src_end": 579.65
+    },
+    {
+      "word": "executive",
+      "src_start": 588.28,
+      "src_end": 589.66
+    },
+    {
+      "word": "exemplary",
+      "src_start": 594.82,
+      "src_end": 595.96
+    },
+    {
+      "word": "exemplify",
+      "src_start": 600.29,
+      "src_end": 601.66
+    },
+    {
+      "word": "exempt",
+      "src_start": 609.89,
+      "src_end": 610.98
+    },
+    {
+      "word": "exert",
+      "src_start": 619.63,
+      "src_end": 620.7
+    },
+    {
+      "word": "exhaust",
+      "src_start": 626.67,
+      "src_end": 627.9
+    },
+    {
+      "word": "exhibit",
+      "src_start": 636.84,
+      "src_end": 637.71
+    },
+    {
+      "word": "exile",
+      "src_start": 643.97,
+      "src_end": 644.99
+    },
+    {
+      "word": "existence",
+      "src_start": 655.94,
+      "src_end": 657.4
+    }
+  ]
+}
