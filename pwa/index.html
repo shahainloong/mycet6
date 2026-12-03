@@ -13,7 +13,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="单词跟读">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<link rel="stylesheet" href="styles.css?v=v6">
+<link rel="stylesheet" href="styles.css?v=v7">
 </head>
 <body>
 <header class="top">
@@ -43,6 +43,10 @@
       <button class="czh" id="cZh" type="button" aria-label="中文释义，点击显示或隐藏"></button>
       <div class="cen" id="cEn"></div>
       <div class="cmeta" id="cMeta"></div>
+      <div class="rec">
+        <button class="rbtn" id="rec" type="button">🎤 跟读本词</button>
+        <div class="rmsg" id="rmsg" role="status" aria-live="polite"></div>
+      </div>
     </section>
 
     <section class="transport" aria-label="播放控制">
@@ -56,6 +60,21 @@
       <button id="next" class="round" type="button" aria-label="下一个">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 6v12M6 6l9 6-9 6z"/></svg>
       </button>
+    </section>
+
+    <section class="res" id="res" aria-label="跟读结果" hidden>
+      <div class="rword" id="rWord"></div>
+      <div class="top2">
+        <div class="n" id="sT">0</div>
+        <div class="subs"><div><b id="sP">0</b>发音相似</div><div><b id="sI">0</b>语调</div><div><b id="sD">0</b>时长</div></div>
+      </div>
+      <canvas id="cv" width="600" height="170" role="img" aria-label="音高曲线和各部分相似度对比图"></canvas>
+      <p id="tip"></p>
+      <div class="rbar">
+        <button id="hRef" type="button">听示范</button><button id="hMe" type="button">听我的</button>
+        <button id="hBoth" type="button">对比播放</button><button id="hAgain" type="button">再来一次</button>
+      </div>
+      <p class="rnote">录音只在本机浏览器里分析，不会上传。得分衡量的是声音形状是否接近，男女声差异会让分数偏低，建议同一个单词多比较几次。</p>
     </section>
 
     <section class="settings" aria-label="播放设置">
@@ -86,7 +105,7 @@
         <label><input type="checkbox" id="starOnly">只练星标</label>
       </div>
     </section>
-    <p class="keys">快捷键：← → 切换单词，空格 播放/暂停，回车 重播，S 星标，H 隐藏中文。耳机和系统媒体键可切换上一个、下一个。</p>
+    <p class="keys">快捷键：← → 切换单词，空格 播放/暂停，回车 重播，R 跟读本词，S 星标，H 隐藏中文。耳机和系统媒体键可切换上一个、下一个。</p>
   </div>
 
   <section class="listwrap" aria-label="词表">
@@ -100,6 +119,7 @@
 
 <audio id="audio" preload="auto"></audio>
 <!-- ?v= must equal VERSION in sw.js (validate.py checks): a new version is a new URL, so no browser cache serves an old file -->
-<script src="app.js?v=v6" defer></script>
+<script src="shadow.js?v=v7" defer></script>
+<script src="app.js?v=v7" defer></script>
 </body>
 </html>
