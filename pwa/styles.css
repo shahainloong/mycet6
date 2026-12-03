@@ -49,7 +49,6 @@ main{max-width:1200px;margin:0 auto;padding:24px 24px 40px;display:grid;grid-tem
 .cipa .cdict:hover{text-decoration:underline}
 .czh{display:block;width:100%;margin:12px 0 4px;padding:6px;border:0;background:none;font-size:18px;min-height:44px;color:var(--ink)}
 .cen{color:var(--mute);font-size:14px;min-height:1.4em}
-.cmeta{color:var(--mute);font-size:13px;margin-top:8px}
 body.hide-zh .czh:not(.show){color:transparent;background:var(--soft);border-radius:8px;text-shadow:0 0 12px var(--mute)}
 
 /* transport */
