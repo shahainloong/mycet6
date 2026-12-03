@@ -4,6 +4,7 @@
 const $ = (s) => document.querySelector(s);
 const audio = $("#audio");
 const KEY = "cet6pwa:v1";
+const DICT_URL = "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/";
 
 const defaults = { mode: "one", repeat: 1, rate: 1, gap: 1, hideZh: false, starOnly: false };
 const store = (() => {
@@ -217,6 +218,12 @@ function render() {
     const s = document.createElement("span"); const i = document.createElement("i");
     i.textContent = k; s.append(i, `/${v}/`); ip.append(s);
   }
+  // the dictionary the IPA and definitions come from, in a new tab (needs a network connection)
+  const a = document.createElement("a");
+  a.className = "cdict"; a.target = "_blank"; a.rel = "noopener";
+  a.href = DICT_URL + encodeURIComponent(w.word.toLowerCase().replace(/\s+/g, "-"));
+  a.textContent = "查词典 ↗"; a.title = "在剑桥英汉词典中查看";
+  ip.append(a);
   const zh = $("#cZh");
   zh.textContent = w.zh || "";
   zh.classList.toggle("show", revealed.has("card"));

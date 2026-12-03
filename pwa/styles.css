@@ -43,6 +43,8 @@ main{max-width:1200px;margin:0 auto;padding:24px 24px 40px;display:grid;grid-tem
 .cipa{font-family:"Segoe UI","Lucida Sans Unicode","Arial Unicode MS",sans-serif;color:var(--acc);font-size:18px;min-height:1.5em}
 .cipa span+span{margin-left:14px}
 .cipa i{font-style:normal;color:var(--mute);font-size:13px;margin-right:4px}
+.cipa .cdict{margin-left:14px;font-family:inherit;font-size:13px;font-weight:600;color:var(--acc);white-space:nowrap}
+.cipa .cdict:hover{text-decoration:underline}
 .czh{display:block;width:100%;margin:12px 0 4px;padding:6px;border:0;background:none;font-size:18px;min-height:44px;color:var(--ink)}
 .cen{color:var(--mute);font-size:14px;min-height:1.4em}
 .cmeta{color:var(--mute);font-size:13px;margin-top:8px}
