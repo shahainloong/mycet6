@@ -1,0 +1,899 @@
+{
+  "lesson": 4,
+  "title": "Lesson 04",
+  "audio": "lesson04.mp3",
+  "duration": 105.68,
+  "words": [
+    {
+      "id": "04-001",
+      "word": "attendant",
+      "start": 0.0,
+      "end": 1.39,
+      "ipa": {
+        "uk": "əˈtendənt",
+        "us": "əˈtendənt"
+      },
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "en": "someone whose job is to be in a place and help visitors or customers; someone whose job is to travel or live with an important person and help him or her; coming with a stated thing or resulting from it",
+      "zh": "服务员；侍者；（要人的）侍从；随从；伴随的；随之而产生的"
+    },
+    {
+      "id": "04-002",
+      "word": "attitude",
+      "start": 1.89,
+      "end": 3.08,
+      "ipa": {
+        "uk": "ˈætɪtʃuːd",
+        "us": "ˈæt̬ətuːd"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a feeling or opinion about something or someone, or a way of behaving that is caused by this; If you say that someone has attitude, you mean that they are very confident and want people to notice them.; a position of the body",
+      "zh": "心态；看法；态度；自信；姿态；姿势"
+    },
+    {
+      "id": "04-003",
+      "word": "attract",
+      "start": 3.58,
+      "end": 4.81,
+      "ipa": {
+        "uk": "əˈtrækt",
+        "us": "əˈtrækt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "(of people, things, places, etc.) to pull or draw someone or something towards them, by the qualities they have, especially good ones; If you are attracted by or to someone, you like them, often finding them sexually interesting.; When something such as a magnet attracts something else, it pulls it towards it.",
+      "zh": "（尤因具有积极、值得赞赏的品质而）吸引；招引；引起；吸引；诱惑；引起…的爱慕"
+    },
+    {
+      "id": "04-004",
+      "word": "attractive",
+      "start": 5.31,
+      "end": 6.72,
+      "ipa": {
+        "uk": "əˈtræktɪv",
+        "us": "əˈtræktɪv"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "very pleasing in appearance or sound; causing interest or pleasure",
+      "zh": "漂亮的；悦耳的；有魅力的；诱人的"
+    },
+    {
+      "id": "04-005",
+      "word": "attribute",
+      "start": 7.22,
+      "end": 8.75,
+      "ipa": {
+        "uk": "ˈætrɪbjuːt",
+        "us": "ˈætrɪbjuːt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a quality or characteristic that someone or something has",
+      "zh": "特性；特质；属性"
+    },
+    {
+      "id": "04-006",
+      "word": "attribute",
+      "start": 9.25,
+      "end": 10.89,
+      "ipa": {
+        "uk": "ˈætrɪbjuːt",
+        "us": "ˈætrɪbjuːt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a quality or characteristic that someone or something has",
+      "zh": "特性；特质；属性"
+    },
+    {
+      "id": "04-007",
+      "word": "auction",
+      "start": 11.39,
+      "end": 12.63,
+      "ipa": {
+        "uk": "ˈɔːkʃən",
+        "us": "ˈɑːkʃən"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a usually public sale of goods or property, where people make higher and higher bids (= offers of money) for each thing, until the thing is sold to the person who will pay most; to sell something in a public auction",
+      "zh": "拍卖"
+    },
+    {
+      "id": "04-008",
+      "word": "audience",
+      "start": 13.13,
+      "end": 14.61,
+      "ipa": {
+        "uk": "ˈɔːdiəns",
+        "us": "ˈɑːdiəns"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the group of people together in one place to watch or listen to a play, film, someone speaking, etc.; the (number of) people watching or listening to a particular television or radio programme, reading a particular book, or visiting a particular website; a formal meeting that you have with an important person",
+      "zh": "观众；听众；读者；观众人数；听众人数；读者人数"
+    },
+    {
+      "id": "04-009",
+      "word": "authentic",
+      "start": 15.11,
+      "end": 16.51,
+      "ipa": {
+        "uk": "ɔːˈθentɪk",
+        "us": "ɑːˈθent̬ɪk"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "If something is authentic, it is real, true, or what people say it is.",
+      "zh": "真的；真正的；可靠的；可信的"
+    },
+    {
+      "id": "04-010",
+      "word": "author",
+      "start": 17.01,
+      "end": 18.29,
+      "ipa": {
+        "uk": "ˈɔːθər",
+        "us": "ˈɑːθɚ"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "the writer of a book, article, play, etc.; a person who begins or creates something; to write a book, article, etc.",
+      "zh": "作者；作家；著者；发起者；创始人；撰写"
+    },
+    {
+      "id": "04-011",
+      "word": "authoritative",
+      "start": 18.79,
+      "end": 20.84,
+      "ipa": {
+        "uk": "ɔːˈθɒrɪtətɪv",
+        "us": "əˈθɔːrət̬ət̬ɪv"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "showing that you are confident, in control, and expect to be respected and obeyed; containing complete and accurate information, and therefore respected",
+      "zh": "专断的；命令式的；权威性的；权威的；可信的；可靠的"
+    },
+    {
+      "id": "04-012",
+      "word": "authority",
+      "start": 21.34,
+      "end": 23.15,
+      "ipa": {
+        "uk": "ɔːˈθɒrəti",
+        "us": "əˈθɔːrət̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the moral or legal right or ability to control; a group of people with official responsibility for a particular area of activity; the group of people with official legal power to make decisions or make people obey the laws in a particular area, such as the police or a local government department",
+      "zh": "威信；权力；管辖权；当局；官方；当权者"
+    },
+    {
+      "id": "04-013",
+      "word": "authorize",
+      "start": 23.65,
+      "end": 25.02,
+      "ipa": {
+        "uk": "ˈɔːθəraɪz",
+        "us": "ˈɑːθɚaɪz"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to give official permission for something to happen, or to give someone official permission to do something",
+      "zh": "批准；准许；授权；委托"
+    },
+    {
+      "id": "04-014",
+      "word": "automatic",
+      "start": 25.52,
+      "end": 27.07,
+      "ipa": {
+        "uk": "ˌɔːtəˈmætɪk",
+        "us": "ˌɑːt̬əˈmæt̬ɪk"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "An automatic machine or device is able to operate independently of human control.; done without thinking about it; certain to happen as part of the normal process or system",
+      "zh": "自动的；自动化的；无意识的；不自觉的；不假思索的；机械的"
+    },
+    {
+      "id": "04-015",
+      "word": "autonomous",
+      "start": 27.57,
+      "end": 29.2,
+      "ipa": {
+        "uk": "ɔːˈtɒnəməs",
+        "us": "ɑːˈtɑːnəməs"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "independent and having the power to make your own decisions; an autonomous machine or system is able to operate without being controlled directly by humans",
+      "zh": "自主的；有自主权的；自治的；有自治权的"
+    },
+    {
+      "id": "04-016",
+      "word": "autonomy",
+      "start": 29.7,
+      "end": 31.2,
+      "ipa": {
+        "uk": "ɔːˈtɒnəmi",
+        "us": "ɑːˈtɑːnəmi"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the right of an organization, country, or region to be independent and govern itself; the ability to make your own decisions without being controlled by anyone else",
+      "zh": "自治；自治权；自主；自主权"
+    },
+    {
+      "id": "04-017",
+      "word": "avail",
+      "start": 31.7,
+      "end": 32.92,
+      "ipa": {
+        "uk": "əˈveɪl",
+        "us": "əˈveɪl"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "use, purpose, advantage, or profit; to help or be useful to someone or something; to make use of something",
+      "zh": "效用；帮助；利益；（对某人或某物）有帮助；有用；利用"
+    },
+    {
+      "id": "04-018",
+      "word": "available",
+      "start": 33.42,
+      "end": 34.78,
+      "ipa": {
+        "uk": "əˈveɪləbəl",
+        "us": "əˈveɪləbəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "able to be bought or used; If someone is available, they are not busy and therefore able to do something.",
+      "zh": "可获得的；可用的；可取得联系的；有空的"
+    },
+    {
+      "id": "04-019",
+      "word": "avert",
+      "start": 35.28,
+      "end": 36.54,
+      "ipa": {
+        "uk": "əˈvɜːt",
+        "us": "əˈvɝːt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to prevent something bad from happening; to turn away your eyes or thoughts",
+      "zh": "防止；避免；转移（目光、想法等）；把…转（向别处）"
+    },
+    {
+      "id": "04-020",
+      "word": "aviation",
+      "start": 37.04,
+      "end": 38.67,
+      "ipa": {
+        "uk": "ˌeɪviˈeɪʃən",
+        "us": "ˌeɪviˈeɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the activity of flying aircraft, or of designing, producing, and keeping them in good condition",
+      "zh": "航空（学）；飞行（术）；航空工业"
+    },
+    {
+      "id": "04-021",
+      "word": "avoid",
+      "start": 39.17,
+      "end": 40.4,
+      "ipa": {
+        "uk": "əˈvɔɪd",
+        "us": "əˈvɔɪd"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to stay away from someone or something; to prevent something from happening or to not allow yourself to do something",
+      "zh": "避开；逃避；避免；防止"
+    },
+    {
+      "id": "04-022",
+      "word": "award",
+      "start": 40.9,
+      "end": 42.35,
+      "ipa": {
+        "uk": "əˈwɔːd",
+        "us": "əˈwɔːrd"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to give money or a prize following an official decision; a prize or an amount of money that is given to someone following an official decision",
+      "zh": "给予；授予；判给；裁定；奖；奖项"
+    },
+    {
+      "id": "04-023",
+      "word": "aware",
+      "start": 42.85,
+      "end": 44.01,
+      "ipa": {
+        "uk": "əˈweər",
+        "us": "əˈwer"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "knowing that something exists, or having knowledge or experience of a particular thing; having special interest in or experience of something and so knowing what is happening in that subject at the present time",
+      "zh": "意识到的；明白的；知道的；有…意识的；有…觉悟的；有…知识的"
+    },
+    {
+      "id": "04-024",
+      "word": "awkward",
+      "start": 44.51,
+      "end": 45.65,
+      "ipa": {
+        "uk": "ˈɔːkwəd",
+        "us": "ˈɑːkwɚd"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "difficult to use, do, or deal with; causing problems, worry, or embarrassment; embarrassed or nervous",
+      "zh": "难用的；棘手的；难处理的；难对付的；令人尴尬的；使人难堪的"
+    },
+    {
+      "id": "04-025",
+      "word": "axis",
+      "start": 46.15,
+      "end": 46.9,
+      "ipa": {
+        "uk": "ˈæksɪs",
+        "us": "ˈæksɪs"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a real or imaginary straight line going through the centre of an object that is spinning, or a line that divides a symmetrical shape into two equal halves; a fixed line on a graph used to show the position of a point; the second of the small bones in the neck that form the spine and support the skull",
+      "zh": "轴（线）；中心线；参考轴线；基准线；坐标线；枢椎"
+    },
+    {
+      "id": "04-026",
+      "word": "background",
+      "start": 47.4,
+      "end": 48.75,
+      "ipa": {
+        "uk": "ˈbækɡraʊnd",
+        "us": "ˈbækɡraʊnd"
+      },
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "en": "the things that can be seen behind the main things or people in a picture; sounds that can be heard behind other sounds that are louder; the conditions that existed before a particular event happened, and that help to explain why it happened",
+      "zh": "（画、照片的）背景；衬托；背景声音；背景音乐；（事件的）背景；背景的"
+    },
+    {
+      "id": "04-027",
+      "word": "bacteria",
+      "start": 49.25,
+      "end": 50.66,
+      "ipa": {
+        "uk": "bækˈtɪəriə",
+        "us": "bækˈtɪriə"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "plural of bacterium",
+      "zh": "（bacterium的复数）"
+    },
+    {
+      "id": "04-028",
+      "word": "ballet",
+      "start": 51.16,
+      "end": 52.17,
+      "ipa": {
+        "uk": "ˈbæleɪ",
+        "us": "bælˈeɪ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a type of dancing where carefully organized movements tell a story or express an idea, or a theatre work that uses this type of dancing",
+      "zh": "芭蕾舞；芭蕾舞剧"
+    },
+    {
+      "id": "04-029",
+      "word": "bamboo",
+      "start": 52.67,
+      "end": 54.08,
+      "ipa": {
+        "uk": "bæmˈbuː",
+        "us": "bæmˈbuː"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a tall tropical grass with hard, hollow stems",
+      "zh": "竹；竹竿"
+    },
+    {
+      "id": "04-030",
+      "word": "band",
+      "start": 54.58,
+      "end": 55.88,
+      "ipa": {
+        "uk": "bænd",
+        "us": "bænd"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a group of musicians who play modern music together; a group of young men or women who perform popular songs together and dance as a group; a thin, flat piece of cloth, elastic, metal, or other material put around something, or a long, narrow piece of colour, light, etc. that is different from what surrounds it",
+      "zh": "乐队；带；细绳；箍；（尤指在动物身上）套环；戴上环套"
+    },
+    {
+      "id": "04-031",
+      "word": "bandage",
+      "start": 56.38,
+      "end": 57.73,
+      "ipa": {
+        "uk": "ˈbændɪdʒ",
+        "us": "ˈbændɪdʒ"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a long, narrow piece of cloth that is tied around an injury or a part of someone's body that has been hurt; a Band-Aid; to tie a bandage around an injury or part of someone's body, or put bandages on someone or something",
+      "zh": "绷带；邦迪牌创可贴（同 Band-Aid）；用绷带包扎（伤口或身体部位）"
+    },
+    {
+      "id": "04-032",
+      "word": "bang",
+      "start": 58.23,
+      "end": 59.28,
+      "ipa": {
+        "uk": "bæŋ",
+        "us": "bæŋ"
+      },
+      "pos": [
+        "verb",
+        "noun",
+        "exclamation",
+        "adverb"
+      ],
+      "en": "to (cause something to) make a sudden very loud noise or noises; to hit a part of the body against something by accident; an offensive word meaning to have sex with someone",
+      "zh": "砰砰猛击；重击；（使）发出巨响；（身体部位）砰地撞上；磕；性交"
+    },
+    {
+      "id": "04-033",
+      "word": "banquet",
+      "start": 59.78,
+      "end": 61.0,
+      "ipa": {
+        "uk": "ˈbæŋkwɪt",
+        "us": "ˈbæŋkwət"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a large formal meal for many people, often followed by speeches in honour of someone",
+      "zh": "（正式的）宴会"
+    },
+    {
+      "id": "04-034",
+      "word": "barely",
+      "start": 61.5,
+      "end": 62.86,
+      "ipa": {
+        "uk": "ˈbeəli",
+        "us": "ˈberli"
+      },
+      "pos": [
+        "adverb"
+      ],
+      "en": "by the smallest amount",
+      "zh": "仅；刚好；几乎没有"
+    },
+    {
+      "id": "04-035",
+      "word": "bargain",
+      "start": 63.36,
+      "end": 64.61,
+      "ipa": {
+        "uk": "ˈbɑːɡɪn",
+        "us": "ˈbɑːrɡɪn"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "something on sale at a lower price than its true value; an agreement between two people or groups in which each promises to do something in exchange for something else; to try to make someone agree to give you something that is better for you, such as a better price or better working conditions",
+      "zh": "便宜货；廉价品；协议；交易；讨价还价（如价格；工资或工作条件等）"
+    },
+    {
+      "id": "04-036",
+      "word": "barren",
+      "start": 65.11,
+      "end": 66.38,
+      "ipa": {
+        "uk": "ˈbærən",
+        "us": "ˈberən"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "unable to produce plants or fruit; unable to have children or young animals; not creating or producing anything new",
+      "zh": "贫瘠的；不毛的；不妊的；不育的；无成果的；无效果的"
+    },
+    {
+      "id": "04-037",
+      "word": "barricade",
+      "start": 66.88,
+      "end": 68.24,
+      "ipa": {
+        "uk": "ˈbærɪkeɪd",
+        "us": "ˈberəkeɪd"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a line or pile of objects put together, often quickly, to stop people from going where they want to go; to build a barricade across, around, or in front of something",
+      "zh": "（尤指迅速设置的）障碍物；路障；设路障于某物的对面、周围或前面"
+    },
+    {
+      "id": "04-038",
+      "word": "barrier",
+      "start": 68.74,
+      "end": 70.15,
+      "ipa": {
+        "uk": "ˈbæriər",
+        "us": "ˈberiɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a long pole, fence, wall, or natural feature, such as a mountain or sea, that stops people from going somewhere; a gate in some railway stations through which you must go to get on a train; anything that prevents people from being together or understanding each other",
+      "zh": "隔栏；屏障；障碍物；检票口；障碍；阻碍"
+    },
+    {
+      "id": "04-039",
+      "word": "basis",
+      "start": 70.65,
+      "end": 72.07,
+      "ipa": {
+        "uk": "ˈbeɪsɪs",
+        "us": "ˈbeɪsɪs"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the most important facts, ideas, etc. from which something is developed; a way or method of doing something",
+      "zh": "基础；根据；（行动）方式"
+    },
+    {
+      "id": "04-040",
+      "word": "batch",
+      "start": 72.57,
+      "end": 73.49,
+      "ipa": {
+        "uk": "bætʃ",
+        "us": "bætʃ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a group of things or people dealt with at the same time or considered similar in type; a group of students who are taught together at school, college, or university",
+      "zh": "一批；一组；一届学生"
+    },
+    {
+      "id": "04-041",
+      "word": "batter",
+      "start": 73.99,
+      "end": 75.2,
+      "ipa": {
+        "uk": "ˈbætər",
+        "us": "ˈbæt̬ɚ"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to hit something with force many times; a mixture of flour, eggs, and milk or another liquid, used to make pancakes or to cover food before frying it; the person in baseball, cricket, or rounders who hits the ball",
+      "zh": "连续猛打（尤指妇女、儿童）；（用面粉、鸡蛋和牛奶调成的）面糊；（棒球等的）击球员"
+    },
+    {
+      "id": "04-042",
+      "word": "beam",
+      "start": 75.7,
+      "end": 76.86,
+      "ipa": {
+        "uk": "biːm",
+        "us": "biːm"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a line of light that shines from a bright object; a line of radiation or particles flowing in one direction; a long, thick piece of wood, metal, or concrete, especially used to support weight in a building or other structure",
+      "zh": "光线；光束；光柱；（定向发出的）射束；粒子流；（尤指支撑建筑物或其他结构的）梁"
+    },
+    {
+      "id": "04-043",
+      "word": "beforehand",
+      "start": 77.36,
+      "end": 78.87,
+      "ipa": {
+        "uk": "bɪˈfɔːhænd",
+        "us": "bɪˈfɔːrhænd"
+      },
+      "pos": [
+        "adverb"
+      ],
+      "en": "earlier (than a particular time)",
+      "zh": "事先；预先"
+    },
+    {
+      "id": "04-044",
+      "word": "behave",
+      "start": 79.37,
+      "end": 80.47,
+      "ipa": {
+        "uk": "bɪˈheɪv",
+        "us": "bɪˈheɪv"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to act in a particular way; to show particular behaviour in a particular situation or under particular conditions; to be good by acting in a way that has society's approval",
+      "zh": "（以某种方式）行事；表现；（在某种环境或条件下）做出特定行为；听话；举止端正"
+    },
+    {
+      "id": "04-045",
+      "word": "behavior",
+      "start": 80.97,
+      "end": 82.11,
+      "ipa": {
+        "uk": "bɪˈheɪvjər",
+        "us": "bɪˈheɪvjɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the way that someone behaves; the way that a person, an animal, a substance, etc. behaves in a particular situation or under particular conditions",
+      "zh": "行为；举止；（在某种环境或条件下的）特定行为"
+    },
+    {
+      "id": "04-046",
+      "word": "belly",
+      "start": 82.61,
+      "end": 83.54,
+      "ipa": {
+        "uk": "ˈbeli",
+        "us": "ˈbeli"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the stomach or the front part of the body between your chest and your legs; the rounded or curved part of an object",
+      "zh": "腹部；胃；（物体的）鼓起部分"
+    },
+    {
+      "id": "04-047",
+      "word": "beneficial",
+      "start": 84.04,
+      "end": 85.54,
+      "ipa": {
+        "uk": "ˌbenɪˈfɪʃəl",
+        "us": "ˌbenəˈfɪʃəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "helpful, useful, or good",
+      "zh": "有益的；有用的；有利的"
+    },
+    {
+      "id": "04-048",
+      "word": "benefit",
+      "start": 86.04,
+      "end": 87.39,
+      "ipa": {
+        "uk": "ˈbenɪfɪt",
+        "us": "ˈbenəfɪt"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a helpful or good effect, or something intended to help; an advantage such as medical insurance, life insurance, and sick pay, that employees receive from their employer in addition to money; the money given by the government to people who need financial help, for example because they cannot find a job",
+      "zh": "利益；好处；优势；（雇主为员工提供的）福利政策（如医疗保险、人寿保险、病假补助方案等）；（政府）补助金；救济金"
+    },
+    {
+      "id": "04-049",
+      "word": "betray",
+      "start": 87.89,
+      "end": 89.03,
+      "ipa": {
+        "uk": "bɪˈtreɪ",
+        "us": "bɪˈtreɪ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to not be loyal to your country or a person, often by doing something harmful such as helping their enemies; If someone betrays something such as a promise, they do not do what they promised.; to show feelings, thoughts, or a particular characteristic without intending to",
+      "zh": "背叛；出卖；对…不忠诚；食言；辜负；暴露（想法）"
+    },
+    {
+      "id": "04-050",
+      "word": "beverage",
+      "start": 89.53,
+      "end": 90.86,
+      "ipa": {
+        "uk": "ˈbevərɪdʒ",
+        "us": "ˈbevɚɪdʒ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a drink of any type",
+      "zh": "饮料"
+    },
+    {
+      "id": "04-051",
+      "word": "bewilder",
+      "start": 91.36,
+      "end": 92.69,
+      "ipa": {
+        "uk": "bɪˈwɪldər",
+        "us": "bɪˈwɪldɚ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to confuse someone",
+      "zh": "使迷惑；使糊涂；难住"
+    },
+    {
+      "id": "04-052",
+      "word": "beyond",
+      "start": 93.19,
+      "end": 94.36,
+      "ipa": {
+        "uk": "biˈjɒnd",
+        "us": "biˈjɑːnd"
+      },
+      "pos": [
+        "preposition",
+        "adverb"
+      ],
+      "en": "further away in the distance (than something); outside or after (a stated limit); to be more than or not limited to something",
+      "zh": "更远；远于；（范围）超出…；超过…"
+    },
+    {
+      "id": "04-053",
+      "word": "bibliography",
+      "start": 94.86,
+      "end": 96.4,
+      "ipa": {
+        "uk": "ˌbɪbliˈɒɡrəfi",
+        "us": "ˌbɪbliˈɑːɡrəfi"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a list of the books and articles that have been used by someone when writing a particular book or article",
+      "zh": "参考书目；文献目录"
+    },
+    {
+      "id": "04-054",
+      "word": "biography",
+      "start": 96.9,
+      "end": 98.52,
+      "ipa": {
+        "uk": "baɪˈɒɡrəfi",
+        "us": "baɪˈɑːɡrəfi"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the life story of a person written by someone else",
+      "zh": "传记"
+    },
+    {
+      "id": "04-055",
+      "word": "bizarre",
+      "start": 99.02,
+      "end": 100.46,
+      "ipa": {
+        "uk": "bɪˈzɑːr",
+        "us": "bəˈzɑːr"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "very strange and unusual",
+      "zh": "怪诞的；罕见的；异乎寻常的"
+    },
+    {
+      "id": "04-056",
+      "word": "blank",
+      "start": 100.96,
+      "end": 102.32,
+      "ipa": {
+        "uk": "blæŋk",
+        "us": "blæŋk"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "empty or clear, or containing no information or mark; showing no understanding or no emotion in the expression on your face; complete and absolute",
+      "zh": "空白的；无字的；空着的；茫然的；木然的；完全的"
+    },
+    {
+      "id": "04-057",
+      "word": "blaze",
+      "start": 102.82,
+      "end": 104.27,
+      "ipa": {
+        "uk": "bleɪz",
+        "us": "bleɪz"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to burn brightly and strongly; to be brightly lit or full of colour; When a gun or a person using a gun blazes, the gun fires and continues firing.",
+      "zh": "熊熊燃烧；闪耀；发亮光；（枪炮等）开火；扫射；大火"
+    },
+    {
+      "id": "04-058",
+      "word": "bleed",
+      "start": 104.77,
+      "end": 105.68,
+      "ipa": {
+        "uk": "bliːd",
+        "us": "bliːd"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to lose blood; (in the past) to make someone lose blood, as a cure for an illness; If you bleed a closed system such as a radiator or a brake, you remove air or liquid from it to make it work correctly.",
+      "zh": "出血；流血；给…放血治疗；把…抽干；放掉…中的空气（或液体）"
+    }
+  ],
+  "retired": []
+}

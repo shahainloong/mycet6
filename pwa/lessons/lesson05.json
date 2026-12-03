@@ -1,0 +1,979 @@
+{
+  "lesson": 5,
+  "title": "Lesson 05",
+  "audio": "lesson05.mp3",
+  "duration": 105.33,
+  "words": [
+    {
+      "id": "05-001",
+      "word": "blink",
+      "start": 0.0,
+      "end": 1.28,
+      "ipa": {
+        "uk": "blɪŋk",
+        "us": "blɪŋk"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "When you blink, you close and then open your eyes quickly once or several times, and when an eye blinks, it does this.; If a light blinks, it flashes on and off.; the act of blinking",
+      "zh": "眨（眼睛）；（光）闪烁；眨眼"
+    },
+    {
+      "id": "05-002",
+      "word": "blossom",
+      "start": 1.78,
+      "end": 3.2,
+      "ipa": {
+        "uk": "ˈblɒsəm",
+        "us": "ˈblɑːsəm"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "When a tree or plant blossoms, it produces flowers before producing fruit that can be eaten.; When people blossom, they become more attractive, successful, or confident, and when good feelings or relationships blossom, they develop and become stronger.; a small flower, or the small flowers on a tree or plant",
+      "zh": "（植物）开花；（人）变得更有魅力（或更成功、更自信）；（好的感觉或关系）深入发展；增强；花朵；花簇"
+    },
+    {
+      "id": "05-003",
+      "word": "blunder",
+      "start": 3.7,
+      "end": 4.73,
+      "ipa": {
+        "uk": "ˈblʌndər",
+        "us": "ˈblʌndɚ"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a serious mistake, usually caused by not taking care or thinking; to move in an awkward way; to make a serious mistake, usually because of not taking care or thinking",
+      "zh": "（通常由于粗心或欠考虑而酿成的）大错；跌跌撞撞地走；踉踉跄跄地走；酿成大错；犯大错"
+    },
+    {
+      "id": "05-004",
+      "word": "blunt",
+      "start": 5.23,
+      "end": 6.46,
+      "ipa": {
+        "uk": "blʌnt",
+        "us": "blʌnt"
+      },
+      "pos": [
+        "adjective",
+        "verb",
+        "noun"
+      ],
+      "en": "A blunt pencil, knife, etc. is not sharp and therefore not able to write, cut, etc. well.; saying what you think without trying to be polite or considering other people's feelings; to make something less sharp",
+      "zh": "（铅笔、刀等）钝的；不锋利的；直率的；生硬的；直截了当的；使变钝"
+    },
+    {
+      "id": "05-005",
+      "word": "blur",
+      "start": 6.96,
+      "end": 8.02,
+      "ipa": {
+        "uk": "blɜːr",
+        "us": "blɝː"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "something that you cannot see clearly; something that you cannot remember or understand clearly; to (make something or someone) become difficult to see clearly",
+      "zh": "模糊的东西；记不清的东西；理解不清楚的东西；（使）变模糊；使…的区别不明显；使难以了解…的真相"
+    },
+    {
+      "id": "05-006",
+      "word": "blush",
+      "start": 8.52,
+      "end": 9.84,
+      "ipa": {
+        "uk": "blʌʃ",
+        "us": "blʌʃ"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to become pink in the face, usually from embarrassment; a pink colour in the face, usually from embarrassment; a pink wine",
+      "zh": "（通常因尴尬而）脸红；桃红葡萄酒"
+    },
+    {
+      "id": "05-007",
+      "word": "bonus",
+      "start": 10.34,
+      "end": 11.49,
+      "ipa": {
+        "uk": "ˈbəʊnəs",
+        "us": "ˈboʊnəs"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an extra amount of money that is given to you as a present or reward for good work as well as the money you were expecting; a pleasant extra thing",
+      "zh": "奖金；红利；津贴；另外的优点；额外的好处"
+    },
+    {
+      "id": "05-008",
+      "word": "booklet",
+      "start": 11.99,
+      "end": 13.22,
+      "ipa": {
+        "uk": "ˈbʊklət",
+        "us": "ˈbʊklət"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a very thin book with a small number of pages and a paper cover, giving information about something",
+      "zh": "小册子"
+    },
+    {
+      "id": "05-009",
+      "word": "boom",
+      "start": 13.72,
+      "end": 14.99,
+      "ipa": {
+        "uk": "buːm",
+        "us": "buːm"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a deep and loud hollow sound; a period of sudden economic growth, especially one that results in a lot of money being made; an increase in something, or a time when something becomes more popular",
+      "zh": "低沉有回响的声音；隆隆声；（经济上的）繁荣；迅速发展；增长；繁荣"
+    },
+    {
+      "id": "05-010",
+      "word": "boost",
+      "start": 15.49,
+      "end": 16.52,
+      "ipa": {
+        "uk": "buːst",
+        "us": "buːst"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to increase or improve something; an occasion when something is improved or increased",
+      "zh": "改善；提高；增强；推动"
+    },
+    {
+      "id": "05-011",
+      "word": "booth",
+      "start": 17.02,
+      "end": 18.25,
+      "ipa": {
+        "uk": "buːð",
+        "us": "buːθ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a small space like a box that a person can go into; a partly closed area or small tent at a fair, exhibition, or similar event; a place in a restaurant that is beside a wall and where there are two long seats, often with high backs, with a table between them",
+      "zh": "小亭；小房间；（集市、展览会等处半封闭的）小棚子；小帐篷；小间；（餐馆里墙边的）隔间"
+    },
+    {
+      "id": "05-012",
+      "word": "border",
+      "start": 18.75,
+      "end": 19.8,
+      "ipa": {
+        "uk": "ˈbɔːdər",
+        "us": "ˈbɔːrdɚ"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a line that has been agreed to divide one country from another; a strip that goes around or along the edge of something, often as decoration; a narrow strip of ground around a garden, usually planted with flowers",
+      "zh": "国境；边界；边境；（装饰性的）窄边；（花园的）狭长花坛；在…上加边"
+    },
+    {
+      "id": "05-013",
+      "word": "boring",
+      "start": 20.3,
+      "end": 21.5,
+      "ipa": {
+        "uk": "ˈbɔːrɪŋ",
+        "us": "ˈbɔːrɪŋ"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "not interesting or exciting",
+      "zh": "烦人的；乏味的；无聊的"
+    },
+    {
+      "id": "05-014",
+      "word": "bounce",
+      "start": 22.0,
+      "end": 23.25,
+      "ipa": {
+        "uk": "baʊns",
+        "us": "baʊns"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to (cause to) move up or away after hitting a surface; to move in an energetic and enthusiastic manner; to (cause a cheque to) not be paid or accepted by a bank because there is no money in the account",
+      "zh": "（使）弹起；（使）反弹；反射；跳跃；（人）蹦蹦跳跳；（因账上存款不敷）（使支票）拒付"
+    },
+    {
+      "id": "05-015",
+      "word": "bound",
+      "start": 23.75,
+      "end": 24.56,
+      "ipa": {
+        "uk": "baʊnd",
+        "us": "baʊnd"
+      },
+      "pos": [
+        "adjective",
+        "verb",
+        "noun",
+        "suffix"
+      ],
+      "en": "certain or extremely likely to happen; to be seriously intending to do something; I am certain",
+      "zh": "肯定的；极有可能的；必然的；注定了的；跳跃；跳动"
+    },
+    {
+      "id": "05-016",
+      "word": "bowel",
+      "start": 25.06,
+      "end": 26.19,
+      "ipa": {
+        "uk": "ˈbaʊəl",
+        "us": "ˈbaʊəl"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the long tube that carries solid waste from the stomach out of the body; (said especially by doctors and nurses) to excrete (= pass from the body) the solid waste that is contained in the bowels",
+      "zh": "肠"
+    },
+    {
+      "id": "05-017",
+      "word": "boycott",
+      "start": 26.69,
+      "end": 27.91,
+      "ipa": {
+        "uk": "ˈbɔɪkɒt",
+        "us": "ˈbɔɪkɑːt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to refuse to buy a product or take part in an activity as a way of expressing strong disapproval",
+      "zh": "拒绝购买（或参加）；抵制"
+    },
+    {
+      "id": "05-018",
+      "word": "brace",
+      "start": 28.41,
+      "end": 29.55,
+      "ipa": {
+        "uk": "breɪs",
+        "us": "breɪs"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "something that is used to support or connect things, or to make something stronger; a set of connected wires that is attached to a person's teeth in order to make them straight; a pair of narrow straps that stretch from the front of the trousers over your shoulders to the back to hold them up",
+      "zh": "托架；支架；牙箍；支撑；加固；使绷紧"
+    },
+    {
+      "id": "05-019",
+      "word": "bracket",
+      "start": 30.05,
+      "end": 31.42,
+      "ipa": {
+        "uk": "ˈbrækɪt",
+        "us": "ˈbrækɪt"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "either of two symbols put around a word, phrase, or sentence in a piece of writing to show that what is between them should be considered as separate from the main part; a group with fixed upper and lower limits; a piece of metal, wood, or plastic, usually L-shaped, that is fastened to a wall and used to support something such as a shelf",
+      "zh": "括号；等级；段；档次；（通常呈L形、固定在墙上的）托架；支架"
+    },
+    {
+      "id": "05-020",
+      "word": "brand",
+      "start": 31.92,
+      "end": 33.11,
+      "ipa": {
+        "uk": "brænd",
+        "us": "brænd"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a type of product made by a particular company and sold under a particular name; a particular type of something, or way of doing something; a piece of burning wood used to give light",
+      "zh": "商标；牌子；火炬；火把；加污名于；谴责"
+    },
+    {
+      "id": "05-021",
+      "word": "breach",
+      "start": 33.61,
+      "end": 34.8,
+      "ipa": {
+        "uk": "briːtʃ",
+        "us": "briːtʃ"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "an act of breaking a law, promise, agreement, or relationship; (an example of) illegal noisy or violent behaviour in a public place; to be breaking a particular law or rule",
+      "zh": "破坏；违犯；违反；不履行；（尤指为从背后突袭）在…上打开缺口"
+    },
+    {
+      "id": "05-022",
+      "word": "breakdown",
+      "start": 35.3,
+      "end": 36.66,
+      "ipa": {
+        "uk": "ˈbreɪkdaʊn",
+        "us": "ˈbreɪkdaʊn"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a failure to work or be successful; a division of something into smaller parts; a nervous breakdown",
+      "zh": "故障；毛病；细目；分类；神经失常；神经衰弱"
+    },
+    {
+      "id": "05-023",
+      "word": "breakthrough",
+      "start": 37.16,
+      "end": 38.52,
+      "ipa": {
+        "uk": "ˈbreɪkθruː",
+        "us": "ˈbreɪkθruː"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an important discovery or event that helps to improve a situation or provide an answer to a problem",
+      "zh": "重大进展；突破"
+    },
+    {
+      "id": "05-024",
+      "word": "breed",
+      "start": 39.02,
+      "end": 40.14,
+      "ipa": {
+        "uk": "briːd",
+        "us": "briːd"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to keep animals for the purpose of producing young animals in a controlled way; (of animals) to have sex and produce young animals; to cause something to happen, usually something bad",
+      "zh": "（为育种目的）饲养；（动物）交配繁殖；招致；导致；（动植物的）品种；种"
+    },
+    {
+      "id": "05-025",
+      "word": "brew",
+      "start": 40.64,
+      "end": 41.93,
+      "ipa": {
+        "uk": "bruː",
+        "us": "bruː"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to make beer; If you brew tea or coffee, you add boiling water to it to make a hot drink, and if it brews, it gradually develops flavour in the container in which it was made.; If an unpleasant situation or a storm is brewing, you feel that it is about to happen.",
+      "zh": "酿（啤酒）；泡（茶）；煮（咖啡）；（茶）冲泡；（咖啡）煮；（坏事或暴风雨）即将来临"
+    },
+    {
+      "id": "05-026",
+      "word": "bribe",
+      "start": 42.43,
+      "end": 43.64,
+      "ipa": {
+        "uk": "braɪb",
+        "us": "braɪb"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to try to make someone do something for you by giving them money, presents, or something else that they want; money or a present that you give to someone so that they will do something for you, usually something dishonest",
+      "zh": "贿赂；收买"
+    },
+    {
+      "id": "05-027",
+      "word": "brief",
+      "start": 44.14,
+      "end": 45.31,
+      "ipa": {
+        "uk": "briːf",
+        "us": "briːf"
+      },
+      "pos": [
+        "adjective",
+        "verb",
+        "noun"
+      ],
+      "en": "lasting only a short time or containing few words; used to express how quickly time goes past; (of clothes) very short",
+      "zh": "短暂的；简短的；（时间）短暂的；飞快的；（衣服）很短的；向…介绍情况"
+    },
+    {
+      "id": "05-028",
+      "word": "briefcase",
+      "start": 45.81,
+      "end": 47.27,
+      "ipa": {
+        "uk": "ˈbriːfkeɪs",
+        "us": "ˈbriːfkeɪs"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a flat rectangular bag, used especially for carrying business documents",
+      "zh": "公文包"
+    },
+    {
+      "id": "05-029",
+      "word": "brilliant",
+      "start": 47.77,
+      "end": 48.99,
+      "ipa": {
+        "uk": "ˈbrɪljənt",
+        "us": "ˈbrɪljənt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "extremely intelligent or skilled; full of light, shining, or bright in colour; very good",
+      "zh": "颇有才气的；聪颖的；技艺高超的；光明的；明亮的；（颜色）鲜艳的"
+    },
+    {
+      "id": "05-030",
+      "word": "brink",
+      "start": 49.49,
+      "end": 50.26,
+      "ipa": {
+        "uk": "brɪŋk",
+        "us": "brɪŋk"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the point where a new or different situation is about to begin; the edge of a cliff or other high area",
+      "zh": "（事情发生的）边缘；始发点；（峭壁、崖的）边缘"
+    },
+    {
+      "id": "05-031",
+      "word": "brisk",
+      "start": 50.76,
+      "end": 51.54,
+      "ipa": {
+        "uk": "brɪsk",
+        "us": "brɪsk"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "quick, energetic, and active",
+      "zh": "轻快的；生气勃勃的"
+    },
+    {
+      "id": "05-032",
+      "word": "brochure",
+      "start": 52.04,
+      "end": 53.45,
+      "ipa": {
+        "uk": "ˈbrəʊʃər",
+        "us": "broʊˈʃʊr"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a type of small magazine that contains pictures and information on a product or a company",
+      "zh": "小册子；资料（或广告）手册"
+    },
+    {
+      "id": "05-033",
+      "word": "bronze",
+      "start": 53.95,
+      "end": 55.23,
+      "ipa": {
+        "uk": "brɒnz",
+        "us": "brɑːnz"
+      },
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "en": "a brown metal made of copper and tin; a dark orange-brown colour, like the metal bronze; a statue (= a large artistic object) made of bronze",
+      "zh": "青铜；古铜色；青铜色；青铜塑像；古铜色的；青铜色的"
+    },
+    {
+      "id": "05-034",
+      "word": "brood",
+      "start": 55.73,
+      "end": 56.97,
+      "ipa": {
+        "uk": "bruːd",
+        "us": "bruːd"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a group of young birds all born at the same time; a person's young children; to think for a long time about things that make you sad, worried, or angry",
+      "zh": "一窝雏鸟；…的孩子；忧思；担扰；怨忿地想"
+    },
+    {
+      "id": "05-035",
+      "word": "bruise",
+      "start": 57.47,
+      "end": 58.8,
+      "ipa": {
+        "uk": "bruːz",
+        "us": "bruːz"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "an injury or mark where the skin has not been broken but is darker in colour, often as a result of being hit by something; to develop a bruise or to cause someone or something to have a bruise",
+      "zh": "碰伤；瘀伤；（使）出现伤痕；撞伤"
+    },
+    {
+      "id": "05-036",
+      "word": "brutal",
+      "start": 59.3,
+      "end": 60.5,
+      "ipa": {
+        "uk": "ˈbruːtəl",
+        "us": "ˈbruːt̬əl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "cruel, violent, and completely without feelings; not considering someone's feelings",
+      "zh": "野蛮的；残忍的；兽性的；直截了当的；不顾及他人感受的"
+    },
+    {
+      "id": "05-037",
+      "word": "bubble",
+      "start": 61.0,
+      "end": 62.15,
+      "ipa": {
+        "uk": "ˈbʌbəl",
+        "us": "ˈbʌbəl"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a ball of gas that appears in a liquid, or a ball formed of air surrounded by liquid that floats in the air; a temporary period of very successful economic performance in a particular country or sector, often followed by sudden failure; a situation in which you only experience things that you expect or find easy to deal with, for example opinions you agree with, or people who are similar to you",
+      "zh": "泡；气泡；泡沫；经济泡沫；舒适圈；冒泡"
+    },
+    {
+      "id": "05-038",
+      "word": "buck",
+      "start": 62.65,
+      "end": 63.61,
+      "ipa": {
+        "uk": "bʌk",
+        "us": "bʌk"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a dollar; a rupee; a rand",
+      "zh": "（美）元；（印度）卢比；（南非）兰特；（马）弓背跳跃；尥起后蹄跳跃"
+    },
+    {
+      "id": "05-039",
+      "word": "bud",
+      "start": 64.11,
+      "end": 65.29,
+      "ipa": {
+        "uk": "bʌd",
+        "us": "bʌd"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a small part of a plant, that develops into a flower or leaf; covered with buds; → buddy informal",
+      "zh": "芽；花蕾；（用于称呼另一男士；尤用于表示不满时）老兄；发芽"
+    },
+    {
+      "id": "05-040",
+      "word": "budget",
+      "start": 65.79,
+      "end": 67.2,
+      "ipa": {
+        "uk": "ˈbʌdʒɪt",
+        "us": "ˈbʌdʒɪt"
+      },
+      "pos": [
+        "noun",
+        "verb",
+        "adjective"
+      ],
+      "en": "a plan to show how much money a person or organization will earn and how much they will need or be able to spend; the amount of money you have available to spend; to plan how much money you will spend on something",
+      "zh": "预算；预算费；制订预算；计划（开支）；低廉的；（政府的）预算案"
+    },
+    {
+      "id": "05-041",
+      "word": "bug",
+      "start": 67.7,
+      "end": 68.8,
+      "ipa": {
+        "uk": "bʌɡ",
+        "us": "bʌɡ"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a very small insect; an illness that is usually not serious and is caused by bacteria or a virus; a mistake or problem in a computer program",
+      "zh": "小虫子；（引起小毛病的）细菌；病毒；（计算机程序中出现的）缺陷；漏洞；烦扰"
+    },
+    {
+      "id": "05-042",
+      "word": "bulk",
+      "start": 69.3,
+      "end": 70.41,
+      "ipa": {
+        "uk": "bʌlk",
+        "us": "bʌlk"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "something or someone that is very large; large size or mass; in large amounts",
+      "zh": "巨大的东西；大块；大团；大规模；大量"
+    },
+    {
+      "id": "05-043",
+      "word": "bull",
+      "start": 70.91,
+      "end": 71.83,
+      "ipa": {
+        "uk": "bʊl",
+        "us": "bʊl"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a male cow, or the male of particular animals such as the elephant or the whale; a person who buys shares in companies hoping the price will rise, so that they can be sold later at a profit; complete nonsense or something that is not true",
+      "zh": "公牛；雄象；雄鲸；（预期证券价格上涨的）买空者；多头；胡说八道"
+    },
+    {
+      "id": "05-044",
+      "word": "bulletin",
+      "start": 72.33,
+      "end": 73.51,
+      "ipa": {
+        "uk": "ˈbʊlətɪn",
+        "us": "ˈbʊlət̬ɪn"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a short news programme on television or radio, often about something that has just happened, or a short newspaper printed by an organization",
+      "zh": "（电视或电台的）新闻快报；（机构的）简报"
+    },
+    {
+      "id": "05-045",
+      "word": "bully",
+      "start": 74.01,
+      "end": 75.04,
+      "ipa": {
+        "uk": "ˈbʊli",
+        "us": "ˈbʊli"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "someone who hurts or frightens someone else, often over a period of time, and often forcing them to do something that they do not want to do; to hurt or frighten someone, often over a period of time, and often forcing that person to do something they do not want to do",
+      "zh": "恃强凌弱者；以大欺小者；伤害；胁迫；欺负；欺凌"
+    },
+    {
+      "id": "05-046",
+      "word": "bump",
+      "start": 75.54,
+      "end": 76.59,
+      "ipa": {
+        "uk": "bʌmp",
+        "us": "bʌmp"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to hit something with force; to hurt part of your body by hitting it against something hard; to travel, usually in a vehicle, in an uncomfortable way because the surface you are moving over is rough",
+      "zh": "碰；撞；（身体部位）碰上；撞上（硬物）；颠簸而行；隆起"
+    },
+    {
+      "id": "05-047",
+      "word": "burden",
+      "start": 77.09,
+      "end": 78.1,
+      "ipa": {
+        "uk": "ˈbɜːdən",
+        "us": "ˈbɝːdən"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a heavy load that you carry; something difficult or unpleasant that you have to deal with or worry about; to trouble someone with something difficult or unpleasant",
+      "zh": "负荷；重负；负担；重担；烦扰；加重压于"
+    },
+    {
+      "id": "05-048",
+      "word": "bureaucracy",
+      "start": 78.6,
+      "end": 80.12,
+      "ipa": {
+        "uk": "bjʊəˈrɒkrəsi",
+        "us": "bjʊˈrɑːkrəsi"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a system for controlling or managing a country, company, or organization that is operated by a large number of officials employed to follow rules carefully",
+      "zh": "官僚作风；官僚主义；官僚体制"
+    },
+    {
+      "id": "05-049",
+      "word": "burial",
+      "start": 80.62,
+      "end": 81.98,
+      "ipa": {
+        "uk": "ˈberiəl",
+        "us": "ˈberiəl"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the act of putting a dead body into the ground, or the ceremony connected with this",
+      "zh": "埋葬；葬礼"
+    },
+    {
+      "id": "05-050",
+      "word": "bust",
+      "start": 82.48,
+      "end": 83.88,
+      "ipa": {
+        "uk": "bʌst",
+        "us": "bʌst"
+      },
+      "pos": [
+        "noun",
+        "verb",
+        "adjective"
+      ],
+      "en": "a woman's breasts, or the measurement around a woman's breasts and back; a model of the head and shoulders of a person; an occasion when police arrest people who are thought to have broken the law",
+      "zh": "（女子的）胸部；胸围；半身像；逮捕；搜捕；击碎"
+    },
+    {
+      "id": "05-062",
+      "word": "buzz",
+      "start": 84.38,
+      "end": 85.44,
+      "ipa": {
+        "uk": "bʌz",
+        "us": "bʌz"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to make a continuous, low sound such as the one a bee makes; to press a buzzer in order to get someone's attention; (of a place) to be full of people or activity",
+      "zh": "发嗡嗡声；发蜂鸣声；用蜂鸣器（给…）发信号；繁忙；充满活力；嗡嗡声"
+    },
+    {
+      "id": "05-051",
+      "word": "bypass",
+      "start": 85.94,
+      "end": 87.28,
+      "ipa": {
+        "uk": "ˈbaɪpɑːs",
+        "us": "ˈbaɪpæs"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to avoid something by going around it; to ignore a rule or official authority; a medical operation in which the flow of a person's blood is changed to avoid a diseased part of their heart",
+      "zh": "绕过；绕…走；避开；忽视；置…于不顾；越过"
+    },
+    {
+      "id": "05-052",
+      "word": "cabin",
+      "start": 87.78,
+      "end": 89.01,
+      "ipa": {
+        "uk": "ˈkæbɪn",
+        "us": "ˈkæbɪn"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a small, simple house made of wood; a small room where you sleep in a ship; the area where passengers sit in an aircraft",
+      "zh": "小木屋；小棚屋；船舱；（飞机）座舱"
+    },
+    {
+      "id": "05-053",
+      "word": "cabinet",
+      "start": 89.51,
+      "end": 90.69,
+      "ipa": {
+        "uk": "ˈkæbɪnət",
+        "us": "ˈkæbənət"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a small group of the most important people in government, who advise the President or Prime Minister and make important decisions; a piece of furniture with shelves, cupboards, or drawers, used for storing or showing things",
+      "zh": "内阁；贮藏柜；陈列柜；橱柜"
+    },
+    {
+      "id": "05-054",
+      "word": "cable",
+      "start": 91.19,
+      "end": 92.21,
+      "ipa": {
+        "uk": "ˈkeɪbəl",
+        "us": "ˈkeɪbəl"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a set of wires, covered by plastic, that carries electricity, phone signals, etc.; → cable television; to put cables under the ground in an area so that television or phone signals can be sent along them",
+      "zh": "（传输电、电话信号等的）电缆；（电视节目或电话信号的）有线传输系统（同 cable televisioin）；铺设电缆"
+    },
+    {
+      "id": "05-055",
+      "word": "cafeteria",
+      "start": 92.71,
+      "end": 94.16,
+      "ipa": {
+        "uk": "ˌkæfəˈtɪəriə",
+        "us": "ˌkæfəˈtɪriə"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a restaurant (often in a factory, a college, or an office building) where people collect food and drink from a serving area and take it to a table themselves after paying for it",
+      "zh": "（常指工厂、大学或办公大楼内的）自助餐厅；自助食堂"
+    },
+    {
+      "id": "05-056",
+      "word": "calcium",
+      "start": 94.66,
+      "end": 96.03,
+      "ipa": {
+        "uk": "ˈkælsiəm",
+        "us": "ˈkælsiəm"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a chemical element that is present in teeth, bones, and chalk",
+      "zh": "（化学元素）钙"
+    },
+    {
+      "id": "05-057",
+      "word": "calculate",
+      "start": 96.53,
+      "end": 97.79,
+      "ipa": {
+        "uk": "ˈkælkjəleɪt",
+        "us": "ˈkælkjəleɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to judge the number or amount of something by using the information that you already have, and adding, taking away, multiplying, or dividing numbers",
+      "zh": "算；计算"
+    },
+    {
+      "id": "05-058",
+      "word": "calorie",
+      "start": 98.29,
+      "end": 99.5,
+      "ipa": {
+        "uk": "ˈkæləri",
+        "us": "ˈkælɚi"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a unit of energy, often used as a measurement of the amount of energy that food provides; a unit of heat energy",
+      "zh": "卡；卡路里（测量食物所含热量的单位）；卡路里（热量单位）"
+    },
+    {
+      "id": "05-059",
+      "word": "cancel",
+      "start": 100.0,
+      "end": 101.38,
+      "ipa": {
+        "uk": "ˈkænsəl",
+        "us": "ˈkænsəl"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to decide that an organized event will not happen, or to stop an order for goods or services that you no longer want; to mark a stamp to show that it has been used and cannot be used again",
+      "zh": "取消；终止；撤销；盖销（邮票）"
+    },
+    {
+      "id": "05-060",
+      "word": "cancer",
+      "start": 101.88,
+      "end": 103.25,
+      "ipa": {
+        "uk": "ˈkænsər",
+        "us": "ˈkænsɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a serious disease that is caused when cells in the body grow in a way that is uncontrolled and not normal, killing normal cells and often causing death; a harmful activity that spreads quickly; the fourth sign of the zodiac, relating to the period from 22 June to 22 July and represented by a crab, or a person born during this period",
+      "zh": "癌；癌症；（迅速蔓延的）弊病；恶习；巨蟹宫（黄道第4宫）；出生于巨蟹宫时段（即在6月22日至7月22日之间）的人"
+    },
+    {
+      "id": "05-061",
+      "word": "candidate",
+      "start": 103.75,
+      "end": 105.33,
+      "ipa": {
+        "uk": "ˈkændɪdət",
+        "us": "ˈkændɪdət"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a person who is competing to get a job or elected position; a person or thing considered likely to receive or experience something; someone who is taking an exam",
+      "zh": "申请人；候选人；可能有…结局者；被认定会经历…者；考生；应试者"
+    }
+  ],
+  "retired": []
+}

@@ -1,0 +1,10 @@
+{
+  "_comment": "Words the Cambridge dictionary does not have, or entries to correct. Key = spelling (lowercase). Fields: ipa{uk,us}, pos[], en, zh.",
+  "predestine": {
+    "_source": "not in Cambridge; IPA from the 'predestined' entry, Chinese from the CET6 list",
+    "ipa": {"uk": "ˌpriːˈdestɪn", "us": "ˌpriːˈdestɪn"},
+    "pos": ["verb"],
+    "en": "to decide in advance what will happen, as if by God or fate",
+    "zh": "预先确定；注定"
+  }
+}

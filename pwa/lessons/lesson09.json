@@ -1,0 +1,971 @@
+{
+  "lesson": 9,
+  "title": "Lesson 09",
+  "audio": "lesson09.mp3",
+  "duration": 118.99,
+  "words": [
+    {
+      "id": "09-001",
+      "word": "conserve",
+      "start": 0.0,
+      "end": 1.45,
+      "ipa": {
+        "uk": "kənˈsɜːv",
+        "us": "kənˈsɝːv"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to keep and protect something from damage, change, or waste; a type of jam in which the fruit is whole or in large pieces",
+      "zh": "保护；保藏；保存；保留；节约；蜜饯"
+    },
+    {
+      "id": "09-002",
+      "word": "considerable",
+      "start": 1.95,
+      "end": 3.25,
+      "ipa": {
+        "uk": "kənˈsɪdərəbəl",
+        "us": "kənˈsɪdɚəbəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "large or of noticeable importance",
+      "zh": "相当大的；相当多的；非常可观的；相当重要的"
+    },
+    {
+      "id": "09-003",
+      "word": "considerate",
+      "start": 3.75,
+      "end": 5.24,
+      "ipa": {
+        "uk": "kənˈsɪdərət",
+        "us": "kənˈsɪdɚət"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "kind and helpful",
+      "zh": "体贴的；周到的；关心的"
+    },
+    {
+      "id": "09-004",
+      "word": "consist",
+      "start": 5.74,
+      "end": 6.54,
+      "ipa": {
+        "uk": "kənˈsɪst",
+        "us": "kənˈsɪst"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to have something as a main and necessary part or quality",
+      "zh": "在于；存在于"
+    },
+    {
+      "id": "09-005",
+      "word": "consistent",
+      "start": 7.04,
+      "end": 8.37,
+      "ipa": {
+        "uk": "kənˈsɪstənt",
+        "us": "kənˈsɪstənt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "always behaving or happening in a similar, especially positive, way; in agreement with other facts or with typical or previous behaviour, or having the same principles as something else",
+      "zh": "一贯的；坚持的；始终如一的；一致的；吻合的；符合的"
+    },
+    {
+      "id": "09-006",
+      "word": "console",
+      "start": 8.87,
+      "end": 10.04,
+      "ipa": {
+        "uk": "kənˈsəʊl",
+        "us": "kənˈsoʊl"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to make someone who is sad or disappointed feel better, usually by giving them comfort or sympathy",
+      "zh": "安慰；安抚；抚慰；慰藉"
+    },
+    {
+      "id": "09-007",
+      "word": "consolidate",
+      "start": 10.54,
+      "end": 12.1,
+      "ipa": {
+        "uk": "kənˈsɒlɪdeɪt",
+        "us": "kənˈsɑːlədeɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to become, or cause something to become, stronger, and more certain; to combine several things, especially businesses, so that they become more effective, or to be combined in this way",
+      "zh": "（使）巩固；（使）加强；（尤指企业）合并；联合"
+    },
+    {
+      "id": "09-008",
+      "word": "conspicuous",
+      "start": 12.6,
+      "end": 14.38,
+      "ipa": {
+        "uk": "kənˈspɪkjuəs",
+        "us": "kənˈspɪkjuəs"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "very noticeable or attracting attention, often in a way that is not wanted",
+      "zh": "显眼的；醒目的；显着的"
+    },
+    {
+      "id": "09-009",
+      "word": "constant",
+      "start": 14.88,
+      "end": 16.28,
+      "ipa": {
+        "uk": "ˈkɒnstənt",
+        "us": "ˈkɑːnstənt"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "happening a lot or all the time; staying the same, or not getting less or more; A constant companion or friend who is loyal to you.",
+      "zh": "经常发生的；连续发生的；连续不断的；恒久不变的；稳定的；（伴侣或朋友）忠实的"
+    },
+    {
+      "id": "09-010",
+      "word": "constituent",
+      "start": 16.78,
+      "end": 18.54,
+      "ipa": {
+        "uk": "kənˈstɪtʃuənt",
+        "us": "kənˈstɪtʃuənt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "one of the parts that a substance or combination is made of; a voter (= person who can vote) in a particular area of the country",
+      "zh": "成分；构成部分；要素；（某选区的）选民；选举人"
+    },
+    {
+      "id": "09-011",
+      "word": "constitute",
+      "start": 19.04,
+      "end": 20.44,
+      "ipa": {
+        "uk": "ˈkɒnstɪtʃuːt",
+        "us": "ˈkɑːnstətuːt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to be or be considered as something; to form or make something",
+      "zh": "是；被看作；被视为；形成；构成；组成"
+    },
+    {
+      "id": "09-012",
+      "word": "constitution",
+      "start": 20.94,
+      "end": 22.44,
+      "ipa": {
+        "uk": "ˌkɒnstɪˈtʃuːʃən",
+        "us": "ˌkɑːnstəˈtuːʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the set of political principles by which a state or organization is governed, especially in relation to the rights of the people it governs; the general state of someone's health; how something is made up of different parts",
+      "zh": "宪法；章程；体质；体格；组成；构成"
+    },
+    {
+      "id": "09-013",
+      "word": "constrain",
+      "start": 22.94,
+      "end": 24.41,
+      "ipa": {
+        "uk": "kənˈstreɪn",
+        "us": "kənˈstreɪn"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to control and limit something",
+      "zh": "限制；约束；束缚"
+    },
+    {
+      "id": "09-014",
+      "word": "construct",
+      "start": 24.91,
+      "end": 26.15,
+      "ipa": {
+        "uk": "kənˈstrʌkt",
+        "us": "kənˈstrʌkt"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to build something or put together different parts to form something whole; an idea or an imaginary situation",
+      "zh": "建造；构筑；构成；组成；构想；观念"
+    },
+    {
+      "id": "09-015",
+      "word": "construct",
+      "start": 26.65,
+      "end": 28.11,
+      "ipa": {
+        "uk": "ˈkɒnstrʌkt",
+        "us": "ˈkɑːnstrʌkt"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to build something or put together different parts to form something whole; an idea or an imaginary situation",
+      "zh": "建造；构筑；构成；组成；构想；观念"
+    },
+    {
+      "id": "09-016",
+      "word": "consult",
+      "start": 28.61,
+      "end": 29.83,
+      "ipa": {
+        "uk": "kənˈsʌlt",
+        "us": "kənˈsʌlt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to get information or advice from a person, book, etc. with special knowledge on a particular subject; to discuss something with someone before you make a decision",
+      "zh": "咨询；请教；查阅；（同…）商量；（向…）征求意见"
+    },
+    {
+      "id": "09-017",
+      "word": "consultancy",
+      "start": 30.33,
+      "end": 32.09,
+      "ipa": {
+        "uk": "kənˈsʌltənsi",
+        "us": "kənˈsʌltənsi"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a company that gives advice on a particular subject; the activity of giving advice on a particular subject",
+      "zh": "咨询公司；顾问服务公司；咨询服务；顾问工作"
+    },
+    {
+      "id": "09-018",
+      "word": "consultant",
+      "start": 32.59,
+      "end": 34.19,
+      "ipa": {
+        "uk": "kənˈsʌltənt",
+        "us": "kənˈsʌltənt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "someone who advises people on a particular subject; a specialist (= doctor with special training and knowledge in a particular area of medicine)",
+      "zh": "顾问；咨询师；高级顾问医师；会诊医师；医学专家"
+    },
+    {
+      "id": "09-019",
+      "word": "consume",
+      "start": 34.69,
+      "end": 36.11,
+      "ipa": {
+        "uk": "kənˈsjuːm",
+        "us": "kənˈsuːm"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to use fuel, energy, time, or a product, especially in large amounts; to eat or drink something; If a fire consumes something, it destroys it completely.",
+      "zh": "（尤指大量地）消耗；消费；花费；（尤指大量地）吃；喝；（火）吞噬"
+    },
+    {
+      "id": "09-020",
+      "word": "consumer",
+      "start": 36.61,
+      "end": 37.95,
+      "ipa": {
+        "uk": "kənˈsjuːmər",
+        "us": "kənˈsuːmɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a person who buys goods or services for their own use",
+      "zh": "消费者；顾客；用户"
+    },
+    {
+      "id": "09-021",
+      "word": "consumption",
+      "start": 38.45,
+      "end": 39.78,
+      "ipa": {
+        "uk": "kənˈsʌmpʃən",
+        "us": "kənˈsʌmpʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the amount used or eaten; the act of using, eating, or drinking something; the situation in which information, entertainment, etc. is intended for a particular group of people",
+      "zh": "消费量；消耗量；食用；消费；消耗；（信息、娱乐等供某类人的）专用"
+    },
+    {
+      "id": "09-022",
+      "word": "contact",
+      "start": 40.28,
+      "end": 41.87,
+      "ipa": {
+        "uk": "ˈkɒntækt",
+        "us": "ˈkɑːntækt"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "communication with someone, especially by speaking or writing to them regularly; the fact of two people or things touching each other; a person, especially someone in a high position, who can give you useful information or introductions that will help you at work or socially",
+      "zh": "（尤指经常通过交谈、书信的）联系；联络；交往；接触；触摸；碰到"
+    },
+    {
+      "id": "09-023",
+      "word": "contaminate",
+      "start": 42.37,
+      "end": 44.06,
+      "ipa": {
+        "uk": "kənˈtæmɪneɪt",
+        "us": "kənˈtæməneɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to make something less pure or make it poisonous",
+      "zh": "污染；弄脏；毒害"
+    },
+    {
+      "id": "09-024",
+      "word": "contemplate",
+      "start": 44.56,
+      "end": 46.07,
+      "ipa": {
+        "uk": "ˈkɒntəmpleɪt",
+        "us": "ˈkɑːnt̬əmpleɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to spend time considering a possible future action, or to consider one particular thing for a long time in a serious and quiet way",
+      "zh": "盘算；沉思；冥想"
+    },
+    {
+      "id": "09-025",
+      "word": "contemporary",
+      "start": 46.57,
+      "end": 48.04,
+      "ipa": {
+        "uk": "kənˈtempərəri",
+        "us": "kənˈtempəreri"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "existing or happening now, and therefore seeming modern; belonging to the same period, or to a stated period in the past; someone living during the same period as someone else",
+      "zh": "当代的；现代的；同时期的；同时代的；同时代的人；同龄人"
+    },
+    {
+      "id": "09-026",
+      "word": "contempt",
+      "start": 48.54,
+      "end": 49.81,
+      "ipa": {
+        "uk": "kənˈtempt",
+        "us": "kənˈtempt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a strong feeling of disliking and having no respect for someone or something; to feel contempt for someone or something; behaviour that is illegal because it does not obey or respect the rules of a law court",
+      "zh": "蔑视；鄙视；轻视；轻蔑；藐视法庭（罪）"
+    },
+    {
+      "id": "09-027",
+      "word": "contend",
+      "start": 50.31,
+      "end": 51.73,
+      "ipa": {
+        "uk": "kənˈtend",
+        "us": "kənˈtend"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to compete in order to win something; to say that something is true or is a fact",
+      "zh": "竞争；争夺；声称；断言；主张"
+    },
+    {
+      "id": "09-028",
+      "word": "contention",
+      "start": 52.23,
+      "end": 53.59,
+      "ipa": {
+        "uk": "kənˈtenʃən",
+        "us": "kənˈtenʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the disagreement that results from opposing arguments; an opinion expressed in an argument",
+      "zh": "争论；纷争；口角；论点；主张；看法"
+    },
+    {
+      "id": "09-029",
+      "word": "contest",
+      "start": 54.09,
+      "end": 55.47,
+      "ipa": {
+        "uk": "ˈkɒntest",
+        "us": "ˈkɑːntest"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a competition to do better than other people, usually in which prizes are given; an attempt, usually against difficulties, to win an election or to get power or control; If you contest a formal statement, a claim, a judge's decision, or a legal case, you say formally that it is wrong or unfair and try to have it changed.",
+      "zh": "比赛；竞赛；（为赢得选举或权力而进行的）争取；争夺；质疑；辩驳"
+    },
+    {
+      "id": "09-030",
+      "word": "contest",
+      "start": 55.97,
+      "end": 57.53,
+      "ipa": {
+        "uk": "kənˈtest",
+        "us": "kənˈtest"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a competition to do better than other people, usually in which prizes are given; an attempt, usually against difficulties, to win an election or to get power or control; If you contest a formal statement, a claim, a judge's decision, or a legal case, you say formally that it is wrong or unfair and try to have it changed.",
+      "zh": "比赛；竞赛；（为赢得选举或权力而进行的）争取；争夺；质疑；辩驳"
+    },
+    {
+      "id": "09-031",
+      "word": "continual",
+      "start": 58.03,
+      "end": 59.49,
+      "ipa": {
+        "uk": "kənˈtɪnjuəl",
+        "us": "kənˈtɪnjuəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "happening repeatedly, usually in an annoying or not convenient way",
+      "zh": "（通常指令人讨厌或引起不便地）频频的；频繁的；再三的"
+    },
+    {
+      "id": "09-032",
+      "word": "continuity",
+      "start": 59.99,
+      "end": 61.6,
+      "ipa": {
+        "uk": "ˌkɒntɪˈnjuːəti",
+        "us": "ˌkɑːntənˈuːət̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the fact of something continuing for a long period of time without being changed or stopped; the way in which different parts of a film or television programme are joined together so that the action happens without any pause or change",
+      "zh": "连续性；持续性；连贯性；（电影、电视的）场景串联；节目串联；衔接"
+    },
+    {
+      "id": "09-033",
+      "word": "contract",
+      "start": 62.1,
+      "end": 62.95,
+      "ipa": {
+        "uk": "ˈkɒntrækt",
+        "us": "ˈkɑːntrækt"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a legal document that states and explains a formal agreement between two different people or groups, or the agreement itself; to have formally agreed to work for a company or person on a stated job for a stated period of time; to make or become shorter or narrower or generally smaller in size",
+      "zh": "合同；契约；（使）收缩；（使）缩小；（使）缩短；缩小"
+    },
+    {
+      "id": "09-034",
+      "word": "contract",
+      "start": 63.45,
+      "end": 64.73,
+      "ipa": {
+        "uk": "kənˈtrækt",
+        "us": "kənˈtrækt"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a legal document that states and explains a formal agreement between two different people or groups, or the agreement itself; to have formally agreed to work for a company or person on a stated job for a stated period of time; to make or become shorter or narrower or generally smaller in size",
+      "zh": "合同；契约；（使）收缩；（使）缩小；（使）缩短；缩小"
+    },
+    {
+      "id": "09-035",
+      "word": "contradict",
+      "start": 65.23,
+      "end": 66.79,
+      "ipa": {
+        "uk": "ˌkɒntrəˈdɪkt",
+        "us": "ˌkɑːntrəˈdɪkt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "(of people) to say the opposite of what someone else has said, or (of one fact or statement) to be so different from another fact or statement that one of them must be wrong",
+      "zh": "反驳；否定；（事实或声明）（与…）相矛盾；（与…）有抵触"
+    },
+    {
+      "id": "09-036",
+      "word": "contradiction",
+      "start": 67.29,
+      "end": 69.13,
+      "ipa": {
+        "uk": "ˌkɒntrəˈdɪkʃən",
+        "us": "ˌkɑːntrəˈdɪkʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the fact of something being the complete opposite of something else or very different from something else, so that one of them must be wrong; a combination of words that is nonsense because some of the words suggest the opposite of some of the others",
+      "zh": "矛盾"
+    },
+    {
+      "id": "09-037",
+      "word": "contrast",
+      "start": 69.63,
+      "end": 71.25,
+      "ipa": {
+        "uk": "ˈkɒntrɑːst",
+        "us": "ˈkɑːntræst"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "an obvious difference between two or more things; to compare two people or things in order to show the differences between them; If one thing contrasts with another, it is very different from it.",
+      "zh": "差别；差异；对照；对比；形成对照；显出明显的差异"
+    },
+    {
+      "id": "09-038",
+      "word": "contribute",
+      "start": 71.75,
+      "end": 73.1,
+      "ipa": {
+        "uk": "kənˈtrɪbjuːt",
+        "us": "kənˈtrɪbjuːt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to give something, especially money, in order to provide or achieve something together with other people; to write articles for a newspaper, magazine, or book",
+      "zh": "贡献；奉献；捐献（尤指钱）；（给报纸、杂志或书）投稿；撰稿"
+    },
+    {
+      "id": "09-039",
+      "word": "contribution",
+      "start": 73.6,
+      "end": 75.07,
+      "ipa": {
+        "uk": "ˌkɒntrɪˈbjuːʃən",
+        "us": "ˌkɑːntrɪˈbjuːʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "something that you contribute or do to help produce or achieve something together with other people, or to help make something successful",
+      "zh": "贡献；奉献；捐款；捐助（物）；投稿"
+    },
+    {
+      "id": "09-040",
+      "word": "contrive",
+      "start": 75.57,
+      "end": 76.63,
+      "ipa": {
+        "uk": "kənˈtraɪv",
+        "us": "kənˈtraɪv"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to arrange a situation or event, or arrange for something to happen, using clever planning; to invent and/or make a device or other object in a clever and possibly unusual way",
+      "zh": "巧妙安排；谋划；策划；设计；发明；创造"
+    },
+    {
+      "id": "09-041",
+      "word": "controversial",
+      "start": 77.13,
+      "end": 78.6,
+      "ipa": {
+        "uk": "ˌkɒntrəˈvɜːʃəl",
+        "us": "ˌkɑːntrəˈvɝːʃəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "causing disagreement or discussion",
+      "zh": "有争议的；引起争议的"
+    },
+    {
+      "id": "09-042",
+      "word": "controversy",
+      "start": 79.1,
+      "end": 80.28,
+      "ipa": {
+        "uk": "ˈkɒntrəvɜːsi",
+        "us": "ˈkɑːntrəvɝːsi"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a lot of disagreement or argument about something, usually because it affects or is important to many people",
+      "zh": "争议；争论；争辩"
+    },
+    {
+      "id": "09-043",
+      "word": "convene",
+      "start": 80.78,
+      "end": 81.94,
+      "ipa": {
+        "uk": "kənˈviːn",
+        "us": "kənˈviːn"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to bring together a group of people for a meeting, or to meet for a meeting",
+      "zh": "召开；召集（会议）；集合；开会"
+    },
+    {
+      "id": "09-044",
+      "word": "convenience",
+      "start": 82.44,
+      "end": 83.83,
+      "ipa": {
+        "uk": "kənˈviːniəns",
+        "us": "kənˈviːniəns"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the state of being convenient; when you want; as soon as you like or can",
+      "zh": "方便；便利；合宜；近便"
+    },
+    {
+      "id": "09-045",
+      "word": "convention",
+      "start": 84.33,
+      "end": 85.64,
+      "ipa": {
+        "uk": "kənˈvenʃən",
+        "us": "kənˈvenʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a large formal meeting of people who do a particular job or have a similar interest, or a large meeting for a political party; a usual or accepted way of behaving, especially in social situations, often following an old way of thinking or a custom in one particular society; a common way of showing something in art or writing",
+      "zh": "大会；会议；传统；（尤指社会）习俗；常规；惯例"
+    },
+    {
+      "id": "09-046",
+      "word": "conventional",
+      "start": 86.14,
+      "end": 87.6,
+      "ipa": {
+        "uk": "kənˈvenʃənəl",
+        "us": "kənˈvenʃənəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "traditional and ordinary; used to refer to weapons that are not nuclear, or to methods of fighting a war that do not involve nuclear weapons",
+      "zh": "传统的；常规的；普通的；（武器、战争）常规的"
+    },
+    {
+      "id": "09-047",
+      "word": "converge",
+      "start": 88.1,
+      "end": 89.44,
+      "ipa": {
+        "uk": "kənˈvɜːdʒ",
+        "us": "kənˈvɝːdʒ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "If lines, roads, or paths converge, they move towards the same point where they join or meet.; If ideas and opinions converge, they gradually become similar.; to come from other places to meet in a particular place",
+      "zh": "（几条线或道路）会合；交会；汇合；（观点等）趋于一致；趋同；会合"
+    },
+    {
+      "id": "09-048",
+      "word": "conversion",
+      "start": 89.94,
+      "end": 91.28,
+      "ipa": {
+        "uk": "kənˈvɜːʃən",
+        "us": "kənˈvɝːʒən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the process of converting something from one thing to another; a process in which someone changes to a new religion or belief; a place for living in that has been changed from its previous use",
+      "zh": "改变；转变；转化；改变信仰（或态度）；归附；皈依"
+    },
+    {
+      "id": "09-049",
+      "word": "convert",
+      "start": 91.78,
+      "end": 92.92,
+      "ipa": {
+        "uk": "kənˈvɜːt",
+        "us": "kənˈvɝːt"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to (cause something or someone to) change in form or character; to change to a new religion, belief, opinion, etc., or to make someone do this; in sport, to score extra points such as a conversion, free throw, or penalty shot",
+      "zh": "（使）改变；（使）转变；（使）改信；（使）皈依；改变信仰（或态度）；归附"
+    },
+    {
+      "id": "09-050",
+      "word": "convey",
+      "start": 93.42,
+      "end": 94.7,
+      "ipa": {
+        "uk": "kənˈveɪ",
+        "us": "kənˈveɪ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to express a thought, feeling, or idea so that it is understood by other people; to take or carry someone or something to a particular place",
+      "zh": "表达；传达（思想、感情或想法）；运送；运输"
+    },
+    {
+      "id": "09-051",
+      "word": "convict",
+      "start": 95.2,
+      "end": 96.56,
+      "ipa": {
+        "uk": "kənˈvɪkt",
+        "us": "kənˈvɪkt"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to decide officially in a law court that someone is guilty of a crime; someone who is in prison because they are guilty of a crime",
+      "zh": "（在法庭上）宣判…有罪；证明…有罪；已决犯；既决犯；（服刑中的）囚犯"
+    },
+    {
+      "id": "09-052",
+      "word": "convict",
+      "start": 97.06,
+      "end": 98.76,
+      "ipa": {
+        "uk": "ˈkɒnvɪkt",
+        "us": "ˈkɑːnvɪkt"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to decide officially in a law court that someone is guilty of a crime; someone who is in prison because they are guilty of a crime",
+      "zh": "（在法庭上）宣判…有罪；证明…有罪；已决犯；既决犯；（服刑中的）囚犯"
+    },
+    {
+      "id": "09-053",
+      "word": "convince",
+      "start": 99.26,
+      "end": 100.84,
+      "ipa": {
+        "uk": "kənˈvɪns",
+        "us": "kənˈvɪns"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to persuade someone or make someone certain",
+      "zh": "说服；使相信；使信服"
+    },
+    {
+      "id": "09-054",
+      "word": "cooperative",
+      "start": 101.34,
+      "end": 103.03,
+      "ipa": {
+        "uk": "kəʊˈɒpərətɪv",
+        "us": "koʊˈɑːpɚət̬ɪv"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "willing to help or do what people ask; an organization, business, shop, farm, or group of farms that is owned and managed by a group of people who also work in it",
+      "zh": "乐于合作的；协作的；配合的；合作企业"
+    },
+    {
+      "id": "09-055",
+      "word": "cope",
+      "start": 103.53,
+      "end": 104.47,
+      "ipa": {
+        "uk": "kəʊp",
+        "us": "koʊp"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to deal successfully with a difficult situation",
+      "zh": "（成功地）对付；应付；处理"
+    },
+    {
+      "id": "09-056",
+      "word": "cord",
+      "start": 104.97,
+      "end": 106.16,
+      "ipa": {
+        "uk": "kɔːd",
+        "us": "kɔːrd"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "(a length of) rope or string made of twisted threads; a piece of wire covered in plastic, used to connect electrical equipment to a power supply; → corduroy",
+      "zh": "（一段）绳；索；线；电线；灯芯绒"
+    },
+    {
+      "id": "09-057",
+      "word": "cordial",
+      "start": 106.66,
+      "end": 107.56,
+      "ipa": {
+        "uk": "ˈkɔːdiəl",
+        "us": "ˈkɔːrdʒəl"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "friendly, but formal and polite; (of a feeling, especially dislike) strong; a sweet drink made from fruit, to which water is usually added",
+      "zh": "友好的；热诚的；诚挚的；（指感情；尤指厌恶感）强烈的；（通常加水后饮用的）甜果汁饮料"
+    },
+    {
+      "id": "09-058",
+      "word": "cork",
+      "start": 108.06,
+      "end": 109.11,
+      "ipa": {
+        "uk": "kɔːk",
+        "us": "kɔːrk"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "the light, soft bark (= outer covering) of a Mediterranean tree; a short, cylinder-shaped piece of cork, plastic, or rubber that is put into the top of a bottle, especially a wine bottle, to close it; to close a bottle by putting a cork in it",
+      "zh": "（产于地中海的）软木橡树皮；（尤指酒瓶的）软木瓶塞；用瓶塞塞住"
+    },
+    {
+      "id": "09-059",
+      "word": "corporate",
+      "start": 109.61,
+      "end": 110.92,
+      "ipa": {
+        "uk": "ˈkɔːpərət",
+        "us": "ˈkɔːrpɚət"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "relating to a large company; of or shared by a whole group and not just of a single member",
+      "zh": "（大）公司的；团体的；全体的；集体的"
+    },
+    {
+      "id": "09-060",
+      "word": "corpse",
+      "start": 111.42,
+      "end": 112.82,
+      "ipa": {
+        "uk": "kɔːps",
+        "us": "kɔːrps"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a dead body, usually of a person",
+      "zh": "（通常指人的）尸体"
+    },
+    {
+      "id": "09-061",
+      "word": "correlate",
+      "start": 113.32,
+      "end": 114.86,
+      "ipa": {
+        "uk": "ˈkɒrəleɪt",
+        "us": "ˈkɔːrəleɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "If two or more facts, numbers, etc. correlate or are correlated, there is a relationship between them.",
+      "zh": "相互关系；联系；相关"
+    },
+    {
+      "id": "09-062",
+      "word": "correspondence",
+      "start": 115.36,
+      "end": 116.94,
+      "ipa": {
+        "uk": "ˌkɒrɪˈspɒndəns",
+        "us": "ˌkɔːrəˈspɑːndəns"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "letters, especially official or business letters; the action of writing, receiving, and reading letters, especially between two people; a connection between two things",
+      "zh": "信件；信函（尤指公函或商业信函）；（尤指两个人之间的）通信；通信联系；（两个事物之间的）关联"
+    },
+    {
+      "id": "09-063",
+      "word": "corresponding",
+      "start": 117.44,
+      "end": 118.99,
+      "ipa": {
+        "uk": "ˌkɒrɪˈspɒndɪŋ",
+        "us": "ˌkɔːrəˈspɑːndɪŋ"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "similar to, connected with, or caused by something else",
+      "zh": "相似的；相应的；对等的"
+    }
+  ],
+  "retired": []
+}

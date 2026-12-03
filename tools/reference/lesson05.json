@@ -1,0 +1,316 @@
+{
+  "lesson": 5,
+  "note": "proofread in Claude session 2026-11/12 (whole-file + per-segment ASR, packed English check)",
+  "words": [
+    {
+      "word": "blink",
+      "src_start": 3.12,
+      "src_end": 4.22
+    },
+    {
+      "word": "blossom",
+      "src_start": 12.86,
+      "src_end": 14.1
+    },
+    {
+      "word": "blunder",
+      "src_start": 21.74,
+      "src_end": 22.98
+    },
+    {
+      "word": "blunt",
+      "src_start": 32.63,
+      "src_end": 33.68
+    },
+    {
+      "word": "blur",
+      "src_start": 43.36,
+      "src_end": 44.24
+    },
+    {
+      "word": "blush",
+      "src_start": 50.09,
+      "src_end": 51.23
+    },
+    {
+      "word": "bonus",
+      "src_start": 53.53,
+      "src_end": 54.5
+    },
+    {
+      "word": "booklet",
+      "src_start": 59.85,
+      "src_end": 60.9
+    },
+    {
+      "word": "boom",
+      "src_start": 63.27,
+      "src_end": 64.36
+    },
+    {
+      "word": "boost",
+      "src_start": 80.2,
+      "src_end": 81.05
+    },
+    {
+      "word": "booth",
+      "src_start": 98.95,
+      "src_end": 100.0
+    },
+    {
+      "word": "border",
+      "src_start": 109.46,
+      "src_end": 110.33
+    },
+    {
+      "word": "boring",
+      "src_start": 123.72,
+      "src_end": 124.74
+    },
+    {
+      "word": "bounce",
+      "src_start": 130.07,
+      "src_end": 131.14
+    },
+    {
+      "word": "bound",
+      "src_start": 140.24,
+      "src_end": 141.29
+    },
+    {
+      "word": "bowel",
+      "src_start": 158.33,
+      "src_end": 159.28
+    },
+    {
+      "word": "boycott",
+      "src_start": 163.81,
+      "src_end": 164.85
+    },
+    {
+      "word": "brace",
+      "src_start": 169.22,
+      "src_end": 170.18
+    },
+    {
+      "word": "bracket",
+      "src_start": 185.8,
+      "src_end": 186.99
+    },
+    {
+      "word": "brand",
+      "src_start": 201.15,
+      "src_end": 202.16
+    },
+    {
+      "word": "breach",
+      "src_start": 212.8,
+      "src_end": 213.81
+    },
+    {
+      "word": "breakdown",
+      "src_start": 230.08,
+      "src_end": 231.26
+    },
+    {
+      "word": "breakthrough",
+      "src_start": 244.97,
+      "src_end": 246.15
+    },
+    {
+      "word": "breed",
+      "src_start": 252.39,
+      "src_end": 253.33
+    },
+    {
+      "word": "brew",
+      "src_start": 262.31,
+      "src_end": 263.42
+    },
+    {
+      "word": "bribe",
+      "src_start": 276.83,
+      "src_end": 277.86
+    },
+    {
+      "word": "brief",
+      "src_start": 285.27,
+      "src_end": 286.26
+    },
+    {
+      "word": "briefcase",
+      "src_start": 297.29,
+      "src_end": 298.57
+    },
+    {
+      "word": "brilliant",
+      "src_start": 302.56,
+      "src_end": 303.6
+    },
+    {
+      "word": "brink",
+      "src_start": 307.64,
+      "src_end": 308.59
+    },
+    {
+      "word": "brisk",
+      "src_start": 313.81,
+      "src_end": 314.87
+    },
+    {
+      "word": "brochure",
+      "src_start": 325.02,
+      "src_end": 326.25
+    },
+    {
+      "word": "bronze",
+      "src_start": 328.98,
+      "src_end": 330.08
+    },
+    {
+      "word": "brood",
+      "src_start": 338.74,
+      "src_end": 339.8
+    },
+    {
+      "word": "bruise",
+      "src_start": 350.11,
+      "src_end": 351.26
+    },
+    {
+      "word": "brutal",
+      "src_start": 366.27,
+      "src_end": 367.29
+    },
+    {
+      "word": "bubble",
+      "src_start": 375.83,
+      "src_end": 376.8
+    },
+    {
+      "word": "buck",
+      "src_start": 388.56,
+      "src_end": 389.34
+    },
+    {
+      "word": "bud",
+      "src_start": 400.0,
+      "src_end": 401.0
+    },
+    {
+      "word": "budget",
+      "src_start": 407.36,
+      "src_end": 408.59
+    },
+    {
+      "word": "bug",
+      "src_start": 420.38,
+      "src_end": 421.3
+    },
+    {
+      "word": "bulk",
+      "src_start": 434.73,
+      "src_end": 435.66
+    },
+    {
+      "word": "bull",
+      "src_start": 446.03,
+      "src_end": 446.77
+    },
+    {
+      "word": "bulletin",
+      "src_start": 457.71,
+      "src_end": 458.71
+    },
+    {
+      "word": "bully",
+      "src_start": 474.68,
+      "src_end": 475.53
+    },
+    {
+      "word": "bump",
+      "src_start": 481.62,
+      "src_end": 482.91
+    },
+    {
+      "word": "burden",
+      "src_start": 495.9,
+      "src_end": 496.73
+    },
+    {
+      "word": "bureaucracy",
+      "src_start": 506.54,
+      "src_end": 507.88
+    },
+    {
+      "word": "burial",
+      "src_start": 516.9,
+      "src_end": 518.08
+    },
+    {
+      "word": "bust",
+      "src_start": 523.37,
+      "src_end": 524.59
+    },
+    {
+      "word": "buzz",
+      "src_start": 536.47,
+      "src_end": 537.35
+    },
+    {
+      "word": "bypass",
+      "src_start": 550.08,
+      "src_end": 551.24
+    },
+    {
+      "word": "cabin",
+      "src_start": 562.93,
+      "src_end": 563.98
+    },
+    {
+      "word": "cabinet",
+      "src_start": 569.07,
+      "src_end": 570.07
+    },
+    {
+      "word": "cable",
+      "src_start": 574.96,
+      "src_end": 575.8
+    },
+    {
+      "word": "cafeteria",
+      "src_start": 586.23,
+      "src_end": 587.5
+    },
+    {
+      "word": "calcium",
+      "src_start": 592.1,
+      "src_end": 593.29
+    },
+    {
+      "word": "calculate",
+      "src_start": 595.47,
+      "src_end": 596.55
+    },
+    {
+      "word": "calorie",
+      "src_start": 602.32,
+      "src_end": 603.35
+    },
+    {
+      "word": "cancel",
+      "src_start": 609.13,
+      "src_end": 610.33
+    },
+    {
+      "word": "cancer",
+      "src_start": 614.92,
+      "src_end": 616.11
+    },
+    {
+      "word": "candidate",
+      "src_start": 620.99,
+      "src_end": 622.39
+    }
+  ]
+}

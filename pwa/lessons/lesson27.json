@@ -1,0 +1,1477 @@
+{
+  "lesson": 27,
+  "title": "Lesson 27",
+  "audio": "lesson27.mp3",
+  "duration": 171.03,
+  "words": [
+    {
+      "id": "27-001",
+      "word": "sip",
+      "start": 0.0,
+      "end": 1.25,
+      "ipa": {
+        "uk": "sɪp",
+        "us": "sɪp"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to drink, taking only a very small amount at a time",
+      "zh": "呷；啜"
+    },
+    {
+      "id": "27-002",
+      "word": "situated",
+      "start": 1.75,
+      "end": 3.27,
+      "ipa": {
+        "uk": "ˈsɪtʃueɪtɪd",
+        "us": "ˈsɪtʃueɪt̬ɪd"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "in a particular position; in a particular situation",
+      "zh": "位于…的；处于…的"
+    },
+    {
+      "id": "27-003",
+      "word": "skeleton",
+      "start": 3.77,
+      "end": 4.88,
+      "ipa": {
+        "uk": "ˈskelətən",
+        "us": "ˈskelət̬ən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the frame of bones supporting a human or animal body; the most basic form or structure of something",
+      "zh": "骨骼；骨架；框架；梗概；纲要"
+    },
+    {
+      "id": "27-004",
+      "word": "skeptical",
+      "start": 5.38,
+      "end": 6.65,
+      "ipa": {
+        "uk": "ˈskeptɪkəl",
+        "us": "ˈskeptɪkəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "doubting that something is true or useful",
+      "zh": "怀疑的；持怀疑态度的"
+    },
+    {
+      "id": "27-005",
+      "word": "skip",
+      "start": 7.15,
+      "end": 8.08,
+      "ipa": {
+        "uk": "skɪp",
+        "us": "skɪp"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to move lightly and quickly, making a small jump after each step; to jump lightly over a rope that is held in both your hands, or by two other people, and turned repeatedly under your legs and over your head as exercise or a game; to leave one thing or place, especially quickly, in order to go to another",
+      "zh": "跳；跳跃；跳绳；匆匆离开；跳过；大垃圾桶"
+    },
+    {
+      "id": "27-006",
+      "word": "skull",
+      "start": 8.58,
+      "end": 9.86,
+      "ipa": {
+        "uk": "skʌl",
+        "us": "skʌl"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the bones of the head that surround the brain and give the head its shape",
+      "zh": "头（盖）骨；颅骨"
+    },
+    {
+      "id": "27-007",
+      "word": "slack",
+      "start": 10.36,
+      "end": 11.5,
+      "ipa": {
+        "uk": "slæk",
+        "us": "slæk"
+      },
+      "pos": [
+        "adjective",
+        "noun",
+        "verb"
+      ],
+      "en": "not tight; loose; showing little activity; not busy or happening in a positive way; the fact that something is too loose",
+      "zh": "不紧的；松的；萧条的；不景气的；冷清的；懈怠的"
+    },
+    {
+      "id": "27-008",
+      "word": "slap",
+      "start": 12.0,
+      "end": 13.36,
+      "ipa": {
+        "uk": "slæp",
+        "us": "slæp"
+      },
+      "pos": [
+        "noun",
+        "adverb",
+        "verb"
+      ],
+      "en": "a quick hit with the flat part of the hand or other flat object; an action that insults or upsets someone; the action of hitting someone in a friendly way on the back in order to show praise for something they have done",
+      "zh": "拍；掴；掌击；一记耳光；侮辱；打击"
+    },
+    {
+      "id": "27-009",
+      "word": "slash",
+      "start": 13.86,
+      "end": 15.2,
+      "ipa": {
+        "uk": "slæʃ",
+        "us": "slæʃ"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to cut with a sharp blade using a quick, strong movement; to very much reduce something, such as money or jobs; the symbol / used in writing to separate letters, numbers, or words",
+      "zh": "（用利器）劈；砍；划；大幅削减；大幅减少（金钱、工作等）；斜线号"
+    },
+    {
+      "id": "27-010",
+      "word": "slaughter",
+      "start": 15.7,
+      "end": 17.06,
+      "ipa": {
+        "uk": "ˈslɔːtər",
+        "us": "ˈslɑːt̬ɚ"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "the killing of many people cruelly and unfairly, especially in a war; the killing of animals for meat; an occasion when one team is very easily defeated by the other",
+      "zh": "（尤指战争中的）屠杀；杀戮；屠宰；宰杀；一方大败的比赛；一边倒的比赛"
+    },
+    {
+      "id": "27-011",
+      "word": "slice",
+      "start": 17.56,
+      "end": 18.68,
+      "ipa": {
+        "uk": "slaɪs",
+        "us": "slaɪs"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a flat, often thin, piece of food that has been cut from a larger piece; a part of something, such as an amount of money; a kitchen utensil with a wide blade, used for serving pieces of food",
+      "zh": "（切下的食物）薄片；（钱等的）份额；部分；餐刀；（餐桌用的）小铲；把…切成薄片"
+    },
+    {
+      "id": "27-012",
+      "word": "slick",
+      "start": 19.18,
+      "end": 20.16,
+      "ipa": {
+        "uk": "slɪk",
+        "us": "slɪk"
+      },
+      "pos": [
+        "adjective",
+        "noun",
+        "verb"
+      ],
+      "en": "operating or performing skilfully and effectively, without problems and without seeming to need effort; skilful and effective but not sincere or honest; an oil slick",
+      "zh": "熟练自如的；娴熟的；油滑的；华而不实的；浮油（同 oil slick）；高级亮光纸印刷的杂志（同 glossy magazine）"
+    },
+    {
+      "id": "27-013",
+      "word": "slide",
+      "start": 20.66,
+      "end": 21.78,
+      "ipa": {
+        "uk": "slaɪd",
+        "us": "slaɪd"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to (cause to) move easily and without interruption over a surface; to go into a worse state, often through lack of control or care; a sudden movement of a large mass of mud (= wet earth) or rock down a hill",
+      "zh": "（使）滑动；（使）滑行；下滑；衰落；逐渐陷入；山崩"
+    },
+    {
+      "id": "27-014",
+      "word": "slight",
+      "start": 22.28,
+      "end": 23.42,
+      "ipa": {
+        "uk": "slaɪt",
+        "us": "slaɪt"
+      },
+      "pos": [
+        "adjective",
+        "verb",
+        "noun"
+      ],
+      "en": "small in amount or degree; not at all; (of people) thin and delicate",
+      "zh": "少量的；微小的；一点儿也不；一点儿也没有；（人）瘦小的；纤弱的"
+    },
+    {
+      "id": "27-015",
+      "word": "slip",
+      "start": 23.92,
+      "end": 25.29,
+      "ipa": {
+        "uk": "slɪp",
+        "us": "slɪp"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to slide without intending to; to move out of the correct position; to go somewhere or put something somewhere quickly, often so that you are not noticed",
+      "zh": "滑倒；失脚；移出正确的位置；滑走；溜走；迅速地做"
+    },
+    {
+      "id": "27-016",
+      "word": "slippery",
+      "start": 25.79,
+      "end": 27.28,
+      "ipa": {
+        "uk": "ˈslɪpəri",
+        "us": "ˈslɪpɚi"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "If something is slippery, it is wet or smooth so that it slides easily or causes something to slide.; Someone who is slippery cannot be trusted.",
+      "zh": "湿滑的；容易打滑的；狡猾的；滑头的"
+    },
+    {
+      "id": "27-017",
+      "word": "slogan",
+      "start": 27.78,
+      "end": 29.35,
+      "ipa": {
+        "uk": "ˈsləʊɡən",
+        "us": "ˈsloʊɡən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a short easily remembered phrase, especially one used to advertise an idea or a product",
+      "zh": "标语；口号；广告语"
+    },
+    {
+      "id": "27-018",
+      "word": "slope",
+      "start": 29.85,
+      "end": 31.0,
+      "ipa": {
+        "uk": "sləʊp",
+        "us": "sloʊp"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a surface that lies at an angle to the horizontal so that some points on it are higher than others; (part of) the side of a hill or mountain; to be at an angle to the horizontal",
+      "zh": "斜坡；山坡"
+    },
+    {
+      "id": "27-019",
+      "word": "slot",
+      "start": 31.5,
+      "end": 32.82,
+      "ipa": {
+        "uk": "slɒt",
+        "us": "slɑːt"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a long, narrow hole, especially one for putting coins into or for fitting a separate piece into; an amount of time that is officially allowed for a single event in a planned order of activities or events; to put something into a slot or fit together using slots",
+      "zh": "狭缝；（尤指）投币口；狭槽；（为某活动安排的）时段；被（能）放于狭槽中"
+    },
+    {
+      "id": "27-020",
+      "word": "slum",
+      "start": 33.32,
+      "end": 34.56,
+      "ipa": {
+        "uk": "slʌm",
+        "us": "slʌm"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a very poor and crowded area, especially of a city; a very untidy or dirty place; to spend time in conditions that are much less good than the standard that you are used to",
+      "zh": "（尤指城市中的）贫民窟；棚户区；脏乱的地方；过穷日子；过简朴的生活"
+    },
+    {
+      "id": "27-021",
+      "word": "slump",
+      "start": 35.06,
+      "end": 36.26,
+      "ipa": {
+        "uk": "slʌmp",
+        "us": "slʌmp"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "(of prices, values, or sales) to fall suddenly; to sit or fall heavily and suddenly; a fall in the price, value, sales, etc. of something",
+      "zh": "（价格、价值或销售额）猛跌；突然下降；沉重地坐下（或倒下）；（价格、价值、销售额等的）猛跌；暴跌；萧条（期）"
+    },
+    {
+      "id": "27-022",
+      "word": "smash",
+      "start": 36.76,
+      "end": 37.78,
+      "ipa": {
+        "uk": "smæʃ",
+        "us": "smæʃ"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to cause something to break noisily into a lot of small pieces; to cause something to move with great force against something hard, usually causing damage or injury; in tennis or volleyball, to hit the ball down towards the ground quickly and forcefully",
+      "zh": "打碎；摔碎；猛撞；猛冲；猛击（通常造成破坏或伤害）；（网球运动中）打高压球"
+    },
+    {
+      "id": "27-023",
+      "word": "smuggle",
+      "start": 38.28,
+      "end": 39.18,
+      "ipa": {
+        "uk": "ˈsmʌɡəl",
+        "us": "ˈsmʌɡəl"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to take things or people to or from a place secretly and often illegally",
+      "zh": "走私；（常指非法）偷运"
+    },
+    {
+      "id": "27-024",
+      "word": "snack",
+      "start": 39.68,
+      "end": 40.82,
+      "ipa": {
+        "uk": "snæk",
+        "us": "snæk"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a small amount of food that is eaten between meals, or a very small meal; to eat small amounts of food between meals",
+      "zh": "小吃；点心；快餐；（在正餐之间）吃零食；吃零嘴"
+    },
+    {
+      "id": "27-025",
+      "word": "snatch",
+      "start": 41.32,
+      "end": 42.49,
+      "ipa": {
+        "uk": "snætʃ",
+        "us": "snætʃ"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to take hold of something suddenly and roughly; to take something or someone away by force; to do or get something quickly because you only have a short amount of time",
+      "zh": "夺走；抢走；绑架；抢劫；快速做；抓紧时间做"
+    },
+    {
+      "id": "27-026",
+      "word": "sneak",
+      "start": 42.99,
+      "end": 44.43,
+      "ipa": {
+        "uk": "sniːk",
+        "us": "sniːk"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to go somewhere secretly, or to take someone or something somewhere secretly; to secretly tell someone in authority, especially a teacher, that someone else has done something bad, often in order to cause trouble; to look at someone or something quickly and secretly",
+      "zh": "偷偷地走；潜行；偷带；偷拿；告密；（尤指向老师）打小报告"
+    },
+    {
+      "id": "27-027",
+      "word": "sniff",
+      "start": 44.93,
+      "end": 46.2,
+      "ipa": {
+        "uk": "snɪf",
+        "us": "snɪf"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to smell something by taking air in through your nose; to take air in quickly through your nose, usually to stop the liquid inside the nose from flowing out; to speak in an unpleasant way, showing that you have a low opinion of something",
+      "zh": "嗅；闻；抽鼻子；嗤之以鼻地说；轻蔑地说；吸气"
+    },
+    {
+      "id": "27-028",
+      "word": "soar",
+      "start": 46.7,
+      "end": 48.2,
+      "ipa": {
+        "uk": "sɔːr",
+        "us": "sɔːr"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to rise very quickly to a high level; to reach a great height; (of a bird or aircraft) to rise high in the air while flying without moving the wings or using power",
+      "zh": "猛增；骤升；升至（很高的高度）；高达；（鸟或飞行器）翱翔；飞翔"
+    },
+    {
+      "id": "27-029",
+      "word": "sober",
+      "start": 48.7,
+      "end": 49.92,
+      "ipa": {
+        "uk": "ˈsəʊbər",
+        "us": "ˈsoʊbɚ"
+      },
+      "pos": [
+        "adjective",
+        "verb"
+      ],
+      "en": "not drunk or affected by alcohol; serious and calm; Clothes or colours that are sober are plain and not bright.",
+      "zh": "未醉的；清醒的；严肃的；冷静的；（衣物）简朴的；色彩暗淡的"
+    },
+    {
+      "id": "27-030",
+      "word": "sociology",
+      "start": 50.42,
+      "end": 52.16,
+      "ipa": {
+        "uk": "ˌsəʊsiˈɒlədʒi",
+        "us": "ˌsoʊsiˈɑːlədʒi"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the study of the relationships between people living in groups, especially in industrial societies",
+      "zh": "社会学；社会关系研究"
+    },
+    {
+      "id": "27-031",
+      "word": "solemn",
+      "start": 52.66,
+      "end": 53.79,
+      "ipa": {
+        "uk": "ˈsɒləm",
+        "us": "ˈsɑːləm"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "serious and without any humour; an agreement that you make in a serious way and expect to keep",
+      "zh": "庄严的；严肃的；郑重承诺"
+    },
+    {
+      "id": "27-032",
+      "word": "solicitor",
+      "start": 54.29,
+      "end": 55.5,
+      "ipa": {
+        "uk": "səˈlɪsɪtər",
+        "us": "səˈlɪsət̬ɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a type of lawyer in Britain and Australia who is trained to prepare cases and give advice on legal subjects and can represent people in lower courts",
+      "zh": "（英国和澳大利亚的）初级律师；诉状律师"
+    },
+    {
+      "id": "27-033",
+      "word": "solidarity",
+      "start": 56.0,
+      "end": 57.69,
+      "ipa": {
+        "uk": "ˌsɒlɪˈdærəti",
+        "us": "ˌsɑːlɪˈderət̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "agreement between and support for the members of a group, especially a political group",
+      "zh": "团结一致"
+    },
+    {
+      "id": "27-034",
+      "word": "solitary",
+      "start": 58.19,
+      "end": 59.35,
+      "ipa": {
+        "uk": "ˈsɒlɪtəri",
+        "us": "ˈsɑːləteri"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "A solitary person or thing is the only person or thing in a place.; done alone",
+      "zh": "独自的；唯一的；单个的；独自做的；独自完成的"
+    },
+    {
+      "id": "27-035",
+      "word": "solo",
+      "start": 59.85,
+      "end": 61.2,
+      "ipa": {
+        "uk": "ˈsəʊləʊ",
+        "us": "ˈsoʊloʊ"
+      },
+      "pos": [
+        "adjective",
+        "adverb",
+        "noun"
+      ],
+      "en": "alone; without other people; a musical performance given by one person alone, or a musical performance in which one person is given special attention",
+      "zh": "独自的（地）；单独的（地）；单人的（地）；独奏；独唱"
+    },
+    {
+      "id": "27-036",
+      "word": "soluble",
+      "start": 61.7,
+      "end": 63.16,
+      "ipa": {
+        "uk": "ˈsɒljəbəl",
+        "us": "ˈsɑːljəbəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "able to be dissolved to form a solution",
+      "zh": "可溶的；易于溶解的"
+    },
+    {
+      "id": "27-037",
+      "word": "solution",
+      "start": 63.66,
+      "end": 64.97,
+      "ipa": {
+        "uk": "səˈluːʃən",
+        "us": "səˈluːʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the answer to a problem; a liquid into which a solid has been mixed and has dissolved",
+      "zh": "解决办法；解决方案；溶液"
+    },
+    {
+      "id": "27-038",
+      "word": "sophisticated",
+      "start": 65.47,
+      "end": 67.26,
+      "ipa": {
+        "uk": "səˈfɪstɪkeɪtɪd",
+        "us": "səˈfɪstəkeɪt̬ɪd"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "having a good understanding of the way people behave and/or a good knowledge of culture and fashion; intelligent or made in a complicated way and therefore able to do complicated tasks",
+      "zh": "精于世故的；老练的；见多识广的；很有品位的；精密的；复杂的"
+    },
+    {
+      "id": "27-039",
+      "word": "sour",
+      "start": 67.76,
+      "end": 68.87,
+      "ipa": {
+        "uk": "saʊər",
+        "us": "saʊr"
+      },
+      "pos": [
+        "adjective",
+        "verb",
+        "noun"
+      ],
+      "en": "having a sharp, sometimes unpleasant, taste or smell, like a lemon, and not sweet; unfriendly or easily annoyed; to become sour or to make something become sour",
+      "zh": "酸的；有酸味的；不友好的；坏脾气的；没好气的；（使）变酸"
+    },
+    {
+      "id": "27-040",
+      "word": "sovereign",
+      "start": 69.37,
+      "end": 70.37,
+      "ipa": {
+        "uk": "ˈsɒvərɪn",
+        "us": "ˈsɑːvrən"
+      },
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "en": "a king or queen; a British gold coin that was in use in Britain from 1817 to 1914 and was worth £1; having the highest power or being completely independent",
+      "zh": "君主；元首；最高统治者；金镑（英国于1817-1914年之间使用的面值为1英镑的金币）；至高无上的；完全独立的"
+    },
+    {
+      "id": "27-041",
+      "word": "spacious",
+      "start": 70.87,
+      "end": 71.94,
+      "ipa": {
+        "uk": "ˈspeɪʃəs",
+        "us": "ˈspeɪʃəs"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "large and with a lot of space",
+      "zh": "宽敞的；空间大的"
+    },
+    {
+      "id": "27-042",
+      "word": "span",
+      "start": 72.44,
+      "end": 73.67,
+      "ipa": {
+        "uk": "spæn",
+        "us": "spæn"
+      },
+      "pos": [
+        "noun",
+        "verb",
+        "adjective"
+      ],
+      "en": "the period of time that something exists or happens; the length of something from one end to the other; the area of a bridge, etc. between two supports",
+      "zh": "一段时间；长度；宽度；跨度；（桥等的）跨度；跨距"
+    },
+    {
+      "id": "27-043",
+      "word": "sparkle",
+      "start": 74.17,
+      "end": 75.18,
+      "ipa": {
+        "uk": "ˈspɑːkəl",
+        "us": "ˈspɑːrkəl"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to shine brightly with a lot of small points of light; If a person or performance sparkles, they are energetic, interesting, and exciting.; bright shine",
+      "zh": "闪耀；闪烁；（人或表演）生气勃勃；充满活力；活力；生气"
+    },
+    {
+      "id": "27-044",
+      "word": "specialist",
+      "start": 75.68,
+      "end": 77.16,
+      "ipa": {
+        "uk": "ˈspeʃəlɪst",
+        "us": "ˈspeʃəlɪst"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "someone who has a lot of experience, knowledge, or skill in a particular subject; a doctor who has special training in and knowledge of a particular area of medicine",
+      "zh": "专家；专业人员；专科医生"
+    },
+    {
+      "id": "27-045",
+      "word": "specialize",
+      "start": 77.66,
+      "end": 79.52,
+      "ipa": {
+        "uk": "ˈspeʃəlaɪz",
+        "us": "ˈspeʃəlaɪz"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to study or work on a particular subject or skill more than any others, so that you become an expert in it",
+      "zh": "专门研究；专攻；专门从事"
+    },
+    {
+      "id": "27-046",
+      "word": "specialty",
+      "start": 80.02,
+      "end": 81.5,
+      "ipa": {
+        "uk": "ˈspeʃəlti",
+        "us": "ˈspeʃəlti"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a product that is extremely good in a particular place; a subject that someone knows a lot about",
+      "zh": "（地方）特产；专业；专长"
+    },
+    {
+      "id": "27-047",
+      "word": "species",
+      "start": 82.0,
+      "end": 83.43,
+      "ipa": {
+        "uk": "ˈspiːʃiːz",
+        "us": "ˈspiːʃiːz"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a set of animals or plants in which the members have similar characteristics to each other and can breed with each other",
+      "zh": "（动植物的）种；物种"
+    },
+    {
+      "id": "27-048",
+      "word": "specific",
+      "start": 83.93,
+      "end": 85.34,
+      "ipa": {
+        "uk": "spəˈsɪfɪk",
+        "us": "spəˈsɪfɪk"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "relating to one thing and not others; particular; clear and exact",
+      "zh": "特定的；特有的；明确的；确切的；具体的"
+    },
+    {
+      "id": "27-049",
+      "word": "specification",
+      "start": 85.84,
+      "end": 87.62,
+      "ipa": {
+        "uk": "ˌspesɪfɪˈkeɪʃən",
+        "us": "ˌspesəfəˈkeɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a detailed description of how something should be done, made, etc.",
+      "zh": "规格；规范；标准；明细单；详细说明"
+    },
+    {
+      "id": "27-094",
+      "word": "spectacle",
+      "start": 88.12,
+      "end": 89.64,
+      "ipa": {
+        "uk": "ˈspektəkəl",
+        "us": "ˈspektəkəl"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an unusual or unexpected event or situation that attracts attention, interest, or disapproval; a public event or show that is exciting to watch; glasses",
+      "zh": "不寻常的事；出人意料的情况；壮观场面；壮观景象；眼镜"
+    },
+    {
+      "id": "27-050",
+      "word": "spectator",
+      "start": 90.14,
+      "end": 91.61,
+      "ipa": {
+        "uk": "spekˈteɪtər",
+        "us": "spekˈteɪt̬ɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a person who watches an activity, especially a sports event, without taking part",
+      "zh": "（尤指体育赛事的）观众"
+    },
+    {
+      "id": "27-051",
+      "word": "spectrum",
+      "start": 92.11,
+      "end": 93.27,
+      "ipa": {
+        "uk": "ˈspektrəm",
+        "us": "ˈspektrəm"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the set of colours into which a beam of light can be separated, or a range of waves, such as light waves or radio waves; a range of different positions, opinions, etc. between two extreme points",
+      "zh": "光谱；波谱；声谱；频谱；（看法、感觉等的）范围；各层次"
+    },
+    {
+      "id": "27-052",
+      "word": "speculate",
+      "start": 93.77,
+      "end": 95.1,
+      "ipa": {
+        "uk": "ˈspekjəleɪt",
+        "us": "ˈspekjəleɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to guess possible answers to a question when you do not have enough information to be certain; to buy and sell in the hope that the value of what you buy will increase and that it can then be sold at a higher price in order to make a profit",
+      "zh": "猜测；推测；推断；投机；做投机买卖"
+    },
+    {
+      "id": "27-053",
+      "word": "spice",
+      "start": 95.6,
+      "end": 96.8,
+      "ipa": {
+        "uk": "spaɪs",
+        "us": "spaɪs"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a substance made from a plant, used to give a special flavour to food; something that makes something else more exciting and interesting; an artificial drug that has similar effects to those produced by the illegal drug cannabis",
+      "zh": "（调味）香料；调剂品；额外的刺激（或趣味）；（毒品）人造大麻；在…中加香料"
+    },
+    {
+      "id": "27-054",
+      "word": "spine",
+      "start": 97.3,
+      "end": 98.4,
+      "ipa": {
+        "uk": "spaɪn",
+        "us": "spaɪn"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the line of bones down the centre of the back that provides support for the body and protects the spinal cord; a long, sharp point like a needle growing out of an animal such as a hedgehog or a plant such as a cactus; the narrow strip where the cover of a book is joined to the pages, usually with the title and writer's name printed on it",
+      "zh": "脊柱；脊椎；（刺猬等动物的）刺毛；（仙人掌等植物的）刺；书脊"
+    },
+    {
+      "id": "27-055",
+      "word": "spiral",
+      "start": 98.9,
+      "end": 100.33,
+      "ipa": {
+        "uk": "ˈspaɪərəl",
+        "us": "ˈspaɪrəl"
+      },
+      "pos": [
+        "noun",
+        "verb",
+        "adjective"
+      ],
+      "en": "a shape made up of curves, each one above or wider than the one before; a situation in which a price, etc. becomes lower, or a situation gets worse and is difficult to control because one bad event causes another; to move in a spiral",
+      "zh": "螺旋形；（价格等的）不断下降；（局面的）迅速恶化；螺旋式恶性下滑；呈螺旋式上升（或下降）；盘旋上升（或下降）"
+    },
+    {
+      "id": "27-056",
+      "word": "spite",
+      "start": 100.83,
+      "end": 102.07,
+      "ipa": {
+        "uk": "spaɪt",
+        "us": "spaɪt"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "(used before one fact that makes another fact surprising) despite; used when you do something that you do not intend to do and are trying not to do; a feeling of anger towards another person that makes someone want to annoy, upset, or hurt them, especially in a small way",
+      "zh": "尽管；不顾；不管；不由自主地；恶意；怨恨"
+    },
+    {
+      "id": "27-057",
+      "word": "splash",
+      "start": 102.57,
+      "end": 103.87,
+      "ipa": {
+        "uk": "splæʃ",
+        "us": "splæʃ"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "If a liquid splashes or if you splash a liquid, it falls on or hits something or someone.; to move in water so that drops of it go in all directions; to print or show something, or be printed or shown, in a very noticeable way",
+      "zh": "（使）（液体）洒；溅；泼；（在水中）溅着水花行走；拍打着水游；在显著位置刊登"
+    },
+    {
+      "id": "27-058",
+      "word": "spoil",
+      "start": 104.37,
+      "end": 105.48,
+      "ipa": {
+        "uk": "spɔɪl",
+        "us": "spɔɪl"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to destroy or reduce the pleasure, interest, or beauty of something; When food spoils or is spoiled, it is no longer good enough to eat.; to mark a ballot paper so that it cannot be officially counted as a vote",
+      "zh": "破坏；糟蹋；毁掉；（使）（食物）变质；（使）变坏；使（选票）作废"
+    },
+    {
+      "id": "27-059",
+      "word": "sponge",
+      "start": 105.98,
+      "end": 107.57,
+      "ipa": {
+        "uk": "spʌndʒ",
+        "us": "spʌndʒ"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a soft substance that is full of small holes and can absorb a lot of liquid, and is used for washing and cleaning; the action of rubbing something or someone with a wet sponge or cloth in order to clean it, him, or her; a soft cake made with eggs, sugar, and flour and usually a type of fat such as butter",
+      "zh": "（擦洗物品用的）海绵；（用海绵或布）擦拭；擦洗；海绵蛋糕；白吃；白要"
+    },
+    {
+      "id": "27-060",
+      "word": "spontaneous",
+      "start": 108.07,
+      "end": 109.42,
+      "ipa": {
+        "uk": "spɒnˈteɪniəs",
+        "us": "spɑːnˈteɪniəs"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "happening or done in a natural, often sudden way, without any planning or without being forced",
+      "zh": "自发的；非筹划安排的；非勉强的"
+    },
+    {
+      "id": "27-061",
+      "word": "spouse",
+      "start": 109.92,
+      "end": 111.23,
+      "ipa": {
+        "uk": "spaʊs",
+        "us": "spaʊs"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a person's husband or wife",
+      "zh": "配偶"
+    },
+    {
+      "id": "27-062",
+      "word": "sprinkle",
+      "start": 111.73,
+      "end": 113.32,
+      "ipa": {
+        "uk": "ˈsprɪŋkəl",
+        "us": "ˈsprɪŋkəl"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to drop a few pieces or drops of something over a surface; a very light fall of rain or snow that lasts only a short time; very small pieces of coloured sugar or chocolate used as a decoration on the top of cakes, etc.",
+      "zh": "洒；撒；小雨；小雪；（撒在糕饼上用作装饰的细小）彩糖"
+    },
+    {
+      "id": "27-063",
+      "word": "spy",
+      "start": 113.82,
+      "end": 114.68,
+      "ipa": {
+        "uk": "spaɪ",
+        "us": "spaɪ"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a person who secretly collects and reports information about the activities of another country or organization; to secretly collect and report information about the activities of another country or organization; to get knowledge secretly, especially of a place",
+      "zh": "间谍；密探；搜集情报；从事间谍活动；摸清（尤指场所）的情况；查明"
+    },
+    {
+      "id": "27-064",
+      "word": "squad",
+      "start": 115.18,
+      "end": 116.32,
+      "ipa": {
+        "uk": "skwɒd",
+        "us": "skwɑːd"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a small group of people trained to work together as a unit; a team in sports from which the players for a match are chosen; In the army, a squad is a small group of soldiers, especially one brought together for drill (= marching, etc.).",
+      "zh": "小队；特别行动组；运动队；（尤指集合操练时陆军的）班"
+    },
+    {
+      "id": "27-065",
+      "word": "squeeze",
+      "start": 116.82,
+      "end": 118.1,
+      "ipa": {
+        "uk": "skwiːz",
+        "us": "skwiːz"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to press something firmly, especially from all sides in order to change its shape, reduce its size, or remove liquid from it; to get in, through, under, etc. with difficulty; If you are squeezed by financial demands, they cause you financial problems.",
+      "zh": "（尤指从各方面）挤压；捏；挤；榨；（困难地）挤进；挤过"
+    },
+    {
+      "id": "27-066",
+      "word": "stab",
+      "start": 118.6,
+      "end": 120.18,
+      "ipa": {
+        "uk": "stæb",
+        "us": "stæb"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to injure someone with a sharp pointed object such as a knife; to make a short, forceful pushing movement with a finger or a long, thin object; the act of pushing a knife into someone, or an injury caused by stabbing",
+      "zh": "（用刀等锐器）戳；捅；刺；（用指头或细长物）戳；（用刀）戳；戳（或刺、捅）的伤口"
+    },
+    {
+      "id": "27-067",
+      "word": "stability",
+      "start": 120.68,
+      "end": 122.08,
+      "ipa": {
+        "uk": "stəˈbɪləti",
+        "us": "stəˈbɪlət̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a situation in which something is not likely to move or change",
+      "zh": "稳定；稳固"
+    },
+    {
+      "id": "27-068",
+      "word": "stabilize",
+      "start": 122.58,
+      "end": 124.3,
+      "ipa": {
+        "uk": "ˈsteɪbəlaɪz",
+        "us": "ˈsteɪbəlaɪz"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "If something stabilizes, it becomes fixed or stops changing.; If you stabilize something, you cause it to become fixed or to stop changing.",
+      "zh": "稳定下来；使稳定；使稳固"
+    },
+    {
+      "id": "27-069",
+      "word": "stable",
+      "start": 124.8,
+      "end": 125.87,
+      "ipa": {
+        "uk": "ˈsteɪbəl",
+        "us": "ˈsteɪbəl"
+      },
+      "pos": [
+        "adjective",
+        "noun",
+        "verb"
+      ],
+      "en": "firmly fixed or not likely to move or change; A stable person is mentally healthy.; A stable substance keeps the same chemical or atomic state.",
+      "zh": "稳定的；稳固的；牢固的；精神健全的；精神状态稳定的；（物质的化学状态或原子状态）稳定的"
+    },
+    {
+      "id": "27-070",
+      "word": "stack",
+      "start": 126.37,
+      "end": 127.48,
+      "ipa": {
+        "uk": "stæk",
+        "us": "stæk"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a pile of things arranged one on top of another; a large amount; a set of shelves in a library that are positioned close together so that a lot of books can be stored on them",
+      "zh": "（码放整齐的）堆；叠；摞；大量；许多；（图书馆中排列密集的）藏书书架"
+    },
+    {
+      "id": "27-071",
+      "word": "stagger",
+      "start": 127.98,
+      "end": 129.3,
+      "ipa": {
+        "uk": "ˈstæɡər",
+        "us": "ˈstæɡɚ"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to walk or move with difficulty as if you are going to fall; to cause someone to feel shocked or surprised because of something unexpected or very unusual happening; to arrange things, especially hours of work, holidays, or events, so that they begin at different times from those of other people",
+      "zh": "摇晃；蹒跚；踉踉跄跄地走；使震惊；使大吃一惊；使（尤指工作、假期或事件的时间）错开"
+    },
+    {
+      "id": "27-072",
+      "word": "staircase",
+      "start": 129.8,
+      "end": 131.43,
+      "ipa": {
+        "uk": "ˈsteəkeɪs",
+        "us": "ˈsterkeɪs"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a set of stairs inside a building, usually with a bar fixed on the wall or onto vertical poles at the side for you to hold on to",
+      "zh": "（建筑物内通常带有扶手的）楼梯"
+    },
+    {
+      "id": "27-073",
+      "word": "stake",
+      "start": 131.93,
+      "end": 133.31,
+      "ipa": {
+        "uk": "steɪk",
+        "us": "steɪk"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a share or a financial involvement in something such as a business; If you have a stake in something, it is important to you because you have a personal interest or involvement in it.; the amount of money that you risk on the result of something such as a game or competition",
+      "zh": "股本；股份；对…有强烈的兴趣；与…有利害关系；赌注；赌金"
+    },
+    {
+      "id": "27-074",
+      "word": "stall",
+      "start": 133.81,
+      "end": 135.15,
+      "ipa": {
+        "uk": "stɔːl",
+        "us": "stɑːl"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a large table or a small shop with an open front from which goods are sold in a public place; a small closed area within a farm building in which there is space for one animal to be kept; a small area of a room that is separated from the main part of the room by walls or curtains",
+      "zh": "货摊；摊位；售货亭；（农场建筑中圈养单只牲畜的）隔栏；分隔间；（房间内的）小隔间"
+    },
+    {
+      "id": "27-075",
+      "word": "standpoint",
+      "start": 135.65,
+      "end": 136.96,
+      "ipa": {
+        "uk": "ˈstændpɔɪnt",
+        "us": "ˈstændpɔɪnt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a set of beliefs and ideas from which opinions and decisions are formed",
+      "zh": "观点；立场"
+    },
+    {
+      "id": "27-076",
+      "word": "staple",
+      "start": 137.46,
+      "end": 138.65,
+      "ipa": {
+        "uk": "ˈsteɪpəl",
+        "us": "ˈsteɪpəl"
+      },
+      "pos": [
+        "noun",
+        "adjective",
+        "verb"
+      ],
+      "en": "a short, thin piece of wire used to fasten sheets of paper together. It has sharp ends that are pushed through the paper and then bent flat by a special device.; a U-shaped piece of metal with sharp ends that is fixed into a surface to hold something, such as a wire fence, in a particular position; a main product or part of something",
+      "zh": "订书钉；U 形钉（如 U 形电线卡）；主要产品；某物的主要部分；基本的；主要的"
+    },
+    {
+      "id": "27-077",
+      "word": "startle",
+      "start": 139.15,
+      "end": 140.56,
+      "ipa": {
+        "uk": "ˈstɑːtəl",
+        "us": "ˈstɑːrt̬əl"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to do something unexpected that surprises and sometimes worries a person or animal",
+      "zh": "使大吃一惊；使受惊；使吓一跳"
+    },
+    {
+      "id": "27-078",
+      "word": "statement",
+      "start": 141.06,
+      "end": 142.37,
+      "ipa": {
+        "uk": "ˈsteɪtmənt",
+        "us": "ˈsteɪtmənt"
+      },
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "en": "something that someone says or writes officially, or an action done to express an opinion; a record of the amounts of money paid into and taken out of your bank account during a particular period of time; used to refer to a piece of clothing, jewellery, etc. that is designed to be very noticeable and stylish",
+      "zh": "（正式的）说明；声明；表态；（银行）对账单；（服饰、珠宝等）吸睛的；时尚的"
+    },
+    {
+      "id": "27-079",
+      "word": "statesman",
+      "start": 142.87,
+      "end": 144.22,
+      "ipa": {
+        "uk": "ˈsteɪtsmən",
+        "us": "ˈsteɪtsmən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an experienced politician, especially one who is respected for making good judgments",
+      "zh": "（尤指具有远见卓识而受人尊敬的）政治家"
+    },
+    {
+      "id": "27-080",
+      "word": "stationary",
+      "start": 144.72,
+      "end": 146.07,
+      "ipa": {
+        "uk": "ˈsteɪʃənəri",
+        "us": "ˈsteɪʃəneri"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "not moving, or not changing",
+      "zh": "静止的；不变的；稳定的"
+    },
+    {
+      "id": "27-081",
+      "word": "statistic",
+      "start": 146.57,
+      "end": 148.4,
+      "ipa": {
+        "uk": "stəˈtɪstɪk",
+        "us": "stəˈtɪstɪk"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "information based on a study of the number of times something happens or is present, or other numerical facts; the science of using information discovered from studying numbers; a fact in the form of a number that shows information about something",
+      "zh": "统计数据；统计资料；统计学；统计数字"
+    },
+    {
+      "id": "27-082",
+      "word": "status",
+      "start": 148.9,
+      "end": 150.3,
+      "ipa": {
+        "uk": "ˈsteɪtəs",
+        "us": "ˈsteɪt̬əs"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an accepted or official position, especially in a social group; the amount of respect, admiration, or importance given to a person, organization, or object; on a social media website, especially Facebook ™, a piece of information that you publish about yourself telling people what you are doing, thinking, etc. at a particular time",
+      "zh": "（尤指在社会中的）地位；身份；尊重程度；仰慕程度；重视程度；（社交媒体上的）状态"
+    },
+    {
+      "id": "27-083",
+      "word": "stereo",
+      "start": 150.8,
+      "end": 151.93,
+      "ipa": {
+        "uk": "ˈsteriəʊ",
+        "us": "ˈsterioʊ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a way of recording or playing sound so that it is separated into two signals and produces more natural sound; a piece of electrical equipment for playing music, listening to the radio, etc. that sounds very natural because the sounds come out of two speakers (= parts for playing sound)",
+      "zh": "立体声；体声音响；立体声唱机"
+    },
+    {
+      "id": "27-084",
+      "word": "stereotype",
+      "start": 152.43,
+      "end": 153.98,
+      "ipa": {
+        "uk": "ˈsteriətaɪp",
+        "us": "ˈsteriətaɪp"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a set idea that people have about what someone or something is like, especially an idea that is wrong; to have a set idea about what a particular type of person is like, especially an idea that is wrong",
+      "zh": "（尤指错误的）模式化印象；老一套；成见；对…形成模式化的看法；（尤指）对…有成见"
+    },
+    {
+      "id": "27-085",
+      "word": "stern",
+      "start": 154.48,
+      "end": 155.94,
+      "ipa": {
+        "uk": "stɜːn",
+        "us": "stɝːn"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "severe, or showing disapproval; If something, such as a job, is stern, it is difficult.; the back part of a ship or boat",
+      "zh": "严厉的；苛刻的；（工作等）严峻的；棘手的；船尾；艉"
+    },
+    {
+      "id": "27-086",
+      "word": "sticky",
+      "start": 156.44,
+      "end": 157.55,
+      "ipa": {
+        "uk": "ˈstɪki",
+        "us": "ˈstɪki"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "made of or covered with a substance that stays attached to any surface it touches; If the weather is sticky, it is very hot and the air feels wet.; difficult",
+      "zh": "黏性的；黏的；涂有黏胶的；（天气）湿热的；闷热的；困难的"
+    },
+    {
+      "id": "27-087",
+      "word": "stimulus",
+      "start": 158.05,
+      "end": 159.65,
+      "ipa": {
+        "uk": "ˈstɪmjələs",
+        "us": "ˈstɪmjələs"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "something that causes growth or activity; something that causes part of the body to react",
+      "zh": "刺激（物）；激励（物）；促进因素；（使身体部位产生反应的）刺激"
+    },
+    {
+      "id": "27-088",
+      "word": "stitch",
+      "start": 160.15,
+      "end": 161.52,
+      "ipa": {
+        "uk": "stɪtʃ",
+        "us": "stɪtʃ"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a piece of thread sewn in cloth, or the single movement of a needle and thread into and out of the cloth that produces this; one of the small circles of wool that you make when you are knitting; a particular type of stitch made in sewing or knitting, or the pattern that this produces",
+      "zh": "（缝纫的）针脚；一针；（编织的）一针；缝法；针法；编织法"
+    },
+    {
+      "id": "27-089",
+      "word": "stock",
+      "start": 162.02,
+      "end": 163.31,
+      "ipa": {
+        "uk": "stɒk",
+        "us": "stɑːk"
+      },
+      "pos": [
+        "noun",
+        "verb",
+        "adjective"
+      ],
+      "en": "a supply of something for use or sale; the total amount of goods or the amount of a particular type of goods available in a shop; the amount of money that a company has through selling shares to people",
+      "zh": "储备物；供应物；存货；（商店的）库存；股本；资本"
+    },
+    {
+      "id": "27-090",
+      "word": "straightforward",
+      "start": 163.81,
+      "end": 165.32,
+      "ipa": {
+        "uk": "ˌstreɪtˈfɔːwəd",
+        "us": "ˌstreɪtˈfɔːrwɚd"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "easy to understand or simple; (of a person) honest and not likely to hide their opinions",
+      "zh": "容易理解的；简单的；（人）坦诚的；直率的"
+    },
+    {
+      "id": "27-091",
+      "word": "strain",
+      "start": 165.82,
+      "end": 167.24,
+      "ipa": {
+        "uk": "streɪn",
+        "us": "streɪn"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a force or influence that stretches, pulls, or puts pressure on something, sometimes causing damage; an injury to a muscle or similar soft part of the body caused by using that part too much; something that makes you feel nervous and worried",
+      "zh": "压力；拉力；张力；作用力；（肌肉等软组织的）损伤；拉伤"
+    },
+    {
+      "id": "27-092",
+      "word": "strand",
+      "start": 167.74,
+      "end": 169.12,
+      "ipa": {
+        "uk": "strænd",
+        "us": "strænd"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a thin thread of something, often one of a few, twisted around each other to make a string or rope; a part that combines with other parts to form a whole story, subject, or situation; a shore",
+      "zh": "（线、绳等的）缕；股；（完整故事、主题或情况的）部分；方面；（海、湖或大河的）滨；岸"
+    },
+    {
+      "id": "27-093",
+      "word": "strategy",
+      "start": 169.62,
+      "end": 171.03,
+      "ipa": {
+        "uk": "ˈstrætədʒi",
+        "us": "ˈstræt̬ədʒi"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a detailed plan for achieving success in situations such as war, politics, business, industry, or sport, or the skill of planning for such situations",
+      "zh": "战略；策略；计谋；行动计划；策划；部署"
+    }
+  ],
+  "retired": []
+}

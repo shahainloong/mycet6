@@ -1,0 +1,1355 @@
+{
+  "lesson": 19,
+  "title": "Lesson 19",
+  "audio": "lesson19.mp3",
+  "duration": 150.27,
+  "words": [
+    {
+      "id": "19-001",
+      "word": "jerk",
+      "start": 0.0,
+      "end": 1.11,
+      "ipa": {
+        "uk": "dʒɜːk",
+        "us": "dʒɝːk"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to make a short sudden movement, or to cause someone or something to do this; a quick sudden movement; a stupid person, usually a man",
+      "zh": "（使）猝然一动；猛推；急拉；猛的一动；急抽；（通常指男子）蠢人"
+    },
+    {
+      "id": "19-002",
+      "word": "jog",
+      "start": 1.61,
+      "end": 2.82,
+      "ipa": {
+        "uk": "dʒɒɡ",
+        "us": "dʒɑːɡ"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to run at a slow, regular speed, especially as a form of exercise; to push or knock someone or something slightly, especially with your arm; to move forward slowly with a lot of shaking or movement up and down",
+      "zh": "慢跑（尤指作为健身锻炼的方式）；（尤指用胳膊）轻推；轻碰；轻撞；蹒跚前行"
+    },
+    {
+      "id": "19-003",
+      "word": "junction",
+      "start": 3.32,
+      "end": 4.34,
+      "ipa": {
+        "uk": "ˈdʒʌŋkʃən",
+        "us": "ˈdʒʌŋkʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a place where things, especially roads or railways, come together",
+      "zh": "联结点；枢纽；（公路的）交叉口；（铁路）联轨站"
+    },
+    {
+      "id": "19-004",
+      "word": "junk",
+      "start": 4.84,
+      "end": 5.97,
+      "ipa": {
+        "uk": "dʒʌŋk",
+        "us": "dʒʌŋk"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "things that are considered to be of no use or value, or of low quality; a dangerous drug, especially heroin; a Chinese ship with a flat bottom and square sails",
+      "zh": "废弃的旧东西；破烂；蹩脚货；危险毒品；（尤指）海洛因；（平底方帆的）中国式帆船"
+    },
+    {
+      "id": "19-005",
+      "word": "jury",
+      "start": 6.47,
+      "end": 7.48,
+      "ipa": {
+        "uk": "ˈdʒʊəri",
+        "us": "ˈdʒʊri"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a group of people who have been chosen to listen to all the facts in a trial in a law court and to decide if a person is guilty or not guilty, or if a claim has been proved; a group of people chosen to decide the winner of a competition",
+      "zh": "陪审团；（竞赛的）裁判团；评判委员会"
+    },
+    {
+      "id": "19-006",
+      "word": "justification",
+      "start": 7.98,
+      "end": 9.51,
+      "ipa": {
+        "uk": "ˌdʒʌstɪfɪˈkeɪʃən",
+        "us": "ˌdʒʌstəfəˈkeɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a good reason or explanation for something",
+      "zh": "正当的理由；辩解"
+    },
+    {
+      "id": "19-007",
+      "word": "justify",
+      "start": 10.01,
+      "end": 11.39,
+      "ipa": {
+        "uk": "ˈdʒʌstɪfaɪ",
+        "us": "ˈdʒʌstəfaɪ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to give or to be a good reason for; If you justify yourself, you give a good reason for what you have done.",
+      "zh": "为…辩护；证明…正当（或有理、正确）；是…的正当理由；为自己的行为作解释"
+    },
+    {
+      "id": "19-008",
+      "word": "juvenile",
+      "start": 11.89,
+      "end": 13.12,
+      "ipa": {
+        "uk": "ˈdʒuːvənaɪl",
+        "us": "ˈdʒuːvənəl"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "relating to a young person who is not yet old enough to be considered an adult; silly and typical of a child; a person who is not old enough to be considered an adult.",
+      "zh": "青少年的；幼稚的；不成熟的；少年"
+    },
+    {
+      "id": "19-009",
+      "word": "keen",
+      "start": 13.62,
+      "end": 14.64,
+      "ipa": {
+        "uk": "kiːn",
+        "us": "kiːn"
+      },
+      "pos": [
+        "adjective",
+        "verb"
+      ],
+      "en": "very interested, eager, or wanting (to do) something very much; extreme or very strong; very good or well developed",
+      "zh": "热衷的；热心的；渴望的；强烈的；激烈的；敏锐的"
+    },
+    {
+      "id": "19-010",
+      "word": "kidnap",
+      "start": 15.14,
+      "end": 16.32,
+      "ipa": {
+        "uk": "ˈkɪdnæp",
+        "us": "ˈkɪdnæp"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to take a person away illegally by force, usually in order to demand money in exchange for releasing them; the crime of taking someone away by force and demanding money in exchange for releasing them",
+      "zh": "绑架；劫持"
+    },
+    {
+      "id": "19-011",
+      "word": "kidney",
+      "start": 16.82,
+      "end": 18.18,
+      "ipa": {
+        "uk": "ˈkɪdni",
+        "us": "ˈkɪdni"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "either of a pair of small organs in the body that take away waste matter from the blood to produce urine; these organs from an animal, used as food",
+      "zh": "肾；肾脏；（可食用的动物）腰子"
+    },
+    {
+      "id": "19-012",
+      "word": "kit",
+      "start": 18.68,
+      "end": 19.74,
+      "ipa": {
+        "uk": "kɪt",
+        "us": "kɪt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a set of things, such as tools or clothes, used for a particular purpose or activity; a set of parts sold ready to be put together; the particular clothing worn by a sports team, or the particular clothing and small pieces of equipment worn and used by people such as soldiers and sailors",
+      "zh": "（用于某种目的或活动的）成套工具（或服装）；配套组件（供购买者装配成件）；（运动队的）全套服装；（士兵、水手等的）全套装备"
+    },
+    {
+      "id": "19-013",
+      "word": "knit",
+      "start": 20.24,
+      "end": 21.32,
+      "ipa": {
+        "uk": "nɪt",
+        "us": "nɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to make clothes, etc. by using two long needles to connect wool or another type of thread into joined rows; to do the most basic type of stitch, when knitting something; to join together",
+      "zh": "编结；编织；织（平针）；（使）结合"
+    },
+    {
+      "id": "19-014",
+      "word": "knob",
+      "start": 21.82,
+      "end": 22.9,
+      "ipa": {
+        "uk": "nɒb",
+        "us": "nɑːb"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a round handle, or a small, round device for controlling a machine or electrical equipment; a round lump on the surface or end of something; a small amount of something solid, especially butter",
+      "zh": "球形把手；（机器等的）旋钮；球形突出物；（尤指黄油）小块"
+    },
+    {
+      "id": "19-015",
+      "word": "label",
+      "start": 23.4,
+      "end": 24.45,
+      "ipa": {
+        "uk": "ˈleɪbəl",
+        "us": "ˈleɪbəl"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a piece of paper or other material that gives you information about the object it is attached to; a word or a phrase that is used to describe the characteristics or qualities of people, activities, or things, often in a way that is unfair; a company that produces goods for sale, the goods themselves, or the company's name or symbol",
+      "zh": "标签；标牌；（用来描述人、活动或事物特点或特性的；常为不公正的）称号；绰号；公司"
+    },
+    {
+      "id": "19-016",
+      "word": "lace",
+      "start": 24.95,
+      "end": 25.8,
+      "ipa": {
+        "uk": "leɪs",
+        "us": "leɪs"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a decorative cloth made by twisting thin thread in delicate patterns with holes in them; a string that you use to fasten openings, especially in shoes, by putting it through two lines of small holes and tying the ends together; to add alcohol or drugs to food or drink, often secretly",
+      "zh": "网眼织物；花边；蕾丝；鞋带；（常指偷偷地）向（食物或饮料）中掺（酒、药等）；给…穿鞋带"
+    },
+    {
+      "id": "19-017",
+      "word": "lame",
+      "start": 26.3,
+      "end": 27.25,
+      "ipa": {
+        "uk": "leɪm",
+        "us": "leɪm"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "(especially of animals) not able to walk correctly because of physical injury to or weakness in the legs or feet; (especially of an excuse or argument) weak and unsatisfactory; a type of cloth with threads of gold or silver in it",
+      "zh": "（尤指动物）瘸的；一瘸一拐的；（尤指借口或论据）站不住脚的；无说服力的；金银锦缎"
+    },
+    {
+      "id": "19-018",
+      "word": "lane",
+      "start": 27.75,
+      "end": 28.8,
+      "ipa": {
+        "uk": "leɪn",
+        "us": "leɪn"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a narrow road in the countryside or in a town; a special strip of a road, sports track, or swimming pool that is used to keep vehicles or competitors separate; a route across the sea or through the air that ships or aircraft regularly sail or fly along",
+      "zh": "乡间小路；小巷；小街；胡同；车道；（田径比赛的）跑道"
+    },
+    {
+      "id": "19-019",
+      "word": "lash",
+      "start": 29.3,
+      "end": 30.28,
+      "ipa": {
+        "uk": "læʃ",
+        "us": "læʃ"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to hit with a lot of force; to criticize someone severely; to tie together tightly and firmly",
+      "zh": "猛击；狠打；抨击；谴责；斥责；系紧"
+    },
+    {
+      "id": "19-020",
+      "word": "latent",
+      "start": 30.78,
+      "end": 32.06,
+      "ipa": {
+        "uk": "ˈleɪtənt",
+        "us": "ˈleɪtənt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "present but needing particular conditions to become active, obvious, or completely developed",
+      "zh": "潜在的；潜伏的；隐性的"
+    },
+    {
+      "id": "19-021",
+      "word": "latitude",
+      "start": 32.56,
+      "end": 33.82,
+      "ipa": {
+        "uk": "ˈlætɪtʃuːd",
+        "us": "ˈlæt̬ətuːd"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the position north or south of the equator measured from 0° to 90°; an area near to a particular latitude; freedom to behave, act, or think in the way you want to",
+      "zh": "纬度；（言行或思维上的）自由"
+    },
+    {
+      "id": "19-022",
+      "word": "layer",
+      "start": 34.32,
+      "end": 35.58,
+      "ipa": {
+        "uk": "ˈleɪər",
+        "us": "ˈleɪɚ"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a level of material, such as a type of rock or gas, that is different from the material above or below it, or a thin sheet of a substance; the group of people at a particular level in an organization; to arrange something in layers",
+      "zh": "层；涂层；（机构）层次；把…按层排列；把…分层放置；把（头发）剪成不同层次"
+    },
+    {
+      "id": "19-023",
+      "word": "layman",
+      "start": 36.08,
+      "end": 37.17,
+      "ipa": {
+        "uk": "ˈleɪmən",
+        "us": "ˈleɪmən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "someone who is part of a religious organization but who is not paid or specially trained; someone who is not trained in or does not have a detailed knowledge of a particular subject",
+      "zh": "普通教徒；平信徒；外行；门外汉"
+    },
+    {
+      "id": "19-024",
+      "word": "layoff",
+      "start": 37.67,
+      "end": 38.95,
+      "ipa": {
+        "uk": "ˈleɪɒf",
+        "us": "ˈleɪɑːf"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an occasion when a company stops employing someone, sometimes temporarily, because the company does not have enough money or enough work; a period when someone is not working or playing sport; in football, a short gentle pass into a space that another player from your team can run forward into, then move forward with the ball or shoot towards the goal without slowing down or stopping",
+      "zh": "解雇；解聘；下岗；停工期；歇工期；（足球比赛中）喂球"
+    },
+    {
+      "id": "19-025",
+      "word": "leaflet",
+      "start": 39.45,
+      "end": 40.66,
+      "ipa": {
+        "uk": "ˈliːflət",
+        "us": "ˈliːflət"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a piece of paper that gives you information or advertises something; to give out leaflets to people",
+      "zh": "传单；活页；（单页）广告；散发；发放（传单或广告）"
+    },
+    {
+      "id": "19-026",
+      "word": "lease",
+      "start": 41.16,
+      "end": 41.92,
+      "ipa": {
+        "uk": "liːs",
+        "us": "liːs"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to make a legal agreement by which money is paid in order to use land, a building, a vehicle, or a piece of equipment for an agreed period of time; a legal agreement in which you pay money in order to use a building, piece of land, vehicle, etc. for a period",
+      "zh": "租借；租用；租约；租契"
+    },
+    {
+      "id": "19-027",
+      "word": "leather",
+      "start": 42.42,
+      "end": 43.55,
+      "ipa": {
+        "uk": "ˈleðər",
+        "us": "ˈleðɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "animal skin treated in order to preserve it, and used to make shoes, bags, clothes, equipment, etc.",
+      "zh": "皮革"
+    },
+    {
+      "id": "19-028",
+      "word": "legal",
+      "start": 44.05,
+      "end": 44.98,
+      "ipa": {
+        "uk": "ˈliːɡəl",
+        "us": "ˈliːɡəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "connected with the law; allowed by the law; used to refer to a standard size of paper in the US, 8.5 inches by 14 inches",
+      "zh": "法律的；法律上的；法律方面的；合法的；符合法律的；法律规格纸（在美国使用的一种纸张大小的标准"
+    },
+    {
+      "id": "19-029",
+      "word": "legend",
+      "start": 45.48,
+      "end": 46.7,
+      "ipa": {
+        "uk": "ˈledʒənd",
+        "us": "ˈledʒənd"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a very old story or set of stories from ancient times, or the stories, not always true, that people tell about a famous event or person; someone very famous and admired, usually because of their ability in a particular area; the words written on or next to a picture, map, coin, etc. that explain what it is about or what the symbols on it mean",
+      "zh": "传说；传奇故事；民间故事；传奇人物；（对图画、地图、硬币等的）说明；图例"
+    },
+    {
+      "id": "19-030",
+      "word": "legislation",
+      "start": 47.2,
+      "end": 48.65,
+      "ipa": {
+        "uk": "ˌledʒɪˈsleɪʃən",
+        "us": "ˌledʒəˈsleɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a law or set of laws suggested by a government and made official by a parliament",
+      "zh": "法律；立法"
+    },
+    {
+      "id": "19-031",
+      "word": "legitimate",
+      "start": 49.15,
+      "end": 50.45,
+      "ipa": {
+        "uk": "ləˈdʒɪtəmət",
+        "us": "ləˈdʒɪt̬əmət"
+      },
+      "pos": [
+        "adjective",
+        "verb"
+      ],
+      "en": "allowed by law; reasonable and acceptable; A legitimate child is one whose parents are legally married at the time of his or her birth.",
+      "zh": "合法的；正当的；法律允许的；合理的；可接受的；得到认可的"
+    },
+    {
+      "id": "19-032",
+      "word": "leisure",
+      "start": 50.95,
+      "end": 51.92,
+      "ipa": {
+        "uk": "ˈleʒər",
+        "us": "ˈliːʒɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the time when you are not working or doing other duties",
+      "zh": "空闲；闲暇；休闲"
+    },
+    {
+      "id": "19-033",
+      "word": "lens",
+      "start": 52.42,
+      "end": 53.6,
+      "ipa": {
+        "uk": "lenz",
+        "us": "lenz"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a curved piece of glass, plastic, or other transparent material, used in cameras, glasses, and scientific equipment, that makes objects seem closer, larger, smaller, etc.; → contact lens; the part of the eye behind the pupil (= the black hole at the front of the eye) that helps you to see clearly by focusing (= collecting) light onto the retina",
+      "zh": "镜片；镜头；透镜；隐形眼镜（同 contact lens）；（眼球的）晶状体"
+    },
+    {
+      "id": "19-034",
+      "word": "lever",
+      "start": 54.1,
+      "end": 55.32,
+      "ipa": {
+        "uk": "ˈliːvər",
+        "us": "ˈlevɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a bar or handle that moves around a fixed point, so that one end of it can be pushed or pulled in order to control the operation of a machine or move a heavy or stiff object; something you use, often unfairly, to try to persuade someone to do what you want",
+      "zh": "杠杆；操纵杆；控制手柄；（用以说服别人的）手段；把柄"
+    },
+    {
+      "id": "19-035",
+      "word": "levy",
+      "start": 55.82,
+      "end": 56.75,
+      "ipa": {
+        "uk": "ˈlevi",
+        "us": "ˈlevi"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an amount of money, such as a tax, that you have to pay to a government or organization",
+      "zh": "征收额；税款"
+    },
+    {
+      "id": "19-036",
+      "word": "liability",
+      "start": 57.25,
+      "end": 58.78,
+      "ipa": {
+        "uk": "ˌlaɪəˈbɪləti",
+        "us": "ˌlaɪəˈbɪlət̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the fact that someone is legally responsible for something; debts; something or someone that causes you a lot of trouble, often when that thing or person should be helping you",
+      "zh": "（法律上对某事物的）责任；义务；麻烦；累赘"
+    },
+    {
+      "id": "19-037",
+      "word": "liable",
+      "start": 59.28,
+      "end": 60.61,
+      "ipa": {
+        "uk": "ˈlaɪəbəl",
+        "us": "ˈlaɪəbəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "having (legal) responsibility for something or someone; very likely to do something",
+      "zh": "承担责任的；负有（法律）责任的；很可能会发生的；可能性很大的"
+    },
+    {
+      "id": "19-038",
+      "word": "liberal",
+      "start": 61.11,
+      "end": 62.53,
+      "ipa": {
+        "uk": "ˈlɪbərəl",
+        "us": "ˈlɪbərəl"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "respecting and allowing many different types of beliefs or behaviour; believing in or allowing a lot of personal freedom, and believing that society should change gradually so that money, property, and power are shared more fairly; giving or given in a generous way",
+      "zh": "自由开放的；开放的；开明的；（指政党或国家）自由的；慷慨的；大方的"
+    },
+    {
+      "id": "19-039",
+      "word": "lieutenant",
+      "start": 63.03,
+      "end": 64.23,
+      "ipa": {
+        "uk": "lefˈtenənt",
+        "us": "luːˈtenənt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "(the title of) an officer of middle rank in the armed forces",
+      "zh": "中尉"
+    },
+    {
+      "id": "19-040",
+      "word": "likelihood",
+      "start": 64.73,
+      "end": 66.25,
+      "ipa": {
+        "uk": "ˈlaɪklihʊd",
+        "us": "ˈlaɪklihʊd"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the chance that something will happen; almost certainly",
+      "zh": "可能；可能性"
+    },
+    {
+      "id": "19-041",
+      "word": "limb",
+      "start": 66.75,
+      "end": 67.66,
+      "ipa": {
+        "uk": "lɪm",
+        "us": "lɪm"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an arm or leg of a person or animal; a large branch of a tree",
+      "zh": "肢体；树枝；树杈；粗树枝"
+    },
+    {
+      "id": "19-042",
+      "word": "limitation",
+      "start": 68.16,
+      "end": 69.74,
+      "ipa": {
+        "uk": "ˌlɪmɪˈteɪʃən",
+        "us": "ˌlɪməˈteɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the act of controlling and especially reducing something; If someone or something has limitations, that person or thing is not as good as they or it could be",
+      "zh": "限制；限定"
+    },
+    {
+      "id": "19-043",
+      "word": "limp",
+      "start": 70.24,
+      "end": 71.28,
+      "ipa": {
+        "uk": "lɪmp",
+        "us": "lɪmp"
+      },
+      "pos": [
+        "verb",
+        "adjective",
+        "noun"
+      ],
+      "en": "to walk slowly and with difficulty because of having an injured or painful leg or foot; to move or develop slowly and with difficulty; soft and neither firm nor stiff",
+      "zh": "瘸着脚走；跛行；缓慢行进；艰难移动；软的；柔软的"
+    },
+    {
+      "id": "19-044",
+      "word": "linear",
+      "start": 71.78,
+      "end": 73.07,
+      "ipa": {
+        "uk": "ˈlɪniər",
+        "us": "ˈlɪniɚ"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "consisting of relating to lines or length; involving events or thoughts in which one follows another one directly",
+      "zh": "线的；直线的；线性的；连续的；连贯的"
+    },
+    {
+      "id": "19-045",
+      "word": "linen",
+      "start": 73.57,
+      "end": 74.83,
+      "ipa": {
+        "uk": "ˈlɪnɪn",
+        "us": "ˈlɪnɪn"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "strong cloth made from the fibres of the flax plant; sheets, tablecloths, etc. made from linen or a similar material",
+      "zh": "亚麻布；（桌布、床单等）亚麻制品；仿亚麻制品"
+    },
+    {
+      "id": "19-046",
+      "word": "liner",
+      "start": 75.33,
+      "end": 76.7,
+      "ipa": {
+        "uk": "ˈlaɪnər",
+        "us": "ˈlaɪnɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a large ship for carrying passengers in comfort on long journeys",
+      "zh": "邮轮；大型客轮"
+    },
+    {
+      "id": "19-047",
+      "word": "linger",
+      "start": 77.2,
+      "end": 78.36,
+      "ipa": {
+        "uk": "ˈlɪŋɡər",
+        "us": "ˈlɪŋɡɚ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to take a long time to leave or disappear",
+      "zh": "停留；逗留；徘徊"
+    },
+    {
+      "id": "19-048",
+      "word": "literacy",
+      "start": 78.86,
+      "end": 79.94,
+      "ipa": {
+        "uk": "ˈlɪtərəsi",
+        "us": "ˈlɪt̬ɚəsi"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the ability to read and write; knowledge of a particular subject, or a particular type of knowledge",
+      "zh": "识字；读写能力；（某领域或某方面的）知识；能力"
+    },
+    {
+      "id": "19-049",
+      "word": "literal",
+      "start": 80.44,
+      "end": 81.65,
+      "ipa": {
+        "uk": "ˈlɪtərəl",
+        "us": "ˈlɪt̬ɚəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "The literal meaning of a word is its original, basic meaning.; A literal translation of a text is done by translating each word separately, without looking at how the words are used together in a phrase or sentence.",
+      "zh": "（意义）字面的；根本的；逐字（翻译）的"
+    },
+    {
+      "id": "19-050",
+      "word": "literature",
+      "start": 82.15,
+      "end": 83.38,
+      "ipa": {
+        "uk": "ˈlɪtrətʃər",
+        "us": "ˈlɪt̬ɚətʃɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "written artistic works, especially those with a high and lasting artistic value; all the information relating to a subject, especially information written by experts; printed material published by a company that is intended to encourage people to buy that company's products or services; material that an organization publishes in order to persuade people to agree with its opinions",
+      "zh": "文学；（尤指有传世价值的）文学作品；文献；文献资料；（公司的）宣传资料；产品简介"
+    },
+    {
+      "id": "19-051",
+      "word": "litter",
+      "start": 83.88,
+      "end": 84.54,
+      "ipa": {
+        "uk": "ˈlɪtər",
+        "us": "ˈlɪt̬ɚ"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "small pieces of rubbish that have been left lying on the ground in public places; a group of animals that are born at the same time and have the same mother; dried grass or plant stems used by animals as a bed",
+      "zh": "（散落在公共场所的）小块垃圾；废弃物；一窝幼崽；（动物睡觉用的）褥草；草垫；四处乱扔"
+    },
+    {
+      "id": "19-052",
+      "word": "locality",
+      "start": 85.04,
+      "end": 86.49,
+      "ipa": {
+        "uk": "ləˈkæləti",
+        "us": "loʊˈkælət̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a particular area",
+      "zh": "特定地区"
+    },
+    {
+      "id": "19-053",
+      "word": "locomotive",
+      "start": 86.99,
+      "end": 88.67,
+      "ipa": {
+        "uk": "ˌləʊkəˈməʊtɪv",
+        "us": "ˌloʊkəˈmoʊt̬ɪv"
+      },
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "en": "the engine of a train; relating to movement or the ability to move",
+      "zh": "火车头；机车；运动的；有运动力的"
+    },
+    {
+      "id": "19-054",
+      "word": "lofty",
+      "start": 89.17,
+      "end": 90.21,
+      "ipa": {
+        "uk": "ˈlɒfti",
+        "us": "ˈlɑːfti"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "high; Lofty ideas, etc. are of a high moral standard.; If you have a lofty way of behaving or talking, etc., you act as if you think you are better than other people.",
+      "zh": "高的；崇高的；高尚的；高傲的；自大的"
+    },
+    {
+      "id": "19-055",
+      "word": "logical",
+      "start": 90.71,
+      "end": 91.68,
+      "ipa": {
+        "uk": "ˈlɒdʒɪkəl",
+        "us": "ˈlɑːdʒɪkəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "using reason",
+      "zh": "合乎逻辑的；合理的"
+    },
+    {
+      "id": "19-056",
+      "word": "longevity",
+      "start": 92.18,
+      "end": 93.51,
+      "ipa": {
+        "uk": "lɒnˈdʒevəti",
+        "us": "lɑːnˈdʒevət̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "living for a long time; remaining popular or useful for a long time",
+      "zh": "长寿；长期受欢迎"
+    },
+    {
+      "id": "19-057",
+      "word": "loom",
+      "start": 94.01,
+      "end": 95.24,
+      "ipa": {
+        "uk": "luːm",
+        "us": "luːm"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to appear as a large, often frightening or unclear shape or object; If an unwanted or unpleasant event looms, it seems likely to happen soon and causes worry.; a piece of equipment for weaving (= making thread into cloth)",
+      "zh": "（令人惊恐地）隐约显现；赫然耸现；（不希望或不愉快的事情）阴森地逼近；织布机"
+    },
+    {
+      "id": "19-058",
+      "word": "lounge",
+      "start": 95.74,
+      "end": 97.17,
+      "ipa": {
+        "uk": "laʊndʒ",
+        "us": "laʊndʒ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a room in a hotel, airport, theatre, etc. where people can relax or wait; the room in a house or apartment that is used for relaxing and entertaining guests in",
+      "zh": "（酒店、机场、剧院等的）休息厅；等候室；客厅；起居室"
+    },
+    {
+      "id": "19-059",
+      "word": "loyal",
+      "start": 97.67,
+      "end": 98.86,
+      "ipa": {
+        "uk": "ˈlɔɪəl",
+        "us": "ˈlɔɪəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "firm and not changing in your friendship with or support for a person or an organization, or in your belief in your principles",
+      "zh": "忠实的；忠诚的"
+    },
+    {
+      "id": "19-060",
+      "word": "loyalty",
+      "start": 99.36,
+      "end": 100.57,
+      "ipa": {
+        "uk": "ˈlɔɪəlti",
+        "us": "ˈlɔɪəlt̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the quality of being loyal; your feelings of support or duty towards someone or something",
+      "zh": "忠诚；忠实"
+    },
+    {
+      "id": "19-061",
+      "word": "lubricate",
+      "start": 101.07,
+      "end": 102.23,
+      "ipa": {
+        "uk": "ˈluːbrɪkeɪt",
+        "us": "ˈluːbrəkeɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to use a substance such as oil to make a machine or device operate more easily, or to prevent something sticking or rubbing",
+      "zh": "润滑；给…加润滑油"
+    },
+    {
+      "id": "19-062",
+      "word": "luggage",
+      "start": 102.73,
+      "end": 104.0,
+      "ipa": {
+        "uk": "ˈlʌɡɪdʒ",
+        "us": "ˈlʌɡɪdʒ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the bags, suitcases, etc. that contain your possessions and that you take with you when you are travelling",
+      "zh": "行李箱；行李"
+    },
+    {
+      "id": "19-063",
+      "word": "luminous",
+      "start": 104.5,
+      "end": 105.85,
+      "ipa": {
+        "uk": "ˈluːmɪnəs",
+        "us": "ˈluːmənəs"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "producing or reflecting bright light, especially in the dark",
+      "zh": "（尤指在黑暗中）发亮的；放光的；夜光的"
+    },
+    {
+      "id": "19-064",
+      "word": "lunar",
+      "start": 106.35,
+      "end": 107.22,
+      "ipa": {
+        "uk": "ˈluːnər",
+        "us": "ˈluːnɚ"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "of or relating to the moon",
+      "zh": "月亮的；月球的"
+    },
+    {
+      "id": "19-065",
+      "word": "lure",
+      "start": 107.72,
+      "end": 108.74,
+      "ipa": {
+        "uk": "lʊər",
+        "us": "lʊr"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "the quality or power that something or someone has that makes it, him, or her attractive; an artificial insect or other small animal that is put on the end of a fishing line to attract fish; to persuade someone to do something or go somewhere by offering them something exciting",
+      "zh": "诱惑力；诱惑；鱼饵；诱饵；引诱；诱导"
+    },
+    {
+      "id": "19-066",
+      "word": "luxury",
+      "start": 109.24,
+      "end": 110.58,
+      "ipa": {
+        "uk": "ˈlʌkʃəri",
+        "us": "ˈlʌkʃɚi"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "great comfort, especially as provided by expensive and beautiful things; something expensive that is pleasant to have but is not necessary; something that gives you a lot of pleasure but cannot be done often",
+      "zh": "奢华；奢侈；豪华；奢侈品；名贵品；奢望"
+    },
+    {
+      "id": "19-067",
+      "word": "machinery",
+      "start": 111.08,
+      "end": 112.34,
+      "ipa": {
+        "uk": "məˈʃiːnəri",
+        "us": "məˈʃiːnɚi"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a group of large machines or the parts of a machine that make it work; the structure and systems of an organization or process",
+      "zh": "（大型的）机器；机械；（机器的）运转部分；机构；体系；系统"
+    },
+    {
+      "id": "19-068",
+      "word": "magistrate",
+      "start": 112.84,
+      "end": 114.08,
+      "ipa": {
+        "uk": "ˈmædʒɪstreɪt",
+        "us": "ˈmædʒəstreɪt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a person who acts as a judge in a law court that deals with crimes that are less serious",
+      "zh": "（审理轻微案件的）地方法官"
+    },
+    {
+      "id": "19-069",
+      "word": "magnet",
+      "start": 114.58,
+      "end": 115.84,
+      "ipa": {
+        "uk": "ˈmæɡnət",
+        "us": "ˈmæɡnət"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an object that is able to attract iron and steel objects; a person, place, or thing that other people feel strongly attracted to",
+      "zh": "磁体；磁铁；磁石；有吸引力的人（或地方、物）"
+    },
+    {
+      "id": "19-070",
+      "word": "magnetic",
+      "start": 116.34,
+      "end": 117.59,
+      "ipa": {
+        "uk": "mæɡˈnetɪk",
+        "us": "mæɡˈnet̬ɪk"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "(of a metal object or material) able to attract objects or materials containing iron or steel; used to describe someone whose personality attracts a lot of people",
+      "zh": "磁的；有磁性的；磁化的；有吸引力的；有魅力的"
+    },
+    {
+      "id": "19-071",
+      "word": "magnificent",
+      "start": 118.09,
+      "end": 119.75,
+      "ipa": {
+        "uk": "mæɡˈnɪfɪsənt",
+        "us": "mæɡˈnɪfəsənt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "very good, beautiful, or deserving to be admired",
+      "zh": "极好的；壮丽的；令人羡慕的"
+    },
+    {
+      "id": "19-072",
+      "word": "magnify",
+      "start": 120.25,
+      "end": 121.54,
+      "ipa": {
+        "uk": "ˈmæɡnɪfaɪ",
+        "us": "ˈmæɡnəfaɪ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to make something look larger than it is, especially by looking at it through a lens; to make a problem bigger or more important",
+      "zh": "放大；扩大；加强；使（问题）更严重"
+    },
+    {
+      "id": "19-073",
+      "word": "magnitude",
+      "start": 122.04,
+      "end": 123.46,
+      "ipa": {
+        "uk": "ˈmæɡnɪtʃuːd",
+        "us": "ˈmæɡnətuːd"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the large size or importance of something",
+      "zh": "巨大；重大；重要性"
+    },
+    {
+      "id": "19-074",
+      "word": "maintain",
+      "start": 123.96,
+      "end": 125.35,
+      "ipa": {
+        "uk": "meɪnˈteɪn",
+        "us": "meɪnˈteɪn"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to continue to have; to keep in existence, or not allow to become less; to keep a road, machine, building, etc. in good condition; to express firmly your belief that something is true",
+      "zh": "维持；保持；维修；养护；保养；坚称"
+    },
+    {
+      "id": "19-075",
+      "word": "majesty",
+      "start": 125.85,
+      "end": 127.16,
+      "ipa": {
+        "uk": "ˈmædʒəsti",
+        "us": "ˈmædʒəsti"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "If something has majesty, it causes admiration and respect for its beauty.; the title used to speak to or about a king or queen; used to describe a prison sentence (= time in prison) that does not have a fixed length",
+      "zh": "雄伟；壮丽；威严；（对国王、女王或王后的尊称）陛下"
+    },
+    {
+      "id": "19-076",
+      "word": "majority",
+      "start": 127.66,
+      "end": 129.03,
+      "ipa": {
+        "uk": "məˈdʒɒrəti",
+        "us": "məˈdʒɔːrət̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the larger number or part of something; in an election, the difference in the number of votes between the winning person or group and the one that comes second; the age when you legally become an adult",
+      "zh": "大多数；大部分；多数票（选举中胜者与第二名之间的选票差额）；成年；成年的法定年龄"
+    },
+    {
+      "id": "19-077",
+      "word": "management",
+      "start": 129.53,
+      "end": 131.14,
+      "ipa": {
+        "uk": "ˈmænɪdʒmənt",
+        "us": "ˈmænədʒmənt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the control and organization of something; the group of people responsible for controlling and organizing a company",
+      "zh": "管理；经营；管理层；资方"
+    },
+    {
+      "id": "19-078",
+      "word": "maneuver",
+      "start": 131.64,
+      "end": 132.93,
+      "ipa": {
+        "uk": "məˈnuːvər",
+        "us": "məˈnuːvɚ"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a movement or set of movements needing skill and care; a planned and controlled movement or operation by the armed forces for training purposes and in war; a cleverly planned action that is intended to get an advantage",
+      "zh": "精巧动作；军事演习；策略；花招；巧计"
+    },
+    {
+      "id": "19-079",
+      "word": "manifest",
+      "start": 133.43,
+      "end": 134.75,
+      "ipa": {
+        "uk": "ˈmænɪfest",
+        "us": "ˈmænəfest"
+      },
+      "pos": [
+        "verb",
+        "adjective",
+        "noun"
+      ],
+      "en": "to show something clearly, through signs or actions; easily noticed or obvious; a list of people and goods carried on a ship or plane",
+      "zh": "显示；表现；表明；明显的；显而易见的；货单"
+    },
+    {
+      "id": "19-080",
+      "word": "manipulate",
+      "start": 135.25,
+      "end": 136.41,
+      "ipa": {
+        "uk": "məˈnɪpjəleɪt",
+        "us": "məˈnɪpjəleɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to control something or someone to your advantage, often unfairly or dishonestly; to control something using the hands; to treat a part of the body, using the hands to push back bones into the correct position and put pressure on muscles",
+      "zh": "（常指以不正当手段）操纵；控制；（用手）操纵；用推拿治疗；推拿正骨"
+    },
+    {
+      "id": "19-081",
+      "word": "mansion",
+      "start": 136.91,
+      "end": 137.95,
+      "ipa": {
+        "uk": "ˈmænʃən",
+        "us": "ˈmænʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a very large, expensive house",
+      "zh": "大厦；大楼；豪宅"
+    },
+    {
+      "id": "19-082",
+      "word": "manual",
+      "start": 138.45,
+      "end": 139.55,
+      "ipa": {
+        "uk": "ˈmænjuəl",
+        "us": "ˈmænjuəl"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "done with the hands; A manual machine is operated with the hands rather than by electricity or a motor.; involving physical work rather than mental work",
+      "zh": "用手做的；手工的；（机器）用手操作的；手动的；体力的；使用手册"
+    },
+    {
+      "id": "19-083",
+      "word": "manufacturer",
+      "start": 140.05,
+      "end": 141.5,
+      "ipa": {
+        "uk": "ˌmænjəˈfæktʃərər",
+        "us": "ˌmænjəˈfæktʃɚɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a company that produces goods in large numbers",
+      "zh": "制造商（大批量生产商品的企业）"
+    },
+    {
+      "id": "19-084",
+      "word": "manufacturer",
+      "start": 142.0,
+      "end": 143.42,
+      "ipa": {
+        "uk": "ˌmænjəˈfæktʃərər",
+        "us": "ˌmænjəˈfæktʃɚɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a company that produces goods in large numbers",
+      "zh": "制造商（大批量生产商品的企业）"
+    },
+    {
+      "id": "19-085",
+      "word": "manuscript",
+      "start": 143.92,
+      "end": 145.42,
+      "ipa": {
+        "uk": "ˈmænjəskrɪpt",
+        "us": "ˈmænjəskrɪpt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the original copy of a book or article before it is printed; an old document or book written by hand in the times before printing was invented",
+      "zh": "手稿；原稿；（印刷术发明前的）手写本；手抄本"
+    },
+    {
+      "id": "19-086",
+      "word": "marble",
+      "start": 145.92,
+      "end": 147.02,
+      "ipa": {
+        "uk": "ˈmɑːbəl",
+        "us": "ˈmɑːrbəl"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a type of very hard rock that has a pattern of lines going through it, feels cold, and can be polished to become smooth and shiny; a small ball, usually made of coloured or transparent glass, that is used in children's games; a children's game in which small, round glass balls are rolled along the floor",
+      "zh": "大理石；（儿童游戏中用的）弹子"
+    },
+    {
+      "id": "19-087",
+      "word": "margin",
+      "start": 147.52,
+      "end": 148.69,
+      "ipa": {
+        "uk": "ˈmɑːdʒɪn",
+        "us": "ˈmɑːrdʒɪn"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the amount by which one thing is different from another; the profit made on a product or service; the empty space to the side of the text on a page, sometimes separated from the rest of the page by a vertical line",
+      "zh": "差数；差额；利润；页边空白；白边"
+    },
+    {
+      "id": "19-088",
+      "word": "marginal",
+      "start": 149.19,
+      "end": 150.27,
+      "ipa": {
+        "uk": "ˈmɑːdʒɪnəl",
+        "us": "ˈmɑːrdʒɪnəl"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "very small in amount or effect; of interest to only a few people; A marginal political area or position in parliament can be won by only a small number of votes because support for the main parties is equally divided among the people voting.",
+      "zh": "微小的；少量的；（选举中仅以微弱多数取胜的）边缘选区（或席位）；（议会的）边缘席位；边缘政治领域"
+    }
+  ],
+  "retired": []
+}

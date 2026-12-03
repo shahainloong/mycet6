@@ -1,0 +1,1455 @@
+{
+  "lesson": 13,
+  "title": "Lesson 13",
+  "audio": "lesson13.mp3",
+  "duration": 169.15,
+  "words": [
+    {
+      "id": "13-001",
+      "word": "elevate",
+      "start": 0.0,
+      "end": 1.42,
+      "ipa": {
+        "uk": "ˈelɪveɪt",
+        "us": "ˈeləveɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to raise something or lift something up; to make someone or something more important or to improve something; to be given a higher rank or social position",
+      "zh": "抬高；提高；使上升；举起；提升；改进"
+    },
+    {
+      "id": "13-002",
+      "word": "elicit",
+      "start": 1.92,
+      "end": 3.24,
+      "ipa": {
+        "uk": "iˈlɪsɪt",
+        "us": "iˈlɪsɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to get or produce something, especially information or a reaction",
+      "zh": "引出；探出；诱出（尤指信息或反应）"
+    },
+    {
+      "id": "13-003",
+      "word": "eligible",
+      "start": 3.74,
+      "end": 4.76,
+      "ipa": {
+        "uk": "ˈelɪdʒəbəl",
+        "us": "ˈelədʒəbəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "having the necessary qualities or satisfying the necessary conditions; An eligible person is not married and is thought to be a suitable future marriage partner, especially because they are rich and attractive.",
+      "zh": "具备条件的；有资格的；合格的；（作为结婚对象）理想的；合适的"
+    },
+    {
+      "id": "13-004",
+      "word": "eliminate",
+      "start": 5.26,
+      "end": 6.56,
+      "ipa": {
+        "uk": "iˈlɪmɪneɪt",
+        "us": "iˈlɪməneɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to remove or take away someone or something; to defeat someone so that they cannot continue in a competition; to murder someone",
+      "zh": "排除；消除；清除；（比赛中）淘汰；消灭；干掉"
+    },
+    {
+      "id": "13-005",
+      "word": "elite",
+      "start": 7.06,
+      "end": 8.39,
+      "ipa": {
+        "uk": "iˈliːt",
+        "us": "iˈliːt"
+      },
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "en": "the richest, most powerful, best-educated, or best-trained group in a society; belonging to the richest, most powerful, best-educated, or best-trained group in a society",
+      "zh": "（社会）上层集团；掌权人物；出类拔萃的人；精英；（社会）上层集团的；掌权人物的"
+    },
+    {
+      "id": "13-006",
+      "word": "eloquent",
+      "start": 8.89,
+      "end": 10.22,
+      "ipa": {
+        "uk": "ˈeləkwənt",
+        "us": "ˈeləkwənt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "giving a clear, strong message",
+      "zh": "雄辩的；有说服力的"
+    },
+    {
+      "id": "13-007",
+      "word": "embark",
+      "start": 10.72,
+      "end": 11.81,
+      "ipa": {
+        "uk": "ɪmˈbɑːk",
+        "us": "ɪmˈbɑːrk"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to go onto a ship",
+      "zh": "上船"
+    },
+    {
+      "id": "13-008",
+      "word": "embarrass",
+      "start": 12.31,
+      "end": 13.87,
+      "ipa": {
+        "uk": "ɪmˈbærəs",
+        "us": "ɪmˈberəs"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to cause someone to feel nervous, worried, or uncomfortable",
+      "zh": "使尴尬；使窘迫；使为难"
+    },
+    {
+      "id": "13-009",
+      "word": "embed",
+      "start": 14.37,
+      "end": 15.31,
+      "ipa": {
+        "uk": "ɪmˈbed",
+        "us": "ɪmˈbed"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to fix something firmly into a substance",
+      "zh": "把…牢牢嵌入（或插入、埋入）"
+    },
+    {
+      "id": "13-010",
+      "word": "embody",
+      "start": 15.81,
+      "end": 16.83,
+      "ipa": {
+        "uk": "ɪmˈbɒdi",
+        "us": "ɪmˈbɑːdi"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to represent a quality or an idea exactly; to include as part of something",
+      "zh": "具体表现；体现；包括；包含；收录"
+    },
+    {
+      "id": "13-011",
+      "word": "emerge",
+      "start": 17.33,
+      "end": 18.43,
+      "ipa": {
+        "uk": "ɪˈmɜːdʒ",
+        "us": "ɪˈmɝːdʒ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to appear by coming out of something or out from behind something; to come to the end of a difficult period or experience; to become known, especially as a result of examining something or asking questions about it",
+      "zh": "出现；浮现；露出；（从困境中）摆脱出来；存活下来；（尤指经过审查或讯问后）被知晓"
+    },
+    {
+      "id": "13-012",
+      "word": "emergency",
+      "start": 18.93,
+      "end": 20.3,
+      "ipa": {
+        "uk": "ɪˈmɜːdʒənsi",
+        "us": "ɪˈmɝːdʒənsi"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "something dangerous or serious, such as an accident, that happens suddenly or unexpectedly and needs fast action in order to avoid harmful results",
+      "zh": "紧急情况；不测事件；突发事件"
+    },
+    {
+      "id": "13-013",
+      "word": "emotion",
+      "start": 20.8,
+      "end": 21.93,
+      "ipa": {
+        "uk": "ɪˈməʊʃən",
+        "us": "ɪˈmoʊʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a strong feeling such as love or anger, or strong feelings in general",
+      "zh": "感情；情感；情绪；激情"
+    },
+    {
+      "id": "13-014",
+      "word": "emphasis",
+      "start": 22.43,
+      "end": 23.93,
+      "ipa": {
+        "uk": "ˈemfəsɪs",
+        "us": "ˈemfəsɪs"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the particular importance or attention that is given to something; the extra force that is given to a word or part of a word when it is spoken",
+      "zh": "重视；强调；重读；重音"
+    },
+    {
+      "id": "13-015",
+      "word": "emphasize",
+      "start": 24.43,
+      "end": 25.95,
+      "ipa": {
+        "uk": "ˈemfəsaɪz",
+        "us": "ˈemfəsaɪz"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to show that something is very important or worth giving attention to; to make something more obvious",
+      "zh": "强调；重视；使突出；使明显"
+    },
+    {
+      "id": "13-016",
+      "word": "empirical",
+      "start": 26.45,
+      "end": 27.86,
+      "ipa": {
+        "uk": "ɪmˈpɪrɪkəl",
+        "us": "emˈpɪrɪkəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "based on what is experienced or seen rather than on theory",
+      "zh": "以经验（或实验）为依据的；经验主义的；来自经验（或观察）的"
+    },
+    {
+      "id": "13-017",
+      "word": "employment",
+      "start": 28.36,
+      "end": 29.68,
+      "ipa": {
+        "uk": "ɪmˈplɔɪmənt",
+        "us": "ɪmˈplɔɪmənt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the fact of someone being paid to work for a company or organization; to have a job; use",
+      "zh": "受雇；就业；使用；利用"
+    },
+    {
+      "id": "13-018",
+      "word": "enclosure",
+      "start": 30.18,
+      "end": 31.45,
+      "ipa": {
+        "uk": "ɪnˈkləʊʒər",
+        "us": "ɪnˈkloʊʒɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an area surrounded by fences or walls; the act of putting fences around land; something that is put in the same envelope or parcel as something else",
+      "zh": "围起来的区域；围场；围地；圈地；（信或包裹中的）附件"
+    },
+    {
+      "id": "13-019",
+      "word": "encounter",
+      "start": 31.95,
+      "end": 32.86,
+      "ipa": {
+        "uk": "ɪnˈkaʊntər",
+        "us": "ɪnˈkaʊnt̬ɚ"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a meeting, especially one that happens by chance; an occasion when people have sex, usually with someone they have not met before; an occasion when two teams play against each other",
+      "zh": "偶然相遇；邂逅；不期而遇；（对象通常为陌生人的）性经历；（体育）比赛；交锋"
+    },
+    {
+      "id": "13-020",
+      "word": "encourage",
+      "start": 33.36,
+      "end": 34.73,
+      "ipa": {
+        "uk": "ɪnˈkʌrɪdʒ",
+        "us": "ɪnˈkɝːɪdʒ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to make someone more likely to do something, or to make something more likely to happen; to talk or behave in a way that gives someone confidence to do something",
+      "zh": "刺激；激励；促进；助长；（通过言语或行动）鼓励；支持"
+    },
+    {
+      "id": "13-021",
+      "word": "endeavor",
+      "start": 35.23,
+      "end": 36.25,
+      "ipa": {
+        "uk": "enˈdevər",
+        "us": "enˈdevɚ"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to try to do something; an attempt to do something",
+      "zh": "努力；奋力；尝试"
+    },
+    {
+      "id": "13-022",
+      "word": "endow",
+      "start": 36.75,
+      "end": 37.76,
+      "ipa": {
+        "uk": "ɪnˈdaʊ",
+        "us": "ɪnˈdaʊ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to give a large amount of money to pay for creating a college, hospital, etc. or to provide an income for it",
+      "zh": "向（院校、医院等）捐款；捐赠；资助"
+    },
+    {
+      "id": "13-023",
+      "word": "endurance",
+      "start": 38.26,
+      "end": 39.27,
+      "ipa": {
+        "uk": "ɪnˈdʒʊərəns",
+        "us": "ɪnˈdʊrəns"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the ability to keep doing something difficult, unpleasant, or painful for a long time",
+      "zh": "忍耐力；耐受力"
+    },
+    {
+      "id": "13-024",
+      "word": "endure",
+      "start": 39.77,
+      "end": 40.81,
+      "ipa": {
+        "uk": "ɪnˈdʒʊər",
+        "us": "ɪnˈdʊr"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to suffer something difficult, unpleasant, or painful; to continue to exist for a long time",
+      "zh": "忍耐；忍受；持续；持久"
+    },
+    {
+      "id": "13-025",
+      "word": "energetic",
+      "start": 41.31,
+      "end": 42.91,
+      "ipa": {
+        "uk": "ˌenəˈdʒetɪk",
+        "us": "ˌenɚˈdʒet̬ɪk"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "having or involving a lot of energy",
+      "zh": "精力充沛的；充满活力的"
+    },
+    {
+      "id": "13-026",
+      "word": "enforce",
+      "start": 43.41,
+      "end": 44.62,
+      "ipa": {
+        "uk": "ɪnˈfɔːs",
+        "us": "ɪnˈfɔːrs"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to make people obey a law, or to make a particular situation happen or be accepted",
+      "zh": "使服从（法律）；（强制）实行；执行；把…强加于"
+    },
+    {
+      "id": "13-027",
+      "word": "engage",
+      "start": 45.12,
+      "end": 46.42,
+      "ipa": {
+        "uk": "ɪnˈɡeɪdʒ",
+        "us": "ɪnˈɡeɪdʒ"
+      },
+      "pos": [
+        "verb",
+        "adjective"
+      ],
+      "en": "to employ someone; to interest someone in something and keep them thinking about it; to make one part of a machine fit into and move together with another part of a machine",
+      "zh": "雇用；聘用；吸引住；使感兴趣；（使）（机器）啮合；接合"
+    },
+    {
+      "id": "13-028",
+      "word": "engagement",
+      "start": 46.92,
+      "end": 48.23,
+      "ipa": {
+        "uk": "ɪnˈɡeɪdʒmənt",
+        "us": "ɪnˈɡeɪdʒmənt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an agreement to marry someone; an arrangement to meet someone or do something at a particular time; the act of beginning to fight someone, or a period of time in a war",
+      "zh": "订婚；约定；约会；预约；交战；交火"
+    },
+    {
+      "id": "13-029",
+      "word": "engine",
+      "start": 48.73,
+      "end": 49.86,
+      "ipa": {
+        "uk": "ˈendʒɪn",
+        "us": "ˈendʒɪn"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a machine that uses the energy from liquid fuel or steam to produce movement; the part of a railway train that pulls it along; something that provides power, often economic power, for other things",
+      "zh": "发动机；引擎；机车；火车头；动力；推动力（常指经济动力）"
+    },
+    {
+      "id": "13-030",
+      "word": "enhance",
+      "start": 50.36,
+      "end": 51.76,
+      "ipa": {
+        "uk": "ɪnˈhɑːns",
+        "us": "ɪnˈhæns"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to improve the quality, amount, or strength of something",
+      "zh": "提高；增加；增强；增进"
+    },
+    {
+      "id": "13-031",
+      "word": "enlighten",
+      "start": 52.26,
+      "end": 53.71,
+      "ipa": {
+        "uk": "ɪnˈlaɪtən",
+        "us": "ɪnˈlaɪt̬ən"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to provide someone with information and understanding, or to explain the true facts about something to someone",
+      "zh": "启发；启迪；开导；阐明"
+    },
+    {
+      "id": "13-032",
+      "word": "enlightenment",
+      "start": 54.21,
+      "end": 55.5,
+      "ipa": {
+        "uk": "ɪnˈlaɪtənmənt",
+        "us": "ɪnˈlaɪt̬ənmənt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the state of understanding something; in Hinduism and Buddhism, the highest spiritual state that can be achieved; the period in the 18th century in Europe when many people began to emphasize the importance of science and reason, rather than religion and tradition",
+      "zh": "领悟；启发；开导；（印度教和佛教中的）般若；智慧；觉悟"
+    },
+    {
+      "id": "13-033",
+      "word": "enormous",
+      "start": 56.0,
+      "end": 57.44,
+      "ipa": {
+        "uk": "ɪˈnɔːməs",
+        "us": "əˈnɔːrməs"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "extremely large",
+      "zh": "极大的；巨大的；庞大的"
+    },
+    {
+      "id": "13-034",
+      "word": "enrich",
+      "start": 57.94,
+      "end": 58.92,
+      "ipa": {
+        "uk": "ɪnˈrɪtʃ",
+        "us": "ɪnˈrɪtʃ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to improve the quality of something by adding something else; to make something or someone richer",
+      "zh": "使丰富；使富含；充实；使富有；使富裕"
+    },
+    {
+      "id": "13-035",
+      "word": "enroll",
+      "start": 59.42,
+      "end": 60.54,
+      "ipa": {
+        "uk": "ɪnˈrəʊl",
+        "us": "ɪnˈroʊl"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to put yourself or someone else onto the official list of members of a course, college, or group",
+      "zh": "（使）加入；注册；招（生）；吸收"
+    },
+    {
+      "id": "13-036",
+      "word": "ensue",
+      "start": 61.04,
+      "end": 62.1,
+      "ipa": {
+        "uk": "ɪnˈsjuː",
+        "us": "ɪnˈsuː"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to happen after something else, especially as a result of it",
+      "zh": "（尤指作为结果而）接着发生；继而发生；因而产生"
+    },
+    {
+      "id": "13-037",
+      "word": "entail",
+      "start": 62.6,
+      "end": 63.68,
+      "ipa": {
+        "uk": "ɪnˈteɪl",
+        "us": "ɪnˈteɪl"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to make something necessary, or to involve something",
+      "zh": "使必要；牵涉"
+    },
+    {
+      "id": "13-038",
+      "word": "entertainment",
+      "start": 64.18,
+      "end": 65.37,
+      "ipa": {
+        "uk": "entəˈteɪnmənt",
+        "us": "ent̬ɚˈteɪnmənt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "shows, films, television, or other performances or activities that entertain people, or a performance of this type",
+      "zh": "娱乐；娱乐节目；娱乐表演"
+    },
+    {
+      "id": "13-039",
+      "word": "enthusiasm",
+      "start": 65.87,
+      "end": 67.58,
+      "ipa": {
+        "uk": "ɪnˈθjuːziæzəm",
+        "us": "ɪnˈθuːziæzəm"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a feeling of energetic interest in a particular subject or activity and an eagerness to be involved in it; a subject or activity that interests you very much",
+      "zh": "巨大兴趣；热情；热忱；热心；激发热情的事物；热衷的活动"
+    },
+    {
+      "id": "13-040",
+      "word": "enthusiastic",
+      "start": 68.08,
+      "end": 69.53,
+      "ipa": {
+        "uk": "ɪnˌθjuːziˈæstɪk",
+        "us": "ɪnˌθuːziˈæstɪk"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "showing enthusiasm",
+      "zh": "热心的；热情的；热衷的"
+    },
+    {
+      "id": "13-041",
+      "word": "entitle",
+      "start": 70.03,
+      "end": 71.15,
+      "ipa": {
+        "uk": "ɪnˈtaɪtəl",
+        "us": "ɪnˈtaɪt̬əl"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to give someone the right to do or have something; to give a title to a book, film, etc.",
+      "zh": "给予权利；使符合资格；给…命名；给…题名"
+    },
+    {
+      "id": "13-042",
+      "word": "entity",
+      "start": 71.65,
+      "end": 72.94,
+      "ipa": {
+        "uk": "ˈentɪti",
+        "us": "ˈent̬ət̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "something that exists apart from other things, having its own independent existence",
+      "zh": "实体；独立存在体"
+    },
+    {
+      "id": "13-043",
+      "word": "entrepreneur",
+      "start": 73.44,
+      "end": 75.38,
+      "ipa": {
+        "uk": "ˌɒntrəprəˈnɜːr",
+        "us": "ˌɑːntrəprəˈnɝː"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "someone who starts their own business, especially when this involves seeing a new opportunity",
+      "zh": "（尤指涉及风险的）企业家；创业者"
+    },
+    {
+      "id": "13-044",
+      "word": "environment",
+      "start": 75.88,
+      "end": 77.32,
+      "ipa": {
+        "uk": "ɪnˈvaɪrənmənt",
+        "us": "ɪnˈvaɪrənmənt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the air, water, and land in or on which people, animals, and plants live; the conditions that you live or work in and the way that they influence how you feel or how effectively you can work",
+      "zh": "自然环境；环境；周围状况"
+    },
+    {
+      "id": "13-045",
+      "word": "envisage",
+      "start": 77.82,
+      "end": 79.16,
+      "ipa": {
+        "uk": "ɪnˈvɪzɪdʒ",
+        "us": "ɪnˈvɪzɪdʒ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to imagine or expect something in the future, especially something good; to form a mental picture of something or someone you have never seen",
+      "zh": "设想；展望；预计；想象"
+    },
+    {
+      "id": "13-046",
+      "word": "epoch",
+      "start": 79.66,
+      "end": 81.37,
+      "ipa": {
+        "uk": "ˈiːpɒk",
+        "us": "ˈepək"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a long period of time, especially one in which there are new developments and great change",
+      "zh": "（尤指出现新进步和大变革的）时代；纪元；时期"
+    },
+    {
+      "id": "13-047",
+      "word": "equality",
+      "start": 81.87,
+      "end": 83.19,
+      "ipa": {
+        "uk": "iˈkwɒləti",
+        "us": "iˈkwɑːlət̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the right of different groups of people to have a similar social position and receive the same treatment",
+      "zh": "（社会地位、待遇上的）平等；均等"
+    },
+    {
+      "id": "13-048",
+      "word": "equator",
+      "start": 83.69,
+      "end": 84.9,
+      "ipa": {
+        "uk": "ɪˈkweɪtər",
+        "us": "ɪˈkweɪt̬ɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an imaginary line drawn around the middle of the earth an equal distance from the North Pole and the South Pole",
+      "zh": "赤道"
+    },
+    {
+      "id": "13-049",
+      "word": "equip",
+      "start": 85.4,
+      "end": 86.57,
+      "ipa": {
+        "uk": "ɪˈkwɪp",
+        "us": "ɪˈkwɪp"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to provide a person or a place with objects that are necessary for a particular purpose; to give someone the skills needed to do a particular thing",
+      "zh": "装备；配备；使有准备；使有能力；训练"
+    },
+    {
+      "id": "13-050",
+      "word": "equivalent",
+      "start": 87.07,
+      "end": 88.51,
+      "ipa": {
+        "uk": "ɪˈkwɪvələnt",
+        "us": "ɪˈkwɪvələnt"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "having the same amount, value, purpose, qualities, etc.; something that has the same amount, value, purpose, qualities, etc. as something else",
+      "zh": "等值的；相等的；等同的；等值；相等；等同"
+    },
+    {
+      "id": "13-051",
+      "word": "erect",
+      "start": 89.01,
+      "end": 90.3,
+      "ipa": {
+        "uk": "ɪˈrekt",
+        "us": "ɪˈrekt"
+      },
+      "pos": [
+        "verb",
+        "adjective"
+      ],
+      "en": "to build a building, wall, or other structure; to raise something to a vertical position; in a position with your back and neck straight",
+      "zh": "建立；建造；竖立；使直立；（腰板）直的；昂首挺胸的"
+    },
+    {
+      "id": "13-052",
+      "word": "erosion",
+      "start": 90.8,
+      "end": 92.24,
+      "ipa": {
+        "uk": "ɪˈrəʊʒən",
+        "us": "ɪˈroʊʒən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the fact of soil, stone, etc. being gradually damaged and removed by the waves, rain, or wind; the fact of a good quality or situation being gradually lost or destroyed",
+      "zh": "侵蚀；腐蚀；磨损；削弱；逐步的破坏"
+    },
+    {
+      "id": "13-053",
+      "word": "erroneous",
+      "start": 92.74,
+      "end": 94.43,
+      "ipa": {
+        "uk": "ɪˈrəʊniəs",
+        "us": "əˈroʊniəs"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "wrong or false",
+      "zh": "错误的；不正确的"
+    },
+    {
+      "id": "13-054",
+      "word": "erupt",
+      "start": 94.93,
+      "end": 95.96,
+      "ipa": {
+        "uk": "ɪˈrʌpt",
+        "us": "ɪˈrʌpt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "When a volcano erupts, it explodes and flames and rocks come out of it.; to start suddenly and violently; to suddenly express your feelings in a noisy way",
+      "zh": "（火山）喷发；爆发；突然发生；（感情的）爆发；剧烈地表达（感情）"
+    },
+    {
+      "id": "13-055",
+      "word": "escort",
+      "start": 96.46,
+      "end": 97.53,
+      "ipa": {
+        "uk": "ɪˈskɔːt",
+        "us": "esˈkɔːrt"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to go with a person or vehicle, especially to make certain that he, she, or it leaves or arrives safely; to go with someone and show them a place; to go to a social event with someone, especially a person of a different gender",
+      "zh": "（尤指为了确保某人安全到达或离开某地）护卫；护送；押送；陪伴；陪送；陪同"
+    },
+    {
+      "id": "13-056",
+      "word": "essence",
+      "start": 98.03,
+      "end": 99.19,
+      "ipa": {
+        "uk": "ˈesəns",
+        "us": "ˈesəns"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the basic or most important idea or quality of something; relating to the most important characteristics or ideas of something; to be the most important thing",
+      "zh": "本质；实质；要素"
+    },
+    {
+      "id": "13-057",
+      "word": "essential",
+      "start": 99.69,
+      "end": 100.72,
+      "ipa": {
+        "uk": "ɪˈsenʃəl",
+        "us": "ɪˈsenʃəl"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "necessary or needed; a basic thing that you cannot live without",
+      "zh": "必要的；必不可少的；必需品；不可缺少的东西"
+    },
+    {
+      "id": "13-058",
+      "word": "establish",
+      "start": 101.22,
+      "end": 102.65,
+      "ipa": {
+        "uk": "ɪˈstæblɪʃ",
+        "us": "ɪˈstæblɪʃ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to start a company or organization that will continue for a long time; to start having a relationship with, or communicating with another person, company, country, or organization; to cause something or someone to be accepted in or familiar with a place, position, etc.",
+      "zh": "建立；设立；创立；与…建立关系；与…开始往来；使得到承认"
+    },
+    {
+      "id": "13-059",
+      "word": "estate",
+      "start": 103.15,
+      "end": 104.63,
+      "ipa": {
+        "uk": "ɪˈsteɪt",
+        "us": "ɪˈsteɪt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a large area of land in the country that is owned by a family or an organization and is often used for growing crops or raising animals; everything that a person owns when they die; a group of houses or factories built in a planned way",
+      "zh": "（位于乡村的）大片私有土地；庄园；种植园；（个人死后留下的全部）财产；遗产；（按规划建造的）住宅区"
+    },
+    {
+      "id": "13-060",
+      "word": "esthetic",
+      "start": 105.13,
+      "end": 106.55,
+      "ipa": {
+        "uk": "esˈθetɪk",
+        "us": "esˈθet̬ɪk"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "relating to the enjoyment or study of beauty; An aesthetic object or a work of art is one that shows great beauty.",
+      "zh": "美感的；审美的；美学的；美的；艺术的"
+    },
+    {
+      "id": "13-061",
+      "word": "estimate",
+      "start": 107.05,
+      "end": 108.26,
+      "ipa": {
+        "uk": "ˈestɪmeɪt",
+        "us": "ˈestəmeɪt"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to guess or calculate the cost, size, value, etc. of something; a guess of what the size, value, amount, cost, etc. of something might be",
+      "zh": "估计；估算；估价"
+    },
+    {
+      "id": "13-062",
+      "word": "estimate",
+      "start": 108.76,
+      "end": 110.06,
+      "ipa": {
+        "uk": "ˈestɪmət",
+        "us": "ˈestəmət"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to guess or calculate the cost, size, value, etc. of something; a guess of what the size, value, amount, cost, etc. of something might be",
+      "zh": "估计；估算；估价"
+    },
+    {
+      "id": "13-063",
+      "word": "eternal",
+      "start": 110.56,
+      "end": 111.74,
+      "ipa": {
+        "uk": "ɪˈtɜːnəl",
+        "us": "ɪˈtɝːnəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "lasting forever or for a very long time",
+      "zh": "永远的；永恒的；长期的"
+    },
+    {
+      "id": "13-064",
+      "word": "ethnic",
+      "start": 112.24,
+      "end": 113.64,
+      "ipa": {
+        "uk": "ˈeθnɪk",
+        "us": "ˈeθnɪk"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "relating or belonging to a group of people who can be seen as distinct (= different) because they have a shared culture, tradition, language, history, etc.; seen as different or interesting because of coming from a culture or tradition that is not Western; an offensive word for a person belonging to an ethnic minority (= a group of people living in a country where most people are from a different group)",
+      "zh": "民族的；种族的；异族的；具有民族特色的；异国风味的；少数民族的一员"
+    },
+    {
+      "id": "13-065",
+      "word": "evaluate",
+      "start": 114.14,
+      "end": 115.57,
+      "ipa": {
+        "uk": "ɪˈvæljueɪt",
+        "us": "ɪˈvæljueɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to judge or calculate the quality, importance, amount, or value of something",
+      "zh": "评估；评价；估值"
+    },
+    {
+      "id": "13-066",
+      "word": "evidence",
+      "start": 116.07,
+      "end": 117.27,
+      "ipa": {
+        "uk": "ˈevɪdəns",
+        "us": "ˈevədəns"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "one or more reasons for believing that something is or is not true",
+      "zh": "证据；证明"
+    },
+    {
+      "id": "13-067",
+      "word": "evident",
+      "start": 117.77,
+      "end": 119.02,
+      "ipa": {
+        "uk": "ˈevɪdənt",
+        "us": "ˈevədənt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "easily seen or understood",
+      "zh": "显而易见的；明白的；明显的"
+    },
+    {
+      "id": "13-068",
+      "word": "evil",
+      "start": 119.52,
+      "end": 120.54,
+      "ipa": {
+        "uk": "ˈiːvəl",
+        "us": "ˈiːvəl"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "morally bad, cruel, or very unpleasant; If the weather or a smell is evil, it is very unpleasant.; something that is very bad and harmful",
+      "zh": "道德败坏的；邪恶的；恶毒的；讨厌的；天气或气味讨厌的；令人不舒服的"
+    },
+    {
+      "id": "13-069",
+      "word": "evoke",
+      "start": 121.04,
+      "end": 121.97,
+      "ipa": {
+        "uk": "ɪˈvəʊk",
+        "us": "ɪˈvoʊk"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to make someone remember something or feel an emotion",
+      "zh": "引起；唤起（记忆或感情）"
+    },
+    {
+      "id": "13-070",
+      "word": "evolution",
+      "start": 122.47,
+      "end": 123.87,
+      "ipa": {
+        "uk": "ˌiːvəˈluːʃən",
+        "us": "ˌiːvəˈluːʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the way in which living things change and develop over millions of years; a gradual process of change and development",
+      "zh": "演化；进化；发展；演变"
+    },
+    {
+      "id": "13-071",
+      "word": "exaggerate",
+      "start": 124.37,
+      "end": 125.79,
+      "ipa": {
+        "uk": "ɪɡˈzædʒəreɪt",
+        "us": "ɪɡˈzædʒəreɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to make something seem larger, more important, better, or worse than it really is",
+      "zh": "夸张；夸大；对…言过其实"
+    },
+    {
+      "id": "13-072",
+      "word": "exaggeration",
+      "start": 126.29,
+      "end": 127.79,
+      "ipa": {
+        "uk": "ɪɡˌzædʒəˈreɪʃən",
+        "us": "ɪɡˌzædʒəˈreɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the fact of making something seem larger, more important, better, or worse than it really is",
+      "zh": "夸张；夸大；言过其实"
+    },
+    {
+      "id": "13-073",
+      "word": "exceed",
+      "start": 128.29,
+      "end": 129.32,
+      "ipa": {
+        "uk": "ɪkˈsiːd",
+        "us": "ɪkˈsiːd"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to be greater than a number or amount, or to go past an allowed limit",
+      "zh": "超过；超出（数量）；超越（规定的范围）"
+    },
+    {
+      "id": "13-074",
+      "word": "exceedingly",
+      "start": 129.82,
+      "end": 131.14,
+      "ipa": {
+        "uk": "ɪkˈsiːdɪŋli",
+        "us": "ɪkˈsiːdɪŋli"
+      },
+      "pos": [
+        "adverb"
+      ],
+      "en": "to a very great degree",
+      "zh": "非常；特别；极其"
+    },
+    {
+      "id": "13-075",
+      "word": "exception",
+      "start": 131.64,
+      "end": 132.67,
+      "ipa": {
+        "uk": "ɪkˈsepʃən",
+        "us": "ɪkˈsepʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "someone or something that is not included in a rule, group, or list or that does not behave in the expected way; to not treat someone or something according to the usual rules; to be offended or made angry by something or someone",
+      "zh": "除外的人；例外的事物"
+    },
+    {
+      "id": "13-076",
+      "word": "exceptional",
+      "start": 133.17,
+      "end": 134.4,
+      "ipa": {
+        "uk": "ɪkˈsepʃənəl",
+        "us": "ɪkˈsepʃənəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "much greater than usual, especially in skill, intelligence, quality, etc.",
+      "zh": "（尤指在技能、才智、品质等方面）卓越的；杰出的；不同凡响的"
+    },
+    {
+      "id": "13-077",
+      "word": "excess",
+      "start": 134.9,
+      "end": 135.66,
+      "ipa": {
+        "uk": "ɪkˈses",
+        "us": "ɪkˈses"
+      },
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "en": "an amount that is more than acceptable, expected, or reasonable; actions far past the limit of what is acceptable; a part of the cost of an accident, injury, etc. that you agree to pay yourself when you buy insurance",
+      "zh": "过分；过量；过度；（保险的）免赔款；自负款；过多的"
+    },
+    {
+      "id": "13-078",
+      "word": "excess",
+      "start": 136.16,
+      "end": 137.38,
+      "ipa": {
+        "uk": "ˈekses",
+        "us": "ˈekses"
+      },
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "en": "an amount that is more than acceptable, expected, or reasonable; actions far past the limit of what is acceptable; a part of the cost of an accident, injury, etc. that you agree to pay yourself when you buy insurance",
+      "zh": "过分；过量；过度；（保险的）免赔款；自负款；过多的"
+    },
+    {
+      "id": "13-079",
+      "word": "excessive",
+      "start": 137.88,
+      "end": 139.08,
+      "ipa": {
+        "uk": "ekˈsesɪv",
+        "us": "ekˈsesɪv"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "too much",
+      "zh": "过分的；过度的；过多的"
+    },
+    {
+      "id": "13-080",
+      "word": "exchange",
+      "start": 139.58,
+      "end": 140.81,
+      "ipa": {
+        "uk": "ɪksˈtʃeɪndʒ",
+        "us": "ɪksˈtʃeɪndʒ"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "the act of giving something to someone and them giving you something else; a short conversation or argument; an arrangement in which students from one country go to stay with students from another country",
+      "zh": "交换；互换；交流；（短暂的）交谈；对话；争吵"
+    },
+    {
+      "id": "13-081",
+      "word": "exclaim",
+      "start": 141.31,
+      "end": 142.51,
+      "ipa": {
+        "uk": "ɪkˈskleɪm",
+        "us": "ɪkˈskleɪm"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to say or shout something suddenly because of surprise, fear, pleasure, etc.",
+      "zh": "（因吃惊、害怕、喜悦等）呼喊；惊叫"
+    },
+    {
+      "id": "13-082",
+      "word": "exclude",
+      "start": 143.01,
+      "end": 144.57,
+      "ipa": {
+        "uk": "ɪkˈskluːd",
+        "us": "ɪkˈskluːd"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to prevent someone or something from entering a place or taking part in an activity; to intentionally not include something; to decide that something is not true or possible",
+      "zh": "阻止…进入；把…排斥在外；（有意地）不包括；排除…；不考虑…；认为…不可能"
+    },
+    {
+      "id": "13-083",
+      "word": "exclusive",
+      "start": 145.07,
+      "end": 146.68,
+      "ipa": {
+        "uk": "ɪkˈskluːsɪv",
+        "us": "ɪkˈskluːsɪv"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "limited to only one person or group of people; expensive and only for people who are rich or of a high social class; not including something",
+      "zh": "专用的；专有的；独有的；独占的；昂贵的；高档的"
+    },
+    {
+      "id": "13-084",
+      "word": "excursion",
+      "start": 147.18,
+      "end": 148.54,
+      "ipa": {
+        "uk": "ɪkˈskɜːʃən",
+        "us": "ɪkˈskɝːʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a short journey usually made for pleasure, often by a group of people; a short involvement in a new activity",
+      "zh": "（常指结伴同行的）远足；短途旅行"
+    },
+    {
+      "id": "13-085",
+      "word": "execute",
+      "start": 149.04,
+      "end": 150.34,
+      "ipa": {
+        "uk": "ˈeksɪkjuːt",
+        "us": "ˈeksəkjuːt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to kill someone as a legal punishment; to do or perform something, especially in a planned way; If you execute someone's will, you deal with that person's money, property, etc., according to the instructions in it",
+      "zh": "（依法）处决；处死；（尤指有计划地）实施；履行；表演"
+    },
+    {
+      "id": "13-086",
+      "word": "execution",
+      "start": 150.84,
+      "end": 152.4,
+      "ipa": {
+        "uk": "ˌeksɪˈkjuːʃən",
+        "us": "ˌeksəˈkjuːʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the legal punishment of killing someone; the act of doing or performing something, especially in a planned way",
+      "zh": "（依法进行的）处决；处死；（尤指有计划的）实行；履行；表演"
+    },
+    {
+      "id": "13-087",
+      "word": "executive",
+      "start": 152.9,
+      "end": 154.46,
+      "ipa": {
+        "uk": "ɪɡˈzekjətɪv",
+        "us": "ɪɡˈzekjət̬ɪv"
+      },
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "en": "someone in a high position, especially in business, who makes decisions and puts them into action; the part of a government that is responsible for making certain that laws and decisions are put into action; a group of people who run a business or an organization",
+      "zh": "（尤指商业机构中的）行政主管；经理；（政府）行政部门；（公司或组织的）执行委员会；领导层；决策的"
+    },
+    {
+      "id": "13-088",
+      "word": "exemplary",
+      "start": 154.96,
+      "end": 156.28,
+      "ipa": {
+        "uk": "ɪɡˈzempləri",
+        "us": "ɪɡˈzemplɚi"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "very good and suitable to be copied by other people; An exemplary punishment is severe and intended as a warning to others.",
+      "zh": "优异的；值得效仿的；（可作）楷模的；（处罚）惩戒性的"
+    },
+    {
+      "id": "13-089",
+      "word": "exemplify",
+      "start": 156.78,
+      "end": 158.33,
+      "ipa": {
+        "uk": "ɪɡˈzemplɪfaɪ",
+        "us": "ɪɡˈzempləfaɪ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to be or give a typical example of something",
+      "zh": "作为…的典范（或范例、典型、榜样等）；举例说明"
+    },
+    {
+      "id": "13-090",
+      "word": "exempt",
+      "start": 158.83,
+      "end": 160.1,
+      "ipa": {
+        "uk": "ɪɡˈzempt",
+        "us": "ɪɡˈzempt"
+      },
+      "pos": [
+        "verb",
+        "adjective"
+      ],
+      "en": "to excuse someone or something from a duty, payment, etc.; with special permission not to do or pay something",
+      "zh": "免除；豁免（责任、付款等）；被免除（义务或付款）的；被豁免的"
+    },
+    {
+      "id": "13-091",
+      "word": "exert",
+      "start": 160.6,
+      "end": 161.85,
+      "ipa": {
+        "uk": "ɪɡˈzɜːt",
+        "us": "ɪɡˈzɝːt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to use something such as authority, power, influence, etc. in order to make something happen; to make a mental or physical effort",
+      "zh": "运用；行使（权威、权力等）；施加（影响等）；用力；尽力；努力"
+    },
+    {
+      "id": "13-092",
+      "word": "exhaust",
+      "start": 162.35,
+      "end": 163.76,
+      "ipa": {
+        "uk": "ɪɡˈzɔːst",
+        "us": "ɪɡˈzɑːst"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to make someone extremely tired; to use something completely; the waste gas from an engine, especially a car's, or the pipe the gas flows through",
+      "zh": "使精疲力竭；使疲惫不堪；用完；花光；耗尽；（引擎排出的）废气"
+    },
+    {
+      "id": "13-093",
+      "word": "exhibit",
+      "start": 164.26,
+      "end": 165.31,
+      "ipa": {
+        "uk": "ɪɡˈzɪbɪt",
+        "us": "ɪɡˈzɪbɪt"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to show something publicly; an object that is shown to the public in a museum, etc.; a collection of objects that is shown to the public in a museum, etc.",
+      "zh": "展出；展览；展示；展品；展出物；陈列品"
+    },
+    {
+      "id": "13-094",
+      "word": "exile",
+      "start": 165.81,
+      "end": 167.01,
+      "ipa": {
+        "uk": "ˈeksaɪl",
+        "us": "ˈeksaɪl"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "the condition of someone being sent or kept away from their own country, village, etc., especially for political reasons; a person who is sent or kept away from their own country, etc.; to send someone away from their own country, village, etc., especially for political reasons",
+      "zh": "（尤指出于政治原因的）流放；放逐；流亡；被流放者；流亡者"
+    },
+    {
+      "id": "13-095",
+      "word": "existence",
+      "start": 167.51,
+      "end": 169.15,
+      "ipa": {
+        "uk": "ɪɡˈzɪstəns",
+        "us": "ɪɡˈzɪstəns"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the fact of something or someone existing; a particular way of life",
+      "zh": "存在；实有；生活；生活方式"
+    }
+  ],
+  "retired": []
+}

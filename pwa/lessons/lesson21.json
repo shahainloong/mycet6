@@ -1,0 +1,1243 @@
+{
+  "lesson": 21,
+  "title": "Lesson 21",
+  "audio": "lesson21.mp3",
+  "duration": 140.43,
+  "words": [
+    {
+      "id": "21-001",
+      "word": "mat",
+      "start": 0.0,
+      "end": 0.79,
+      "ipa": {
+        "uk": "mæt",
+        "us": "mæt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a small piece of strong material that covers and protects part of a floor; a small piece of cloth, cardboard, or plastic that is put on a surface such as a table to protect it; a piece of thick rubber or other soft material used in some sports for people to lie on or fall onto",
+      "zh": "地垫；桌垫；衬垫；（体育运动中用的）垫子；药物辅助治疗（medication assisted treatment 的缩写）"
+    },
+    {
+      "id": "21-002",
+      "word": "mutter",
+      "start": 1.29,
+      "end": 2.31,
+      "ipa": {
+        "uk": "ˈmʌtər",
+        "us": "ˈmʌt̬ɚ"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to speak quietly and in a low voice that is not easy to hear, often when you are worried or complaining about something; (the sound of) words being said very quietly; a complaint that is made to only a few people",
+      "zh": "嘟囔；咕哝；低语（声）；嘀咕；私下抱怨"
+    },
+    {
+      "id": "21-003",
+      "word": "mutual",
+      "start": 2.81,
+      "end": 3.99,
+      "ipa": {
+        "uk": "ˈmjuːtʃuəl",
+        "us": "ˈmjuːtʃuəl"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "(of two or more people or groups) feeling the same emotion, or doing the same thing to or for each other; a financial organization that is owned by its members, rather than by shareholders",
+      "zh": "相互的；彼此的；共同的；共有的；互惠机构（由成员而不是持股人拥有的金融机构）"
+    },
+    {
+      "id": "21-004",
+      "word": "myth",
+      "start": 4.49,
+      "end": 5.58,
+      "ipa": {
+        "uk": "mɪθ",
+        "us": "mɪθ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an ancient story or set of stories, especially explaining the early history of a group of people or about natural events and facts; a commonly believed but false idea",
+      "zh": "神话；普遍但却错误的看法；无根据的观念"
+    },
+    {
+      "id": "21-005",
+      "word": "naive",
+      "start": 6.08,
+      "end": 7.4,
+      "ipa": {
+        "uk": "naɪˈiːv",
+        "us": "naɪˈiːv"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "too willing to believe that someone is telling the truth, that people's intentions in general are good, or that life is simple and fair. People are often naive because they are young and/or have not had much experience of life",
+      "zh": "轻信的；天真的；幼稚的"
+    },
+    {
+      "id": "21-006",
+      "word": "napkin",
+      "start": 7.9,
+      "end": 9.13,
+      "ipa": {
+        "uk": "ˈnæpkɪn",
+        "us": "ˈnæpkɪn"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a small square piece of cloth or paper, used while you are eating to protect your clothes or to clean your mouth or fingers",
+      "zh": "餐巾；餐巾纸"
+    },
+    {
+      "id": "21-007",
+      "word": "narrative",
+      "start": 9.63,
+      "end": 11.04,
+      "ipa": {
+        "uk": "ˈnærətɪv",
+        "us": "ˈnerət̬ɪv"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a story or a description of a series of events; a particular way of explaining or understanding events",
+      "zh": "故事；叙述；（对事件的特定的）陈述"
+    },
+    {
+      "id": "21-008",
+      "word": "nasty",
+      "start": 11.54,
+      "end": 12.75,
+      "ipa": {
+        "uk": "ˈnɑːsti",
+        "us": "ˈnæsti"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "bad or very unpleasant; unkind; dangerous or violent",
+      "zh": "糟糕的；令人不快的；让人讨厌的；不友善的；恶意的；危险的"
+    },
+    {
+      "id": "21-009",
+      "word": "navigation",
+      "start": 13.25,
+      "end": 14.66,
+      "ipa": {
+        "uk": "ˌnævɪˈɡeɪʃən",
+        "us": "ˌnævəˈɡeɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the act of directing a ship, aircraft, etc. from one place to another, or the science of finding a way from one place to another; the act of moving around a website or computer screen, or between websites or screens",
+      "zh": "领航（术）；导航（术）；浏览；访问（网站）"
+    },
+    {
+      "id": "21-010",
+      "word": "necessitate",
+      "start": 15.16,
+      "end": 16.4,
+      "ipa": {
+        "uk": "nəˈsesɪteɪt",
+        "us": "nəˈsesəteɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to cause something to be needed, or to make something necessary",
+      "zh": "使成为必需；使成为必要"
+    },
+    {
+      "id": "21-011",
+      "word": "negative",
+      "start": 16.9,
+      "end": 18.11,
+      "ipa": {
+        "uk": "ˈneɡətɪv",
+        "us": "ˈneɡət̬ɪv"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "expressing \"no\"; A negative sentence or phrase is one that contains a word such as \"not\", \"no\", \"never\", or \"nothing\".; not expecting good things, or likely to consider only the bad side of a situation",
+      "zh": "否定的；拒绝的；（句子或短语）否定的；否定式的；负面的；消极的"
+    },
+    {
+      "id": "21-012",
+      "word": "neglect",
+      "start": 18.61,
+      "end": 19.83,
+      "ipa": {
+        "uk": "nɪˈɡlekt",
+        "us": "nɪˈɡlekt"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to not give enough care or attention to people or things that are your responsibility; to not do something, often because you forget; a situation in which you do not give enough care or attention to someone or something, or the state of not receiving enough care or attention",
+      "zh": "疏于照管；忽视；疏忽"
+    },
+    {
+      "id": "21-013",
+      "word": "negligible",
+      "start": 20.33,
+      "end": 21.63,
+      "ipa": {
+        "uk": "ˈneɡlɪdʒəbəl",
+        "us": "ˈneɡlədʒəbəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "too slight or small in amount to be of importance",
+      "zh": "微不足道的；可忽略的；不重要的"
+    },
+    {
+      "id": "21-014",
+      "word": "negotiate",
+      "start": 22.13,
+      "end": 23.63,
+      "ipa": {
+        "uk": "nəˈɡəʊʃieɪt",
+        "us": "nəˈɡoʊʃieɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to have formal discussions with someone in order to reach an agreement with them; to manage to travel along a difficult route; to deal with something difficult",
+      "zh": "（就…）谈判；（就…）磋商；设法穿过；越过（难走的路段）；解决（难题）"
+    },
+    {
+      "id": "21-015",
+      "word": "neutral",
+      "start": 24.13,
+      "end": 25.07,
+      "ipa": {
+        "uk": "ˈnjuːtrəl",
+        "us": "ˈnuːtrəl"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "not saying or doing anything that would encourage or help any of the groups involved in an argument or war; A neutral ground or field is a sports stadium that does not belong to either of the two teams taking part in a competition or game.; having features or characteristics that are not easily noticed",
+      "zh": "中立的；不偏不倚的；（体育比赛）中立场地；不引人注意的；空档；不活动"
+    },
+    {
+      "id": "21-016",
+      "word": "nickel",
+      "start": 25.57,
+      "end": 26.6,
+      "ipa": {
+        "uk": "ˈnɪkəl",
+        "us": "ˈnɪkəl"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a chemical element that is a silver-white metal; a US or Canadian coin worth five cents",
+      "zh": "镍；（美国或加拿大的）5分镍币"
+    },
+    {
+      "id": "21-017",
+      "word": "nickname",
+      "start": 27.1,
+      "end": 28.21,
+      "ipa": {
+        "uk": "ˈnɪkneɪm",
+        "us": "ˈnɪkneɪm"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an informal name for someone or something, especially a name that you are called by your friends or family, usually based on your real name or your character",
+      "zh": "外号；绰号；诨名"
+    },
+    {
+      "id": "21-018",
+      "word": "nil",
+      "start": 28.71,
+      "end": 29.64,
+      "ipa": {
+        "uk": "nɪl",
+        "us": "nɪl"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "nothing",
+      "zh": "无；零"
+    },
+    {
+      "id": "21-019",
+      "word": "nominal",
+      "start": 30.14,
+      "end": 31.14,
+      "ipa": {
+        "uk": "ˈnɒmɪnəl",
+        "us": "ˈnɑːmənəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "in name or thought but not in fact or not as things really are; A nominal amount of money is very small compared to an expected price or value.; relating to a noun",
+      "zh": "名义上的；有名无实的；（金额）微不足道的；象征性的；和名词有关的"
+    },
+    {
+      "id": "21-020",
+      "word": "nominate",
+      "start": 31.64,
+      "end": 33.13,
+      "ipa": {
+        "uk": "ˈnɒmɪneɪt",
+        "us": "ˈnɑːməneɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to officially suggest someone for an election, job, position, or honour; to say officially that a film, song, programme, etc. will be included in a competition for a prize; to officially choose someone for a job or to do something",
+      "zh": "（为选举、工作、职位或荣誉）提名；推荐；提名（电影、歌曲、节目等）；任命；指定"
+    },
+    {
+      "id": "21-021",
+      "word": "nonetheless",
+      "start": 33.63,
+      "end": 35.19,
+      "ipa": {
+        "uk": "ˌnʌnðəˈles",
+        "us": "ˌnʌnðəˈles"
+      },
+      "pos": [
+        "adverb"
+      ],
+      "en": "despite what has just been said or done",
+      "zh": "然而；但是；尽管"
+    },
+    {
+      "id": "21-022",
+      "word": "norm",
+      "start": 35.69,
+      "end": 36.79,
+      "ipa": {
+        "uk": "nɔːm",
+        "us": "nɔːrm"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an accepted standard or a way of behaving or doing things that most people agree with; a situation or type of behaviour that is expected and considered to be typical",
+      "zh": "行为准则；规范；常态；正常行为"
+    },
+    {
+      "id": "21-023",
+      "word": "notable",
+      "start": 37.29,
+      "end": 38.36,
+      "ipa": {
+        "uk": "ˈnəʊtəbəl",
+        "us": "ˈnoʊt̬əbəl"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "important and deserving attention, because of being very good or interesting; an important or famous person",
+      "zh": "显要的；显著的；值得注意的；显要人物；名流"
+    },
+    {
+      "id": "21-024",
+      "word": "notation",
+      "start": 38.86,
+      "end": 40.0,
+      "ipa": {
+        "uk": "nəʊˈteɪʃən",
+        "us": "noʊˈteɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a system of written symbols used especially in mathematics or to represent musical notes",
+      "zh": "（尤指数学中或用于表示音符的）符号系统；数学符号；音乐符号"
+    },
+    {
+      "id": "21-025",
+      "word": "notification",
+      "start": 40.5,
+      "end": 41.86,
+      "ipa": {
+        "uk": "ˌnəʊtɪfɪˈkeɪʃən",
+        "us": "ˌnoʊt̬əfəˈkeɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the act of telling someone officially about something, or a document, etc. that does this; a message that is automatically sent to you on your mobile phone or computer",
+      "zh": "通知（书）；通告；告示；（提醒社交媒体账号上有更新的）通知信息"
+    },
+    {
+      "id": "21-026",
+      "word": "notify",
+      "start": 42.36,
+      "end": 43.69,
+      "ipa": {
+        "uk": "ˈnəʊtɪfaɪ",
+        "us": "ˈnoʊt̬əfaɪ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to tell someone officially about something",
+      "zh": "（正式）通知；告知"
+    },
+    {
+      "id": "21-027",
+      "word": "notion",
+      "start": 44.19,
+      "end": 45.12,
+      "ipa": {
+        "uk": "ˈnəʊʃən",
+        "us": "ˈnoʊʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a belief or idea; cloth, pins, thread, etc. used for sewing, or a shop or a department of a large store that sells these",
+      "zh": "观念；看法"
+    },
+    {
+      "id": "21-028",
+      "word": "notorious",
+      "start": 45.62,
+      "end": 46.93,
+      "ipa": {
+        "uk": "nəʊˈtɔːriəs",
+        "us": "noʊˈtɔːriəs"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "famous for something bad",
+      "zh": "臭名昭著的；声名狼藉的"
+    },
+    {
+      "id": "21-029",
+      "word": "notwithstanding",
+      "start": 47.43,
+      "end": 48.81,
+      "ipa": {
+        "uk": "ˌnɒtwɪðˈstændɪŋ",
+        "us": "ˌnɑːtwɪðˈstændɪŋ"
+      },
+      "pos": [
+        "preposition",
+        "adverb"
+      ],
+      "en": "despite the fact or thing mentioned",
+      "zh": "尽管"
+    },
+    {
+      "id": "21-030",
+      "word": "nourish",
+      "start": 49.31,
+      "end": 50.85,
+      "ipa": {
+        "uk": "ˈnʌrɪʃ",
+        "us": "ˈnɝːɪʃ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to provide people or living things with food in order to make them grow and keep them healthy; If you nourish a feeling, belief, or plan, you think about it a lot and encourage it.",
+      "zh": "养育；滋养；培养；助长；支持；鼓励"
+    },
+    {
+      "id": "21-031",
+      "word": "novelty",
+      "start": 51.35,
+      "end": 52.68,
+      "ipa": {
+        "uk": "ˈnɒvəlti",
+        "us": "ˈnɑːvəlt̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the quality of being new and unusual; something that has not been experienced before and so is interesting; a cheap unusual object such as a small toy, often given as a present",
+      "zh": "新颖；新奇；新奇的事物；（常作为礼物赠送的）新奇廉价的物品"
+    },
+    {
+      "id": "21-032",
+      "word": "nuisance",
+      "start": 53.18,
+      "end": 54.29,
+      "ipa": {
+        "uk": "ˈnjuːsəns",
+        "us": "ˈnuːsəns"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "something or someone that annoys you or causes trouble for you; to cause trouble or to annoy other people",
+      "zh": "恼人的事物（或人）；麻烦的事物（或人）"
+    },
+    {
+      "id": "21-033",
+      "word": "numerical",
+      "start": 54.79,
+      "end": 56.13,
+      "ipa": {
+        "uk": "njuːˈmerɪkəl",
+        "us": "nuːˈmerɪkəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "involving or expressed in numbers",
+      "zh": "数字的；以数字表示的"
+    },
+    {
+      "id": "21-034",
+      "word": "numerous",
+      "start": 56.63,
+      "end": 57.75,
+      "ipa": {
+        "uk": "ˈnjuːmərəs",
+        "us": "ˈnuːmərəs"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "many",
+      "zh": "许多的；大量的"
+    },
+    {
+      "id": "21-035",
+      "word": "nurture",
+      "start": 58.25,
+      "end": 59.43,
+      "ipa": {
+        "uk": "ˈnɜːtʃər",
+        "us": "ˈnɝːtʃɚ"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to take care of, feed, and protect someone or something, especially young children or plants, and help him, her, or it to develop; to help a plan or a person to develop and be successful; to have a particular emotion, plan, or idea for a long time",
+      "zh": "养育；培育（尤指幼儿或植物）；促进；扶助；培养；（长期）怀有"
+    },
+    {
+      "id": "21-036",
+      "word": "nutrition",
+      "start": 59.93,
+      "end": 61.17,
+      "ipa": {
+        "uk": "njuːˈtrɪʃən",
+        "us": "nuːˈtrɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the substances that you take into your body as food and the way that they influence your health; the process of taking in and using food, or the scientific study of this",
+      "zh": "营养物质；营养；滋养；营养（学）"
+    },
+    {
+      "id": "21-037",
+      "word": "oak",
+      "start": 61.67,
+      "end": 62.46,
+      "ipa": {
+        "uk": "əʊk",
+        "us": "oʊk"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a large tree that is common in northern parts of the world, or the hard wood of this tree",
+      "zh": "橡树；栎树；橡木；栎木"
+    },
+    {
+      "id": "21-038",
+      "word": "oath",
+      "start": 62.96,
+      "end": 63.86,
+      "ipa": {
+        "uk": "əʊθ",
+        "us": "oʊθ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a promise, especially that you will tell the truth in a law court; to have formally promised to tell the truth; an offensive word, especially one that uses a name for God",
+      "zh": "（尤指法庭上的）誓言；誓约；宣誓；已宣誓要讲真话；（尤指提及神灵的）诅咒；咒骂"
+    },
+    {
+      "id": "21-039",
+      "word": "obedient",
+      "start": 64.36,
+      "end": 65.78,
+      "ipa": {
+        "uk": "əˈbiːdiənt",
+        "us": "oʊˈbiːdiənt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "doing, or willing to do, what you have been told to do by someone in authority",
+      "zh": "服从的；顺从的；听话的"
+    },
+    {
+      "id": "21-040",
+      "word": "obesity",
+      "start": 66.28,
+      "end": 67.66,
+      "ipa": {
+        "uk": "əʊˈbiːsəti",
+        "us": "oʊˈbiːsət̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the fact of being extremely fat, in a way that is dangerous for health",
+      "zh": "肥胖"
+    },
+    {
+      "id": "21-041",
+      "word": "object",
+      "start": 68.16,
+      "end": 69.53,
+      "ipa": {
+        "uk": "ˈɒbdʒɪkt",
+        "us": "ˈɑːbdʒɪkt"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a thing that you can see or touch but that is not usually a living animal, plant, or person; a noun or noun phrase that is affected by the action of a verb or that follows a preposition; a reason for doing something, or the result you wish to achieve by doing it",
+      "zh": "（可看见或可触摸到的）实物；物体；宾语；目的；目标；反对"
+    },
+    {
+      "id": "21-042",
+      "word": "object",
+      "start": 70.03,
+      "end": 71.38,
+      "ipa": {
+        "uk": "əbˈdʒekt",
+        "us": "əbˈdʒekt"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a thing that you can see or touch but that is not usually a living animal, plant, or person; a noun or noun phrase that is affected by the action of a verb or that follows a preposition; a reason for doing something, or the result you wish to achieve by doing it",
+      "zh": "（可看见或可触摸到的）实物；物体；宾语；目的；目标；反对"
+    },
+    {
+      "id": "21-043",
+      "word": "objection",
+      "start": 71.88,
+      "end": 73.46,
+      "ipa": {
+        "uk": "əbˈdʒekʃən",
+        "us": "əbˈdʒekʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the act of expressing or feeling opposition to or dislike of something or someone",
+      "zh": "反对；不赞成；有异议"
+    },
+    {
+      "id": "21-044",
+      "word": "objective",
+      "start": 73.96,
+      "end": 75.36,
+      "ipa": {
+        "uk": "əbˈdʒektɪv",
+        "us": "əbˈdʒektɪv"
+      },
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "en": "something that you plan to do or achieve; based on real facts and not influenced by personal beliefs or feelings",
+      "zh": "目标；目的；客观的；如实的；不带个人感情的"
+    },
+    {
+      "id": "21-045",
+      "word": "obligation",
+      "start": 75.86,
+      "end": 77.11,
+      "ipa": {
+        "uk": "ˌɒblɪˈɡeɪʃən",
+        "us": "ˌɑːbləˈɡeɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the fact that you are obliged to do something; something that you must do",
+      "zh": "义务；责任；职责；必须要做的事情"
+    },
+    {
+      "id": "21-046",
+      "word": "obscene",
+      "start": 77.61,
+      "end": 78.9,
+      "ipa": {
+        "uk": "əbˈsiːn",
+        "us": "əbˈsiːn"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "offensive, rude, or shocking, usually because of being too obviously related to sex or showing sex; morally wrong, often describing something that is wrong because it is too large",
+      "zh": "猥亵的；淫秽的；下流的；粗俗的；伤风败俗的；骇人听闻的"
+    },
+    {
+      "id": "21-047",
+      "word": "obscure",
+      "start": 79.4,
+      "end": 80.72,
+      "ipa": {
+        "uk": "əbˈskjʊər",
+        "us": "əbˈskjʊr"
+      },
+      "pos": [
+        "adjective",
+        "verb"
+      ],
+      "en": "not known to many people; not clear and difficult to understand or see; to prevent something from being seen or heard",
+      "zh": "无名的；鲜为人知的；默默无闻的；费解的；晦涩的；模糊的"
+    },
+    {
+      "id": "21-048",
+      "word": "obstacle",
+      "start": 81.22,
+      "end": 82.34,
+      "ipa": {
+        "uk": "ˈɒbstəkəl",
+        "us": "ˈɑːbstəkəl"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "something that blocks you so that movement, going forward, or action is prevented or made more difficult",
+      "zh": "障碍；阻碍；妨碍"
+    },
+    {
+      "id": "21-049",
+      "word": "obtain",
+      "start": 82.84,
+      "end": 84.16,
+      "ipa": {
+        "uk": "əbˈteɪn",
+        "us": "əbˈteɪn"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to get something, especially by asking for it, buying it, working for it, or producing it from something else; (especially of a situation) to exist",
+      "zh": "得到；获得；（尤指情况）存在"
+    },
+    {
+      "id": "21-050",
+      "word": "occupation",
+      "start": 84.66,
+      "end": 86.03,
+      "ipa": {
+        "uk": "ˌɒkjəˈpeɪʃən",
+        "us": "ˌɑːkjəˈpeɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a person's job; a regular activity or hobby; a situation in which an army or group of people moves into and takes control of a place",
+      "zh": "职业；工作；日常活动；消遣；（军队或一伙人）占领；占据"
+    },
+    {
+      "id": "21-051",
+      "word": "occupy",
+      "start": 86.53,
+      "end": 87.55,
+      "ipa": {
+        "uk": "ˈɒkjəpaɪ",
+        "us": "ˈɑːkjəpaɪ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to fill, exist in, or use a place or period of time; to keep someone busy or interested; (of an army or group of people) to move into and take control and/or possession of a place",
+      "zh": "占有；占用；占据（空间或时间）；使（某人）忙于；使（某人）感兴趣；（军队或一伙人）占领"
+    },
+    {
+      "id": "21-052",
+      "word": "occur",
+      "start": 88.05,
+      "end": 89.07,
+      "ipa": {
+        "uk": "əˈkɜːr",
+        "us": "əˈkɝː"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "(especially of accidents and other unexpected events) to happen; to exist or be present in, among, etc.",
+      "zh": "（尤指事故及其他意外事件）发生；存在；出现"
+    },
+    {
+      "id": "21-083",
+      "word": "odor",
+      "start": 89.57,
+      "end": 90.62,
+      "ipa": {
+        "uk": "ˈəʊdər",
+        "us": "ˈoʊdɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a smell, often one that is unpleasant",
+      "zh": "（常指难闻的）气味；臭味"
+    },
+    {
+      "id": "21-054",
+      "word": "offence",
+      "start": 91.12,
+      "end": 92.32,
+      "ipa": {
+        "uk": "əˈfens",
+        "us": "əˈfens"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an illegal act; a crime; upset and hurt or annoyed feelings, often because someone has been rude or shown no respect; used when you say something that might upset or annoy someone",
+      "zh": "犯罪行为；罪行；冒犯；触犯；得罪；（用在可能让人难受或恼怒时）无意冒犯"
+    },
+    {
+      "id": "21-082",
+      "word": "offensive",
+      "start": 92.82,
+      "end": 93.93,
+      "ipa": {
+        "uk": "əˈfensɪv",
+        "us": "əˈfensɪv"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "causing offence; unpleasant; used for attacking",
+      "zh": "冒犯的；讨厌的；令人不愉快的；进攻（性）的；攻击的；（军事）进攻"
+    },
+    {
+      "id": "21-055",
+      "word": "offset",
+      "start": 94.43,
+      "end": 95.64,
+      "ipa": {
+        "uk": "ˌɒfˈset",
+        "us": "ˌɑːfˈset"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to balance one influence against an opposing influence, so that there is no great difference as a result; to pay for things that will reduce carbon dioxide in order to reduce the damage caused by carbon dioxide that you produce",
+      "zh": "补偿；抵消；弥补；支付具有减排作用的东西；以弥补之前的排放所造成的损害"
+    },
+    {
+      "id": "21-056",
+      "word": "offspring",
+      "start": 96.14,
+      "end": 97.42,
+      "ipa": {
+        "uk": "ˈɒfsprɪŋ",
+        "us": "ˈɑːfsprɪŋ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the young of an animal; a person's children",
+      "zh": "（动物的）幼崽；崽兽；（人的）后代；子女；子嗣"
+    },
+    {
+      "id": "21-057",
+      "word": "olive",
+      "start": 97.92,
+      "end": 99.3,
+      "ipa": {
+        "uk": "ˈɒlɪv",
+        "us": "ˈɑːlɪv"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a small bitter green or black fruit that is eaten or used to produce oil, or a Mediterranean tree on which this fruit grows",
+      "zh": "橄榄；橄榄树"
+    },
+    {
+      "id": "21-058",
+      "word": "ongoing",
+      "start": 99.8,
+      "end": 101.06,
+      "ipa": {
+        "uk": "ˈɒŋˌɡəʊɪŋ",
+        "us": "ˈɑːnˌɡoʊɪŋ"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "continuing to exist or develop, or happening at the present moment",
+      "zh": "持续存在的；不断发展的；继续进行的；进行中的"
+    },
+    {
+      "id": "21-059",
+      "word": "opaque",
+      "start": 101.56,
+      "end": 102.71,
+      "ipa": {
+        "uk": "əʊˈpeɪk",
+        "us": "oʊˈpeɪk"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "preventing light from travelling through, and therefore not transparent or translucent; Opaque writing or speech is difficult to understand.",
+      "zh": "不透明的；不透光的；（文字或演讲）难理解的；晦涩的；含糊的"
+    },
+    {
+      "id": "21-060",
+      "word": "opponent",
+      "start": 103.21,
+      "end": 104.4,
+      "ipa": {
+        "uk": "əˈpəʊnənt",
+        "us": "əˈpoʊnənt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a person who disagrees with something and speaks against it or tries to change it; a person who someone is competing against in a sports event",
+      "zh": "反对者；（体育比赛中的）对手"
+    },
+    {
+      "id": "21-061",
+      "word": "oppose",
+      "start": 104.9,
+      "end": 106.26,
+      "ipa": {
+        "uk": "əˈpəʊz",
+        "us": "əˈpoʊz"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to disagree with something or someone, often by speaking or fighting against it, him, or her",
+      "zh": "反对；反抗；抵制"
+    },
+    {
+      "id": "21-062",
+      "word": "oppress",
+      "start": 106.76,
+      "end": 107.85,
+      "ipa": {
+        "uk": "əˈpres",
+        "us": "əˈpres"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to govern people in an unfair and cruel way and prevent them from having opportunities and freedom; to make a person feel uncomfortable or worried, and sometimes ill",
+      "zh": "压迫；压制；欺压；使烦恼；使焦虑；使不适"
+    },
+    {
+      "id": "21-063",
+      "word": "optical",
+      "start": 108.35,
+      "end": 109.64,
+      "ipa": {
+        "uk": "ˈɒptɪkəl",
+        "us": "ˈɑːptɪkəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "relating to light or the ability to see",
+      "zh": "光学的；视觉的；视力的"
+    },
+    {
+      "id": "21-064",
+      "word": "optimism",
+      "start": 110.14,
+      "end": 111.68,
+      "ipa": {
+        "uk": "ˈɒptɪmɪzəm",
+        "us": "ˈɑːptəmɪzəm"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the quality of being full of hope and emphasizing the good parts of a situation, or a belief that something good will happen",
+      "zh": "乐观；乐观主义"
+    },
+    {
+      "id": "21-065",
+      "word": "optimistic",
+      "start": 112.18,
+      "end": 114.03,
+      "ipa": {
+        "uk": "ˌɒptɪˈmɪstɪk",
+        "us": "ˌɑːptəˈmɪstɪk"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "hoping or believing that good things will happen in the future",
+      "zh": "乐观的"
+    },
+    {
+      "id": "21-066",
+      "word": "optimum",
+      "start": 114.53,
+      "end": 115.74,
+      "ipa": {
+        "uk": "ˈɒptɪməm",
+        "us": "ˈɑːptəməm"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "best; most likely to bring success or advantage",
+      "zh": "最优的；最佳的；优化的"
+    },
+    {
+      "id": "21-067",
+      "word": "option",
+      "start": 116.24,
+      "end": 117.3,
+      "ipa": {
+        "uk": "ˈɒpʃən",
+        "us": "ˈɑːpʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "one thing that can be chosen from a set of possibilities, or the freedom to make a choice; the right to buy something in the future; to have to do a particular thing because there is no possibility of doing anything else",
+      "zh": "选择；选项；选择权；期权；未来购买权；别无选择（只能做…）"
+    },
+    {
+      "id": "21-068",
+      "word": "orbit",
+      "start": 117.8,
+      "end": 118.77,
+      "ipa": {
+        "uk": "ˈɔːbɪt",
+        "us": "ˈɔːrbɪt"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "the curved path through which objects in space move around a planet or star; to follow a curved path around a planet or star",
+      "zh": "（天体围绕行星或恒星运行的）轨道；绕轨道运行；沿轨道围绕（行星或恒星）运行"
+    },
+    {
+      "id": "21-069",
+      "word": "orchestra",
+      "start": 119.27,
+      "end": 120.47,
+      "ipa": {
+        "uk": "ˈɔːkɪstrə",
+        "us": "ˈɔːrkəstrə"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a large group of musicians who play many different instruments together and are led by a conductor; the seats on the main floor of a theatre or cinema, not at a higher level",
+      "zh": "管弦乐队；正厅前排座位"
+    },
+    {
+      "id": "21-070",
+      "word": "ore",
+      "start": 120.97,
+      "end": 122.06,
+      "ipa": {
+        "uk": "ɔːr",
+        "us": "ɔːr"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "rock or soil from which metal can be obtained",
+      "zh": "（含金属的）矿石；矿砂"
+    },
+    {
+      "id": "21-071",
+      "word": "orient",
+      "start": 122.56,
+      "end": 124.19,
+      "ipa": {
+        "uk": "ˈɔːriənt",
+        "us": "ˈɔːriənt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the countries of East and Southeast Asia",
+      "zh": "东方国家（指东亚和东南亚国家）"
+    },
+    {
+      "id": "21-072",
+      "word": "orient",
+      "start": 124.69,
+      "end": 126.37,
+      "ipa": {
+        "uk": "ˈɔːriənt",
+        "us": "ˈɔːriənt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the countries of East and Southeast Asia",
+      "zh": "东方国家（指东亚和东南亚国家）"
+    },
+    {
+      "id": "21-073",
+      "word": "oriental",
+      "start": 126.87,
+      "end": 128.06,
+      "ipa": {
+        "uk": "ˌɔːriˈentəl",
+        "us": "ˌɔːriˈent̬əl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "relating to the countries of East and Southeast Asia",
+      "zh": "东亚的；东南亚的"
+    },
+    {
+      "id": "21-074",
+      "word": "orientation",
+      "start": 128.56,
+      "end": 129.96,
+      "ipa": {
+        "uk": "ˌɔːrienˈteɪʃən",
+        "us": "ˌɔːrienˈteɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the particular things that a person prefers, believes, thinks, or usually does; the particular interests, activities, or aims of an organization or business; training or preparation for a new job or activity",
+      "zh": "（某人的）特别喜好；价值取向；信仰观念；兴趣；取向；目标"
+    },
+    {
+      "id": "21-075",
+      "word": "origin",
+      "start": 130.46,
+      "end": 131.69,
+      "ipa": {
+        "uk": "ˈɒrɪdʒɪn",
+        "us": "ˈɔːrədʒɪn"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the beginning or cause of something; used to describe the particular way in which something started to exist or someone started their life; where a person was born",
+      "zh": "起源；源头；起因；出生地"
+    },
+    {
+      "id": "21-076",
+      "word": "original",
+      "start": 132.19,
+      "end": 133.31,
+      "ipa": {
+        "uk": "əˈrɪdʒənəl",
+        "us": "əˈrɪdʒənəl"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "existing since the beginning, or being the earliest form of something; An original piece of work, such as a painting, etc. is produced by the artist and not a copy.; not the same as anything or anyone else and therefore special and interesting",
+      "zh": "起初的；原先的；最早的；原作的；真迹的；非赝品的"
+    },
+    {
+      "id": "21-077",
+      "word": "originate",
+      "start": 133.81,
+      "end": 135.08,
+      "ipa": {
+        "uk": "əˈrɪdʒəneɪt",
+        "us": "əˈrɪdʒəneɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to come from a particular place, time, situation, etc.; to start something or cause it to happen",
+      "zh": "起源；发源；发端；产生；最早开始；创始"
+    },
+    {
+      "id": "21-078",
+      "word": "ornament",
+      "start": 135.58,
+      "end": 136.76,
+      "ipa": {
+        "uk": "ˈɔːnəmənt",
+        "us": "ˈɔːrnəmənt"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "an object that is beautiful rather than useful; decoration that is added to increase the beauty of something; to add decoration to something",
+      "zh": "装饰物；饰品；装饰；摆设；点缀"
+    },
+    {
+      "id": "21-079",
+      "word": "orthodox",
+      "start": 137.26,
+      "end": 138.69,
+      "ipa": {
+        "uk": "ˈɔːθədɒks",
+        "us": "ˈɔːrθədɑːks"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "(of beliefs, ideas, or activities) considered traditional, normal, and acceptable by most people; (of religious people) having more traditional beliefs than other people in the same religious group; a part of the Christian Church, with many members in Greece, Russia, and eastern Europe",
+      "zh": "（信仰、观点或活动）正统的；传统的；普遍接受的；（宗教信徒）正统派的"
+    },
+    {
+      "id": "21-080",
+      "word": "outbreak",
+      "start": 139.19,
+      "end": 140.43,
+      "ipa": {
+        "uk": "ˈaʊtbreɪk",
+        "us": "ˈaʊtbreɪk"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a time when something suddenly begins, especially a disease or something else dangerous or unpleasant",
+      "zh": "（尤指疾病、危险或不快之事的）发作；暴发；突然发生"
+    }
+  ],
+  "retired": [
+    "21-053",
+    "21-081"
+  ]
+}

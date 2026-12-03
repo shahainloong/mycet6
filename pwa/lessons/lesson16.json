@@ -1,0 +1,1172 @@
+{
+  "lesson": 16,
+  "title": "Lesson 16",
+  "audio": "lesson16.mp3",
+  "duration": 131.34,
+  "words": [
+    {
+      "id": "16-001",
+      "word": "gown",
+      "start": 0.0,
+      "end": 0.87,
+      "ipa": {
+        "uk": "ɡaʊn",
+        "us": "ɡaʊn"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a woman's dress, especially a long one worn on formal occasions; a long, loose piece of clothing worn over other clothes for a particular purpose",
+      "zh": "（尤指正式场合穿的）女式礼服；（特定场合穿的）长袍；罩衣；长外衣"
+    },
+    {
+      "id": "16-002",
+      "word": "gracious",
+      "start": 1.37,
+      "end": 2.52,
+      "ipa": {
+        "uk": "ˈɡreɪʃəs",
+        "us": "ˈɡreɪʃəs"
+      },
+      "pos": [
+        "adjective",
+        "exclamation"
+      ],
+      "en": "behaving in a pleasant, polite, calm way; having the qualities of great comfort, beauty, and freedom made possible by being rich; used to express surprise or to emphasize what is being said",
+      "zh": "慈祥的；和蔼的；有礼貌的；富足安逸的；华美的；（表示惊讶或用于强调语气）天哪"
+    },
+    {
+      "id": "16-003",
+      "word": "graduate",
+      "start": 3.02,
+      "end": 4.22,
+      "ipa": {
+        "uk": "ˈɡrædʒuət",
+        "us": "ˈɡrædʒuət"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a person who has a first degree from a university or college; a person who has finished their school, college, or university education; to complete a first university degree successfully",
+      "zh": "大学毕业生；学士学位获得者；毕业生；取得学士学位；大学毕业；毕业（于）"
+    },
+    {
+      "id": "16-004",
+      "word": "grain",
+      "start": 4.72,
+      "end": 5.63,
+      "ipa": {
+        "uk": "ɡreɪn",
+        "us": "ɡreɪn"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a seed or seeds from a plant, especially a plant like a grass such as rice or wheat; a very small piece of a hard substance; a very small amount of a particular quality",
+      "zh": "（尤指像稻谷、小麦等像草一样的植物的）谷粒；颖果；谷（物）；细粒；颗粒；一点儿"
+    },
+    {
+      "id": "16-005",
+      "word": "grant",
+      "start": 6.13,
+      "end": 6.97,
+      "ipa": {
+        "uk": "ɡrɑːnt",
+        "us": "ɡrænt"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "an amount of money given especially by the government to a person or organization for a special purpose; to give or allow someone something, usually in an official way; to accept that something is true, often before expressing an opposite opinion",
+      "zh": "（尤指政府为特殊目的给予个人或组织的）拨款；补助金；（通常指官方）同意；准予；授予；（常指在表达相反的意见之前表示让步）承认"
+    },
+    {
+      "id": "16-006",
+      "word": "graphic",
+      "start": 7.47,
+      "end": 8.51,
+      "ipa": {
+        "uk": "ˈɡræfɪk",
+        "us": "ˈɡræfɪk"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "very clear and powerful; related to drawing or printing; relating to, using, or consisting of a graph or graphs",
+      "zh": "形象的；生动的；逼真的；绘画的；书画的；印刷的"
+    },
+    {
+      "id": "16-007",
+      "word": "grave",
+      "start": 9.01,
+      "end": 11.28,
+      "ipa": {
+        "uk": "ɡreɪv",
+        "us": "ɡreɪv"
+      },
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "en": "a place in the ground where a dead person is buried; seriously bad",
+      "zh": "坟墓；墓穴；埋葬处；严重的；重大的；严峻的"
+    },
+    {
+      "id": "16-008",
+      "word": "graze",
+      "start": 11.78,
+      "end": 15.44,
+      "ipa": {
+        "uk": "ɡreɪz",
+        "us": "ɡreɪz"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to break the surface of the skin by rubbing against something rough; If an object grazes something, it touches its surface lightly when it passes it.; to (cause animals to) eat grass",
+      "zh": "擦伤；擦破（皮肤）；擦过；掠过；蹭；放牛"
+    },
+    {
+      "id": "16-009",
+      "word": "grease",
+      "start": 15.94,
+      "end": 16.94,
+      "ipa": {
+        "uk": "ɡriːs",
+        "us": "ɡriːs"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "animal or vegetable fat that is soft after melting, or more generally, any thick oil-like substance; to put fat or oil on something",
+      "zh": "油；油脂；油腻状物；用油脂涂；给…加润滑油"
+    },
+    {
+      "id": "16-010",
+      "word": "grief",
+      "start": 17.44,
+      "end": 18.66,
+      "ipa": {
+        "uk": "ɡriːf",
+        "us": "ɡriːf"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "very great sadness, especially at the death of someone",
+      "zh": "（尤指某人之死引起的）悲痛；悲伤；悲哀"
+    },
+    {
+      "id": "16-011",
+      "word": "grieve",
+      "start": 19.16,
+      "end": 20.29,
+      "ipa": {
+        "uk": "ɡriːv",
+        "us": "ɡriːv"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to feel or express great sadness, especially when someone dies; to make you feel sad and angry",
+      "zh": "（尤指为某人去世而）悲痛；悲伤；伤心；使伤心；使痛心；使悲愤"
+    },
+    {
+      "id": "16-012",
+      "word": "grim",
+      "start": 20.79,
+      "end": 21.96,
+      "ipa": {
+        "uk": "ɡrɪm",
+        "us": "ɡrɪm"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "worrying, without hope; worried and serious or sad; very unpleasant or ugly",
+      "zh": "令人担忧的；令人沮丧的；忧愁的；严肃的；令人不快的；讨厌的"
+    },
+    {
+      "id": "16-013",
+      "word": "grin",
+      "start": 22.46,
+      "end": 23.5,
+      "ipa": {
+        "uk": "ɡrɪn",
+        "us": "ɡrɪn"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a wide smile; to smile a wide smile",
+      "zh": "露齿笑；咧嘴笑；龇牙笑"
+    },
+    {
+      "id": "16-014",
+      "word": "grip",
+      "start": 24.0,
+      "end": 25.23,
+      "ipa": {
+        "uk": "ɡrɪp",
+        "us": "ɡrɪp"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to hold very tightly; to keep someone's attention completely; When an emotion such as fear grips you, you feel it strongly.",
+      "zh": "紧握；握紧；紧抓（住）；使入迷；吸引…的注意力；（感情等）强烈地控制"
+    },
+    {
+      "id": "16-015",
+      "word": "groan",
+      "start": 25.73,
+      "end": 26.78,
+      "ipa": {
+        "uk": "ɡrəʊn",
+        "us": "ɡroʊn"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a deep, long sound showing great pain or unhappiness; a complaining noise or phrase; to make a deep, long sound showing great pain or unhappiness",
+      "zh": "（表示痛苦的）呻吟声；（表示不高兴的）哼哼声；叹息声；抱怨声；埋怨声；抱怨"
+    },
+    {
+      "id": "16-016",
+      "word": "groove",
+      "start": 27.28,
+      "end": 28.07,
+      "ipa": {
+        "uk": "ɡruːv",
+        "us": "ɡruːv"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a long, narrow, hollow space cut into a surface; a long, narrow space in the surface of a body part",
+      "zh": "沟；槽；辙；纹；（身体表面的）沟"
+    },
+    {
+      "id": "16-017",
+      "word": "grope",
+      "start": 28.57,
+      "end": 29.73,
+      "ipa": {
+        "uk": "ɡrəʊp",
+        "us": "ɡroʊp"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to feel with your hands, especially in order to find or move towards something when you cannot see easily; to touch someone's body in order to get sexual pleasure, usually when the person does not like it; a sexual touch, usually an unwanted and unpleasant one",
+      "zh": "摸索；（尤指）摸寻；探寻；摸索着前进；摸（某人）；（通常指）猥亵"
+    },
+    {
+      "id": "16-018",
+      "word": "gross",
+      "start": 30.23,
+      "end": 30.97,
+      "ipa": {
+        "uk": "ɡrəʊs",
+        "us": "ɡroʊs"
+      },
+      "pos": [
+        "adjective",
+        "adverb",
+        "verb",
+        "noun"
+      ],
+      "en": "(in) total; extremely unpleasant; extremely fat or large and ugly",
+      "zh": "总的；毛的；总共；全部；极其令人厌恶的；令人恶心的"
+    },
+    {
+      "id": "16-019",
+      "word": "guarantee",
+      "start": 31.47,
+      "end": 32.78,
+      "ipa": {
+        "uk": "ˌɡærənˈtiː",
+        "us": "ˌɡerənˈtiː"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a promise that something will be done or will happen, especially a written promise by a company to repair or change a product that develops a fault within a particular period of time; a formal agreement to take responsibility for something, such as the payment of someone else's debt; something valuable that you give to someone temporarily while you do what you promised to do for them, and that they will keep if you fail to do it",
+      "zh": "保证；（尤指公司保证对产品保修或包退的）保修单；包换单；担保；担保物；抵押品"
+    },
+    {
+      "id": "16-020",
+      "word": "guardian",
+      "start": 33.28,
+      "end": 34.52,
+      "ipa": {
+        "uk": "ˈɡɑːdiən",
+        "us": "ˈɡɑːrdiən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a person who has the legal right and responsibility of taking care of someone who cannot take care of himself or herself, such as a child whose parents have died; someone who protects something",
+      "zh": "监护人；保护者；护卫者；维护者"
+    },
+    {
+      "id": "16-021",
+      "word": "hamper",
+      "start": 35.02,
+      "end": 36.24,
+      "ipa": {
+        "uk": "ˈhæmpər",
+        "us": "ˈhæmpɚ"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to prevent someone doing something easily; a large, rectangular container with a lid; a box containing food and drink, usually given as a present, for example at Christmas",
+      "zh": "阻碍；妨碍；带盖的长方形大容器；（通常作为礼品、装有食品和酒的）食品盒；（盛放脏衣物的）洗衣篮"
+    },
+    {
+      "id": "16-022",
+      "word": "handbook",
+      "start": 36.74,
+      "end": 38.11,
+      "ipa": {
+        "uk": "ˈhændbʊk",
+        "us": "ˈhændbʊk"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a book that contains instructions or advice about how to do something or the most important and useful information about a subject",
+      "zh": "手册；指南"
+    },
+    {
+      "id": "16-023",
+      "word": "handicap",
+      "start": 38.61,
+      "end": 40.22,
+      "ipa": {
+        "uk": "ˈhændɪkæp",
+        "us": "ˈhændɪkæp"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "an illness, injury, or condition that makes it difficult for someone to do some things that other people do, and that is usually permanent or lasts for a long time. This word is now considered offensive by many people, who prefer the word disability.; something that makes it difficult for you to do something; a disadvantage given to a person taking part in a game or competition in order to reduce their chances of winning, or a sports event in which such disadvantages are given",
+      "zh": "（精神或肉体的）残疾；缺陷；障碍；阻碍；（让步赛中对强者施加的）不利条件；让步赛"
+    },
+    {
+      "id": "16-024",
+      "word": "harden",
+      "start": 40.72,
+      "end": 41.8,
+      "ipa": {
+        "uk": "ˈhɑːdən",
+        "us": "ˈhɑːrdən"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to become or make hard; to become more severe, determined, or unpleasant",
+      "zh": "（使）变硬；（使）变严厉；（使）变坚强；（使）变冷酷"
+    },
+    {
+      "id": "16-025",
+      "word": "hardy",
+      "start": 42.3,
+      "end": 43.1,
+      "ipa": {
+        "uk": "ˈhɑːdi",
+        "us": "ˈhɑːrdi"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "strong enough to bear extreme conditions or difficult situations; Hardy plants can live through the winter without protection from the weather.",
+      "zh": "强壮的；能吃苦耐劳的；（植物）耐寒的"
+    },
+    {
+      "id": "16-026",
+      "word": "harmony",
+      "start": 43.6,
+      "end": 44.7,
+      "ipa": {
+        "uk": "ˈhɑːməni",
+        "us": "ˈhɑːrməni"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a pleasant musical sound made by different notes being played or sung at the same time; a situation in which people are peaceful and agree with each other, or when things seem right or suitable together",
+      "zh": "（音乐中的）和声；协调；和谐；一致"
+    },
+    {
+      "id": "16-027",
+      "word": "hasty",
+      "start": 45.2,
+      "end": 46.34,
+      "ipa": {
+        "uk": "ˈheɪsti",
+        "us": "ˈheɪsti"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "Hasty actions are done in a hurry, sometimes without the necessary care or thought.",
+      "zh": "仓促的；轻率的"
+    },
+    {
+      "id": "16-028",
+      "word": "hatch",
+      "start": 46.84,
+      "end": 47.92,
+      "ipa": {
+        "uk": "hætʃ",
+        "us": "hætʃ"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to (cause an egg to) break in order to allow a young animal to come out; to make a plan, especially a secret plan; an opening through a wall, floor, etc., or the cover for it",
+      "zh": "孵出；孵蛋；出壳；策划（尤指秘密计划）；（墙、地板等上的）开口；活板门"
+    },
+    {
+      "id": "16-029",
+      "word": "hatred",
+      "start": 48.42,
+      "end": 49.66,
+      "ipa": {
+        "uk": "ˈheɪtrɪd",
+        "us": "ˈheɪtrɪd"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an extremely strong feeling of dislike",
+      "zh": "憎恨；憎恶"
+    },
+    {
+      "id": "16-030",
+      "word": "haul",
+      "start": 50.16,
+      "end": 51.29,
+      "ipa": {
+        "uk": "hɔːl",
+        "us": "hɑːl"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to pull something heavy slowly and with difficulty; to take something or someone somewhere, especially by force; a usually large amount of something that has been stolen or is illegal",
+      "zh": "（用力）拉；拖（重物）；拉；拽；（赃物或非法物品的）一大批；大量"
+    },
+    {
+      "id": "16-031",
+      "word": "haunt",
+      "start": 51.79,
+      "end": 52.94,
+      "ipa": {
+        "uk": "hɔːnt",
+        "us": "hɑːnt"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to cause repeated suffering or anxiety; (of a ghost) to appear in a place repeatedly; a place often visited",
+      "zh": "使经常苦恼；不断困扰；（鬼魂）经常出没；常去的地方"
+    },
+    {
+      "id": "16-032",
+      "word": "hazard",
+      "start": 53.44,
+      "end": 54.81,
+      "ipa": {
+        "uk": "ˈhæzəd",
+        "us": "ˈhæzɚd"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "something that is dangerous and likely to cause damage; to risk doing something, especially making a guess, suggestion, etc.; to risk doing something that might cause harm to someone or something else",
+      "zh": "危险物；危害物；冒险（尤指猜测、建议等）；使遭受危险"
+    },
+    {
+      "id": "16-033",
+      "word": "hazardous",
+      "start": 55.31,
+      "end": 56.84,
+      "ipa": {
+        "uk": "ˈhæzədəs",
+        "us": "ˈhæzɚdəs"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "(of substances, materials, activities, or conditions) dangerous",
+      "zh": "危险的"
+    },
+    {
+      "id": "16-034",
+      "word": "heap",
+      "start": 57.34,
+      "end": 58.64,
+      "ipa": {
+        "uk": "hiːp",
+        "us": "hiːp"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "an untidy pile or mass of things; to put things into a large, untidy pile",
+      "zh": "（凌乱的）一堆；堆积；使成堆"
+    },
+    {
+      "id": "16-035",
+      "word": "heave",
+      "start": 59.14,
+      "end": 60.64,
+      "ipa": {
+        "uk": "hiːv",
+        "us": "hiːv"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to move something heavy using a lot of effort; to throw something forcefully, especially something large and heavy; If something heaves, it makes one or more large movements up and down.",
+      "zh": "拉；推；举起；移动（重物）；扔；投掷（尤指笨重物）"
+    },
+    {
+      "id": "16-036",
+      "word": "heel",
+      "start": 61.14,
+      "end": 62.27,
+      "ipa": {
+        "uk": "hiːl",
+        "us": "hiːl"
+      },
+      "pos": [
+        "noun",
+        "verb",
+        "exclamation"
+      ],
+      "en": "the rounded back part of the foot; the part of a sock or shoe that covers the heel of the foot; the raised part at the back of a shoe, under your heel",
+      "zh": "脚跟；（袜或鞋的）后跟；鞋跟；修理（鞋跟）；（橄榄球运动中）用脚跟往回传球；（唤狗用语）过来"
+    },
+    {
+      "id": "16-037",
+      "word": "heighten",
+      "start": 62.77,
+      "end": 63.79,
+      "ipa": {
+        "uk": "ˈhaɪtən",
+        "us": "ˈhaɪt̬ən"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to increase or make something increase, especially an emotion or effect",
+      "zh": "（使）（尤指某种情绪或效果）增强；加强"
+    },
+    {
+      "id": "16-038",
+      "word": "hemisphere",
+      "start": 64.29,
+      "end": 65.68,
+      "ipa": {
+        "uk": "ˈhemɪsfɪər",
+        "us": "ˈheməsfɪr"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "one of two halves of the earth, especially above or below the equator; one of the two halves of the brain; half of a sphere (= ball shape)",
+      "zh": "（尤指地球的）半球；脑半球；球体的一半"
+    },
+    {
+      "id": "16-039",
+      "word": "henceforth",
+      "start": 66.18,
+      "end": 67.84,
+      "ipa": {
+        "uk": "ˌhensˈfɔːθ",
+        "us": "ˌhensˈfɔːrwɚd"
+      },
+      "pos": [
+        "adverb"
+      ],
+      "en": "starting from this time",
+      "zh": "从现在开始；从此以后"
+    },
+    {
+      "id": "16-040",
+      "word": "herb",
+      "start": 68.34,
+      "end": 69.97,
+      "ipa": {
+        "uk": "hɜːb",
+        "us": "ɝːb"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a type of plant whose leaves are used in cooking to give flavour to particular dishes or in making medicine",
+      "zh": "（用作调味品或药材的）香草；药草"
+    },
+    {
+      "id": "16-041",
+      "word": "heritage",
+      "start": 70.47,
+      "end": 71.89,
+      "ipa": {
+        "uk": "ˈherɪtɪdʒ",
+        "us": "ˈherɪt̬ɪdʒ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "features belonging to the culture of a particular society, such as traditions, languages, or buildings, that were created in the past and still have historical importance",
+      "zh": "遗产（指流传下来的具有历史意义的传统、语言、建筑等）"
+    },
+    {
+      "id": "16-042",
+      "word": "hesitate",
+      "start": 72.39,
+      "end": 73.64,
+      "ipa": {
+        "uk": "ˈhezɪteɪt",
+        "us": "ˈhezəteɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to pause before you do or say something, often because you are uncertain or nervous about it",
+      "zh": "犹豫；踌躇"
+    },
+    {
+      "id": "16-043",
+      "word": "hierarchy",
+      "start": 74.14,
+      "end": 75.46,
+      "ipa": {
+        "uk": "ˈhaɪərɑːki",
+        "us": "ˈhaɪrɑːrki"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a system in which people or things are arranged according to their importance; the people in the upper levels of an organization who control it",
+      "zh": "等级制度；统治集团"
+    },
+    {
+      "id": "16-044",
+      "word": "highlight",
+      "start": 75.96,
+      "end": 77.22,
+      "ipa": {
+        "uk": "ˈhaɪlaɪt",
+        "us": "ˈhaɪlaɪt"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to attract attention to or emphasize something important; the best or most exciting, entertaining, or interesting part of something; a narrow strip of hair on a person's head that has been made a lighter colour than the surrounding hair",
+      "zh": "使引起注意；强调；最精彩的部分；挑染的头发"
+    },
+    {
+      "id": "16-045",
+      "word": "hike",
+      "start": 77.72,
+      "end": 78.63,
+      "ipa": {
+        "uk": "haɪk",
+        "us": "haɪk"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a long walk, especially in the countryside; an increase in the cost of something, especially a large or unwanted increase; to go for a long walk in the countryside",
+      "zh": "（尤指乡间的）远足；长途步行；（价格或费用的大幅）提高；增加；远足"
+    },
+    {
+      "id": "16-046",
+      "word": "hinder",
+      "start": 79.13,
+      "end": 80.21,
+      "ipa": {
+        "uk": "ˈhɪndər",
+        "us": "ˈhɪndɚ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to limit the ability of someone to do something, or to limit the development of something",
+      "zh": "阻碍；妨碍"
+    },
+    {
+      "id": "16-047",
+      "word": "hinge",
+      "start": 80.71,
+      "end": 82.1,
+      "ipa": {
+        "uk": "hɪndʒ",
+        "us": "hɪndʒ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a piece of metal that fastens the edge of a door, window, lid, etc. to something else and allows it to open or close",
+      "zh": "合页；铰链"
+    },
+    {
+      "id": "16-048",
+      "word": "historian",
+      "start": 82.6,
+      "end": 84.04,
+      "ipa": {
+        "uk": "hɪˈstɔːriən",
+        "us": "hɪˈstɔːriən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "someone who writes about or studies history",
+      "zh": "历史学家"
+    },
+    {
+      "id": "16-049",
+      "word": "hitherto",
+      "start": 84.54,
+      "end": 85.85,
+      "ipa": {
+        "uk": "ˌhɪðəˈtuː",
+        "us": "ˌhɪðɚˈtuː"
+      },
+      "pos": [
+        "adverb"
+      ],
+      "en": "until now or until a particular time",
+      "zh": "迄今为止；到（某时）为止"
+    },
+    {
+      "id": "16-050",
+      "word": "hoist",
+      "start": 86.35,
+      "end": 87.59,
+      "ipa": {
+        "uk": "hɔɪst",
+        "us": "hɔɪst"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to lift something heavy, sometimes using ropes or a machine; to raise a flag to the top of a pole using a rope; a device used for lifting heavy things",
+      "zh": "（用绳子或机械）抬起；吊起；起重机"
+    },
+    {
+      "id": "16-051",
+      "word": "homogeneous",
+      "start": 88.09,
+      "end": 89.48,
+      "ipa": {
+        "uk": "ˌhɒməˈdʒiːniəs",
+        "us": "ˌhoʊmoʊˈdʒiːniəs"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "consisting of parts or people that are similar to each other or are of the same type",
+      "zh": "由同类事物（或人）组成的；同类的；相似的"
+    },
+    {
+      "id": "16-052",
+      "word": "hop",
+      "start": 89.98,
+      "end": 91.1,
+      "ipa": {
+        "uk": "hɒp",
+        "us": "hɑːp"
+      },
+      "pos": [
+        "verb",
+        "noun",
+        "adjective"
+      ],
+      "en": "to jump on one foot or to move about in this way; to go somewhere quickly or to get into or out of a vehicle quickly; If a small animal, bird, or insect hops, it moves by jumping on all or two of its feet at the same time.",
+      "zh": "单脚跳；快速去（某地）；快速跳上（或跳下）（车辆）；（鸟、兽或昆虫）蹦跳；单足短距离跳跃；（小动物、鸟或昆虫的）齐足（或双足）短距离跳跃"
+    },
+    {
+      "id": "16-053",
+      "word": "hose",
+      "start": 91.6,
+      "end": 92.63,
+      "ipa": {
+        "uk": "həʊz",
+        "us": "hoʊz"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a long plastic or rubber pipe, used to direct water onto fires, gardens, etc.; a word used especially in shops for tights and stockings; to direct water onto something using a hose",
+      "zh": "（灭火、浇灌花园等用的）软管；水龙带；（同 hosiery）；把软管把水引致…"
+    },
+    {
+      "id": "16-054",
+      "word": "hospitality",
+      "start": 93.13,
+      "end": 94.82,
+      "ipa": {
+        "uk": "ˌhɒspɪˈtæləti",
+        "us": "ˌhɑːspɪˈtælət̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the act of being friendly and welcoming to guests and visitors; food, drink, entertainment, etc. that an organization provides for guests or business partners",
+      "zh": "热情好客；殷勤；友好；（待客用的）食物；饮料；招待"
+    },
+    {
+      "id": "16-055",
+      "word": "hostage",
+      "start": 95.32,
+      "end": 96.58,
+      "ipa": {
+        "uk": "ˈhɒstɪdʒ",
+        "us": "ˈhɑːstɪdʒ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "someone who is taken as a prisoner by an enemy in order to force the other people involved to do what the enemy wants",
+      "zh": "人质"
+    },
+    {
+      "id": "16-056",
+      "word": "hostile",
+      "start": 97.08,
+      "end": 98.11,
+      "ipa": {
+        "uk": "ˈhɒstaɪl",
+        "us": "ˈhɑːstəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "unfriendly and not liking something; not agreeing with something; difficult or not suitable for living or growing",
+      "zh": "不友好的；敌对的；不同意的；艰苦的；恶劣的；不利的"
+    },
+    {
+      "id": "16-057",
+      "word": "hound",
+      "start": 98.61,
+      "end": 99.59,
+      "ipa": {
+        "uk": "haʊnd",
+        "us": "haʊnd"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a type of dog used for hunting; to chase someone or to refuse to leave someone alone, especially because you want to get something from them",
+      "zh": "猎狗；（尤指）猎狐犬；追赶；（不停地）烦扰"
+    },
+    {
+      "id": "16-058",
+      "word": "household",
+      "start": 100.09,
+      "end": 101.4,
+      "ipa": {
+        "uk": "ˈhaʊshəʊld",
+        "us": "ˈhaʊshoʊld"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a group of people, often a family, who live together",
+      "zh": "一家人；一户；家庭"
+    },
+    {
+      "id": "16-059",
+      "word": "hover",
+      "start": 101.9,
+      "end": 102.92,
+      "ipa": {
+        "uk": "ˈhɒvər",
+        "us": "ˈhʌvɚ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to stay in one place in the air, usually by moving the wings quickly; to stand somewhere, especially near another person, eagerly or nervously waiting for their attention; to stay at or near a particular level",
+      "zh": "盘旋；翱翔；徘徊；守候；（在某一水平附近）徘徊"
+    },
+    {
+      "id": "16-060",
+      "word": "howl",
+      "start": 103.42,
+      "end": 104.22,
+      "ipa": {
+        "uk": "haʊl",
+        "us": "haʊl"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "If a dog or wolf howls, it makes a long, sad sound.; to make a loud sound, usually to express pain, sadness, or another strong emotion; If the wind howls, it blows hard and makes a lot of noise.",
+      "zh": "（狼、狗）长嚎；嗥叫；（通常因痛苦、悲伤或其他强烈情感而）号叫；哀号；（风）呼啸；号叫声"
+    },
+    {
+      "id": "16-061",
+      "word": "huddle",
+      "start": 104.72,
+      "end": 105.83,
+      "ipa": {
+        "uk": "ˈhʌdəl",
+        "us": "ˈhʌdəl"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to come close together in a group, for example because it is cold; a small group of people or things that are close together; to get into a group in order to talk secretly",
+      "zh": "（尤指因寒冷或恐惧而）挤成一团；聚集在一起；蜷缩；缩成一团；挤在一起的人（或物）；队员靠拢（指美式橄榄球队员在继续比赛前聚成一团磋商战术）"
+    },
+    {
+      "id": "16-062",
+      "word": "hug",
+      "start": 106.33,
+      "end": 107.37,
+      "ipa": {
+        "uk": "hʌɡ",
+        "us": "hʌɡ"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to hold someone close to your body with your arms, usually to show that you like, love, or value them; to stay very close to something or someone; to keep something that makes you feel better or pleases you private or secret",
+      "zh": "拥抱；搂抱（以示喜欢或欣赏）；紧靠；紧挨；心中怀有；搂抱"
+    },
+    {
+      "id": "16-063",
+      "word": "hum",
+      "start": 107.87,
+      "end": 109.13,
+      "ipa": {
+        "uk": "hʌm",
+        "us": "hʌm"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to make a continuous low sound; to sing without opening your mouth; to be busy and full of activity, excitement, sounds, or voices",
+      "zh": "发出连续低沉的声音；嗡嗡作响；哼（曲子）；忙乱；忙碌；嘈杂"
+    },
+    {
+      "id": "16-064",
+      "word": "humanity",
+      "start": 109.63,
+      "end": 111.05,
+      "ipa": {
+        "uk": "hjuːˈmænəti",
+        "us": "hjuːˈmænət̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "people in general; understanding and kindness towards other people; the condition of being human",
+      "zh": "（统称）人；人类；对他人的理解；仁慈；人性"
+    },
+    {
+      "id": "16-065",
+      "word": "humble",
+      "start": 111.55,
+      "end": 112.57,
+      "ipa": {
+        "uk": "ˈhʌmbəl",
+        "us": "ˈhʌmbəl"
+      },
+      "pos": [
+        "adjective",
+        "verb"
+      ],
+      "en": "not proud or not believing that you are important; poor or of a low social rank; ordinary; not special or very important",
+      "zh": "谦虚的；谦逊的；地位低下的；卑微的；普通的；不起眼的"
+    },
+    {
+      "id": "16-066",
+      "word": "humidity",
+      "start": 113.07,
+      "end": 114.53,
+      "ipa": {
+        "uk": "hjuːˈmɪdəti",
+        "us": "hjuːˈmɪdət̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the quality of being humid; a measurement of how much water there is in the air",
+      "zh": "湿润；潮湿；湿度"
+    },
+    {
+      "id": "16-067",
+      "word": "hurl",
+      "start": 115.03,
+      "end": 115.82,
+      "ipa": {
+        "uk": "hɜːl",
+        "us": "hɝːl"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to throw something with a lot of force, usually in an angry or violent way; to shout insults or rude language at someone angrily",
+      "zh": "（通常指愤怒或用力地）抛；扔"
+    },
+    {
+      "id": "16-068",
+      "word": "hurricane",
+      "start": 116.32,
+      "end": 117.46,
+      "ipa": {
+        "uk": "ˈhʌrɪkən",
+        "us": "ˈhɝːɪkeɪn"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a violent wind that has a circular movement, especially in the West Atlantic Ocean",
+      "zh": "（尤指西大西洋的）飓风"
+    },
+    {
+      "id": "16-069",
+      "word": "hustle",
+      "start": 117.96,
+      "end": 119.03,
+      "ipa": {
+        "uk": "ˈhʌsəl",
+        "us": "ˈhʌsəl"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to make someone move quickly by pushing or pulling them along; to try to persuade someone, especially to buy something, often illegally; energetic action",
+      "zh": "推搡；推挤；（尤指非法地）兜揽（生意）；兜售；充满活力的行动；用不诚实的手段赚钱"
+    },
+    {
+      "id": "16-070",
+      "word": "hypothesis",
+      "start": 119.53,
+      "end": 121.24,
+      "ipa": {
+        "uk": "haɪˈpɒθəsɪs",
+        "us": "haɪˈpɑːθəsɪs"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an idea or explanation for something that is based on known facts but has not yet been proved",
+      "zh": "假设；假说"
+    },
+    {
+      "id": "16-071",
+      "word": "hysterical",
+      "start": 121.74,
+      "end": 123.23,
+      "ipa": {
+        "uk": "hɪˈsterɪkəl",
+        "us": "hɪˈsterɪkəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "unable to control your feelings or behaviour because you are extremely frightened, angry, excited, etc.; extremely funny",
+      "zh": "歇斯底里的；情绪过分激动的；极为滑稽的"
+    },
+    {
+      "id": "16-072",
+      "word": "ideal",
+      "start": 123.73,
+      "end": 125.02,
+      "ipa": {
+        "uk": "aɪˈdɪəl",
+        "us": "aɪˈdiːəl"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "perfect, or the best possible; a principle or a way of behaving that is of a very high standard; a perfect thing or situation",
+      "zh": "完美的；理想的；理想；标准极高的原则（或行为准则）；理想的事物（或情形）"
+    },
+    {
+      "id": "16-073",
+      "word": "identical",
+      "start": 125.52,
+      "end": 126.83,
+      "ipa": {
+        "uk": "aɪˈdentɪkəl",
+        "us": "aɪˈdent̬əkəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "exactly the same, or very similar",
+      "zh": "完全相同的；极为相似的"
+    },
+    {
+      "id": "16-074",
+      "word": "identification",
+      "start": 127.33,
+      "end": 129.21,
+      "ipa": {
+        "uk": "aɪˌdentɪfɪˈkeɪʃən",
+        "us": "aɪˌdent̬əfəˈkeɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the act of recognizing and naming someone or something; an official document that shows or proves who you are",
+      "zh": "识别；辨认；身份证（明）"
+    },
+    {
+      "id": "16-075",
+      "word": "ideology",
+      "start": 129.71,
+      "end": 131.34,
+      "ipa": {
+        "uk": "ˌaɪdiˈɒlədʒi",
+        "us": "ˌaɪdiˈɑːlədʒi"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a set of beliefs or principles, especially one on which a political system, party, or organization is based",
+      "zh": "（尤指作为政治体制、政党或政治组织基础的）思想（体系）；意识形态"
+    }
+  ],
+  "retired": []
+}

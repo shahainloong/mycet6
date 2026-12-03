@@ -1,0 +1,1205 @@
+{
+  "lesson": 15,
+  "title": "Lesson 15",
+  "audio": "lesson15.mp3",
+  "duration": 130.49,
+  "words": [
+    {
+      "id": "15-001",
+      "word": "flip",
+      "start": 0.0,
+      "end": 1.17,
+      "ipa": {
+        "uk": "flɪp",
+        "us": "flɪp"
+      },
+      "pos": [
+        "verb",
+        "noun",
+        "adjective",
+        "exclamation"
+      ],
+      "en": "If you flip something, you turn it over quickly one or more times, and if something flips, it turns over quickly.; to cook something by turning it over several times over heat; to buy something, such as a house, that is not in very good condition, improve it, then sell it quickly for more money",
+      "zh": "（使）快速翻转；迅速翻动；翻烤（食物）；迅速转售（稍作装修后的房子）以获取利润；翻动；翻转"
+    },
+    {
+      "id": "15-002",
+      "word": "float",
+      "start": 1.67,
+      "end": 2.69,
+      "ipa": {
+        "uk": "fləʊt",
+        "us": "floʊt"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to stay on the surface of a liquid and not sink; to (cause to) move easily through, or along the surface of a liquid, or to (cause to) move easily through air; to move smoothly and attractively",
+      "zh": "漂浮；（使）漂流；（使）浮动；（使）飘动；（使）飘移；优雅地移动"
+    },
+    {
+      "id": "15-003",
+      "word": "fluctuate",
+      "start": 3.19,
+      "end": 4.63,
+      "ipa": {
+        "uk": "ˈflʌktʃueɪt",
+        "us": "ˈflʌktʃueɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to change, especially continuously and between one level or thing and another",
+      "zh": "（尤指持续）波动；起伏不定"
+    },
+    {
+      "id": "15-004",
+      "word": "fluorescent",
+      "start": 5.13,
+      "end": 6.21,
+      "ipa": {
+        "uk": "flɔːˈresənt",
+        "us": "flɔːˈresənt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "Fluorescent lights are very bright, tube-shaped electric lights, often used in offices.; Fluorescent colours are very bright and can be seen in the dark.",
+      "zh": "荧光的；发荧光的；发亮的"
+    },
+    {
+      "id": "15-005",
+      "word": "flush",
+      "start": 6.71,
+      "end": 7.91,
+      "ipa": {
+        "uk": "flʌʃ",
+        "us": "flʌʃ"
+      },
+      "pos": [
+        "verb",
+        "adjective",
+        "noun"
+      ],
+      "en": "When you flush, you become red in the face, especially as a result of strong emotions, heat, or alcohol.; If you flush a toilet, or if a toilet flushes, its contents empty and it fills with water again.; to get rid of something by putting it in the toilet and operating the toilet",
+      "zh": "发红；脸红；冲洗（抽水马桶）；（与另一平面）齐平的；有钱的；富有的"
+    },
+    {
+      "id": "15-006",
+      "word": "flutter",
+      "start": 8.41,
+      "end": 9.63,
+      "ipa": {
+        "uk": "ˈflʌtər",
+        "us": "ˈflʌt̬ɚ"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to make a series of quick delicate movements up and down or from side to side, or to cause something to do this; If your heart or stomach flutters, you feel slightly uncomfortable because you are excited or nervous.; a short period of excited activity",
+      "zh": "（使）飘动；挥动；颤动；拍（翅）；鼓（翼）；（心）怦怦乱跳"
+    },
+    {
+      "id": "15-007",
+      "word": "foam",
+      "start": 10.13,
+      "end": 10.99,
+      "ipa": {
+        "uk": "fəʊm",
+        "us": "foʊm"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a mass of very small bubbles formed on the surface of a liquid; a substance like cream that is filled with bubbles of air; a soft material used to fill furniture and other objects",
+      "zh": "泡沫；泡沫剂；泡沫橡胶；海绵橡胶；起泡沫"
+    },
+    {
+      "id": "15-008",
+      "word": "focus",
+      "start": 11.49,
+      "end": 12.86,
+      "ipa": {
+        "uk": "ˈfəʊkəs",
+        "us": "ˈfoʊkəs"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "the main or central point of something, especially of attention or interest; (in physics) the point where waves of light or sound that are moving towards each other meet; used to say that a photograph or video is clear /not clear",
+      "zh": "（尤指注意力或兴趣的）中心；焦点；（物理学中光波、声波等的）焦点；聚光点；调节（照相机、显微镜等的）焦距；（使）集中目光"
+    },
+    {
+      "id": "15-009",
+      "word": "foil",
+      "start": 13.36,
+      "end": 14.53,
+      "ipa": {
+        "uk": "fɔɪl",
+        "us": "fɔɪl"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a very thin sheet of metal, especially used to wrap food in to keep it fresh; something or someone that makes another's good or bad qualities more noticeable; a thin, light sword used in the sport of fencing",
+      "zh": "（尤指用来包裹食品以保鲜的）箔；陪衬物；衬托；（击剑运动用的）花剑；挫败；阻止"
+    },
+    {
+      "id": "15-010",
+      "word": "fold",
+      "start": 15.03,
+      "end": 16.17,
+      "ipa": {
+        "uk": "fəʊld",
+        "us": "foʊld"
+      },
+      "pos": [
+        "verb",
+        "noun",
+        "suffix"
+      ],
+      "en": "to bend something, especially paper or cloth, so that one part of it lies on the other part, or to be able to be bent in this way; to wrap; to bring your arms close to your chest and hold them together",
+      "zh": "折叠；对折（尤指纸或布）；可折叠；可对折；包；裹"
+    },
+    {
+      "id": "15-011",
+      "word": "force",
+      "start": 16.67,
+      "end": 17.94,
+      "ipa": {
+        "uk": "fɔːs",
+        "us": "fɔːrs"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "physical, especially violent, strength, or power; in large numbers; in scientific use, (a measure of) the influence that changes movement",
+      "zh": "力；力量；力气；（尤指）暴力；武力；（物理学上的）力"
+    },
+    {
+      "id": "15-012",
+      "word": "foremost",
+      "start": 18.44,
+      "end": 19.76,
+      "ipa": {
+        "uk": "ˈfɔːməʊst",
+        "us": "ˈfɔːrmoʊst"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "most important or best; leading",
+      "zh": "最重要的；最佳的；领先的"
+    },
+    {
+      "id": "15-013",
+      "word": "foresee",
+      "start": 20.26,
+      "end": 21.28,
+      "ipa": {
+        "uk": "fəˈsiː",
+        "us": "fɚˈsiː"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to know about something before it happens",
+      "zh": "预见；预知；预料"
+    },
+    {
+      "id": "15-014",
+      "word": "forge",
+      "start": 21.78,
+      "end": 22.83,
+      "ipa": {
+        "uk": "fɔːdʒ",
+        "us": "fɔːrdʒ"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to make an illegal copy of something in order to deceive; to make or produce something, especially with some difficulty; to suddenly and quickly move forward",
+      "zh": "伪造；假冒；（尤指努力地）制造；生产；突然向前猛冲；锻造车间"
+    },
+    {
+      "id": "15-015",
+      "word": "formal",
+      "start": 23.33,
+      "end": 24.33,
+      "ipa": {
+        "uk": "ˈfɔːməl",
+        "us": "ˈfɔːrməl"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "public or official; in appearance or by name only; Formal language, clothes, and behaviour are suitable for serious or official occasions.",
+      "zh": "公开的；正式的；形式上的；表面上的；名义上的；（语言、服装和行为）庄重的"
+    },
+    {
+      "id": "15-016",
+      "word": "format",
+      "start": 24.83,
+      "end": 25.94,
+      "ipa": {
+        "uk": "ˈfɔːmæt",
+        "us": "ˈfɔːrmæt"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a pattern, plan, or arrangement; the way in which information is arranged and stored on a computer; to organize or arrange text, especially on a computer, according to a chosen pattern",
+      "zh": "模式；计划；安排；（计算机信息的）格式；（尤指在计算机上）安排…的版式；将（计算机磁盘）格式化"
+    },
+    {
+      "id": "15-017",
+      "word": "formidable",
+      "start": 26.44,
+      "end": 27.79,
+      "ipa": {
+        "uk": "fɔːˈmɪdəbəl",
+        "us": "fɔːrˈmɪdəbəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "causing you to have fear or respect for something or someone because that thing or person is large, powerful, or difficult",
+      "zh": "可怕的；令人敬畏的；难对付的"
+    },
+    {
+      "id": "15-018",
+      "word": "formula",
+      "start": 28.29,
+      "end": 29.51,
+      "ipa": {
+        "uk": "ˈfɔːmjələ",
+        "us": "ˈfɔːrmjələ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a standard or accepted way of doing or making something; a mathematical rule expressed in a set of numbers and letters; a series of letters and symbols that show what substances make up a particular chemical element or compound",
+      "zh": "惯例；配方；处方；公式；方程式；分子式"
+    },
+    {
+      "id": "15-019",
+      "word": "formulate",
+      "start": 30.01,
+      "end": 31.39,
+      "ipa": {
+        "uk": "ˈfɔːmjəleɪt",
+        "us": "ˈfɔːrmjəleɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to develop all the details of a plan for doing something",
+      "zh": "制订；规划；构想"
+    },
+    {
+      "id": "15-020",
+      "word": "fort",
+      "start": 31.89,
+      "end": 33.04,
+      "ipa": {
+        "uk": "fɔːt",
+        "us": "fɔːrt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a military building designed to be defended from attack, consisting of an area surrounded by a strong wall, in which soldiers are based",
+      "zh": "堡垒；城堡；要塞"
+    },
+    {
+      "id": "15-021",
+      "word": "forthcoming",
+      "start": 33.54,
+      "end": 35.01,
+      "ipa": {
+        "uk": "ˈfɔːθˌkʌmɪŋ",
+        "us": "ˈfɔːrθˌkʌmɪŋ"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "happening soon; friendly and helpful, willing to give information or to talk; produced, supplied, or given",
+      "zh": "即将发生的；乐于助人的；乐于提供信息的；乐于交谈的；产生的；供应的"
+    },
+    {
+      "id": "15-022",
+      "word": "forum",
+      "start": 35.51,
+      "end": 36.63,
+      "ipa": {
+        "uk": "ˈfɔːrəm",
+        "us": "ˈfɔːrəm"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a situation or meeting in which people can talk about a problem or matter especially of public interest; a place on the internet where people can leave messages or discuss particular subjects with other people at the same time; in ancient Rome, the area in the middle of the town used for public business",
+      "zh": "（尤指讨论与公共利益相关的问题的）论坛；讨论会；（互联网上的）论坛；（古罗马）公共集会广场；市场"
+    },
+    {
+      "id": "15-023",
+      "word": "fossil",
+      "start": 37.13,
+      "end": 38.44,
+      "ipa": {
+        "uk": "ˈfɒsəl",
+        "us": "ˈfɑːsəl"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the shape of a bone, a shell, or a plant or animal that has been preserved in rock for a very long period; an old person, especially one who will not accept new ideas",
+      "zh": "化石；老人；（尤指）老顽固；思想僵化的人；老古董"
+    },
+    {
+      "id": "15-024",
+      "word": "foster",
+      "start": 38.94,
+      "end": 39.94,
+      "ipa": {
+        "uk": "ˈfɒstər",
+        "us": "ˈfɑːstɚ"
+      },
+      "pos": [
+        "verb",
+        "adjective"
+      ],
+      "en": "to take care of a child, usually for a limited time, without being the child's legal parent; to encourage the development or growth of ideas or feelings; used to refer to someone or something connected with the care of children, usually for a limited time, by someone who is not the child's legal parent",
+      "zh": "收养；代养；抚育（他人子女；通常指有限的一段时间）；鼓励；促进"
+    },
+    {
+      "id": "15-025",
+      "word": "foul",
+      "start": 40.44,
+      "end": 41.59,
+      "ipa": {
+        "uk": "faʊl",
+        "us": "faʊl"
+      },
+      "pos": [
+        "adjective",
+        "noun",
+        "verb"
+      ],
+      "en": "extremely unpleasant; Foul speech or other language is offensive, rude, or shocking.; an act that is against the rules of a sport",
+      "zh": "极其令人不快的；恶劣的；（言语或语言）脏话连篇的；粗鲁的；下流的；犯规"
+    },
+    {
+      "id": "15-026",
+      "word": "fraction",
+      "start": 42.09,
+      "end": 43.06,
+      "ipa": {
+        "uk": "ˈfrækʃən",
+        "us": "ˈfrækʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a number that results from dividing one whole number by another; a small part of something, or a small amount",
+      "zh": "分数；极小的部分"
+    },
+    {
+      "id": "15-027",
+      "word": "fracture",
+      "start": 43.56,
+      "end": 44.64,
+      "ipa": {
+        "uk": "ˈfræktʃər",
+        "us": "ˈfræktʃɚ"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "If something hard, such as a bone, fractures, or is fractured, it breaks or cracks.; to divide an organization or society, or (of an organization or society) to be divided; a break or crack in something hard, especially a bone",
+      "zh": "（使）（骨头等硬物）破裂；（使）断裂；（使）折断；（使）（组织或社团）分裂；（使）解体；（硬物的）断裂"
+    },
+    {
+      "id": "15-028",
+      "word": "fragile",
+      "start": 45.14,
+      "end": 46.31,
+      "ipa": {
+        "uk": "ˈfrædʒaɪl",
+        "us": "ˈfrædʒəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "A fragile object is easily damaged or broken.",
+      "zh": "易损坏的；易碎的；脆弱的"
+    },
+    {
+      "id": "15-029",
+      "word": "fragrance",
+      "start": 46.81,
+      "end": 48.36,
+      "ipa": {
+        "uk": "ˈfreɪɡrəns",
+        "us": "ˈfreɪɡrəns"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a sweet or pleasant smell; a liquid that people put on their bodies to make themselves smell pleasant",
+      "zh": "芳香；香气；香水"
+    },
+    {
+      "id": "15-030",
+      "word": "frantic",
+      "start": 48.86,
+      "end": 50.26,
+      "ipa": {
+        "uk": "ˈfræntɪk",
+        "us": "ˈfrænt̬ɪk"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "almost out of control because of extreme emotion, such as worry; done or arranged in a hurry and a state of excitement or confusion",
+      "zh": "发狂似的；情绪失控的；紧张忙乱的"
+    },
+    {
+      "id": "15-031",
+      "word": "fraud",
+      "start": 50.76,
+      "end": 51.9,
+      "ipa": {
+        "uk": "frɔːd",
+        "us": "frɑːd"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the crime of getting money by deceiving people; someone who deceives people by saying that they are someone or something that they are not",
+      "zh": "诈骗（罪）；骗子；骗人的事物"
+    },
+    {
+      "id": "15-032",
+      "word": "frequency",
+      "start": 52.4,
+      "end": 53.76,
+      "ipa": {
+        "uk": "ˈfriːkwənsi",
+        "us": "ˈfriːkwənsi"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the number of times something happens within a particular period, or the fact of something happening often or a large number or times; the number of times that a wave, especially a light, sound, or radio wave, is produced within a particular period, especially one second; a particular number of radio waves produced in a second at which a radio signal is broadcast",
+      "zh": "（事件发生的）频度；次数；频繁；（尤指声波或无线电波每秒振动的）频率；频率（无线电信号的每秒电波数）"
+    },
+    {
+      "id": "15-033",
+      "word": "frequent",
+      "start": 54.26,
+      "end": 55.53,
+      "ipa": {
+        "uk": "ˈfriːkwənt",
+        "us": "ˈfriːkwənt"
+      },
+      "pos": [
+        "adjective",
+        "verb"
+      ],
+      "en": "happening often; to be in or visit a particular place often",
+      "zh": "频繁发生的；常见的；常去；常到"
+    },
+    {
+      "id": "15-034",
+      "word": "friction",
+      "start": 56.03,
+      "end": 57.06,
+      "ipa": {
+        "uk": "ˈfrɪkʃən",
+        "us": "ˈfrɪkʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the force that makes it difficult for one object to slide along the surface of another or to move through a liquid or gas; disagreement or unfriendliness caused by people having different opinions",
+      "zh": "摩擦力；摩擦；（观点不同者之间的）摩擦；不和"
+    },
+    {
+      "id": "15-035",
+      "word": "fringe",
+      "start": 57.56,
+      "end": 58.88,
+      "ipa": {
+        "uk": "frɪndʒ",
+        "us": "frɪndʒ"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "the outer or less important part of an area, group, or activity; a decorative edge of hanging narrow strips of material or threads on a piece of clothing or material; an area of hair hanging over the forehead (= part of the face above the eyes) that is cut shorter than the rest of the hair",
+      "zh": "（地区或群体的）边缘；外围；（活动的）次要部分；（衣服等边缘的）穗子；缘饰；流苏"
+    },
+    {
+      "id": "15-036",
+      "word": "frustration",
+      "start": 59.38,
+      "end": 60.94,
+      "ipa": {
+        "uk": "frʌsˈtreɪʃən",
+        "us": "frʌsˈtreɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the feeling of being annoyed or less confident because you cannot achieve what you want, or something that makes you feel like this; the fact that something prevents plans or efforts from being successful",
+      "zh": "（因不能满足需求而）沮丧；令人沮丧的事物；阻止计划实现；防碍成就获得"
+    },
+    {
+      "id": "15-037",
+      "word": "fuel",
+      "start": 61.44,
+      "end": 62.41,
+      "ipa": {
+        "uk": "ˈfjuːəl",
+        "us": "ˈfjuːəl"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a substance that is used to provide heat or power, usually by being burned; anything that keeps people's ideas or feelings active, or makes them stronger; to supply a system with a substance that can be burned to provide heat or power",
+      "zh": "燃料；燃烧剂；刺激因素；为…添加燃料；加强；激起"
+    },
+    {
+      "id": "15-038",
+      "word": "fulfil",
+      "start": 62.91,
+      "end": 64.64,
+      "ipa": {
+        "uk": "fʊlˈfɪl",
+        "us": "fʊlˈfɪl"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to do something that is expected, hoped for, or promised, or to cause it to happen; to satisfy someone or to make someone feel happy",
+      "zh": "实现；达到；履行；执行；满足；使满意"
+    },
+    {
+      "id": "15-039",
+      "word": "function",
+      "start": 65.14,
+      "end": 66.17,
+      "ipa": {
+        "uk": "ˈfʌŋkʃən",
+        "us": "ˈfʌŋkʃən"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "the natural purpose (of something) or the duty (of a person); an official ceremony or a formal social event, such as a party or a special meal, at which a lot of people are usually present; the way in which something works or operates",
+      "zh": "功能；用途；职责；典礼；仪式；社交聚会"
+    },
+    {
+      "id": "15-040",
+      "word": "fund",
+      "start": 66.67,
+      "end": 67.78,
+      "ipa": {
+        "uk": "fʌnd",
+        "us": "fʌnd"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "an amount of money saved, collected, or provided for a particular purpose; money needed or available to spend on something; a lot of something",
+      "zh": "基金；专款；资金；为…提供资金；资助"
+    },
+    {
+      "id": "15-041",
+      "word": "fundamental",
+      "start": 68.28,
+      "end": 69.94,
+      "ipa": {
+        "uk": "ˌfʌndəˈmentəl",
+        "us": "ˌfʌndəˈment̬əl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "forming the base, from which everything else develops; more important than anything else",
+      "zh": "基础的；基本的；主要的；根本的"
+    },
+    {
+      "id": "15-042",
+      "word": "furious",
+      "start": 70.44,
+      "end": 71.88,
+      "ipa": {
+        "uk": "ˈfjʊəriəs",
+        "us": "ˈfʊriəs"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "extremely angry; using a lot of effort or strength",
+      "zh": "极其生气的；怒不可遏的；强烈的；激烈的"
+    },
+    {
+      "id": "15-043",
+      "word": "furnish",
+      "start": 72.38,
+      "end": 73.76,
+      "ipa": {
+        "uk": "ˈfɜːnɪʃ",
+        "us": "ˈfɝːnɪʃ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to put furniture in something",
+      "zh": "为…配备家具；布置（家具）"
+    },
+    {
+      "id": "15-044",
+      "word": "furniture",
+      "start": 74.26,
+      "end": 75.8,
+      "ipa": {
+        "uk": "ˈfɜːnɪtʃər",
+        "us": "ˈfɝːnɪtʃɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "things such as chairs, tables, beds, cupboards, etc. that are put into a house or other building to make it suitable and comfortable for living or working in",
+      "zh": "家具"
+    },
+    {
+      "id": "15-045",
+      "word": "furthermore",
+      "start": 76.3,
+      "end": 77.81,
+      "ipa": {
+        "uk": "ˌfɜːðəˈmɔːr",
+        "us": "ˈfɝːðɚmɔːr"
+      },
+      "pos": [
+        "adverb"
+      ],
+      "en": "in addition; more importantly",
+      "zh": "此外；而且"
+    },
+    {
+      "id": "15-046",
+      "word": "fury",
+      "start": 78.31,
+      "end": 79.62,
+      "ipa": {
+        "uk": "ˈfjʊəri",
+        "us": "ˈfjʊri"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "extreme anger",
+      "zh": "暴怒；狂怒"
+    },
+    {
+      "id": "15-047",
+      "word": "fuse",
+      "start": 80.12,
+      "end": 81.54,
+      "ipa": {
+        "uk": "fjuːz",
+        "us": "fjuːz"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a small safety part in an electrical device or piece of machinery that causes it to stop working if the electric current is too high, and so prevents fires or other dangers; a string or piece of paper connected to a firework or other explosive product by which it is lit, or a device inside a bomb that causes it to explode after a fixed length of time or when it hits or is near something; to join together physically, or to join things together physically",
+      "zh": "保险丝；导火索；导火线引信；信管；熔合；结合"
+    },
+    {
+      "id": "15-048",
+      "word": "fusion",
+      "start": 82.04,
+      "end": 83.49,
+      "ipa": {
+        "uk": "ˈfjuːʒən",
+        "us": "ˈfjuːʒən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an occasion when two or more things join or are combined",
+      "zh": "融合；结合；熔合；合并"
+    },
+    {
+      "id": "15-049",
+      "word": "galaxy",
+      "start": 83.99,
+      "end": 85.13,
+      "ipa": {
+        "uk": "ˈɡæləksi",
+        "us": "ˈɡæləksi"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "one of the independent groups of stars in the universe; a meeting of rich and famous people; the very large group of stars that contains the solar system (= the sun and all the planets, including Earth, that go around it)",
+      "zh": "星系；银河系；银河"
+    },
+    {
+      "id": "15-050",
+      "word": "gamble",
+      "start": 85.63,
+      "end": 86.62,
+      "ipa": {
+        "uk": "ˈɡæmbəl",
+        "us": "ˈɡæmbəl"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to do something that involves risks that might result in loss of money or failure, hoping to get money or achieve success; to risk money, for example in a game or on a horse race; a risk that might result in loss of money or failure",
+      "zh": "投机；冒险；赌博；打赌；无把握的事情"
+    },
+    {
+      "id": "15-051",
+      "word": "garbage",
+      "start": 87.12,
+      "end": 88.41,
+      "ipa": {
+        "uk": "ˈɡɑːbɪdʒ",
+        "us": "ˈɡɑːrbɪdʒ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "waste material or unwanted things that you throw away; nonsense or stupid ideas",
+      "zh": "垃圾；废物；废话；无聊的话；无价值的东西"
+    },
+    {
+      "id": "15-052",
+      "word": "garment",
+      "start": 88.91,
+      "end": 90.08,
+      "ipa": {
+        "uk": "ˈɡɑːmənt",
+        "us": "ˈɡɑːrmənt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a piece of clothing",
+      "zh": "（一件）衣服"
+    },
+    {
+      "id": "15-053",
+      "word": "gasp",
+      "start": 90.58,
+      "end": 91.29,
+      "ipa": {
+        "uk": "ɡɑːsp",
+        "us": "ɡæsp"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to take a short, quick breath through the mouth, especially because of surprise, pain, or shock; to breathe loudly and with difficulty, trying to get more air; an act of gasping",
+      "zh": "（尤指由于惊奇、痛苦或震惊而）喘息；喘气；倒抽气；（大声、带有困难地）喘气；上气不接下气；喘息"
+    },
+    {
+      "id": "15-054",
+      "word": "gauge",
+      "start": 91.79,
+      "end": 92.74,
+      "ipa": {
+        "uk": "ɡeɪdʒ",
+        "us": "ɡeɪdʒ"
+      },
+      "pos": [
+        "verb",
+        "noun",
+        "suffix"
+      ],
+      "en": "to calculate an amount, especially by using a measuring device; to make a judgment about something, usually people's feelings; a device for measuring the amount or size of something",
+      "zh": "（尤指用测量仪器）测量；计量；测算；判定；判断（通常指人的感受）；测量仪器"
+    },
+    {
+      "id": "15-055",
+      "word": "gaze",
+      "start": 93.24,
+      "end": 94.28,
+      "ipa": {
+        "uk": "ɡeɪz",
+        "us": "ɡeɪz"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to look at something or someone for a long time, especially in surprise or admiration, or because you are thinking about something else; a long look, usually of a particular kind",
+      "zh": "（尤指因为惊奇、羡慕或心不在焉而）凝视；注视；盯着看；凝视；盯着"
+    },
+    {
+      "id": "15-056",
+      "word": "gear",
+      "start": 94.78,
+      "end": 95.51,
+      "ipa": {
+        "uk": "ɡɪər",
+        "us": "ɡɪr"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a device, often consisting of connecting sets of wheels with teeth (= points) around the edge, that controls how much power from an engine goes to the moving parts of a machine; the equipment, clothes, etc. that you use to do a particular activity; clothes",
+      "zh": "挡；排挡；传动装置；（从事某活动的）装备；用具；衣服"
+    },
+    {
+      "id": "15-057",
+      "word": "generalize",
+      "start": 96.01,
+      "end": 97.64,
+      "ipa": {
+        "uk": "ˈdʒenərəlaɪz",
+        "us": "ˈdʒenərəlaɪz"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to make a general statement that something is true in all cases, based on what is true in some cases",
+      "zh": "概括；归纳"
+    },
+    {
+      "id": "15-058",
+      "word": "generate",
+      "start": 98.14,
+      "end": 99.42,
+      "ipa": {
+        "uk": "ˈdʒenəreɪt",
+        "us": "ˈdʒenəreɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to cause something to exist; to produce energy in a particular form",
+      "zh": "造成；引起；使存在；（以某种形式）产生；发生（能量等）"
+    },
+    {
+      "id": "15-059",
+      "word": "generous",
+      "start": 99.92,
+      "end": 101.33,
+      "ipa": {
+        "uk": "ˈdʒenərəs",
+        "us": "ˈdʒenərəs"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "willing to give money, help, kindness, etc., especially more than is usual or expected; larger than usual or expected",
+      "zh": "（尤指超乎一般或期望地）慷慨的；大方的；宽宏大量的；仁慈的；（尤指超过一般预期）大的；大量的"
+    },
+    {
+      "id": "15-060",
+      "word": "genetic",
+      "start": 101.83,
+      "end": 102.88,
+      "ipa": {
+        "uk": "dʒəˈnetɪk",
+        "us": "dʒəˈnet̬ɪk"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "belonging or relating to genes (= parts of the DNA in cells) received by each animal or plant from its parents",
+      "zh": "基因的；遗传信息的"
+    },
+    {
+      "id": "15-061",
+      "word": "genuine",
+      "start": 103.38,
+      "end": 104.59,
+      "ipa": {
+        "uk": "ˈdʒenjuɪn",
+        "us": "ˈdʒenjuɪn"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "If something is genuine, it is real and exactly what it appears to be.; If people or emotions are genuine, they are honest and sincere.",
+      "zh": "真正的；非伪造的；名副其实的；真诚的；诚实的；真心的"
+    },
+    {
+      "id": "15-062",
+      "word": "geology",
+      "start": 105.09,
+      "end": 106.53,
+      "ipa": {
+        "uk": "dʒiˈɒlədʒi",
+        "us": "dʒiˈɑːlədʒi"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the study of the rocks and similar substances that make up the earth's surface; the particular rocks and similar substances that form an area of the earth, and their arrangement",
+      "zh": "地质学"
+    },
+    {
+      "id": "15-063",
+      "word": "gigantic",
+      "start": 107.03,
+      "end": 108.52,
+      "ipa": {
+        "uk": "ˌdʒaɪˈɡæntɪk",
+        "us": "ˌdʒaɪˈɡænt̬ɪk"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "extremely large",
+      "zh": "巨大的；庞大的"
+    },
+    {
+      "id": "15-064",
+      "word": "giggle",
+      "start": 109.02,
+      "end": 109.96,
+      "ipa": {
+        "uk": "ˈɡɪɡəl",
+        "us": "ˈɡɪɡəl"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to laugh repeatedly in a quiet but uncontrolled way, often at something silly or rude or when you are nervous; a nervous or silly laugh; an occasion when you can't stop giggling",
+      "zh": "（因为感到有趣、窘迫或紧张而）咯咯地笑；傻笑；（紧张的）咯咯笑；趣事；玩笑"
+    },
+    {
+      "id": "15-065",
+      "word": "given",
+      "start": 110.46,
+      "end": 111.36,
+      "ipa": {
+        "uk": "ˈɡɪvən",
+        "us": "ˈɡɪvən"
+      },
+      "pos": [
+        "verb",
+        "preposition",
+        "adjective",
+        "noun"
+      ],
+      "en": "past participle of give; knowing about or considering a particular thing; already decided, arranged, or agreed",
+      "zh": "（give 的过去分词）；考虑到；鉴于；规定的；特定的；已经安排好的"
+    },
+    {
+      "id": "15-066",
+      "word": "glamor",
+      "start": 111.86,
+      "end": 113.16,
+      "ipa": {
+        "uk": "ˈɡlæmər",
+        "us": "ˈɡlæmɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the special exciting and attractive quality of a person, place, or activity",
+      "zh": "吸引力；魅力；诱惑力"
+    },
+    {
+      "id": "15-067",
+      "word": "glance",
+      "start": 113.66,
+      "end": 114.72,
+      "ipa": {
+        "uk": "ɡlɑːns",
+        "us": "ɡlæns"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to give a quick short look; to shine, reflect light, or sparkle; a quick short look",
+      "zh": "瞥一眼；迅速地看一眼；扫视；闪耀；闪光；闪烁"
+    },
+    {
+      "id": "15-068",
+      "word": "gland",
+      "start": 115.22,
+      "end": 116.48,
+      "ipa": {
+        "uk": "ɡlænd",
+        "us": "ɡlænd"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an organ of the body or of a plant that secretes (= produces) liquid chemicals that have various purposes",
+      "zh": "腺体"
+    },
+    {
+      "id": "15-069",
+      "word": "glare",
+      "start": 116.98,
+      "end": 118.15,
+      "ipa": {
+        "uk": "ɡleər",
+        "us": "ɡler"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a long, angry look; unpleasantly bright or strong light; to shine too brightly",
+      "zh": "（长久的）怒视；瞪眼；刺眼的光；发出刺眼的光；怒视"
+    },
+    {
+      "id": "15-070",
+      "word": "gleam",
+      "start": 118.65,
+      "end": 119.7,
+      "ipa": {
+        "uk": "ɡliːm",
+        "us": "ɡliːm"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to produce or reflect a small, bright light; When eyes gleam, they shine in a way that expresses a particular emotion.; an occasion when something gleams",
+      "zh": "发微光；闪烁；闪现；（眼睛）闪烁；闪亮"
+    },
+    {
+      "id": "15-071",
+      "word": "glide",
+      "start": 120.2,
+      "end": 121.25,
+      "ipa": {
+        "uk": "ɡlaɪd",
+        "us": "ɡlaɪd"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to move easily without stopping and without effort or noise; to move or progress without difficulty or effort; to fly by floating on air currents instead of using power from wings or an engine",
+      "zh": "滑行；滑动；轻松行进；毫不费力地取得进展；滑翔"
+    },
+    {
+      "id": "15-072",
+      "word": "glitter",
+      "start": 121.75,
+      "end": 122.94,
+      "ipa": {
+        "uk": "ˈɡlɪtər",
+        "us": "ˈɡlɪt̬ɚ"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to produce a lot of small, bright flashes of reflected light; If someone's eyes glitter, they look bright and express strong feeling.; the excitement and attractive quality connected with rich and famous people",
+      "zh": "闪烁；闪耀；闪光；（眼睛）闪烁；（富人或名人的）吸引力；魅力"
+    },
+    {
+      "id": "15-073",
+      "word": "gloom",
+      "start": 123.44,
+      "end": 124.59,
+      "ipa": {
+        "uk": "ɡluːm",
+        "us": "ɡluːm"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "feelings of great unhappiness and loss of hope; a situation in which it is nearly dark and difficult to see well",
+      "zh": "忧郁；愁闷；沮丧；昏暗；幽暗；黑暗"
+    },
+    {
+      "id": "15-074",
+      "word": "gloomy",
+      "start": 125.09,
+      "end": 126.02,
+      "ipa": {
+        "uk": "ˈɡluːmi",
+        "us": "ˈɡluːmi"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "unhappy and without hope; not expecting or believing anything good in a situation; dark in a way that is unpleasant and makes it difficult to see",
+      "zh": "忧郁；愁闷；沮丧；悲观的；灰暗的；幽暗的"
+    },
+    {
+      "id": "15-075",
+      "word": "glow",
+      "start": 126.52,
+      "end": 127.43,
+      "ipa": {
+        "uk": "ɡləʊ",
+        "us": "ɡloʊ"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to produce a continuous light and sometimes heat; to look attractive because you are happy or healthy, especially with eyes that are shining; to be hot or red from exercising",
+      "zh": "发光；发热；（尤指因为眼睛放出光芒而）容光焕发；喜形于色；光亮；灼热"
+    },
+    {
+      "id": "15-076",
+      "word": "gorgeous",
+      "start": 127.93,
+      "end": 128.8,
+      "ipa": {
+        "uk": "ˈɡɔːdʒəs",
+        "us": "ˈɡɔːrdʒəs"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "very beautiful or pleasant",
+      "zh": "极其漂亮的；美丽动人的；令人愉快的"
+    },
+    {
+      "id": "15-077",
+      "word": "gossip",
+      "start": 129.3,
+      "end": 130.49,
+      "ipa": {
+        "uk": "ˈɡɒsɪp",
+        "us": "ˈɡɑːsəp"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "conversation or reports about other people's private lives that might be unkind, disapproving, or not true; someone who enjoys talking about other people and their private lives; to talk about other people's private lives",
+      "zh": "（有关别人隐私的）流言蜚语；闲言碎语；闲聊；爱说长道短的人；喜欢散布流言蜚语的人；（对别人的隐私）说长道短"
+    }
+  ],
+  "retired": []
+}

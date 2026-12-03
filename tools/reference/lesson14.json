@@ -1,0 +1,366 @@
+{
+  "lesson": 14,
+  "note": "proofread in Claude session 2026-11/12 (whole-file + per-segment ASR, packed English check) | 2026-12-02: added expertise (segment at 82.6s, language en, recognized as Expertise on its own)",
+  "words": [
+    {
+      "word": "exotic",
+      "src_start": 3.3,
+      "src_end": 4.35
+    },
+    {
+      "word": "expand",
+      "src_start": 10.27,
+      "src_end": 11.54
+    },
+    {
+      "word": "expansion",
+      "src_start": 15.37,
+      "src_end": 16.41
+    },
+    {
+      "word": "expectancy",
+      "src_start": 22.47,
+      "src_end": 23.72
+    },
+    {
+      "word": "expedition",
+      "src_start": 28.16,
+      "src_end": 29.56
+    },
+    {
+      "word": "expel",
+      "src_start": 42.34,
+      "src_end": 43.42
+    },
+    {
+      "word": "expend",
+      "src_start": 53.96,
+      "src_end": 55.15
+    },
+    {
+      "word": "expenditure",
+      "src_start": 60.02,
+      "src_end": 61.42
+    },
+    {
+      "word": "expense",
+      "src_start": 69.86,
+      "src_end": 70.95
+    },
+    {
+      "word": "expert",
+      "src_start": 78.08,
+      "src_end": 79.11
+    },
+    {
+      "word": "expertise",
+      "src_start": 82.6,
+      "src_end": 83.95
+    },
+    {
+      "word": "expire",
+      "src_start": 89.19,
+      "src_end": 90.07
+    },
+    {
+      "word": "explicit",
+      "src_start": 97.61,
+      "src_end": 98.75
+    },
+    {
+      "word": "exploit",
+      "src_start": 107.24,
+      "src_end": 108.36
+    },
+    {
+      "word": "exploit",
+      "src_start": 112.99,
+      "src_end": 114.34
+    },
+    {
+      "word": "explore",
+      "src_start": 117.77,
+      "src_end": 118.82
+    },
+    {
+      "word": "expose",
+      "src_start": 125.64,
+      "src_end": 126.82
+    },
+    {
+      "word": "exposition",
+      "src_start": 130.43,
+      "src_end": 131.78
+    },
+    {
+      "word": "expression",
+      "src_start": 138.26,
+      "src_end": 139.53
+    },
+    {
+      "word": "exquisite",
+      "src_start": 144.52,
+      "src_end": 145.64
+    },
+    {
+      "word": "extensive",
+      "src_start": 155.96,
+      "src_end": 157.47
+    },
+    {
+      "word": "extent",
+      "src_start": 161.4,
+      "src_end": 162.32
+    },
+    {
+      "word": "external",
+      "src_start": 167.23,
+      "src_end": 168.36
+    },
+    {
+      "word": "extinct",
+      "src_start": 172.33,
+      "src_end": 173.29
+    },
+    {
+      "word": "extinguish",
+      "src_start": 184.53,
+      "src_end": 185.69
+    },
+    {
+      "word": "extract",
+      "src_start": 191.91,
+      "src_end": 193.11
+    },
+    {
+      "word": "extract",
+      "src_start": 203.87,
+      "src_end": 204.75
+    },
+    {
+      "word": "extraordinary",
+      "src_start": 210.75,
+      "src_end": 212.01
+    },
+    {
+      "word": "extravagant",
+      "src_start": 216.78,
+      "src_end": 218.04
+    },
+    {
+      "word": "extreme",
+      "src_start": 225.18,
+      "src_end": 226.45
+    },
+    {
+      "word": "fabric",
+      "src_start": 232.3,
+      "src_end": 233.06
+    },
+    {
+      "word": "fabricate",
+      "src_start": 237.3,
+      "src_end": 238.59
+    },
+    {
+      "word": "facet",
+      "src_start": 247.0,
+      "src_end": 247.9
+    },
+    {
+      "word": "facilitate",
+      "src_start": 253.24,
+      "src_end": 254.48
+    },
+    {
+      "word": "factor",
+      "src_start": 259.42,
+      "src_end": 260.17
+    },
+    {
+      "word": "faculty",
+      "src_start": 265.19,
+      "src_end": 266.08
+    },
+    {
+      "word": "faith",
+      "src_start": 273.66,
+      "src_end": 274.64
+    },
+    {
+      "word": "fake",
+      "src_start": 280.77,
+      "src_end": 281.54
+    },
+    {
+      "word": "falsehood",
+      "src_start": 291.02,
+      "src_end": 292.04
+    },
+    {
+      "word": "famine",
+      "src_start": 298.34,
+      "src_end": 299.35
+    },
+    {
+      "word": "fantastic",
+      "src_start": 303.53,
+      "src_end": 304.64
+    },
+    {
+      "word": "fantasy",
+      "src_start": 318.77,
+      "src_end": 319.91
+    },
+    {
+      "word": "fascinate",
+      "src_start": 325.34,
+      "src_end": 326.47
+    },
+    {
+      "word": "fatal",
+      "src_start": 330.9,
+      "src_end": 331.88
+    },
+    {
+      "word": "fatigue",
+      "src_start": 340.12,
+      "src_end": 341.25
+    },
+    {
+      "word": "feasible",
+      "src_start": 346.25,
+      "src_end": 347.29
+    },
+    {
+      "word": "feast",
+      "src_start": 350.87,
+      "src_end": 351.98
+    },
+    {
+      "word": "feature",
+      "src_start": 361.76,
+      "src_end": 362.85
+    },
+    {
+      "word": "federal",
+      "src_start": 375.68,
+      "src_end": 376.61
+    },
+    {
+      "word": "federation",
+      "src_start": 380.22,
+      "src_end": 381.37
+    },
+    {
+      "word": "feeble",
+      "src_start": 384.93,
+      "src_end": 385.96
+    },
+    {
+      "word": "fellowship",
+      "src_start": 393.6,
+      "src_end": 394.48
+    },
+    {
+      "word": "feminine",
+      "src_start": 408.11,
+      "src_end": 409.21
+    },
+    {
+      "word": "femininity",
+      "src_start": 414.4,
+      "src_end": 415.91
+    },
+    {
+      "word": "ferry",
+      "src_start": 418.65,
+      "src_end": 419.35
+    },
+    {
+      "word": "fertilizer",
+      "src_start": 423.13,
+      "src_end": 424.27
+    },
+    {
+      "word": "fiction",
+      "src_start": 426.51,
+      "src_end": 427.23
+    },
+    {
+      "word": "figure",
+      "src_start": 432.05,
+      "src_end": 433.28
+    },
+    {
+      "word": "finance",
+      "src_start": 454.1,
+      "src_end": 455.63
+    },
+    {
+      "word": "financial",
+      "src_start": 463.42,
+      "src_end": 464.51
+    },
+    {
+      "word": "finite",
+      "src_start": 468.2,
+      "src_end": 469.34
+    },
+    {
+      "word": "fitting",
+      "src_start": 474.22,
+      "src_end": 475.12
+    },
+    {
+      "word": "fixture",
+      "src_start": 488.85,
+      "src_end": 489.86
+    },
+    {
+      "word": "flank",
+      "src_start": 496.86,
+      "src_end": 497.78
+    },
+    {
+      "word": "flap",
+      "src_start": 507.43,
+      "src_end": 508.43
+    },
+    {
+      "word": "flare",
+      "src_start": 531.01,
+      "src_end": 531.94
+    },
+    {
+      "word": "flask",
+      "src_start": 543.69,
+      "src_end": 544.77
+    },
+    {
+      "word": "flat",
+      "src_start": 550.92,
+      "src_end": 551.84
+    },
+    {
+      "word": "flatter",
+      "src_start": 568.4,
+      "src_end": 569.57
+    },
+    {
+      "word": "flaw",
+      "src_start": 583.59,
+      "src_end": 584.37
+    },
+    {
+      "word": "flexible",
+      "src_start": 589.37,
+      "src_end": 590.59
+    },
+    {
+      "word": "fling",
+      "src_start": 594.66,
+      "src_end": 595.3
+    }
+  ]
+}

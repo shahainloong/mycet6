@@ -1,0 +1,962 @@
+{
+  "lesson": 7,
+  "title": "Lesson 07",
+  "audio": "lesson07.mp3",
+  "duration": 114.03,
+  "words": [
+    {
+      "id": "07-001",
+      "word": "climax",
+      "start": 0.0,
+      "end": 1.37,
+      "ipa": {
+        "uk": "ˈklaɪmæks",
+        "us": "ˈklaɪmæks"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "the most important or exciting point in a story or situation, especially when this happens near the end; the highest point of sexual pleasure; to reach the most important or exciting part",
+      "zh": "高潮；最精彩的部分；顶点；性高潮；达到高潮；达到顶点"
+    },
+    {
+      "id": "07-002",
+      "word": "cling",
+      "start": 1.87,
+      "end": 3.08,
+      "ipa": {
+        "uk": "klɪŋ",
+        "us": "klɪŋ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to stick onto or hold something or someone tightly, or to refuse to stop holding it, him, or her; to stay close or near; to stay close to someone who is taking care of you, because you need their support",
+      "zh": "依附；附着；抓紧；抱紧；紧挨着；接近"
+    },
+    {
+      "id": "07-003",
+      "word": "clip",
+      "start": 3.58,
+      "end": 4.23,
+      "ipa": {
+        "uk": "klɪp",
+        "us": "klɪp"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a small object usually made of metal or plastic, used for fastening things together or holding them in position; a short part of a film or television programme; fast",
+      "zh": "夹子；别针；回形针；（电影或电视节目的）剪辑；片断；剪"
+    },
+    {
+      "id": "07-004",
+      "word": "clockwise",
+      "start": 4.73,
+      "end": 6.1,
+      "ipa": {
+        "uk": "ˈklɒkwaɪz",
+        "us": "ˈklɑːkwaɪz"
+      },
+      "pos": [
+        "adjective",
+        "adverb"
+      ],
+      "en": "in the direction in which the hands (= thin parts that point) of a clock move",
+      "zh": "顺时针方向的"
+    },
+    {
+      "id": "07-005",
+      "word": "clone",
+      "start": 6.6,
+      "end": 7.95,
+      "ipa": {
+        "uk": "kləʊn",
+        "us": "kloʊn"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a plant or animal that has the same genes as the original from which it was produced; someone or something that looks very much like someone or something else; a computer that operates in a very similar way to the one that it was copied from",
+      "zh": "（动植物的）无性繁殖；克隆；复制；复制品；酷似的人（或物）；…的翻版"
+    },
+    {
+      "id": "07-006",
+      "word": "closet",
+      "start": 8.45,
+      "end": 9.75,
+      "ipa": {
+        "uk": "ˈklɒzɪt",
+        "us": "ˈklɑːzət"
+      },
+      "pos": [
+        "noun",
+        "verb",
+        "adjective"
+      ],
+      "en": "a cupboard or a small room with a door, used for storing things, especially clothes; to put yourself in a place, especially a closed space, and stay there; used to refer to a belief, activity, or feeling that is kept secret from the public, usually because you are frightened of the results of it becoming known",
+      "zh": "（尤指放衣服的）壁橱；壁柜；储藏室；关；藏；封闭"
+    },
+    {
+      "id": "07-007",
+      "word": "clue",
+      "start": 10.25,
+      "end": 11.59,
+      "ipa": {
+        "uk": "kluː",
+        "us": "kluː"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a sign or some information that helps you to find the answer to a problem, question, or mystery",
+      "zh": "线索；迹象；提示"
+    },
+    {
+      "id": "07-008",
+      "word": "cluster",
+      "start": 12.09,
+      "end": 13.57,
+      "ipa": {
+        "uk": "ˈklʌstər",
+        "us": "ˈklʌstɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a group of similar things that are close together, sometimes surrounding something; a group of two or more consonant sounds that are pronounced together with no vowel sound between them",
+      "zh": "（同类物聚集的）串；丛；束；群；辅音丛（连在一起的两个或以上的辅音）"
+    },
+    {
+      "id": "07-009",
+      "word": "clutch",
+      "start": 14.07,
+      "end": 15.33,
+      "ipa": {
+        "uk": "klʌtʃ",
+        "us": "klʌtʃ"
+      },
+      "pos": [
+        "verb",
+        "noun",
+        "adjective"
+      ],
+      "en": "to take or try to take hold of something tightly, usually in fear, worry, or pain; a device that allows turning movement to be sent from one part of a machine to another; the pedal or handle in a vehicle that is used to operate the engine's clutch",
+      "zh": "（通常指因恐惧、焦虑或痛苦而）紧抓；紧握；离合器；离合器踏板；离合器手柄；（尤指鸟巢里的）一窝蛋"
+    },
+    {
+      "id": "07-010",
+      "word": "coalition",
+      "start": 15.83,
+      "end": 17.35,
+      "ipa": {
+        "uk": "kəʊəˈlɪʃən",
+        "us": "koʊəˈlɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the joining together of different political parties or groups for a particular purpose, usually for a limited time, or a government that is formed in this way",
+      "zh": "（不同政党或不同群体的人为特定目标而暂时形成的）联盟；同盟；联合体"
+    },
+    {
+      "id": "07-011",
+      "word": "coarse",
+      "start": 17.85,
+      "end": 19.12,
+      "ipa": {
+        "uk": "kɔːs",
+        "us": "kɔːrs"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "rough and not smooth or soft, or not in very small pieces; rude and offensive",
+      "zh": "粗糙的；不光滑的；不柔软的；粗大的；粗俗的；粗野的"
+    },
+    {
+      "id": "07-012",
+      "word": "cocaine",
+      "start": 19.62,
+      "end": 20.9,
+      "ipa": {
+        "uk": "kəʊˈkeɪn",
+        "us": "koʊˈkeɪn"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a drug used in medicine to prevent pain and also used illegally, often in the form of a white powder that is breathed in through the nose",
+      "zh": "可卡因；古柯碱"
+    },
+    {
+      "id": "07-013",
+      "word": "cocktail",
+      "start": 21.4,
+      "end": 22.66,
+      "ipa": {
+        "uk": "ˈkɒkteɪl",
+        "us": "ˈkɑːkteɪl"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a drink, usually an alcoholic one, made by mixing two or more drinks together; a mixture of different things, often an unexpected, dangerous, or exciting one; a cold dish, often eaten at the start of a meal, consisting of small pieces of food",
+      "zh": "鸡尾酒（通常含酒精）；（常指非常规的、危险的或令人兴奋的）混合物；什锦冷盘"
+    },
+    {
+      "id": "07-014",
+      "word": "cognitive",
+      "start": 23.16,
+      "end": 24.6,
+      "ipa": {
+        "uk": "ˈkɒɡnətɪv",
+        "us": "ˈkɑːɡnət̬ɪv"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "connected with thinking or conscious mental processes",
+      "zh": "感知的；认知的；认识力的"
+    },
+    {
+      "id": "07-015",
+      "word": "coherent",
+      "start": 25.1,
+      "end": 26.67,
+      "ipa": {
+        "uk": "kəʊˈhɪərənt",
+        "us": "koʊˈhɪrənt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "If an argument, set of ideas, or a plan is coherent, it is clear and carefully considered, and each part of it connects or follows in a natural or reasonable way.; If someone is coherent, you can understand what that person says.",
+      "zh": "（论据、观点、计划）有条理的；连贯的；前后一致的；（讲话）条理清晰的；清楚明白的"
+    },
+    {
+      "id": "07-016",
+      "word": "coincide",
+      "start": 27.17,
+      "end": 28.68,
+      "ipa": {
+        "uk": "ˌkəʊɪnˈsaɪd",
+        "us": "ˌkoʊɪnˈsaɪd"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to happen at or near the same time; to be the same or similar",
+      "zh": "（几乎）同时发生；与…一致；相符；相似"
+    },
+    {
+      "id": "07-017",
+      "word": "coincidence",
+      "start": 29.18,
+      "end": 30.78,
+      "ipa": {
+        "uk": "kəʊˈɪnsɪdəns",
+        "us": "koʊˈɪnsɪdəns"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an occasion when two or more similar things happen at the same time, especially in a way that is unlikely and surprising; chance or luck",
+      "zh": "同时发生；（尤指令人吃惊的）巧合；碰巧的事；偶然的机遇；运气"
+    },
+    {
+      "id": "07-018",
+      "word": "collaboration",
+      "start": 31.28,
+      "end": 33.09,
+      "ipa": {
+        "uk": "kəˌlæbəˈreɪʃən",
+        "us": "kəˌlæbəˈreɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the situation of two or more people working together to create or achieve the same thing; the situation of people working with an enemy who has taken control of their country",
+      "zh": "合作；协作；勾结；通敌；叛国"
+    },
+    {
+      "id": "07-019",
+      "word": "collapse",
+      "start": 33.59,
+      "end": 35.01,
+      "ipa": {
+        "uk": "kəˈlæps",
+        "us": "kəˈlæps"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to fall down suddenly because of pressure or having no strength or support; If someone collapses, they fall down because of being sick or weak.; to fold something into a smaller shape, usually so it can be stored, or (especially of furniture) to fold in this way",
+      "zh": "（由于压力、无力或缺乏支持而）倒塌；坍塌；崩溃；垮掉；（因疾病或虚弱而）倒下；昏倒"
+    },
+    {
+      "id": "07-020",
+      "word": "colleague",
+      "start": 35.51,
+      "end": 36.88,
+      "ipa": {
+        "uk": "ˈkɒliːɡ",
+        "us": "ˈkɑːliːɡ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "one of a group of people who work together",
+      "zh": "同事；同僚"
+    },
+    {
+      "id": "07-021",
+      "word": "collision",
+      "start": 37.38,
+      "end": 38.76,
+      "ipa": {
+        "uk": "kəˈlɪʒən",
+        "us": "kəˈlɪʒən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an accident that happens when two vehicles hit each other with force; a strong disagreement",
+      "zh": "（车辆的）碰撞；互撞；冲突；抵触"
+    },
+    {
+      "id": "07-022",
+      "word": "collision",
+      "start": 39.26,
+      "end": 40.17,
+      "ipa": {
+        "uk": "kəˈlɪʒən",
+        "us": "kəˈlɪʒən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an accident that happens when two vehicles hit each other with force; a strong disagreement",
+      "zh": "（车辆的）碰撞；互撞；冲突；抵触"
+    },
+    {
+      "id": "07-023",
+      "word": "colonial",
+      "start": 40.67,
+      "end": 42.02,
+      "ipa": {
+        "uk": "kəˈləʊniəl",
+        "us": "kəˈloʊniəl"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "relating to a colony or colonialism; Colonial furniture or buildings are in the style of a period when a country was a colony.; a person from another country who lives in a colony, especially as part of its system of government",
+      "zh": "殖民地的；殖民主义的；（家具或建筑物）具有殖民地风格的；殖民地时期风格的；（尤指来自宗主国的）殖民地居民"
+    },
+    {
+      "id": "07-024",
+      "word": "combat",
+      "start": 42.52,
+      "end": 43.83,
+      "ipa": {
+        "uk": "ˈkɒmbæt",
+        "us": "ˈkɑːmbæt"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a fight, especially during a war; a fight between two people or things; to try to stop something unpleasant or harmful from happening or increasing",
+      "zh": "（尤指战争中的）战斗；搏斗；打斗；斗争；格斗；与…战斗"
+    },
+    {
+      "id": "07-025",
+      "word": "combination",
+      "start": 44.33,
+      "end": 45.83,
+      "ipa": {
+        "uk": "ˌkɒmbɪˈneɪʃən",
+        "us": "ˌkɑːmbəˈneɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the mixture you get when two or more things are combined; an arrangement in a particular order; a set of letters or numbers in a particular order that can be used to open some types of locks",
+      "zh": "联合；混合；结合；综合；组合；（用于开某些锁的）数码组合"
+    },
+    {
+      "id": "07-026",
+      "word": "combine",
+      "start": 46.33,
+      "end": 47.38,
+      "ipa": {
+        "uk": "kəmˈbaɪn",
+        "us": "kəmˈbaɪn"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to (cause to) exist together, or join together to make a single thing or group; If someone combines two or more qualities, they have both of those qualities.; to do two activities at the same time",
+      "zh": "（使）结合；（使）联合；（使）合并；（使）综合；（人）兼具；兼有"
+    },
+    {
+      "id": "07-027",
+      "word": "comet",
+      "start": 47.88,
+      "end": 49.03,
+      "ipa": {
+        "uk": "ˈkɒmɪt",
+        "us": "ˈkɑːmɪt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an object that moves around the sun, usually at a great distance from it, that is seen on rare occasions from the earth as a bright line in the sky",
+      "zh": "彗星"
+    },
+    {
+      "id": "07-028",
+      "word": "comic",
+      "start": 49.53,
+      "end": 50.79,
+      "ipa": {
+        "uk": "ˈkɒmɪk",
+        "us": "ˈkɑːmɪk"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "funny and making you want to laugh; a magazine or book that contains a set of stories told in pictures with a small amount of writing; someone who entertains people by telling jokes",
+      "zh": "滑稽的；好笑的；有趣的；（尤指面向儿童的）连环画杂志；漫画杂志；逗笑的人"
+    },
+    {
+      "id": "07-029",
+      "word": "command",
+      "start": 51.29,
+      "end": 53.08,
+      "ipa": {
+        "uk": "kəˈmɑːnd",
+        "us": "kəˈmænd"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "an order, especially one given by a soldier; control over someone or something and responsibility for him, her, or it; an instruction to a computer to perform a particular action",
+      "zh": "（尤指军人发出的）命令；指示；指挥；控制；管辖；（下达给计算机的）指令"
+    },
+    {
+      "id": "07-030",
+      "word": "commemorate",
+      "start": 53.58,
+      "end": 55.22,
+      "ipa": {
+        "uk": "kəˈmeməreɪt",
+        "us": "kəˈmeməreɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to remember officially and give respect to a great person or event, especially by a public ceremony or by making a statue or special building",
+      "zh": "（尤指举行公开仪式或竖立雕塑或专门建筑）纪念；缅怀"
+    },
+    {
+      "id": "07-031",
+      "word": "commence",
+      "start": 55.72,
+      "end": 56.8,
+      "ipa": {
+        "uk": "kəˈmens",
+        "us": "kəˈmens"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to begin something",
+      "zh": "开始；着手"
+    },
+    {
+      "id": "07-032",
+      "word": "commend",
+      "start": 57.3,
+      "end": 58.7,
+      "ipa": {
+        "uk": "kəˈmend",
+        "us": "kəˈmend"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to formally praise someone or something",
+      "zh": "赞扬；称赞；表彰"
+    },
+    {
+      "id": "07-033",
+      "word": "commentary",
+      "start": 59.2,
+      "end": 60.99,
+      "ipa": {
+        "uk": "ˈkɒməntəri",
+        "us": "ˈkɑːmənteri"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a spoken description of an event on the radio or television that is broadcast as the event happens; a piece of writing, a work of art, etc. that explains a situation or expresses an opinion on it; a continuous description of events as they are happening",
+      "zh": "（广播或电视所播事件的）评论；解说；实况报道；评论；评注；评述"
+    },
+    {
+      "id": "07-034",
+      "word": "commercial",
+      "start": 61.49,
+      "end": 62.75,
+      "ipa": {
+        "uk": "kəˈmɜːʃəl",
+        "us": "kəˈmɝːʃəl"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "related to making money by buying and selling things; A commercial product can be bought by or is intended to be bought by the general public.; used to describe a record, film, book, etc. that has been produced with the aim of making money and as a result has little artistic value",
+      "zh": "商业的；商务的；贸易的；（产品）商品化的；（唱片、电影、书等）商业化的；以营利为目的的"
+    },
+    {
+      "id": "07-035",
+      "word": "commission",
+      "start": 63.25,
+      "end": 64.51,
+      "ipa": {
+        "uk": "kəˈmɪʃən",
+        "us": "kəˈmɪʃən"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to formally choose someone to do a special piece of work, or to formally ask for a special piece of work from someone; to give someone the official authority to be an officer in the armed forces; a group of people who have been formally chosen to discover information about a problem or examine the reasons why the problem exists",
+      "zh": "（正式地）安排…做；委托…做；委任（或任命）…为军官；（负责调查问题真相或原因的）委员会；佣金；提成"
+    },
+    {
+      "id": "07-036",
+      "word": "commit",
+      "start": 65.01,
+      "end": 66.19,
+      "ipa": {
+        "uk": "kəˈmɪt",
+        "us": "kəˈmɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to do something illegal or something that is considered wrong; to promise or give your loyalty, time, or money to a particular principle, person, or plan of action; to express an opinion or to make a decision that you tell people about",
+      "zh": "做（违法或错误的事）；犯（罪、错）；承诺；保证；（使）忠于；（使）致力于"
+    },
+    {
+      "id": "07-037",
+      "word": "commitment",
+      "start": 66.69,
+      "end": 68.34,
+      "ipa": {
+        "uk": "kəˈmɪtmənt",
+        "us": "kəˈmɪtmənt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "willingness to give your time and energy to a job, activity, or something that you believe in; something that you must do or deal with that takes your time",
+      "zh": "忠诚；投入；奉献；承诺；保证；诺言"
+    },
+    {
+      "id": "07-038",
+      "word": "committee",
+      "start": 68.84,
+      "end": 69.74,
+      "ipa": {
+        "uk": "kəˈmɪti",
+        "us": "kəˈmɪt̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a small group of people chosen to represent a larger organization and either make decisions or collect information for it",
+      "zh": "（代表较大的组织决策或搜集信息的）委员会"
+    },
+    {
+      "id": "07-039",
+      "word": "commodity",
+      "start": 70.24,
+      "end": 71.6,
+      "ipa": {
+        "uk": "kəˈmɒdəti",
+        "us": "kəˈmɑːdət̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a substance or product that can be traded, bought, or sold; a valuable quality",
+      "zh": "商品；货物；宝贵品质"
+    },
+    {
+      "id": "07-040",
+      "word": "commonplace",
+      "start": 72.1,
+      "end": 73.34,
+      "ipa": {
+        "uk": "ˈkɒmənpleɪs",
+        "us": "ˈkɑːmənpleɪs"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "happening often or often seen or experienced and so not considered to be special; a boring remark that is used very often and does not have much meaning",
+      "zh": "平常的；常见的；普通的；普遍的；陈词滥调；寒暄客套"
+    },
+    {
+      "id": "07-041",
+      "word": "commonwealth",
+      "start": 73.84,
+      "end": 75.09,
+      "ipa": {
+        "uk": "ˈkɒmənwelθ",
+        "us": "ˈkɑːmənwelθ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a group of countries with the same political or economic aims; a country or part of a country that is governed by its people or representatives elected by its people",
+      "zh": "（具有相同政治或经济目标的）国家联合体；联邦；州；自治政区"
+    },
+    {
+      "id": "07-042",
+      "word": "communicate",
+      "start": 75.59,
+      "end": 77.01,
+      "ipa": {
+        "uk": "kəˈmjuːnɪkeɪt",
+        "us": "kəˈmjuːnəkeɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to share information with others by speaking, writing, moving your body, or using other signals; to talk about your thoughts and feelings, and help other people to understand them; to pass a disease from one person or animal to another",
+      "zh": "交流；沟通（信息）；传达；表达；传递；沟通（思想或感情）"
+    },
+    {
+      "id": "07-043",
+      "word": "communication",
+      "start": 77.51,
+      "end": 79.2,
+      "ipa": {
+        "uk": "kəˌmjuːnɪˈkeɪʃən",
+        "us": "kəˌmjuːnəˈkeɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the act of communicating with people; a message, letter, or announcement; the various methods of sending information between people and places, especially phones, computers, radio, etc.",
+      "zh": "交流；沟通；交际；传达；传播；通讯"
+    },
+    {
+      "id": "07-044",
+      "word": "community",
+      "start": 79.7,
+      "end": 80.98,
+      "ipa": {
+        "uk": "kəˈmjuːnəti",
+        "us": "kəˈmjuːnət̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the people living in one particular area or people who are considered as a unit because of their common interests, social group, or nationality; a group of animals or plants that live or grow together; the general public",
+      "zh": "社区；群体；社团；团体；界；（动植物的）群落"
+    },
+    {
+      "id": "07-045",
+      "word": "commute",
+      "start": 81.48,
+      "end": 82.85,
+      "ipa": {
+        "uk": "kəˈmjuːt",
+        "us": "kəˈmjuːt"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to make the same journey regularly between work and home; to change one thing into another; to exchange one type of payment for a different type",
+      "zh": "上下班往返；往返于工作地点与家之间；通勤；变换；改变；改换（支付方式）"
+    },
+    {
+      "id": "07-046",
+      "word": "compact",
+      "start": 83.35,
+      "end": 84.76,
+      "ipa": {
+        "uk": "kəmˈpækt",
+        "us": "kəmˈpækt"
+      },
+      "pos": [
+        "adjective",
+        "noun",
+        "verb"
+      ],
+      "en": "consisting of parts that are positioned together closely or in a tidy way, using very little space; a small, flat case that contains women's face powder; a small car",
+      "zh": "紧凑的；密实的；小巧的；（装女性扑面用香粉的）带镜粉盒；小型汽车；合约"
+    },
+    {
+      "id": "07-047",
+      "word": "compact",
+      "start": 85.26,
+      "end": 86.9,
+      "ipa": {
+        "uk": "ˈkɒmpækt",
+        "us": "ˈkɑːmpækt"
+      },
+      "pos": [
+        "adjective",
+        "noun",
+        "verb"
+      ],
+      "en": "consisting of parts that are positioned together closely or in a tidy way, using very little space; a small, flat case that contains women's face powder; a small car",
+      "zh": "紧凑的；密实的；小巧的；（装女性扑面用香粉的）带镜粉盒；小型汽车；合约"
+    },
+    {
+      "id": "07-048",
+      "word": "companion",
+      "start": 87.4,
+      "end": 88.86,
+      "ipa": {
+        "uk": "kəmˈpænjən",
+        "us": "kəmˈpænjən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a person you spend a lot of time with often because you are friends or because you are travelling together; in the past, a young woman who was paid to care for and provide friendship for an old or ill woman, especially while she was travelling; either of two matching objects",
+      "zh": "同伴；伙伴；伴侣；陪护（旧时受雇陪伴老太太或女性病人旅行的年轻女子）；（成对物件中的）一件"
+    },
+    {
+      "id": "07-049",
+      "word": "comparable",
+      "start": 89.36,
+      "end": 90.47,
+      "ipa": {
+        "uk": "ˈkɒmpərəbəl",
+        "us": "ˈkɑːmpɚəbəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "similar in size, amount, or quality to something else",
+      "zh": "（大小、数量或品质上）类似的；相当的；可比的"
+    },
+    {
+      "id": "07-050",
+      "word": "compare",
+      "start": 90.97,
+      "end": 91.9,
+      "ipa": {
+        "uk": "kəmˈpeər",
+        "us": "kəmˈper"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to examine or look for the difference between two or more things; to judge, suggest, or consider that something is similar or of equal quality to something else; If something or someone does not compare with something or someone else, the second thing is very much better than the first",
+      "zh": "对比；对照；比较；将…比作；拿…与…相比；认为…和…相似（或不相上下）"
+    },
+    {
+      "id": "07-051",
+      "word": "comparison",
+      "start": 92.4,
+      "end": 93.79,
+      "ipa": {
+        "uk": "kəmˈpærɪsən",
+        "us": "kəmˈperɪsən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the act of comparing two or more people or things; the fact of considering something similar or of equal quality to something else",
+      "zh": "比较；对照；对比；相提并论；认为…和…相似"
+    },
+    {
+      "id": "07-052",
+      "word": "compartment",
+      "start": 94.29,
+      "end": 95.74,
+      "ipa": {
+        "uk": "kəmˈpɑːtmənt",
+        "us": "kəmˈpɑːrtmənt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "one of the separate areas inside a vehicle, especially a train; a separate part of a piece of furniture, equipment, or a container with a particular purpose; a section in the body that contains muscles and nerves and is surrounded by connective tissue",
+      "zh": "（车辆的）分隔厢；舱；（尤指火车的）隔间；包厢；（家具、设备或容器的）隔间；格"
+    },
+    {
+      "id": "07-053",
+      "word": "compatible",
+      "start": 96.24,
+      "end": 97.76,
+      "ipa": {
+        "uk": "kəmˈpætəbəl",
+        "us": "kəmˈpæt̬əbəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "able to exist, live, or work successfully with something or someone else",
+      "zh": "可共存的；协调的；兼容的"
+    },
+    {
+      "id": "07-054",
+      "word": "compel",
+      "start": 98.26,
+      "end": 99.34,
+      "ipa": {
+        "uk": "kəmˈpel",
+        "us": "kəmˈpel"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to force someone to do something; to produce a strong feeling or reaction",
+      "zh": "强迫；逼迫；迫使；（有时指并非所愿地）激起；引发"
+    },
+    {
+      "id": "07-055",
+      "word": "compensate",
+      "start": 99.84,
+      "end": 101.22,
+      "ipa": {
+        "uk": "ˈkɒmpənseɪt",
+        "us": "ˈkɑːmpənseɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to pay someone money in exchange for something that has been lost or damaged or for some problem; to provide something good or useful in place of something or to make someone feel better about something that has failed or been lost or missed",
+      "zh": "赔偿；补偿；弥补"
+    },
+    {
+      "id": "07-056",
+      "word": "compete",
+      "start": 101.72,
+      "end": 103.03,
+      "ipa": {
+        "uk": "kəmˈpiːt",
+        "us": "kəmˈpiːt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to try to be more successful than someone or something else; to take part in a race or competition",
+      "zh": "竞争；参加赛跑；参与竞争；争夺"
+    },
+    {
+      "id": "07-057",
+      "word": "competent",
+      "start": 103.53,
+      "end": 104.82,
+      "ipa": {
+        "uk": "ˈkɒmpɪtənt",
+        "us": "ˈkɑːmpət̬ənt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "able to do something well",
+      "zh": "有能力的；能干的；称职的"
+    },
+    {
+      "id": "07-058",
+      "word": "competition",
+      "start": 105.32,
+      "end": 106.8,
+      "ipa": {
+        "uk": "ˌkɒmpəˈtɪʃən",
+        "us": "ˌkɑːmpəˈtɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a situation in which someone is trying to win something or be more successful than someone else; an organized event in which people try to win a prize by being the best, fastest, etc.; the person or people you are trying to be better than",
+      "zh": "竞争；竞赛；比赛；竞争对手；竞争者"
+    },
+    {
+      "id": "07-059",
+      "word": "competitive",
+      "start": 107.3,
+      "end": 108.9,
+      "ipa": {
+        "uk": "kəmˈpetɪtɪv",
+        "us": "kəmˈpet̬ət̬ɪv"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "involving competition; wanting very much to win or be more successful than other people; Competitive prices, services, etc. are as good as or better than other prices, services, etc.",
+      "zh": "竞争的；竞赛的；好竞争的；好胜的；（价格、服务等）具有竞争力的"
+    },
+    {
+      "id": "07-060",
+      "word": "compile",
+      "start": 109.4,
+      "end": 110.69,
+      "ipa": {
+        "uk": "kəmˈpaɪl",
+        "us": "kəmˈpaɪl"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to collect information from different places and arrange it in a book, report, or list; to change a computer program into a machine language",
+      "zh": "汇编；编纂；编辑；编制；编译（计算机程序）"
+    },
+    {
+      "id": "07-061",
+      "word": "complain",
+      "start": 111.19,
+      "end": 112.24,
+      "ipa": {
+        "uk": "kəmˈpleɪn",
+        "us": "kəmˈpleɪn"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to say that something is wrong or not satisfactory; to tell someone formally that something is wrong",
+      "zh": "抱怨；发牢骚；诉苦；投诉；控告；申诉"
+    },
+    {
+      "id": "07-062",
+      "word": "complaint",
+      "start": 112.74,
+      "end": 114.03,
+      "ipa": {
+        "uk": "kəmˈpleɪnt",
+        "us": "kəmˈpleɪnt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a statement that something is wrong or not satisfactory; an illness",
+      "zh": "抱怨；牢骚；投诉；不满；病；疾病"
+    }
+  ],
+  "retired": []
+}

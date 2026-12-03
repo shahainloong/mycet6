@@ -1,0 +1,1218 @@
+{
+  "lesson": 29,
+  "title": "Lesson 29",
+  "audio": "lesson29.mp3",
+  "duration": 144.97,
+  "words": [
+    {
+      "id": "29-001",
+      "word": "terrain",
+      "start": 0.0,
+      "end": 1.0,
+      "ipa": {
+        "uk": "təˈreɪn",
+        "us": "təˈreɪn"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an area of land, when considering its natural features",
+      "zh": "地形；地势；地带"
+    },
+    {
+      "id": "29-002",
+      "word": "terrific",
+      "start": 1.5,
+      "end": 2.53,
+      "ipa": {
+        "uk": "təˈrɪfɪk",
+        "us": "təˈrɪfɪk"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "very good; used to emphasize the great amount or degree of something",
+      "zh": "极好的；（用于强调数量或程度）极大的；异乎寻常的"
+    },
+    {
+      "id": "29-003",
+      "word": "terrify",
+      "start": 3.03,
+      "end": 4.23,
+      "ipa": {
+        "uk": "ˈterəfaɪ",
+        "us": "ˈterəfaɪ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to frighten someone very much",
+      "zh": "使害怕；使恐惧"
+    },
+    {
+      "id": "29-004",
+      "word": "territory",
+      "start": 4.73,
+      "end": 6.71,
+      "ipa": {
+        "uk": "ˈterɪtəri",
+        "us": "ˈterətɔːri"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "(an area of) land, or sometimes sea, that is considered as belonging to or connected with a particular country or person; an area that an animal or person tries to control or thinks belongs to them; a subject that you know about or have experience in",
+      "zh": "领土；领域；领地；活动范围；（某一动物或人想控制的）领地；地盘"
+    },
+    {
+      "id": "29-005",
+      "word": "testify",
+      "start": 7.21,
+      "end": 8.26,
+      "ipa": {
+        "uk": "ˈtestɪfaɪ",
+        "us": "ˈtestəfaɪ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "(of a person) to speak seriously about something, especially in a law court, or to give or provide proof",
+      "zh": "证明；证实；作证"
+    },
+    {
+      "id": "29-006",
+      "word": "testimony",
+      "start": 8.76,
+      "end": 10.0,
+      "ipa": {
+        "uk": "ˈtestɪməni",
+        "us": "ˈtestəmoʊni"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "(an example of) spoken or written statements that something is true, especially those given in a law court; to be clear proof of something",
+      "zh": "（尤指法庭上的）证词；证言；清楚地证明"
+    },
+    {
+      "id": "29-007",
+      "word": "texture",
+      "start": 10.5,
+      "end": 11.41,
+      "ipa": {
+        "uk": "ˈtekstʃər",
+        "us": "ˈtekstʃɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the quality of something that can be decided by touch; the degree to which something is rough or smooth, or soft or hard; the character of a piece of writing or music",
+      "zh": "质地；质感；手感；（文章或音乐的）特色；韵味；格调"
+    },
+    {
+      "id": "29-008",
+      "word": "Thanksgiving",
+      "start": 11.91,
+      "end": 13.58,
+      "ipa": {
+        "uk": "ˌθæŋksˈɡɪvɪŋ",
+        "us": "ˌθæŋksˈɡɪvɪŋ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the act of saying or showing that you are grateful, especially to God",
+      "zh": "感谢；道谢；（尤指）感恩于上帝"
+    },
+    {
+      "id": "29-009",
+      "word": "theft",
+      "start": 14.08,
+      "end": 15.44,
+      "ipa": {
+        "uk": "θeft",
+        "us": "θeft"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "(the act of) dishonestly taking something that belongs to someone else and keeping it",
+      "zh": "盗窃；偷窃行为"
+    },
+    {
+      "id": "29-010",
+      "word": "theme",
+      "start": 15.94,
+      "end": 16.81,
+      "ipa": {
+        "uk": "θiːm",
+        "us": "θiːm"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the main subject of a talk, book, film, etc.; a song or tune that is played several times in a film, etc. and represents a character, situation, etc.; a short, simple tune on which a piece of music is based",
+      "zh": "（谈话、书籍、电影等的）题目；主题；（电影等的）主题歌；主题曲；（音乐的）主旋律"
+    },
+    {
+      "id": "29-011",
+      "word": "therefore",
+      "start": 17.31,
+      "end": 18.79,
+      "ipa": {
+        "uk": "ˈðeəfɔːr",
+        "us": "ˈðerfɔːr"
+      },
+      "pos": [
+        "adverb"
+      ],
+      "en": "for that reason",
+      "zh": "因此；因而；所以"
+    },
+    {
+      "id": "29-012",
+      "word": "thermal",
+      "start": 19.29,
+      "end": 20.61,
+      "ipa": {
+        "uk": "ˈθɜːməl",
+        "us": "ˈθɝːməl"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "connected with heat; a large column of hot air rising from the ground; clothes made of a material that is especially designed to keep you warm, especially those that are worn under other clothes",
+      "zh": "热的；热量的；上升热气流；保暖内衣（thermal underwear 的非正式说法）"
+    },
+    {
+      "id": "29-013",
+      "word": "thesis",
+      "start": 21.11,
+      "end": 22.71,
+      "ipa": {
+        "uk": "ˈθiːsɪs",
+        "us": "ˈθiːsɪs"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a long piece of writing on a particular subject, especially one that is done for a higher college or university degree; the main idea, opinion, or theory of a person, group, piece of writing, or speech",
+      "zh": "论文；论题；命题；论点"
+    },
+    {
+      "id": "29-014",
+      "word": "thigh",
+      "start": 23.21,
+      "end": 24.15,
+      "ipa": {
+        "uk": "θaɪ",
+        "us": "θaɪ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the part of a person's leg above the knee",
+      "zh": "股；大腿"
+    },
+    {
+      "id": "29-015",
+      "word": "thorn",
+      "start": 24.65,
+      "end": 26.27,
+      "ipa": {
+        "uk": "θɔːn",
+        "us": "θɔːrn"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a small, sharp pointed growth on the stem of a plant",
+      "zh": "（植物茎上的）刺；荆棘"
+    },
+    {
+      "id": "29-016",
+      "word": "threaten",
+      "start": 26.77,
+      "end": 27.93,
+      "ipa": {
+        "uk": "ˈθretən",
+        "us": "ˈθretən"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to tell someone that you will kill or hurt them or cause problems if they do not do what you want; to be likely to cause harm or damage to something or someone; If something bad threatens to happen, it is likely to happen.",
+      "zh": "威胁；恐吓；扬言要；威胁到；危害到；预示凶兆"
+    },
+    {
+      "id": "29-017",
+      "word": "threshold",
+      "start": 28.43,
+      "end": 29.5,
+      "ipa": {
+        "uk": "ˈθreʃhəʊld",
+        "us": "ˈθreʃhoʊld"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the floor of an entrance to a building or room; the level or point at which you start to experience something, or at which something starts to happen",
+      "zh": "门槛；阈；界限；起点"
+    },
+    {
+      "id": "29-018",
+      "word": "thrill",
+      "start": 30.0,
+      "end": 30.96,
+      "ipa": {
+        "uk": "θrɪl",
+        "us": "θrɪl"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a feeling of extreme excitement, usually caused by something pleasant; to make someone feel very excited and pleased",
+      "zh": "兴奋；激动；紧张感；（使）兴奋；（使）激动；（使）紧张"
+    },
+    {
+      "id": "29-019",
+      "word": "thrive",
+      "start": 31.46,
+      "end": 32.82,
+      "ipa": {
+        "uk": "θraɪv",
+        "us": "θraɪv"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to grow, develop, or be successful",
+      "zh": "茁壮成长；兴旺；繁荣"
+    },
+    {
+      "id": "29-020",
+      "word": "throne",
+      "start": 33.32,
+      "end": 34.26,
+      "ipa": {
+        "uk": "θrəʊn",
+        "us": "θroʊn"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the special chair used by a ruler, especially a king or queen; the state of being a ruler",
+      "zh": "王座；王位；王权；君权"
+    },
+    {
+      "id": "29-021",
+      "word": "tick",
+      "start": 34.76,
+      "end": 35.88,
+      "ipa": {
+        "uk": "tɪk",
+        "us": "tɪk"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a mark (✓) that shows that something is correct or has been done; a very short time; the sound clocks and watches make every second",
+      "zh": "核对号；钩号(✓)；一会儿；（钟表发出的）嘀嗒声；（钟表）发出嘀嗒声；给…标记号"
+    },
+    {
+      "id": "29-022",
+      "word": "tickle",
+      "start": 36.38,
+      "end": 37.77,
+      "ipa": {
+        "uk": "ˈtɪkəl",
+        "us": "ˈtɪkəl"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to touch someone lightly with your fingers, making them slightly uncomfortable and often making them laugh; If a part of the body tickles, or if something tickles it, it feels slightly uncomfortable and you want to rub it.; If something tickles you, you find it funny or it makes you happy.",
+      "zh": "使觉得痒；挠（某人）的痒痒；（使）发痒；（使）感到痒；使开心；使高兴"
+    },
+    {
+      "id": "29-023",
+      "word": "tile",
+      "start": 38.27,
+      "end": 39.49,
+      "ipa": {
+        "uk": "taɪl",
+        "us": "taɪl"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a thin, usually square or rectangular piece of baked clay, plastic, etc. used for covering roofs, floors, walls, etc.; to cover a wall or floor with tiles",
+      "zh": "瓦片；瓷砖；给…铺瓦；给…贴瓷砖"
+    },
+    {
+      "id": "29-024",
+      "word": "tilt",
+      "start": 39.99,
+      "end": 41.31,
+      "ipa": {
+        "uk": "tɪlt",
+        "us": "tɪlt"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to (cause to) move into a sloping position; a sloping position or a move in a particular direction, especially up or down",
+      "zh": "（使）倾斜；倾斜；倾侧"
+    },
+    {
+      "id": "29-025",
+      "word": "timely",
+      "start": 41.81,
+      "end": 43.77,
+      "ipa": {
+        "uk": "ˈtaɪmli",
+        "us": "ˈtaɪmli"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "happening at the best possible moment",
+      "zh": "适时的；及时的"
+    },
+    {
+      "id": "29-026",
+      "word": "timid",
+      "start": 44.27,
+      "end": 45.97,
+      "ipa": {
+        "uk": "ˈtɪmɪd",
+        "us": "ˈtɪmɪd"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "shy and nervous; without much confidence; easily frightened",
+      "zh": "羞怯的；胆小的；胆怯的"
+    },
+    {
+      "id": "29-027",
+      "word": "tissue",
+      "start": 46.47,
+      "end": 48.14,
+      "ipa": {
+        "uk": "ˈtɪʃuː",
+        "us": "ˈtɪʃuː"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a group of connected cells in an animal or plant that are similar to each other, have the same purpose, and form the stated part of the animal or plant; soft paper that is used for cleaning, especially your nose, and is thrown away after use, or a small rectangular piece of this; thin, light paper used especially for wrapping delicate things",
+      "zh": "（动物或植物的细胞）组织；（尤指擦鼻子用的）纸巾；手巾纸；（尤用于包裹易碎物品的）薄纸"
+    },
+    {
+      "id": "29-075",
+      "word": "token",
+      "start": 48.64,
+      "end": 49.52,
+      "ipa": {
+        "uk": "ˈtəʊkən",
+        "us": "ˈtoʊkən"
+      },
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "en": "something that you do, or a thing that you give someone, that expresses your feelings or intentions, although it might have little practical effect; a piece of paper, a card, or an electronic document with a particular amount of money shown on it that can be exchanged in a shop or online for goods of that value; a round metal or plastic disc that can be used instead of money",
+      "zh": "标志；表示；象征；礼券；代金券；（某些机器中用以代替纸币的）代币"
+    },
+    {
+      "id": "29-028",
+      "word": "tolerant",
+      "start": 50.02,
+      "end": 51.07,
+      "ipa": {
+        "uk": "ˈtɒlərənt",
+        "us": "ˈtɑːlɚənt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "willing to accept behaviour and beliefs that are different from your own, although you might not agree with or approve of them; able to deal with something unpleasant or annoying, or to continue existing despite bad or difficult conditions",
+      "zh": "宽容的；容忍的；忍耐的；忍受的"
+    },
+    {
+      "id": "29-029",
+      "word": "toll",
+      "start": 51.57,
+      "end": 52.7,
+      "ipa": {
+        "uk": "təʊl",
+        "us": "toʊl"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a small amount of money that you have to pay to use a road, cross a bridge, etc.; the money a long-distance phone call costs; suffering, deaths, or damage",
+      "zh": "（道路、桥梁等的）通行费；长途电话费；伤亡；损失；破坏；（使）缓慢而反复地鸣响"
+    },
+    {
+      "id": "29-030",
+      "word": "toss",
+      "start": 53.2,
+      "end": 54.19,
+      "ipa": {
+        "uk": "tɒs",
+        "us": "tɑːs"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to throw something carelessly; When you toss food you shake or mix small pieces of it together with a sauce or dressing.; to quickly and suddenly lift the pan in which a pancake (= a thin, flat, round cake) is cooking so that the pancake goes up into the air and turns over before falling back into the pan",
+      "zh": "（随意地）扔；掷；抛；摇匀；搅拌（食物）；把煎饼颠起翻面"
+    },
+    {
+      "id": "29-076",
+      "word": "toxic",
+      "start": 54.69,
+      "end": 56.67,
+      "ipa": {
+        "uk": "ˈtɒksɪk",
+        "us": "ˈtɑːksɪk"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "poisonous; very unpleasant or unacceptable; causing you a lot of harm and unhappiness over a long period of time",
+      "zh": "有毒的；引起中毒的；令人极不愉快的；不可接受的；恶毒的；造成阴影的"
+    },
+    {
+      "id": "29-031",
+      "word": "tract",
+      "start": 57.17,
+      "end": 58.23,
+      "ipa": {
+        "uk": "trækt",
+        "us": "trækt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a short piece of writing, especially on a religious or political subject, that is intended to influence other people's opinions; a large area of land; a measured area of land that is used for a particular purpose, such as building houses or digging for oil",
+      "zh": "（尤指有关宗教或政治主题的）短文；传单；大片土地；（用于建房、采油等特定目的）丈量过的土地"
+    },
+    {
+      "id": "29-032",
+      "word": "trademark",
+      "start": 58.73,
+      "end": 60.78,
+      "ipa": {
+        "uk": "ˈtreɪdmɑːk",
+        "us": "ˈtreɪdmɑːrk"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a name or symbol on a product that shows it was made by a particular company, and that it cannot be used by other companies without permission; something very noticeable that a person typically has or does",
+      "zh": "商标；（某人的）标记；特征"
+    },
+    {
+      "id": "29-033",
+      "word": "tragic",
+      "start": 61.28,
+      "end": 62.34,
+      "ipa": {
+        "uk": "ˈtrædʒɪk",
+        "us": "ˈtrædʒɪk"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "very sad, often involving death and suffering; belonging or relating to literature about death or suffering",
+      "zh": "哀痛的；悲惨的；悲剧的"
+    },
+    {
+      "id": "29-034",
+      "word": "trait",
+      "start": 62.84,
+      "end": 63.82,
+      "ipa": {
+        "uk": "treɪt",
+        "us": "treɪt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a particular characteristic that can produce a particular type of behaviour",
+      "zh": "（个人的）特征；特性；品质"
+    },
+    {
+      "id": "29-035",
+      "word": "transaction",
+      "start": 64.32,
+      "end": 65.66,
+      "ipa": {
+        "uk": "trænˈzækʃən",
+        "us": "trænˈzækʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an occasion when someone buys or sells something, or when money is exchanged or the activity of buying or selling something",
+      "zh": "交易"
+    },
+    {
+      "id": "29-036",
+      "word": "transcend",
+      "start": 66.16,
+      "end": 67.57,
+      "ipa": {
+        "uk": "trænˈsend",
+        "us": "trænˈsend"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to go further, rise above, or be more important or better than something, especially a limit",
+      "zh": "超越；超过；超出（尤指界限）"
+    },
+    {
+      "id": "29-037",
+      "word": "transfer",
+      "start": 68.07,
+      "end": 69.78,
+      "ipa": {
+        "uk": "trænsˈfɜːr",
+        "us": "ˈtrænsfɝː"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to move someone or something from one place, vehicle, person, or group to another; to arrange for someone to answer phone calls received on one telephone on another telephone; to change to a different job, team, place of work, etc., or to make someone do this",
+      "zh": "搬；转移；转（电话）；（使）调动；（使）跳槽；（使）转会"
+    },
+    {
+      "id": "29-077",
+      "word": "transform",
+      "start": 70.28,
+      "end": 71.73,
+      "ipa": {
+        "uk": "trænsˈfɔːm",
+        "us": "trænsˈfɔːrm"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to change completely the appearance or character of something or someone, especially so that that thing or person is improved",
+      "zh": "使彻底改观；使大变样"
+    },
+    {
+      "id": "29-078",
+      "word": "transient",
+      "start": 72.23,
+      "end": 74.09,
+      "ipa": {
+        "uk": "ˈtrænziənt",
+        "us": "ˈtrænziənt"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "lasting for only a short time; temporary; someone who lives only temporarily in a place",
+      "zh": "短暂的；转瞬即逝的；暂时的；暂住者；流动人口"
+    },
+    {
+      "id": "29-038",
+      "word": "transistor",
+      "start": 74.59,
+      "end": 76.33,
+      "ipa": {
+        "uk": "trænˈzɪstər",
+        "us": "trænˈzɪstɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a small electrical device containing a semiconductor, used in televisions, radios, etc. to control or increase an electric current; a small radio containing transistors, used especially in the past",
+      "zh": "晶体管；（尤指旧时的）晶体管收音机"
+    },
+    {
+      "id": "29-039",
+      "word": "transit",
+      "start": 76.83,
+      "end": 78.63,
+      "ipa": {
+        "uk": "ˈtrænzɪt",
+        "us": "ˈtrænzɪt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the movement of goods or people from one place to another; a brand name for a type of road vehicle used especially for carrying goods",
+      "zh": "运输；输送；（尤指用来运货的）一种小型车辆；“全顺”货车"
+    },
+    {
+      "id": "29-040",
+      "word": "transition",
+      "start": 79.13,
+      "end": 81.09,
+      "ipa": {
+        "uk": "trænˈzɪʃən",
+        "us": "trænˈzɪʃən"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a change from one form or type to another, or the process by which this happens; changes, which may be social, legal, or medical, that lead to someone living their life as a person of a different gender to the one they were said to have at birth; If someone transitions, they make changes, which may be social, legal, or medical, that lead to them living as a person of a different gender to the one they were said to have at birth.",
+      "zh": "转变；过渡；性别转换；转换性别"
+    },
+    {
+      "id": "29-041",
+      "word": "transmission",
+      "start": 81.59,
+      "end": 83.07,
+      "ipa": {
+        "uk": "trænzˈmɪʃən",
+        "us": "trænˈsmɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the process of broadcasting or sending out something by radio or television, on the internet, etc., or something that is broadcast or sent out; the process of passing something from one person or place to another; the machinery that brings the power produced by the engine to the wheels of a vehicle",
+      "zh": "（广播、电视等的）播送；播送内容；传递；传播；传动装置"
+    },
+    {
+      "id": "29-042",
+      "word": "transmit",
+      "start": 83.57,
+      "end": 84.83,
+      "ipa": {
+        "uk": "trænzˈmɪt",
+        "us": "trænsˈmɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to broadcast something, or to send out or carry signals or messages using radio, television, etc.; to pass a disease from one person or animal to another",
+      "zh": "播送；发射；传送（信号）；传递；传播"
+    },
+    {
+      "id": "29-043",
+      "word": "transplant",
+      "start": 85.33,
+      "end": 87.16,
+      "ipa": {
+        "uk": "trænˈsplɑːnt",
+        "us": "trænˈsplænt"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to move something, or to be moved, from one place or person to another; a medical operation in which a new organ is put into someone's body; something, especially a new organ, that has been transplanted",
+      "zh": "移植；移栽；（使）移居；（尤指器官的）移植；移植物；（尤指）移植器官"
+    },
+    {
+      "id": "29-044",
+      "word": "transport",
+      "start": 87.66,
+      "end": 89.58,
+      "ipa": {
+        "uk": "ˈtrænspɔːt",
+        "us": "ˈtrænspɔːrt"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "the movement of people or goods from one place to another; a system of vehicles, such as buses, trains, aircraft, etc. for getting from one place to another; extremely pleased or happy",
+      "zh": "运输；运送；输送；交通工具；欣喜若狂；（旧时）流放"
+    },
+    {
+      "id": "29-045",
+      "word": "traverse",
+      "start": 90.08,
+      "end": 91.12,
+      "ipa": {
+        "uk": "trəˈvɜːs",
+        "us": "trəˈvɝːs"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to move or travel through an area",
+      "zh": "穿越；穿过"
+    },
+    {
+      "id": "29-046",
+      "word": "treaty",
+      "start": 91.62,
+      "end": 92.47,
+      "ipa": {
+        "uk": "ˈtriːti",
+        "us": "ˈtriːt̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a written agreement between two or more countries, formally approved and signed by their leaders",
+      "zh": "条约；协定"
+    },
+    {
+      "id": "29-047",
+      "word": "tremendous",
+      "start": 92.97,
+      "end": 94.49,
+      "ipa": {
+        "uk": "trɪˈmendəs",
+        "us": "trɪˈmendəs"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "very great in amount or level, or extremely good",
+      "zh": "巨大的；极好的"
+    },
+    {
+      "id": "29-048",
+      "word": "trench",
+      "start": 94.99,
+      "end": 95.91,
+      "ipa": {
+        "uk": "trentʃ",
+        "us": "trentʃ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a narrow hole that is dug into the ground; a deep hole dug by soldiers and used as a place from which they can attack the enemy while being hidden",
+      "zh": "壕沟；沟渠；战壕；堑壕"
+    },
+    {
+      "id": "29-049",
+      "word": "trend",
+      "start": 96.41,
+      "end": 97.44,
+      "ipa": {
+        "uk": "trend",
+        "us": "trend"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a general development or change in a situation or in the way that people are behaving; a new development in clothing, make-up, etc.; fashionable",
+      "zh": "趋势；趋向；倾向；动向；时尚；新款式"
+    },
+    {
+      "id": "29-050",
+      "word": "trial",
+      "start": 97.94,
+      "end": 98.82,
+      "ipa": {
+        "uk": "traɪəl",
+        "us": "traɪəl"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "the hearing of statements and showing of objects, etc. in a law court to judge if a person is guilty of a crime or to decide a case or a legal matter; a test, usually over a limited period of time, to discover how effective or suitable something or someone is; a person or thing that is annoying and causes a lot of problems",
+      "zh": "审判；审理；试验；试用；惹麻烦的人；令人伤脑筋的事物"
+    },
+    {
+      "id": "29-051",
+      "word": "tribe",
+      "start": 99.32,
+      "end": 100.57,
+      "ipa": {
+        "uk": "traɪb",
+        "us": "traɪb"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a group of people, often of related families, who live together, sharing the same language, culture, and history, especially those who do not live in towns or cities; a large family or other group that someone belongs to",
+      "zh": "部落；部族；家族；集团"
+    },
+    {
+      "id": "29-052",
+      "word": "tribute",
+      "start": 101.07,
+      "end": 102.21,
+      "ipa": {
+        "uk": "ˈtrɪbjuːt",
+        "us": "ˈtrɪbjuːt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "something that you say, write, or give that shows your respect and admiration for someone, especially on a formal occasion; to praise someone or something; to show clearly how good, strong, or effective something or someone is",
+      "zh": "（尤指在正式场合表达敬意的）颂词；礼物；赞扬；称赞；是（优秀、强大或有效性）的明证"
+    },
+    {
+      "id": "29-053",
+      "word": "trifle",
+      "start": 102.71,
+      "end": 103.77,
+      "ipa": {
+        "uk": "ˈtraɪfəl",
+        "us": "ˈtraɪfəl"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a sweet cold dish consisting of a layer of fruit and cake, a layer of custard (= thick, sweet, yellow sauce) and a top layer of cream; a matter or object of little value or importance; slightly",
+      "zh": "乳脂松糕；果酱松糕（一种甜点；包括一层水果海绵蛋糕、一层蛋奶沙司和一层奶油）；琐事；零碎；小东西"
+    },
+    {
+      "id": "29-054",
+      "word": "trigger",
+      "start": 104.27,
+      "end": 105.12,
+      "ipa": {
+        "uk": "ˈtrɪɡər",
+        "us": "ˈtrɪɡɚ"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a part of a gun that causes the gun to fire when pressed; an event or situation, etc. that causes something to start; something that causes someone to feel upset and frightened because they are made to remember something bad that has happened in the past",
+      "zh": "（枪的）扳机；（引起某种坏事的）一件事（或情况）；引发（难过、害怕等感觉）的原因；诱因；引起；引发（坏事）"
+    },
+    {
+      "id": "29-055",
+      "word": "triple",
+      "start": 105.62,
+      "end": 106.66,
+      "ipa": {
+        "uk": "ˈtrɪpəl",
+        "us": "ˈtrɪpəl"
+      },
+      "pos": [
+        "adjective",
+        "verb"
+      ],
+      "en": "having three parts of the same type, or happening three times; three times as large as something; to increase three times in size or amount, or to make something do this",
+      "zh": "三部分的；发生三次的；三倍于；（使）成三倍；（使）增加两倍"
+    },
+    {
+      "id": "29-056",
+      "word": "triumph",
+      "start": 107.16,
+      "end": 108.59,
+      "ipa": {
+        "uk": "ˈtraɪəmf",
+        "us": "ˈtraɪəmf"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a very great success, achievement, or victory (= when you win a war, fight, or competition), or a feeling of great satisfaction or pleasure caused by this; to have a very great success or victory",
+      "zh": "巨大成功；胜利；狂喜；取得巨大成功"
+    },
+    {
+      "id": "29-057",
+      "word": "trivial",
+      "start": 109.09,
+      "end": 110.06,
+      "ipa": {
+        "uk": "ˈtrɪviəl",
+        "us": "ˈtrɪviəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "having little value or importance; A trivial problem is easy to solve.",
+      "zh": "微不足道的；琐碎的；没有价值的；容易解决的；不费吹灰之力的"
+    },
+    {
+      "id": "29-058",
+      "word": "tub",
+      "start": 110.56,
+      "end": 111.9,
+      "ipa": {
+        "uk": "tʌb",
+        "us": "tʌb"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a large, round container with a flat base and an open top; a small plastic container with a lid, used for storing food; a long plastic, metal, or ceramic container that is filled with water so that you can sit or lie in it to wash your whole body",
+      "zh": "盆；缸；（盛食物的塑料有盖）小桶；小杯；（塑料、金属或陶瓷的）浴缸"
+    },
+    {
+      "id": "29-059",
+      "word": "tuck",
+      "start": 112.4,
+      "end": 113.39,
+      "ipa": {
+        "uk": "tʌk",
+        "us": "tʌk"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to push a loose end of a piece of clothing or material into a particular place or position, especially to make it tidy or comfortable; to put something into a safe or convenient place; to hold part of your body in a particular position",
+      "zh": "把（衣服等的末端）塞进；把…夹入；把…藏入；把…塞入；使蜷缩；使收缩"
+    },
+    {
+      "id": "29-060",
+      "word": "tug",
+      "start": 113.89,
+      "end": 114.75,
+      "ipa": {
+        "uk": "tʌɡ",
+        "us": "tʌɡ"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to pull something quickly and usually with a lot of force; a boat with a powerful engine that can change direction easily and is used to pull large ships into and out of port; a sudden strong pull on something",
+      "zh": "（用力）拉；拖；拽；拖轮"
+    },
+    {
+      "id": "29-061",
+      "word": "tuition",
+      "start": 115.25,
+      "end": 116.34,
+      "ipa": {
+        "uk": "tʃuːˈɪʃən",
+        "us": "tuːˈɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "teaching, especially when given to a small group or one person, such as in a college or university; the money paid for this type of teaching",
+      "zh": "（尤指一对一或小班进行的）教学；讲授；指导；学费"
+    },
+    {
+      "id": "29-062",
+      "word": "tumble",
+      "start": 116.84,
+      "end": 119.75,
+      "ipa": {
+        "uk": "ˈtʌmbəl",
+        "us": "ˈtʌmbəl"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to fall quickly and without control; to fall a lot in value in a short time; to move in an uncontrolled way, as if falling or likely to fall",
+      "zh": "跌倒；滚下；坠落；倒塌；（价值）暴跌；骤降"
+    },
+    {
+      "id": "29-063",
+      "word": "tunnel",
+      "start": 120.25,
+      "end": 122.7,
+      "ipa": {
+        "uk": "ˈtʌnəl",
+        "us": "ˈtʌnəl"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a long passage under or through the ground, especially one made by people; the long passage through which football, rugby etc. players walk to get to the pitch; to dig a tunnel",
+      "zh": "隧道；地道；坑道；（足球或橄榄球等比赛时球员走向球场的）球员通道；开凿隧道；挖地道"
+    },
+    {
+      "id": "29-064",
+      "word": "turbulent",
+      "start": 123.2,
+      "end": 124.33,
+      "ipa": {
+        "uk": "ˈtɜːbjələnt",
+        "us": "ˈtɝːbjələnt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "involving a lot of sudden changes, arguments, or violence; Turbulent air or water moves very strongly and suddenly",
+      "zh": "骚乱的；骚动的；动荡的；混乱的；（水流或气流）汹涌的；湍急的"
+    },
+    {
+      "id": "29-065",
+      "word": "turnover",
+      "start": 124.83,
+      "end": 125.91,
+      "ipa": {
+        "uk": "ˈtɜːnˌəʊvər",
+        "us": "ˈtɝːnˌoʊvɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the amount of business that a company does in a period of time; the rate at which employees leave a company and are replaced by new people; a small cake made from a folded piece of pastry with fruit inside",
+      "zh": "（一定时期内的）营业额；成交量；员工更替率；人员调整率；小馅饼"
+    },
+    {
+      "id": "29-066",
+      "word": "tutor",
+      "start": 126.41,
+      "end": 127.14,
+      "ipa": {
+        "uk": "ˈtʃuːtər",
+        "us": "ˈtuːt̬ɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a teacher who teaches a child outside of school, especially in order to give the child extra help with a subject he or she finds difficult; a teacher at a British college or university who teaches one student or a small group",
+      "zh": "家庭教师；私人教师；（英国大学或学院的）导师；教师"
+    },
+    {
+      "id": "29-067",
+      "word": "twist",
+      "start": 127.64,
+      "end": 128.69,
+      "ipa": {
+        "uk": "twɪst",
+        "us": "twɪst"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to turn something, especially repeatedly, or to turn or wrap one thing around another; If you twist a part of your body, such as your ankle, you injure it by suddenly turning it.; to change information so that it gives the message you want it to give, especially in a way that is dishonest",
+      "zh": "转动；旋转；缠绕；盘绕；扭伤（脚踝等）；曲解"
+    },
+    {
+      "id": "29-079",
+      "word": "typical",
+      "start": 129.19,
+      "end": 130.81,
+      "ipa": {
+        "uk": "ˈtɪpɪkəl",
+        "us": "ˈtɪpɪkəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "showing all the characteristics that you would usually expect from a particular group of things; showing all the bad characteristics that you expect from someone or something, often in a way that is annoying",
+      "zh": "典型的；有代表性的；（不良品质等）特有的；一向如此的；不出所料的"
+    },
+    {
+      "id": "29-068",
+      "word": "ultraviolet",
+      "start": 131.31,
+      "end": 132.67,
+      "ipa": {
+        "uk": "ˌʌltrəˈvaɪələt",
+        "us": "ˌʌltrəˈvaɪələt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "Ultraviolet light has a wavelength that is after the violet (= light purple) end of the range of colours that can be seen by humans. Light of this type causes the skin to become darker in the sun.",
+      "zh": "紫外线的"
+    },
+    {
+      "id": "29-069",
+      "word": "unanimous",
+      "start": 133.17,
+      "end": 134.43,
+      "ipa": {
+        "uk": "juːˈnænɪməs",
+        "us": "juːˈnænəməs"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "If a group of people are unanimous, they all agree about one particular matter or vote the same way, and if a decision or judgment is unanimous, it is formed or supported by everyone in a group.",
+      "zh": "（团体）意见一致的；（决定或裁决）一致通过的；获得全体支持的"
+    },
+    {
+      "id": "29-070",
+      "word": "underestimate",
+      "start": 134.93,
+      "end": 136.38,
+      "ipa": {
+        "uk": "ˌʌndəˈrestɪmeɪt",
+        "us": "ˌʌndɚˈestəmeɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to fail to guess or understand the real cost, size, difficulty, etc. of something; to fail to understand how strong, skilful, intelligent, or determined someone, especially a competitor, is",
+      "zh": "低估；（对…）估计不足；轻视（尤指竞争对手）"
+    },
+    {
+      "id": "29-071",
+      "word": "undergo",
+      "start": 136.88,
+      "end": 138.21,
+      "ipa": {
+        "uk": "ˌʌndəˈɡəʊ",
+        "us": "ˌʌndɚˈɡoʊ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to experience something that is unpleasant or something that involves a change",
+      "zh": "经历；经受（令人不快的事或变化）"
+    },
+    {
+      "id": "29-072",
+      "word": "underlying",
+      "start": 138.71,
+      "end": 140.34,
+      "ipa": {
+        "uk": "ˌʌndəˈlaɪɪŋ",
+        "us": "ˌʌndɚˈlaɪɪŋ"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "real but not immediately obvious; used to describe something on which something else is based; positioned under the surface of something",
+      "zh": "暗含的；深层的；潜在的；以…为基础的；位于…的表面之下的"
+    },
+    {
+      "id": "29-073",
+      "word": "undermine",
+      "start": 140.84,
+      "end": 142.15,
+      "ipa": {
+        "uk": "ˌʌndəˈmaɪn",
+        "us": "ˌʌndɚˈmaɪn"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to make someone less confident, less powerful, or less likely to succeed, or to make something weaker, often gradually",
+      "zh": "（常指逐渐地）削弱信心、权威等；损害"
+    },
+    {
+      "id": "29-074",
+      "word": "unemployment",
+      "start": 142.65,
+      "end": 144.97,
+      "ipa": {
+        "uk": "ˌʌnɪmˈplɔɪmənt",
+        "us": "ˌʌnɪmˈplɔɪmənt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the number of people who do not have a job that provides money; the state of being unemployed; → unemployment benefit",
+      "zh": "失业人数；失业率；失业（状态）；失业救济金；失业津贴（同 unemployment benefit）"
+    }
+  ],
+  "retired": []
+}

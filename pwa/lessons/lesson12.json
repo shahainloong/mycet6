@@ -1,0 +1,1557 @@
+{
+  "lesson": 12,
+  "title": "Lesson 12",
+  "audio": "lesson12.mp3",
+  "duration": 175.66,
+  "words": [
+    {
+      "id": "12-001",
+      "word": "disclose",
+      "start": 0.0,
+      "end": 1.15,
+      "ipa": {
+        "uk": "dɪˈskləʊz",
+        "us": "dɪˈskloʊz"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to make something known publicly, or to show something that was hidden",
+      "zh": "公开；公布；透露；揭露"
+    },
+    {
+      "id": "12-002",
+      "word": "discount",
+      "start": 1.65,
+      "end": 2.7,
+      "ipa": {
+        "uk": "ˈdɪskaʊnt",
+        "us": "ˈdɪskaʊnt"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a reduction in the usual price; to decide that something or someone is not worth considering or giving attention; to reduce the price of something",
+      "zh": "减价；打折；忽视；忽略；不理会"
+    },
+    {
+      "id": "12-003",
+      "word": "discount",
+      "start": 3.2,
+      "end": 4.32,
+      "ipa": {
+        "uk": "dɪˈskaʊnt",
+        "us": "dɪˈskaʊnt"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a reduction in the usual price; to decide that something or someone is not worth considering or giving attention; to reduce the price of something",
+      "zh": "减价；打折；忽视；忽略；不理会"
+    },
+    {
+      "id": "12-004",
+      "word": "discreet",
+      "start": 4.82,
+      "end": 6.25,
+      "ipa": {
+        "uk": "dɪˈskriːt",
+        "us": "dɪˈskriːt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "careful not to cause embarrassment or attract too much attention, especially by keeping something secret",
+      "zh": "审慎的；谨慎的；小心的"
+    },
+    {
+      "id": "12-005",
+      "word": "discrepancy",
+      "start": 6.75,
+      "end": 8.12,
+      "ipa": {
+        "uk": "dɪˈskrepənsi",
+        "us": "dɪˈskrepənsi"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a difference between two things that should be the same",
+      "zh": "不一致；出入；差异"
+    },
+    {
+      "id": "12-006",
+      "word": "discrete",
+      "start": 8.62,
+      "end": 10.03,
+      "ipa": {
+        "uk": "dɪˈskriːt",
+        "us": "dɪˈskriːt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "clearly separate or different in shape or form",
+      "zh": "独立的；各自的；单独的"
+    },
+    {
+      "id": "12-007",
+      "word": "discriminate",
+      "start": 10.53,
+      "end": 11.96,
+      "ipa": {
+        "uk": "dɪˈskrɪmɪneɪt",
+        "us": "dɪˈskrɪməneɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to treat a person or particular group of people differently, especially in a worse way from the way in which you treat other people, because of their race, gender, sexuality, etc.; to be able to see the difference between two things or people",
+      "zh": "歧视；区别对待；区分；区别；分辨；辨别"
+    },
+    {
+      "id": "12-008",
+      "word": "disease",
+      "start": 12.46,
+      "end": 13.87,
+      "ipa": {
+        "uk": "dɪˈziːz",
+        "us": "dɪˈziːz"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "(an) illness of people, animals, plants, etc., caused by infection or a failure of health rather than by an accident; something that is considered very bad in people or society",
+      "zh": "病；疾病；（人或社会的）恶疾；弊病"
+    },
+    {
+      "id": "12-009",
+      "word": "disguise",
+      "start": 14.37,
+      "end": 16.09,
+      "ipa": {
+        "uk": "dɪsˈɡaɪz",
+        "us": "dɪsˈɡaɪz"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to give a new appearance to a person or thing, especially in order to hide its true form; to hide an opinion, a feeling, etc.; something that someone wears to hide their true appearance",
+      "zh": "给…化装；给…乔装打扮；将…伪装起来；掩饰；隐藏（观点、感受等）；化装用具（服饰）"
+    },
+    {
+      "id": "12-010",
+      "word": "disgust",
+      "start": 16.59,
+      "end": 17.7,
+      "ipa": {
+        "uk": "dɪsˈɡʌst",
+        "us": "dɪsˈɡʌst"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a strong feeling of disapproval and dislike at a situation, person's behaviour, etc.; to make you feel extreme dislike or disapproval",
+      "zh": "厌恶；憎恶；反感；使厌恶；使憎恶；使反感"
+    },
+    {
+      "id": "12-011",
+      "word": "disintegration",
+      "start": 18.2,
+      "end": 20.04,
+      "ipa": {
+        "uk": "dɪˌsɪntɪˈɡreɪʃən",
+        "us": "ˌdɪsɪnt̬əˈɡreɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the process of something becoming weaker or being destroyed by breaking into smaller parts or pieces",
+      "zh": "解体"
+    },
+    {
+      "id": "12-012",
+      "word": "dismantle",
+      "start": 20.54,
+      "end": 21.79,
+      "ipa": {
+        "uk": "dɪˈsmæntəl",
+        "us": "dɪˈsmænt̬əl"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to take a machine apart or to come apart into separate pieces; to get rid of a system or organization, usually over a period of time",
+      "zh": "拆开；拆卸；（逐渐地）废除；取消；解散"
+    },
+    {
+      "id": "12-013",
+      "word": "dismay",
+      "start": 22.29,
+      "end": 23.17,
+      "ipa": {
+        "uk": "dɪˈsmeɪ",
+        "us": "dɪˈsmeɪ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a feeling of unhappiness and disappointment",
+      "zh": "沮丧；灰心；失望"
+    },
+    {
+      "id": "12-014",
+      "word": "dismiss",
+      "start": 23.67,
+      "end": 24.94,
+      "ipa": {
+        "uk": "dɪˈsmɪs",
+        "us": "dɪˈsmɪs"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to decide that something or someone is not important and not worth considering; to remove someone from their job, especially because they have done something wrong; to formally ask or order someone to leave",
+      "zh": "对…不予理会；摒弃；（从头脑中）去除；（尤指因做错事）使免职；将…解职；解雇"
+    },
+    {
+      "id": "12-015",
+      "word": "disorder",
+      "start": 25.44,
+      "end": 26.56,
+      "ipa": {
+        "uk": "dɪˈsɔːdər",
+        "us": "-ˈsɔːrdɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a state of untidiness or lack of organization; an illness of the mind or body; an angry, possibly violent, expression of not being happy or satisfied about something, especially about a political matter, by crowds of people",
+      "zh": "混乱；凌乱；杂乱无章；失调；紊乱；（尤指政治）暴乱"
+    },
+    {
+      "id": "12-016",
+      "word": "dispatch",
+      "start": 27.06,
+      "end": 28.23,
+      "ipa": {
+        "uk": "dɪˈspætʃ",
+        "us": "dɪˈspætʃ"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to send something, especially goods or a message, somewhere for a particular purpose; to kill someone; the act of sending someone or something somewhere",
+      "zh": "发送；派遣；杀死；结果…的性命；（常指驻外记者发来的军事方面的）新闻报道；电讯"
+    },
+    {
+      "id": "12-017",
+      "word": "disperse",
+      "start": 28.73,
+      "end": 29.94,
+      "ipa": {
+        "uk": "dɪˈspɜːs",
+        "us": "dɪˈspɝːs"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to spread across or move away over a large area, or to make something do this",
+      "zh": "（使）扩散；（使）散开；（使）分散"
+    },
+    {
+      "id": "12-018",
+      "word": "displace",
+      "start": 30.44,
+      "end": 31.56,
+      "ipa": {
+        "uk": "dɪˈspleɪs",
+        "us": "dɪˈspleɪs"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to force something out of its usual or original position",
+      "zh": "迫使…离开常居地（或原位）"
+    },
+    {
+      "id": "12-019",
+      "word": "display",
+      "start": 32.06,
+      "end": 33.12,
+      "ipa": {
+        "uk": "dɪˈspleɪ",
+        "us": "dɪˈspleɪ"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to arrange something or a collection of things so that it can be seen by the public; to show a feeling; to show words, pictures, etc. on a screen",
+      "zh": "布置；排列；陈列；显露；表露（情感）；（在屏幕上）显示（文字、图片等）"
+    },
+    {
+      "id": "12-020",
+      "word": "disposable",
+      "start": 33.62,
+      "end": 34.8,
+      "ipa": {
+        "uk": "dɪˈspəʊzəbəl",
+        "us": "dɪˈspoʊzəbəl"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "A disposable product is intended to be thrown away after use.; a product that is intended to be thrown away after use",
+      "zh": "一次性的；用后可扔掉的；一次性产品"
+    },
+    {
+      "id": "12-021",
+      "word": "dispose",
+      "start": 35.3,
+      "end": 36.67,
+      "ipa": {
+        "uk": "dɪˈspəʊz",
+        "us": "dɪˈspoʊz"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to make someone feel a particular way towards someone or something",
+      "zh": "v. 去掉， 销毁； 处理， 解决； 使倾向于"
+    },
+    {
+      "id": "12-022",
+      "word": "dispose",
+      "start": 37.17,
+      "end": 38.5,
+      "ipa": {
+        "uk": "dɪˈspəʊz",
+        "us": "dɪˈspoʊz"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to make someone feel a particular way towards someone or something",
+      "zh": "v. 去掉， 销毁； 处理， 解决； 使倾向于"
+    },
+    {
+      "id": "12-023",
+      "word": "disposition",
+      "start": 39.0,
+      "end": 40.19,
+      "ipa": {
+        "uk": "ˌdɪspəˈzɪʃən",
+        "us": "ˌdɪspəˈzɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the particular type of character that a person naturally has; a natural tendency to do something, or to have or develop something",
+      "zh": "性格；性情；倾向；意向"
+    },
+    {
+      "id": "12-024",
+      "word": "disregard",
+      "start": 40.69,
+      "end": 41.81,
+      "ipa": {
+        "uk": "ˌdɪsrɪˈɡɑːd",
+        "us": "ˌdɪsrɪˈɡɑːrd"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "the fact of showing no care or respect for something; to ignore something",
+      "zh": "忽视；漠视；无视；不理会"
+    },
+    {
+      "id": "12-025",
+      "word": "disrupt",
+      "start": 42.31,
+      "end": 43.57,
+      "ipa": {
+        "uk": "dɪsˈrʌpt",
+        "us": "dɪsˈrʌpt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to prevent something, especially a system, process, or event, from continuing as usual or as expected; to change the traditional way that an industry operates, especially in a new and effective way",
+      "zh": "打断；中断；扰乱；改变行业传统运作方式；颠覆"
+    },
+    {
+      "id": "12-026",
+      "word": "dissipate",
+      "start": 44.07,
+      "end": 45.58,
+      "ipa": {
+        "uk": "ˈdɪsɪpeɪt",
+        "us": "ˈdɪsəpeɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to (cause to) gradually disappear or waste",
+      "zh": "（使）逐渐消失；（使）逐渐浪费掉"
+    },
+    {
+      "id": "12-027",
+      "word": "distinct",
+      "start": 46.08,
+      "end": 47.27,
+      "ipa": {
+        "uk": "dɪˈstɪŋkt",
+        "us": "dɪˈstɪŋkt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "clearly noticeable; that certainly exists; clearly separate and different (from something else); rather than",
+      "zh": "显著的；明显的；确实的；明显不同的；差别明显的"
+    },
+    {
+      "id": "12-028",
+      "word": "distinguish",
+      "start": 47.77,
+      "end": 49.11,
+      "ipa": {
+        "uk": "dɪˈstɪŋɡwɪʃ",
+        "us": "dɪˈstɪŋɡwɪʃ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to notice or understand the difference between two things, or to make one person or thing seem different from another; to do something so well that you are admired and praised for it",
+      "zh": "区分；分辨；使有所区别；使自己出类拔萃；表现突出"
+    },
+    {
+      "id": "12-029",
+      "word": "distortion",
+      "start": 49.61,
+      "end": 50.79,
+      "ipa": {
+        "uk": "dɪˈstɔːʃən",
+        "us": "dɪˈstɔːrʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a change to the intended or true meaning of something; a change to the original or natural shape of something; a change in or loss of sound quality, due to changes in the shape of the sound wave",
+      "zh": "歪曲；曲解；扭曲；扭歪；变形；（声音）失真"
+    },
+    {
+      "id": "12-030",
+      "word": "distract",
+      "start": 51.29,
+      "end": 52.75,
+      "ipa": {
+        "uk": "dɪˈstrækt",
+        "us": "dɪˈstrækt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to make someone stop giving their attention to something",
+      "zh": "使分心；使转移注意力；干扰"
+    },
+    {
+      "id": "12-031",
+      "word": "distribution",
+      "start": 53.25,
+      "end": 54.53,
+      "ipa": {
+        "uk": "ˌdɪstrɪˈbjuːʃən",
+        "us": "ˌdɪstrɪˈbjuːʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the process of giving things out to several people, or spreading or supplying something; the way in which people or things are spread out in a place",
+      "zh": "分发；散发；分配；（人或物）的分布"
+    },
+    {
+      "id": "12-032",
+      "word": "disturbance",
+      "start": 55.03,
+      "end": 56.5,
+      "ipa": {
+        "uk": "dɪˈstɜːbəns",
+        "us": "dɪˈstɝːbəns"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "something that interrupts someone or makes someone feel worried; violence or trouble; to break the law by fighting or behaving extremely noisily in public",
+      "zh": "干扰；滋扰；骚乱；纷乱；暴力事件"
+    },
+    {
+      "id": "12-033",
+      "word": "diverse",
+      "start": 57.0,
+      "end": 58.14,
+      "ipa": {
+        "uk": "daɪˈvɜːs",
+        "us": "dɪˈvɝːs"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "including many different types of people or things; very different from each other",
+      "zh": "多种多样的；形形色色的；不同的；相异的"
+    },
+    {
+      "id": "12-034",
+      "word": "diversion",
+      "start": 58.64,
+      "end": 60.13,
+      "ipa": {
+        "uk": "daɪˈvɜːʃən",
+        "us": "dɪˈvɝːʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a different route that is used because a road is closed; the fact of something being sent somewhere different from where it was originally intended to go; something that takes your attention away from something else",
+      "zh": "绕行路线；改变目的地；改变用途；转移注意力的事物；分心的事物"
+    },
+    {
+      "id": "12-035",
+      "word": "divert",
+      "start": 60.63,
+      "end": 61.41,
+      "ipa": {
+        "uk": "daɪˈvɜːt",
+        "us": "dɪˈvɝːt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to cause something or someone to change direction; to use something for a different purpose; to take someone's attention away from something",
+      "zh": "使改变方向；使转向；将…用于其他目的；改变…的用途；分散；转移（注意力）"
+    },
+    {
+      "id": "12-036",
+      "word": "divine",
+      "start": 61.91,
+      "end": 62.95,
+      "ipa": {
+        "uk": "dɪˈvaɪn",
+        "us": "dɪˈvaɪn"
+      },
+      "pos": [
+        "adjective",
+        "verb"
+      ],
+      "en": "connected with a god, or like a god; extremely good, pleasant, or enjoyable; to guess something",
+      "zh": "神的；像神一样的；极好的；美妙的；美好的；猜"
+    },
+    {
+      "id": "12-037",
+      "word": "division",
+      "start": 63.45,
+      "end": 64.64,
+      "ipa": {
+        "uk": "dɪˈvɪʒən",
+        "us": "dɪˈvɪʒən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the act of separating something into parts or groups, or the way that it is separated; a separate part of an army or large organization; a group of teams that play against each other in a particular sport",
+      "zh": "分配；分配方法；部门（如部、处、室、科等）；（体育运动的）级"
+    },
+    {
+      "id": "12-038",
+      "word": "divorce",
+      "start": 65.14,
+      "end": 66.16,
+      "ipa": {
+        "uk": "dɪˈvɔːs",
+        "us": "dɪˈvɔːrs"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "an official or legal process to end a marriage; a separation; to end your marriage by an official or legal process",
+      "zh": "离婚；分离；分隔；（与…）离婚；割裂；分割（主题）"
+    },
+    {
+      "id": "12-039",
+      "word": "dizzy",
+      "start": 66.66,
+      "end": 67.6,
+      "ipa": {
+        "uk": "ˈdɪzi",
+        "us": "ˈdɪzi"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "feeling as if everything is turning around, and that you are not able to balance and may fall over; confusing and very fast; A dizzy person, especially a woman, is silly.",
+      "zh": "眩晕的；头晕目眩的；眼花缭乱的；太快的；令人困惑的；（尤指女人）傻乎乎的"
+    },
+    {
+      "id": "12-040",
+      "word": "dock",
+      "start": 68.1,
+      "end": 69.16,
+      "ipa": {
+        "uk": "dɒk",
+        "us": "dɑːk"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "an area of water in a port that can be closed off and that is used for putting goods onto and taking them off ships or repairing ships; a group of these areas of water in a port and the buildings around them; a long structure built over water where passengers can get on or off a boat or where goods can be put on and taken off",
+      "zh": "泊位；船坞；码头；克扣；扣发（尤指金钱）；（使）靠岸"
+    },
+    {
+      "id": "12-041",
+      "word": "doctrine",
+      "start": 69.66,
+      "end": 70.67,
+      "ipa": {
+        "uk": "ˈdɒktrɪn",
+        "us": "ˈdɑːktrɪn"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a belief or set of beliefs, especially political or religious ones, that are taught and accepted by a particular group",
+      "zh": "（尤指政治或宗教的）信条；教义；学说"
+    },
+    {
+      "id": "12-042",
+      "word": "dodge",
+      "start": 71.17,
+      "end": 72.25,
+      "ipa": {
+        "uk": "dɒdʒ",
+        "us": "dɑːdʒ"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to avoid being hit by something by moving quickly to one side; to avoid something unpleasant; a clever, dishonest way of avoiding something",
+      "zh": "躲闪；避开；回避；逃避；（巧妙而具欺骗性的）逃避"
+    },
+    {
+      "id": "12-043",
+      "word": "dole",
+      "start": 72.75,
+      "end": 73.6,
+      "ipa": {
+        "uk": "dəʊl",
+        "us": "doʊl"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the money that the government gives to people who are unemployed",
+      "zh": "失业救济金"
+    },
+    {
+      "id": "12-044",
+      "word": "dolphin",
+      "start": 74.1,
+      "end": 75.3,
+      "ipa": {
+        "uk": "ˈdɒlfɪn",
+        "us": "ˈdɑːlfɪn"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a sea mammal that is large, smooth, and grey, with a long, pointed mouth",
+      "zh": "海豚"
+    },
+    {
+      "id": "12-045",
+      "word": "domain",
+      "start": 75.8,
+      "end": 77.01,
+      "ipa": {
+        "uk": "dəˈmeɪn",
+        "us": "doʊˈmeɪn"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an area of interest or an area over which a person has control; a set of websites on the internet that end with the same letters, for example.com",
+      "zh": "领域；领地；（因特网的）域"
+    },
+    {
+      "id": "12-046",
+      "word": "dome",
+      "start": 77.51,
+      "end": 78.48,
+      "ipa": {
+        "uk": "dəʊm",
+        "us": "doʊm"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a rounded roof on a building or a room, or a building with such a roof; a shape like one-half of a ball",
+      "zh": "穹顶；穹顶建筑；半球形"
+    },
+    {
+      "id": "12-047",
+      "word": "domestic",
+      "start": 78.98,
+      "end": 80.29,
+      "ipa": {
+        "uk": "dəˈmestɪk",
+        "us": "dəˈmestɪk"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "relating to a person's own country; belonging or relating to the home, house, or family; someone paid to do work, such as cleaning and cooking, in someone else's house",
+      "zh": "本国的；国内的；家庭的；佣人；保姆"
+    },
+    {
+      "id": "12-048",
+      "word": "dominant",
+      "start": 80.79,
+      "end": 82.05,
+      "ipa": {
+        "uk": "ˈdɒmɪnənt",
+        "us": "ˈdɑːmənənt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "more important, strong, or noticeable than anything else of the same type; A dominant gene is one that always produces a particular characteristic in a person, plant, or animal.",
+      "zh": "主要的；主导的；占优势的；（基因）显性的"
+    },
+    {
+      "id": "12-049",
+      "word": "dominate",
+      "start": 82.55,
+      "end": 83.69,
+      "ipa": {
+        "uk": "ˈdɒmɪneɪt",
+        "us": "ˈdɑːməneɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to have control over a place or person; to be the largest, most important, or most noticeable part of something",
+      "zh": "统治；控制；在…中占首要地位；拥有优势；最明显的"
+    },
+    {
+      "id": "12-050",
+      "word": "donate",
+      "start": 84.19,
+      "end": 85.46,
+      "ipa": {
+        "uk": "dəʊˈneɪt",
+        "us": "ˈdoʊneɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to give money or goods to help a person or organization; to allow some of your blood or a part of your body to be used for medical purposes",
+      "zh": "捐赠；捐助；捐献；献（血）；捐献（器官）"
+    },
+    {
+      "id": "12-051",
+      "word": "donation",
+      "start": 85.96,
+      "end": 87.55,
+      "ipa": {
+        "uk": "dəʊˈneɪʃən",
+        "us": "doʊˈneɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "money or goods that are given to help a person or organization, or the act of giving them",
+      "zh": "捐献；捐赠；捐助"
+    },
+    {
+      "id": "12-052",
+      "word": "doom",
+      "start": 88.05,
+      "end": 89.36,
+      "ipa": {
+        "uk": "duːm",
+        "us": "duːm"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "death, destruction, or any very bad situation that cannot be avoided; to make someone or something certain to do or experience something unpleasant, or to make something bad certain to happen",
+      "zh": "死亡；毁灭；厄运；使注定；使必然发生"
+    },
+    {
+      "id": "12-053",
+      "word": "doubtless",
+      "start": 89.86,
+      "end": 90.99,
+      "ipa": {
+        "uk": "ˈdaʊtləs",
+        "us": "ˈdaʊtləs"
+      },
+      "pos": [
+        "adverb"
+      ],
+      "en": "used to mean that you are certain that something will happen or is true",
+      "zh": "毫无疑问；毋庸置疑；肯定"
+    },
+    {
+      "id": "12-054",
+      "word": "draft",
+      "start": 91.49,
+      "end": 92.63,
+      "ipa": {
+        "uk": "drɑːft",
+        "us": "dræft"
+      },
+      "pos": [
+        "noun",
+        "adjective",
+        "verb"
+      ],
+      "en": "a piece of text, a formal suggestion, or a drawing in its original state, often containing the main ideas and intentions but not the developed form; the system of ordering people by law to join the armed forces; the system by which sports teams in the US choose new young players at the beginning of each season",
+      "zh": "草案；草稿；草图；兵役制；（美国职业球队在赛季之初选拔新队员的）选秀制度；（啤酒等）桶装的"
+    },
+    {
+      "id": "12-055",
+      "word": "drag",
+      "start": 93.13,
+      "end": 94.27,
+      "ipa": {
+        "uk": "dræɡ",
+        "us": "dræɡ"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to move something by pulling it along a surface, usually the ground; to make someone go somewhere they do not want to go; to move something on a computer screen using a mouse",
+      "zh": "拖；拉；拽；牵引；硬拖；硬拉"
+    },
+    {
+      "id": "12-056",
+      "word": "drain",
+      "start": 94.77,
+      "end": 95.79,
+      "ipa": {
+        "uk": "dreɪn",
+        "us": "dreɪn"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "If you drain something, you remove the liquid from it, usually by pouring it away or allowing it to flow away, and if something drains, liquid flows away or out of it.; If you drain a glass or cup, you drink all the liquid in it.; to make someone very tired",
+      "zh": "（使）排出；（使）排放；放干（液体）；喝光；喝完；使劳累"
+    },
+    {
+      "id": "12-057",
+      "word": "drainage",
+      "start": 96.29,
+      "end": 97.58,
+      "ipa": {
+        "uk": "ˈdreɪnɪdʒ",
+        "us": "ˈdreɪnɪdʒ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the system of water or waste liquids flowing away from somewhere into the ground or down pipes; the ability of soil to allow water to flow away",
+      "zh": "排水系统；排污系统；土壤排水能力"
+    },
+    {
+      "id": "12-058",
+      "word": "dramatic",
+      "start": 98.08,
+      "end": 99.33,
+      "ipa": {
+        "uk": "drəˈmætɪk",
+        "us": "drəˈmæt̬ɪk"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "very sudden or noticeable, or full of action and excitement; relating to plays and acting",
+      "zh": "骤然的；戏剧性的；激动人心的；戏剧的；表演的"
+    },
+    {
+      "id": "12-059",
+      "word": "drastic",
+      "start": 99.83,
+      "end": 101.0,
+      "ipa": {
+        "uk": "ˈdræstɪk",
+        "us": "ˈdræstɪk"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "(especially of actions) severe and sudden or having very noticeable effects",
+      "zh": "（尤指行动）严厉的；猛烈的；激烈的"
+    },
+    {
+      "id": "12-060",
+      "word": "drawback",
+      "start": 101.5,
+      "end": 102.8,
+      "ipa": {
+        "uk": "ˈdrɔːbæk",
+        "us": "ˈdrɑːbæk"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a disadvantage or the negative part of a situation",
+      "zh": "缺点；弱点；不利因素"
+    },
+    {
+      "id": "12-061",
+      "word": "dread",
+      "start": 103.3,
+      "end": 104.44,
+      "ipa": {
+        "uk": "dred",
+        "us": "dred"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to feel extremely worried or frightened about something that is going to happen or that might happen; used to say that you do not want to think about something because it is too worrying; a strong feeling of fear or worry",
+      "zh": "对…感到恐惧；害怕；担心；恐惧；忧虑"
+    },
+    {
+      "id": "12-062",
+      "word": "dreadful",
+      "start": 104.94,
+      "end": 106.02,
+      "ipa": {
+        "uk": "ˈdredfəl",
+        "us": "ˈdredfəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "of very low quality or very unpleasant",
+      "zh": "可怕的；糟糕的；惊人的"
+    },
+    {
+      "id": "12-063",
+      "word": "drill",
+      "start": 106.52,
+      "end": 107.52,
+      "ipa": {
+        "uk": "drɪl",
+        "us": "drɪl"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a tool or machine that makes holes; an activity that practises a particular skill and often involves repeating the same thing several times, especially a military exercise intended to train soldiers; to make a hole in something using a special tool",
+      "zh": "钻；钻床；钻机；（尤指军事）训练；练习；（用特殊工具）钻孔"
+    },
+    {
+      "id": "12-064",
+      "word": "drought",
+      "start": 108.02,
+      "end": 109.04,
+      "ipa": {
+        "uk": "draʊt",
+        "us": "draʊt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a long period when there is little or no rain",
+      "zh": "久旱；旱灾"
+    },
+    {
+      "id": "12-065",
+      "word": "dual",
+      "start": 109.54,
+      "end": 110.67,
+      "ipa": {
+        "uk": "ˈdʒuːəl",
+        "us": "ˈduːəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "with two parts, or combining two things; two sets of controls in a vehicle, one for the person who is learning to operate the vehicle and one for the teacher; the nationality or citizenship of two countries at the same time",
+      "zh": "两部分的；二元的；双重的"
+    },
+    {
+      "id": "12-066",
+      "word": "dub",
+      "start": 111.17,
+      "end": 111.94,
+      "ipa": {
+        "uk": "dʌb",
+        "us": "dʌb"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to give something or someone a particular name, especially describing what you think of it, him, or her; to change the sounds and speech on a film or television programme, especially to a different language; a style of music or poetry connected with reggae in which the main part of the tune is removed and various special effects are added",
+      "zh": "称…为；将…冠以；（尤指用另一种语言）为（影视节目）配音；配上特效的雷鬼音乐；配有雷鬼音乐和音响效果的诗歌"
+    },
+    {
+      "id": "12-067",
+      "word": "dubious",
+      "start": 112.44,
+      "end": 113.54,
+      "ipa": {
+        "uk": "ˈdʒuːbiəs",
+        "us": "ˈduːbiəs"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "thought not to be completely true or not able to be trusted; feeling doubt or not feeling certain",
+      "zh": "半信半疑的；可疑的；不确定的；不可信的；怀疑的；无把握的"
+    },
+    {
+      "id": "12-068",
+      "word": "duplicate",
+      "start": 114.04,
+      "end": 115.05,
+      "ipa": {
+        "uk": "ˈdʒuːplɪkeɪt",
+        "us": "ˈduːpləkeɪt"
+      },
+      "pos": [
+        "verb",
+        "adjective",
+        "noun"
+      ],
+      "en": "to make an exact copy of something; being an exact copy of something; something that is an exact copy of something else",
+      "zh": "复制；拷贝；复制的；完全一样的；复制品；副本"
+    },
+    {
+      "id": "12-069",
+      "word": "duplicate",
+      "start": 115.55,
+      "end": 116.98,
+      "ipa": {
+        "uk": "ˈdʒuːplɪkət",
+        "us": "ˈduːpləkət"
+      },
+      "pos": [
+        "verb",
+        "adjective",
+        "noun"
+      ],
+      "en": "to make an exact copy of something; being an exact copy of something; something that is an exact copy of something else",
+      "zh": "复制；拷贝；复制的；完全一样的；复制品；副本"
+    },
+    {
+      "id": "12-070",
+      "word": "dutiful",
+      "start": 117.48,
+      "end": 118.51,
+      "ipa": {
+        "uk": "ˈdʒuːtɪfəl",
+        "us": "ˈduːt̬ɪfəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "doing everything that you should do",
+      "zh": "尽责的；尽职的"
+    },
+    {
+      "id": "12-071",
+      "word": "dwarf",
+      "start": 119.01,
+      "end": 120.12,
+      "ipa": {
+        "uk": "dwɔːf",
+        "us": "dwɔːrf"
+      },
+      "pos": [
+        "noun",
+        "adjective",
+        "verb"
+      ],
+      "en": "in stories for children, a creature like a little man with magical powers; a word, which is often offensive, for a person who has a medical condition that causes their height to be much shorter than average; very small",
+      "zh": "（儿童故事里有魔法的）小矮人；矮子；侏儒；极小的；矮小的；使…相形见绌"
+    },
+    {
+      "id": "12-072",
+      "word": "dwell",
+      "start": 120.62,
+      "end": 121.41,
+      "ipa": {
+        "uk": "dwel",
+        "us": "dwel"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to live in a place or in a particular way",
+      "zh": "居住；栖身"
+    },
+    {
+      "id": "12-073",
+      "word": "dynamic",
+      "start": 121.91,
+      "end": 123.09,
+      "ipa": {
+        "uk": "daɪˈnæmɪk",
+        "us": "daɪˈnæmɪk"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "having a lot of ideas and enthusiasm; continuously changing or developing; relating to forces that produce movement",
+      "zh": "思维活跃的；活泼的；充满活力的；精力充沛的；不断变化的；不断发展的"
+    },
+    {
+      "id": "12-074",
+      "word": "eagle",
+      "start": 123.59,
+      "end": 124.82,
+      "ipa": {
+        "uk": "ˈiːɡəl",
+        "us": "ˈiːɡəl"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a large, strong bird with a curved beak that eats meat and can see very well",
+      "zh": "鹰"
+    },
+    {
+      "id": "12-075",
+      "word": "Easter",
+      "start": 125.32,
+      "end": 126.23,
+      "ipa": {
+        "uk": "ˈiːstər",
+        "us": "ˈiːstɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a Christian religious holiday to celebrate Jesus Christ's return to life after he was killed",
+      "zh": "复活节（基督教纪念耶稣复活的节日）"
+    },
+    {
+      "id": "12-076",
+      "word": "eccentric",
+      "start": 126.73,
+      "end": 128.04,
+      "ipa": {
+        "uk": "ɪkˈsentrɪk",
+        "us": "ɪkˈsentrɪk"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "strange or unusual, sometimes in a humorous way; not perfectly circular; someone who behaves in an eccentric way",
+      "zh": "怪异的；古怪的；异乎寻常的；不正圆的；行为古怪的人"
+    },
+    {
+      "id": "12-077",
+      "word": "eclipse",
+      "start": 128.54,
+      "end": 129.75,
+      "ipa": {
+        "uk": "ɪˈklɪps",
+        "us": "ɪˈklɪps"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "an occasion when the sun disappears from view, either completely or partly, while the moon is moving between it and the earth, or when the moon becomes darker while the shadow of the earth moves over it; a situation in which something becomes less important; to make an eclipse of the moon or sun",
+      "zh": "日食；月食；黯然失色；遮掩（天体的）光；掩没…的重要性（或优点、声誉等）；凌驾…之上"
+    },
+    {
+      "id": "12-078",
+      "word": "ecology",
+      "start": 130.25,
+      "end": 131.56,
+      "ipa": {
+        "uk": "iˈkɒlədʒi",
+        "us": "iˈkɑːlədʒi"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the relationships between the air, land, water, animals, plants, etc., usually of a particular area, or the scientific study of this",
+      "zh": "（通常指一个特定区域的）生态；生态学"
+    },
+    {
+      "id": "12-079",
+      "word": "economic",
+      "start": 132.06,
+      "end": 133.44,
+      "ipa": {
+        "uk": "ˌiːkəˈnɒmɪk",
+        "us": "ˌiːkəˈnɑːmɪk"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "relating to trade, industry, or money; making a profit, or likely to make a profit",
+      "zh": "经济的；经济上的；产生经济效益的；有利可图的；能赚钱的"
+    },
+    {
+      "id": "12-080",
+      "word": "economical",
+      "start": 133.94,
+      "end": 135.46,
+      "ipa": {
+        "uk": "ˌiːkəˈnɒmɪkəl",
+        "us": "ˌiːkəˈnɑːmɪkəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "not using a lot of fuel, money, etc.",
+      "zh": "经济的；省钱的；节约的"
+    },
+    {
+      "id": "12-081",
+      "word": "economy",
+      "start": 135.96,
+      "end": 137.01,
+      "ipa": {
+        "uk": "iˈkɒnəmi",
+        "us": "iˈkɑːnəmi"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the system of trade and industry by which the wealth of a country is made and used; the intentional saving of money or, less commonly, the saving of time, energy, words, etc.",
+      "zh": "经济；经济制度；节省；节约；节俭"
+    },
+    {
+      "id": "12-082",
+      "word": "edible",
+      "start": 137.51,
+      "end": 138.5,
+      "ipa": {
+        "uk": "ˈedəbəl",
+        "us": "ˈedəbəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "suitable or safe for eating",
+      "zh": "（无毒而）可以吃的；适宜食用的"
+    },
+    {
+      "id": "12-083",
+      "word": "educational",
+      "start": 139.0,
+      "end": 140.24,
+      "ipa": {
+        "uk": "ˌedʒʊˈkeɪʃənəl",
+        "us": "ˌedʒəˈkeɪʃənəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "providing education or relating to education",
+      "zh": "教育的；与教育有关的"
+    },
+    {
+      "id": "12-084",
+      "word": "effective",
+      "start": 140.74,
+      "end": 142.66,
+      "ipa": {
+        "uk": "ɪˈfektɪv",
+        "us": "əˈfektɪv"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "successful or achieving the results that you want; in fact, although not officially; If a law or rule becomes effective, it starts to be used.",
+      "zh": "能产生预期结果的；有效的；实际上的；事实上的；（法律法规）生效的"
+    },
+    {
+      "id": "12-085",
+      "word": "efficiency",
+      "start": 143.16,
+      "end": 144.92,
+      "ipa": {
+        "uk": "ɪˈfɪʃənsi",
+        "us": "ɪˈfɪʃənsi"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the quality of working well in an organized way, without wasting time or energy; the relationship between the amount of energy put into a machine or process, and the amount of useful work that it produces",
+      "zh": "效率；效能；功效；（机器的）功率"
+    },
+    {
+      "id": "12-086",
+      "word": "efficient",
+      "start": 145.42,
+      "end": 147.14,
+      "ipa": {
+        "uk": "ɪˈfɪʃənt",
+        "us": "ɪˈfɪʃənt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "working or operating quickly and effectively in an organized way",
+      "zh": "效率高的；有能力的；有效的；生效的"
+    },
+    {
+      "id": "12-087",
+      "word": "ego",
+      "start": 147.64,
+      "end": 148.79,
+      "ipa": {
+        "uk": "ˈiːɡəʊ",
+        "us": "ˈiːɡoʊ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "your idea or opinion of yourself, especially your feeling of your own importance and ability; in psychoanalysis, the part of a person's mind that tries to match the hidden desires (= wishes) of the id (= part of the unconscious mind) with the demands of the real world",
+      "zh": "自我评价；自我中心；自负；自尊心；（心理分析上的）自我"
+    },
+    {
+      "id": "12-088",
+      "word": "eject",
+      "start": 149.29,
+      "end": 150.38,
+      "ipa": {
+        "uk": "iˈdʒekt",
+        "us": "iˈdʒekt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to come out of a machine when a button is pressed, or to make something do this; to leave an aircraft in an emergency using an ejection seat (= a seat that can throw out the pilot or another person in an aircraft if they suddenly have to leave it because they are in danger); to force someone to leave a particular place",
+      "zh": "使（从机器中）弹出；（紧急情况下连坐椅一起从飞机中）弹射出来；（用武力）驱逐；逐出；赶出"
+    },
+    {
+      "id": "12-089",
+      "word": "elaborate",
+      "start": 150.88,
+      "end": 152.59,
+      "ipa": {
+        "uk": "iˈlæbərət",
+        "us": "iˈlæbɚət"
+      },
+      "pos": [
+        "adjective",
+        "verb"
+      ],
+      "en": "containing a lot of careful detail or many detailed parts; to add more information to or explain something that you have said",
+      "zh": "精心计划（或制作）的；详尽的；复杂的；详尽说明；阐述"
+    },
+    {
+      "id": "12-090",
+      "word": "elaborate",
+      "start": 153.09,
+      "end": 155.42,
+      "ipa": {
+        "uk": "iˈlæbəreɪt",
+        "us": "iˈlæbəreɪt"
+      },
+      "pos": [
+        "adjective",
+        "verb"
+      ],
+      "en": "containing a lot of careful detail or many detailed parts; to add more information to or explain something that you have said",
+      "zh": "精心计划（或制作）的；详尽的；复杂的；详尽说明；阐述"
+    },
+    {
+      "id": "12-091",
+      "word": "elapse",
+      "start": 155.92,
+      "end": 157.31,
+      "ipa": {
+        "uk": "iˈlæps",
+        "us": "iˈlæps"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "If time elapses, it goes past.",
+      "zh": "（时间）流逝；过去"
+    },
+    {
+      "id": "12-092",
+      "word": "elastic",
+      "start": 157.81,
+      "end": 159.05,
+      "ipa": {
+        "uk": "iˈlæstɪk",
+        "us": "iˈlæstɪk"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "An elastic material is able to stretch and be returned to its original shape or size.; able or likely to be changed; a type of rubber that is able to stretch and be returned to its original shape or size",
+      "zh": "有弹性的；灵活的；易顺应（变化）的；松紧带；橡皮带"
+    },
+    {
+      "id": "12-093",
+      "word": "electric",
+      "start": 159.55,
+      "end": 160.62,
+      "ipa": {
+        "uk": "iˈlektrɪk",
+        "us": "iˈlektrɪk"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "using electricity for power; relating to electricity; very exciting and producing strong feelings",
+      "zh": "用电的；电动的；与电有关的；令人激动的；令人兴奋的；高度刺激的"
+    },
+    {
+      "id": "12-094",
+      "word": "electrical",
+      "start": 161.12,
+      "end": 162.29,
+      "ipa": {
+        "uk": "iˈlektrɪkəl",
+        "us": "iˈlektrɪkəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "relating to electricity",
+      "zh": "电的；与电有关的"
+    },
+    {
+      "id": "12-095",
+      "word": "electrician",
+      "start": 162.79,
+      "end": 164.28,
+      "ipa": {
+        "uk": "ˌɪlekˈtrɪʃən",
+        "us": "ˌɪlekˈtrɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a person who puts in, checks, and repairs electrical wires and electrical equipment",
+      "zh": "电工；电气技师"
+    },
+    {
+      "id": "12-096",
+      "word": "electricity",
+      "start": 164.78,
+      "end": 166.52,
+      "ipa": {
+        "uk": "ˌelɪkˈtrɪsəti",
+        "us": "iˌlekˈtrɪsət̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a form of energy that can be produced in several ways and that provides power to devices that create light, heat, etc.",
+      "zh": "电；电能"
+    },
+    {
+      "id": "12-097",
+      "word": "electrify",
+      "start": 167.02,
+      "end": 168.82,
+      "ipa": {
+        "uk": "iˈlektrɪfaɪ",
+        "us": "iˈlektrəfaɪ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to make a machine or system operate using electricity when it did not before; to make a person or group extremely excited by what you say or do",
+      "zh": "使电气化；使激动；使兴奋"
+    },
+    {
+      "id": "12-098",
+      "word": "electronic",
+      "start": 169.32,
+      "end": 170.62,
+      "ipa": {
+        "uk": "ˌelekˈtrɒnɪk",
+        "us": "iˌlekˈtrɑːnɪk"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "(especially of equipment), using, based on, or used in a system of operation that involves the control of electric current by various devices; relating to computers or something that is done by computers",
+      "zh": "（尤指设备）使用电子器件的；电子的；计算机的"
+    },
+    {
+      "id": "12-099",
+      "word": "elegant",
+      "start": 171.12,
+      "end": 172.36,
+      "ipa": {
+        "uk": "ˈelɪɡənt",
+        "us": "ˈeləɡənt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "graceful and attractive in appearance or behaviour; An elegant idea, plan, or solution is clever but simple, and therefore attractive.",
+      "zh": "高雅的；优雅的；（想法、计划或办法）巧妙的；简捷的；简练的"
+    },
+    {
+      "id": "12-100",
+      "word": "element",
+      "start": 172.86,
+      "end": 173.88,
+      "ipa": {
+        "uk": "ˈelɪmənt",
+        "us": "ˈeləmənt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a part of something; a small amount of an emotion or quality; a simple substance that cannot be reduced to smaller chemical parts",
+      "zh": "部分；部件；要素；元素"
+    },
+    {
+      "id": "12-101",
+      "word": "elementary",
+      "start": 174.38,
+      "end": 175.66,
+      "ipa": {
+        "uk": "ˌelɪˈmentəri",
+        "us": "ˌeləˈment̬ɚi"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "basic; relating to the early stages of studying a subject",
+      "zh": "基本的；初级的；基础的"
+    }
+  ],
+  "retired": []
+}

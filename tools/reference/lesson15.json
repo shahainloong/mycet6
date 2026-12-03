@@ -1,0 +1,391 @@
+{
+  "lesson": 15,
+  "note": "proofread in Claude session 2026-11/12 (whole-file + per-segment ASR, packed English check)",
+  "words": [
+    {
+      "word": "flip",
+      "src_start": 2.92,
+      "src_end": 4.0
+    },
+    {
+      "word": "float",
+      "src_start": 15.85,
+      "src_end": 16.69
+    },
+    {
+      "word": "fluctuate",
+      "src_start": 21.6,
+      "src_end": 22.86
+    },
+    {
+      "word": "fluorescent",
+      "src_start": 27.33,
+      "src_end": 28.65
+    },
+    {
+      "word": "flush",
+      "src_start": 32.61,
+      "src_end": 33.63
+    },
+    {
+      "word": "flutter",
+      "src_start": 38.75,
+      "src_end": 39.79
+    },
+    {
+      "word": "foam",
+      "src_start": 51.25,
+      "src_end": 52.01
+    },
+    {
+      "word": "focus",
+      "src_start": 60.35,
+      "src_end": 61.54
+    },
+    {
+      "word": "foil",
+      "src_start": 67.65,
+      "src_end": 68.64
+    },
+    {
+      "word": "fold",
+      "src_start": 78.13,
+      "src_end": 79.09
+    },
+    {
+      "word": "force",
+      "src_start": 85.16,
+      "src_end": 86.25
+    },
+    {
+      "word": "foremost",
+      "src_start": 100.71,
+      "src_end": 101.85
+    },
+    {
+      "word": "foresee",
+      "src_start": 107.32,
+      "src_end": 108.16
+    },
+    {
+      "word": "forge",
+      "src_start": 111.51,
+      "src_end": 112.38
+    },
+    {
+      "word": "formal",
+      "src_start": 117.08,
+      "src_end": 117.9
+    },
+    {
+      "word": "format",
+      "src_start": 121.92,
+      "src_end": 122.85
+    },
+    {
+      "word": "formidable",
+      "src_start": 131.19,
+      "src_end": 132.36
+    },
+    {
+      "word": "formula",
+      "src_start": 139.47,
+      "src_end": 140.51
+    },
+    {
+      "word": "formulate",
+      "src_start": 147.89,
+      "src_end": 149.09
+    },
+    {
+      "word": "fort",
+      "src_start": 158.18,
+      "src_end": 159.15
+    },
+    {
+      "word": "forthcoming",
+      "src_start": 162.78,
+      "src_end": 164.07
+    },
+    {
+      "word": "forum",
+      "src_start": 170.42,
+      "src_end": 171.36
+    },
+    {
+      "word": "fossil",
+      "src_start": 177.62,
+      "src_end": 178.75
+    },
+    {
+      "word": "foster",
+      "src_start": 184.29,
+      "src_end": 185.11
+    },
+    {
+      "word": "foul",
+      "src_start": 191.86,
+      "src_end": 192.83
+    },
+    {
+      "word": "fraction",
+      "src_start": 218.16,
+      "src_end": 218.95
+    },
+    {
+      "word": "fracture",
+      "src_start": 223.66,
+      "src_end": 224.56
+    },
+    {
+      "word": "fragile",
+      "src_start": 232.01,
+      "src_end": 233.0
+    },
+    {
+      "word": "fragrance",
+      "src_start": 240.93,
+      "src_end": 242.3
+    },
+    {
+      "word": "frantic",
+      "src_start": 247.37,
+      "src_end": 248.59
+    },
+    {
+      "word": "fraud",
+      "src_start": 256.17,
+      "src_end": 257.13
+    },
+    {
+      "word": "frequency",
+      "src_start": 261.59,
+      "src_end": 262.77
+    },
+    {
+      "word": "frequent",
+      "src_start": 268.93,
+      "src_end": 270.02
+    },
+    {
+      "word": "friction",
+      "src_start": 274.3,
+      "src_end": 275.15
+    },
+    {
+      "word": "fringe",
+      "src_start": 279.83,
+      "src_end": 280.97
+    },
+    {
+      "word": "frustration",
+      "src_start": 292.05,
+      "src_end": 293.43
+    },
+    {
+      "word": "fuel",
+      "src_start": 298.05,
+      "src_end": 298.84
+    },
+    {
+      "word": "fulfill",
+      "src_start": 305.38,
+      "src_end": 306.93
+    },
+    {
+      "word": "function",
+      "src_start": 314.7,
+      "src_end": 315.55
+    },
+    {
+      "word": "fund",
+      "src_start": 325.75,
+      "src_end": 326.68
+    },
+    {
+      "word": "fundamental",
+      "src_start": 334.22,
+      "src_end": 335.7
+    },
+    {
+      "word": "furious",
+      "src_start": 340.88,
+      "src_end": 342.14
+    },
+    {
+      "word": "furnish",
+      "src_start": 348.3,
+      "src_end": 349.5
+    },
+    {
+      "word": "furniture",
+      "src_start": 353.95,
+      "src_end": 355.31
+    },
+    {
+      "word": "furthermore",
+      "src_start": 357.52,
+      "src_end": 358.85
+    },
+    {
+      "word": "fury",
+      "src_start": 362.26,
+      "src_end": 363.39
+    },
+    {
+      "word": "fuse",
+      "src_start": 369.86,
+      "src_end": 371.1
+    },
+    {
+      "word": "fusion",
+      "src_start": 382.74,
+      "src_end": 383.78
+    },
+    {
+      "word": "galaxy",
+      "src_start": 388.97,
+      "src_end": 389.93
+    },
+    {
+      "word": "gamble",
+      "src_start": 398.39,
+      "src_end": 399.2
+    },
+    {
+      "word": "garbage",
+      "src_start": 413.2,
+      "src_end": 414.31
+    },
+    {
+      "word": "garment",
+      "src_start": 421.66,
+      "src_end": 422.65
+    },
+    {
+      "word": "gasp",
+      "src_start": 424.9,
+      "src_end": 425.93
+    },
+    {
+      "word": "gauge",
+      "src_start": 435.66,
+      "src_end": 436.43
+    },
+    {
+      "word": "gaze",
+      "src_start": 449.99,
+      "src_end": 450.85
+    },
+    {
+      "word": "gear",
+      "src_start": 455.56,
+      "src_end": 456.11
+    },
+    {
+      "word": "generalize",
+      "src_start": 469.72,
+      "src_end": 471.17
+    },
+    {
+      "word": "generate",
+      "src_start": 476.85,
+      "src_end": 477.95
+    },
+    {
+      "word": "generous",
+      "src_start": 482.92,
+      "src_end": 484.15
+    },
+    {
+      "word": "genetic",
+      "src_start": 489.15,
+      "src_end": 490.02
+    },
+    {
+      "word": "genuine",
+      "src_start": 494.1,
+      "src_end": 495.13
+    },
+    {
+      "word": "geology",
+      "src_start": 499.67,
+      "src_end": 500.93
+    },
+    {
+      "word": "gigantic",
+      "src_start": 504.57,
+      "src_end": 505.88
+    },
+    {
+      "word": "giggle",
+      "src_start": 509.53,
+      "src_end": 510.29
+    },
+    {
+      "word": "given",
+      "src_start": 513.91,
+      "src_end": 514.63
+    },
+    {
+      "word": "glamour",
+      "src_start": 525.06,
+      "src_end": 526.18
+    },
+    {
+      "word": "glance",
+      "src_start": 529.86,
+      "src_end": 530.74
+    },
+    {
+      "word": "gland",
+      "src_start": 534.62,
+      "src_end": 535.7
+    },
+    {
+      "word": "glare",
+      "src_start": 537.73,
+      "src_end": 538.72
+    },
+    {
+      "word": "gleam",
+      "src_start": 551.78,
+      "src_end": 552.65
+    },
+    {
+      "word": "glide",
+      "src_start": 558.85,
+      "src_end": 559.72
+    },
+    {
+      "word": "glitter",
+      "src_start": 564.67,
+      "src_end": 565.68
+    },
+    {
+      "word": "gloom",
+      "src_start": 575.81,
+      "src_end": 576.78
+    },
+    {
+      "word": "gloomy",
+      "src_start": 582.65,
+      "src_end": 583.4
+    },
+    {
+      "word": "glow",
+      "src_start": 591.85,
+      "src_end": 592.58
+    },
+    {
+      "word": "gorgeous",
+      "src_start": 600.64,
+      "src_end": 601.75
+    },
+    {
+      "word": "gossip",
+      "src_start": 611.24,
+      "src_end": 612.25
+    }
+  ]
+}

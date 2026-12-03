@@ -1,0 +1,1423 @@
+{
+  "lesson": 28,
+  "title": "Lesson 28",
+  "audio": "lesson28.mp3",
+  "duration": 171.79,
+  "words": [
+    {
+      "id": "28-001",
+      "word": "stray",
+      "start": 0.0,
+      "end": 1.25,
+      "ipa": {
+        "uk": "streɪ",
+        "us": "streɪ"
+      },
+      "pos": [
+        "verb",
+        "noun",
+        "adjective"
+      ],
+      "en": "to travel along a route that was not originally intended, or to move outside a limited area; to start thinking or talking about a different subject from the one you should be giving attention to; a pet that no longer has a home or cannot find its home",
+      "zh": "偏离原路；越过限定区域；走神；偏离主题；流浪宠物；走失的宠物"
+    },
+    {
+      "id": "28-002",
+      "word": "streak",
+      "start": 1.75,
+      "end": 2.91,
+      "ipa": {
+        "uk": "striːk",
+        "us": "striːk"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a long, thin mark that is easily noticed because it is very different from the area surrounding it; an often unpleasant characteristic that is very different from other characteristics; a short period of good or bad luck",
+      "zh": "条纹；条痕；（常指不好的）特点；个性特征；一阵好运；一阵霉运"
+    },
+    {
+      "id": "28-003",
+      "word": "stream",
+      "start": 3.41,
+      "end": 4.51,
+      "ipa": {
+        "uk": "striːm",
+        "us": "striːm"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "water that flows naturally along a fixed route formed by a channel cut into rock or ground, usually at ground level; any current of water or liquid; the direction in which water is moving",
+      "zh": "小河；溪流；水流；液流；水流方向；流向"
+    },
+    {
+      "id": "28-004",
+      "word": "streamline",
+      "start": 5.01,
+      "end": 6.51,
+      "ipa": {
+        "uk": "ˈstriːmlaɪn",
+        "us": "ˈstriːmlaɪn"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to shape something so that it can move as effectively and quickly as possible through a liquid or gas; to improve the effectiveness of an organization such as a business or government, often by making the way activities are performed simpler",
+      "zh": "把…设计成流线型；使成流线型；（常通过简化办事程序）使（机构）效率更高；简化"
+    },
+    {
+      "id": "28-005",
+      "word": "stride",
+      "start": 7.01,
+      "end": 8.03,
+      "ipa": {
+        "uk": "straɪd",
+        "us": "straɪd"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "an important positive development; a long step when walking or running; trousers",
+      "zh": "进展；进步；大步；阔步；裤子；大步快走"
+    },
+    {
+      "id": "28-006",
+      "word": "string",
+      "start": 8.53,
+      "end": 10.11,
+      "ipa": {
+        "uk": "strɪŋ",
+        "us": "strɪŋ"
+      },
+      "pos": [
+        "noun",
+        "adjective",
+        "verb"
+      ],
+      "en": "(a piece of) strong, thin rope made by twisting very thin threads together, used for fastening and tying things; a set of objects joined together in a row on a single rope or thread; a series of related things or events",
+      "zh": "细绳；线；带；一串；一系列；一连串"
+    },
+    {
+      "id": "28-007",
+      "word": "strive",
+      "start": 10.61,
+      "end": 11.86,
+      "ipa": {
+        "uk": "straɪv",
+        "us": "straɪv"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to try very hard to do something or to make something happen, especially for a long time or against difficulties",
+      "zh": "（尤指长期或不畏艰难地）努力；奋斗；力争"
+    },
+    {
+      "id": "28-008",
+      "word": "stroke",
+      "start": 12.36,
+      "end": 13.53,
+      "ipa": {
+        "uk": "strəʊk",
+        "us": "stroʊk"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a sudden change in the blood supply to a part of the brain, sometimes causing a loss of the ability to move particular parts of the body; (a line or mark made by) a movement of a pen or pencil when writing or a brush when painting; used in spoken English to mean an oblique or slash symbol",
+      "zh": "中风；（书写或绘画的）一笔；一画；笔画；（用于口语中）斜杠；斜线"
+    },
+    {
+      "id": "28-009",
+      "word": "stroll",
+      "start": 14.03,
+      "end": 15.27,
+      "ipa": {
+        "uk": "strəʊl",
+        "us": "stroʊl"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to walk in a slow relaxed way, especially for pleasure",
+      "zh": "散步；溜达"
+    },
+    {
+      "id": "28-010",
+      "word": "stubborn",
+      "start": 15.77,
+      "end": 17.32,
+      "ipa": {
+        "uk": "ˈstʌbən",
+        "us": "ˈstʌbɚn"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "A stubborn person is determined to do what he or she wants and refuses to do anything else.; Things that are stubborn are difficult to move, change, or deal with.",
+      "zh": "顽固的；执拗的；倔强的；难移动的；难改变的；难对付的"
+    },
+    {
+      "id": "28-011",
+      "word": "stumble",
+      "start": 17.82,
+      "end": 19.2,
+      "ipa": {
+        "uk": "ˈstʌmbəl",
+        "us": "ˈstʌmbəl"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to step awkwardly while walking or running and fall or begin to fall; to walk in a way that does not seem controlled; to make a mistake, such as repeating something or pausing for too long, while speaking or playing a piece of music",
+      "zh": "绊脚；绊倒；跌跌撞撞地走；蹒跚而行；犯错；磕磕巴巴地说"
+    },
+    {
+      "id": "28-012",
+      "word": "stump",
+      "start": 19.7,
+      "end": 21.22,
+      "ipa": {
+        "uk": "stʌmp",
+        "us": "stʌmp"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "the part of something such as a tree, tooth, arm, or leg that is left after most of it has been removed; the three vertical wooden poles at which the ball is thrown in cricket; to be unable to answer a question or solve a problem because it is too difficult",
+      "zh": "树墩；树桩；（牙齿等的）残余部分；残肢；（板球三柱门的）柱；语塞"
+    },
+    {
+      "id": "28-013",
+      "word": "stun",
+      "start": 21.72,
+      "end": 22.92,
+      "ipa": {
+        "uk": "stʌn",
+        "us": "stʌn"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to shock or surprise someone very much; to make a person or animal unconscious or unable to think normally, especially by hitting their head hard",
+      "zh": "使震惊；使惊讶；使失去知觉；使昏迷；（尤指重击头部）把…打昏"
+    },
+    {
+      "id": "28-014",
+      "word": "sturdy",
+      "start": 23.42,
+      "end": 24.39,
+      "ipa": {
+        "uk": "ˈstɜːdi",
+        "us": "ˈstɝːdi"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "physically strong and solid or thick, and therefore unlikely to break or be hurt; strong and determined",
+      "zh": "结实的；牢固的；强壮的；坚决的；坚定的"
+    },
+    {
+      "id": "28-015",
+      "word": "subculture",
+      "start": 24.89,
+      "end": 26.47,
+      "ipa": {
+        "uk": "ˈsʌbˌkʌltʃər",
+        "us": "ˈsʌbˌkʌltʃɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the way of life, customs, and ideas of a particular group of people within a society that are different from the rest of that society",
+      "zh": "（社会中某个人群特有的）亚文化"
+    },
+    {
+      "id": "28-016",
+      "word": "subjective",
+      "start": 26.97,
+      "end": 29.93,
+      "ipa": {
+        "uk": "səbˈdʒektɪv",
+        "us": "səbˈdʒektɪv"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "influenced by or based on personal beliefs or feelings, rather than based on facts",
+      "zh": "主观的"
+    },
+    {
+      "id": "28-017",
+      "word": "submarine",
+      "start": 30.43,
+      "end": 32.0,
+      "ipa": {
+        "uk": "ˌsʌbməˈriːn",
+        "us": "ˌsʌbməˈriːn"
+      },
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "en": "a ship that can travel underwater; existing below the surface of the sea",
+      "zh": "潜艇；海面下的；海底的"
+    },
+    {
+      "id": "28-018",
+      "word": "submit",
+      "start": 32.5,
+      "end": 33.55,
+      "ipa": {
+        "uk": "səbˈmɪt",
+        "us": "səbˈmɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to give or offer something for a decision to be made by others; to suggest; to allow another person or group to have power or authority over you, or to accept something unwillingly",
+      "zh": "提交；呈递；建议；主张；顺从；屈服"
+    },
+    {
+      "id": "28-019",
+      "word": "subordinate",
+      "start": 34.05,
+      "end": 35.17,
+      "ipa": {
+        "uk": "səˈbɔːdɪnət",
+        "us": "səˈbɔːrdənət"
+      },
+      "pos": [
+        "adjective",
+        "noun",
+        "verb"
+      ],
+      "en": "having a lower or less important position; a person who has a less important position than you in an organization; a word whose meaning is included in the meaning of another word",
+      "zh": "从属的；下级的；次要的；下属；下级；下义词"
+    },
+    {
+      "id": "28-020",
+      "word": "subordinate",
+      "start": 35.67,
+      "end": 37.07,
+      "ipa": {
+        "uk": "səˈbɔːdɪnət",
+        "us": "səˈbɔːrdənət"
+      },
+      "pos": [
+        "adjective",
+        "noun",
+        "verb"
+      ],
+      "en": "having a lower or less important position; a person who has a less important position than you in an organization; a word whose meaning is included in the meaning of another word",
+      "zh": "从属的；下级的；次要的；下属；下级；下义词"
+    },
+    {
+      "id": "28-021",
+      "word": "subscribe",
+      "start": 37.57,
+      "end": 38.78,
+      "ipa": {
+        "uk": "səbˈskraɪb",
+        "us": "səbˈskraɪb"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to pay money to an organization in order to receive a product, use a service regularly, or support the organization; to offer to buy something or pay an amount for something as part of your business activities",
+      "zh": "订阅；订购（产品）；（为某项服务）定期付费；定期捐助；认购"
+    },
+    {
+      "id": "28-022",
+      "word": "subsequent",
+      "start": 39.28,
+      "end": 40.5,
+      "ipa": {
+        "uk": "ˈsʌbsɪkwənt",
+        "us": "ˈsʌbsɪkwənt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "happening after something else",
+      "zh": "随后的；接着的"
+    },
+    {
+      "id": "28-023",
+      "word": "subsidy",
+      "start": 41.0,
+      "end": 42.04,
+      "ipa": {
+        "uk": "ˈsʌbsɪdi",
+        "us": "ˈsʌbsədi"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "money given as part of the cost of something, to help or encourage it to happen",
+      "zh": "补助金；津贴；补贴"
+    },
+    {
+      "id": "28-024",
+      "word": "substance",
+      "start": 42.54,
+      "end": 44.11,
+      "ipa": {
+        "uk": "ˈsʌbstəns",
+        "us": "ˈsʌbstəns"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "material with particular physical characteristics; an illegal drug; the most important part of what someone has said or written",
+      "zh": "物质；材料；毒品；（某人）所说（或所写）的最重要的部分；要点"
+    },
+    {
+      "id": "28-025",
+      "word": "substantial",
+      "start": 44.61,
+      "end": 46.17,
+      "ipa": {
+        "uk": "səbˈstænʃəl",
+        "us": "səbˈstænʃəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "large in size, value, or importance; relating to the main or most important things being considered",
+      "zh": "大的；可观的；价值巨大的；重大的；基本上的；大体上的"
+    },
+    {
+      "id": "28-026",
+      "word": "substitute",
+      "start": 46.67,
+      "end": 48.89,
+      "ipa": {
+        "uk": "ˈsʌbstɪtʃuːt",
+        "us": "ˈsʌbstətuːt"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to use something or someone instead of another thing or person; to perform the same job as another thing or person or to take their place; a thing or person that is used instead of another thing or person",
+      "zh": "用…代替；代之以；取代；代替；替代品；代替物"
+    },
+    {
+      "id": "28-027",
+      "word": "subtle",
+      "start": 49.39,
+      "end": 50.54,
+      "ipa": {
+        "uk": "ˈsʌtəl",
+        "us": "ˈsʌt̬əl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "not loud, bright, noticeable, or obvious in any way; small but important; achieved in a quiet way that does not attract attention to itself and is therefore good or clever",
+      "zh": "隐约的；暗淡的；不易察觉的；不明显的；微妙的；细微的"
+    },
+    {
+      "id": "28-028",
+      "word": "subtract",
+      "start": 51.04,
+      "end": 52.35,
+      "ipa": {
+        "uk": "səbˈtrækt",
+        "us": "səbˈtrækt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to remove a number from another number",
+      "zh": "减；减去"
+    },
+    {
+      "id": "28-029",
+      "word": "suburb",
+      "start": 52.85,
+      "end": 54.14,
+      "ipa": {
+        "uk": "ˈsʌbɜːb",
+        "us": "ˈsʌbɝːb"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an area on the edge of a large town or city where people who work in the town or city often live; the outer area of a town, rather than the shopping and business centre in the middle",
+      "zh": "城郊；近郊住宅区；郊区；城外"
+    },
+    {
+      "id": "28-030",
+      "word": "successive",
+      "start": 54.64,
+      "end": 56.38,
+      "ipa": {
+        "uk": "səkˈsesɪv",
+        "us": "səkˈsesɪv"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "happening one after the other without any break",
+      "zh": "接连地；连续地"
+    },
+    {
+      "id": "28-031",
+      "word": "successor",
+      "start": 56.88,
+      "end": 58.16,
+      "ipa": {
+        "uk": "səkˈsesər",
+        "us": "səkˈsesɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "someone or something that comes after another person or thing",
+      "zh": "继任者；接替者；继承人；接替的事物"
+    },
+    {
+      "id": "28-032",
+      "word": "sue",
+      "start": 58.66,
+      "end": 59.65,
+      "ipa": {
+        "uk": "suː",
+        "us": "suː"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to take legal action against a person or organization, especially by making a legal claim for money because of some harm that they have caused you",
+      "zh": "控告；对…提起诉讼（尤指要求赔偿）"
+    },
+    {
+      "id": "28-033",
+      "word": "suffice",
+      "start": 60.15,
+      "end": 61.18,
+      "ipa": {
+        "uk": "səˈfaɪs",
+        "us": "səˈfaɪs"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to be enough",
+      "zh": "足够；满足要求"
+    },
+    {
+      "id": "28-034",
+      "word": "sufficient",
+      "start": 61.68,
+      "end": 63.02,
+      "ipa": {
+        "uk": "səˈfɪʃənt",
+        "us": "səˈfɪʃənt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "enough for a particular purpose; to have eaten enough",
+      "zh": "足够的；充足的；吃饱了"
+    },
+    {
+      "id": "28-035",
+      "word": "suite",
+      "start": 63.52,
+      "end": 64.7,
+      "ipa": {
+        "uk": "swiːt",
+        "us": "swiːt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a set of connected rooms, especially in a hotel; a set of furniture for one room, of matching design and colour; a piece of music with several parts, usually all in the same key",
+      "zh": "（尤指宾馆的）套房；一套家具；组曲"
+    },
+    {
+      "id": "28-036",
+      "word": "sulfur",
+      "start": 65.2,
+      "end": 66.24,
+      "ipa": {
+        "uk": "ˈsʌlfər",
+        "us": "ˈsʌlfɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a pale yellow chemical element that exists in various physical forms. It burns with a blue flame and a strong smell and is used in medicine and industry.",
+      "zh": "硫；硫磺"
+    },
+    {
+      "id": "28-037",
+      "word": "summit",
+      "start": 66.74,
+      "end": 68.34,
+      "ipa": {
+        "uk": "ˈsʌmɪt",
+        "us": "ˈsʌmɪt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an important formal meeting between leaders of governments from two or more countries; the highest point of a mountain; the highest, most successful, or most important point in something",
+      "zh": "峰会；首脑会议；最高级会议；山顶；顶峰；极点"
+    },
+    {
+      "id": "28-038",
+      "word": "summon",
+      "start": 68.84,
+      "end": 70.08,
+      "ipa": {
+        "uk": "ˈsʌmən",
+        "us": "ˈsʌmən"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to order someone to come to or be present at a particular place, or to officially arrange a meeting of people; to increase your courage or strength, especially with an effort",
+      "zh": "命令…到（某地）；传唤；召唤；召集；（尤指努力地）鼓起（勇气）；积聚（力气）"
+    },
+    {
+      "id": "28-039",
+      "word": "superficial",
+      "start": 70.58,
+      "end": 72.23,
+      "ipa": {
+        "uk": "ˌsuːpəˈfɪʃəl",
+        "us": "ˌsuːpɚˈfɪʃəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "(of a person) never thinking about things that are serious or important; not complete and involving only the most obvious things; appearing to be real or important when this is not true or correct",
+      "zh": "（人）浅薄的；肤浅的；表面的；浅显的；表面上的"
+    },
+    {
+      "id": "28-040",
+      "word": "superintendent",
+      "start": 72.73,
+      "end": 74.6,
+      "ipa": {
+        "uk": "ˌsuːpərɪnˈtendənt",
+        "us": "ˌsuːpəpɚɪnˈtendənt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a person who is in charge of work done in a particular department, office, etc., or who is responsible for keeping a building or place in good condition; a British police officer of high rank",
+      "zh": "主管；负责人；（大楼的）看管人；（英国）警官；警司"
+    },
+    {
+      "id": "28-092",
+      "word": "superior",
+      "start": 75.1,
+      "end": 75.99,
+      "ipa": {
+        "uk": "suːˈpɪəriər",
+        "us": "səˈpɪriɚ"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "better than average or better than other people or things of the same type; A superior person believes that or acts as if they are better than other people.; higher in rank or social position than others",
+      "zh": "好于平均的；好过其他的；优越的；（人）高傲的；傲慢的；有优越感的"
+    },
+    {
+      "id": "28-041",
+      "word": "superiority",
+      "start": 76.49,
+      "end": 78.87,
+      "ipa": {
+        "uk": "suːˌpɪəriˈɒrəti",
+        "us": "səˌpɪriˈɔːrət̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the fact that one person or thing is better, stronger, etc. than another; an unpleasant way of behaving that a person has when they think they are better than other people; the state of being of a higher rank or social position than others",
+      "zh": "优越性；优势；高傲自大；自觉优越"
+    },
+    {
+      "id": "28-042",
+      "word": "supersonic",
+      "start": 79.37,
+      "end": 80.69,
+      "ipa": {
+        "uk": "ˌsuːpəˈsɒnɪk",
+        "us": "ˌsuːpɚˈsɑːnɪk"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "faster than the speed of sound",
+      "zh": "超音速的"
+    },
+    {
+      "id": "28-043",
+      "word": "supervise",
+      "start": 81.19,
+      "end": 83.08,
+      "ipa": {
+        "uk": "ˈsuːpəvaɪz",
+        "us": "ˈsuːpɚvaɪz"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to watch a person or activity to make certain that everything is done correctly, safely, etc.",
+      "zh": "监督；管理；指导"
+    },
+    {
+      "id": "28-044",
+      "word": "supplement",
+      "start": 83.58,
+      "end": 85.06,
+      "ipa": {
+        "uk": "ˈsʌplɪmənt",
+        "us": "ˈsʌpləmənt"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "something that is added to something else in order to improve it or complete it; something extra; a part of a magazine or newspaper, either produced separately or as part of the magazine or newspaper; an extra part of a book, either produced separately or included at the end of the book, containing information that was not available when the book was first published",
+      "zh": "补充物；增补物；（杂志或报纸的）增刊；副刊；（书的）附录；补编"
+    },
+    {
+      "id": "28-045",
+      "word": "supplementary",
+      "start": 85.56,
+      "end": 87.18,
+      "ipa": {
+        "uk": "ˌsʌplɪˈmentəri",
+        "us": "ˌsʌpləˈment̬ɚi"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "If an angle is supplementary to another angle, it forms 180 ° when combined with it.; extra",
+      "zh": "（角）互补的；额外"
+    },
+    {
+      "id": "28-046",
+      "word": "suppress",
+      "start": 87.68,
+      "end": 89.11,
+      "ipa": {
+        "uk": "səˈpres",
+        "us": "səˈpres"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to end something by force; to prevent something from being seen or expressed or from operating",
+      "zh": "（用武力）镇压；压制；制止；抑制；忍住；压抑"
+    },
+    {
+      "id": "28-047",
+      "word": "supreme",
+      "start": 89.61,
+      "end": 90.99,
+      "ipa": {
+        "uk": "suːˈpriːm",
+        "us": "suːˈpriːm"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "having the highest rank, level, or importance; very great, or the best",
+      "zh": "（等级、水平或重要性）最高（的）；至高无上（的）；极大的；最好的"
+    },
+    {
+      "id": "28-048",
+      "word": "surge",
+      "start": 91.49,
+      "end": 92.71,
+      "ipa": {
+        "uk": "sɜːdʒ",
+        "us": "sɝːdʒ"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a sudden and great increase; a sudden and great movement forward; a sudden increase of an emotion",
+      "zh": "陡增；剧增；急剧上升；涌现；奔涌；（情感的）涌起"
+    },
+    {
+      "id": "28-049",
+      "word": "surgeon",
+      "start": 93.21,
+      "end": 94.47,
+      "ipa": {
+        "uk": "ˈsɜːdʒən",
+        "us": "ˈsɝːdʒən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a doctor who is specially trained to perform medical operations",
+      "zh": "外科医生"
+    },
+    {
+      "id": "28-050",
+      "word": "surgery",
+      "start": 94.97,
+      "end": 96.32,
+      "ipa": {
+        "uk": "ˈsɜːdʒəri",
+        "us": "ˈsɝːdʒəri"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the treatment of injuries or diseases in people or animals by cutting open the body and removing or repairing the damaged part; an occasion when a medical operation involving cutting open the body is performed on someone; a place where you can go to ask advice from or receive treatment from a doctor or dentist",
+      "zh": "外科手术；（医生或牙医的）诊所"
+    },
+    {
+      "id": "28-051",
+      "word": "surpass",
+      "start": 96.82,
+      "end": 98.14,
+      "ipa": {
+        "uk": "səˈpɑːs",
+        "us": "sɚˈpæs"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to do or be better than",
+      "zh": "超过；优于；胜过"
+    },
+    {
+      "id": "28-052",
+      "word": "surplus",
+      "start": 98.64,
+      "end": 99.93,
+      "ipa": {
+        "uk": "ˈsɜːpləs",
+        "us": "ˈsɝːpləs"
+      },
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "en": "(an amount that is) more than is needed; the amount of money you have left when you sell more than you buy, or spend less than you own",
+      "zh": "剩余（的）；多余（的）；过剩（的）；资金余额；资金盈余"
+    },
+    {
+      "id": "28-053",
+      "word": "survey",
+      "start": 100.43,
+      "end": 101.65,
+      "ipa": {
+        "uk": "ˈsɜːveɪ",
+        "us": "ˈsɝːveɪ"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "an examination of opinions, behaviour, etc., made by asking people questions; the measuring and recording of the details of an area of land; a description of the whole of a subject",
+      "zh": "调查；（土地）测量；勘测；测绘；（对某一专题的）概述；全面评述"
+    },
+    {
+      "id": "28-054",
+      "word": "survival",
+      "start": 102.15,
+      "end": 103.42,
+      "ipa": {
+        "uk": "səˈvaɪvəl",
+        "us": "sɚˈvaɪvəl"
+      },
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "en": "the fact of a person, organization, etc. continuing to live or exist; something that has continued to exist from a previous time; continuing to exist or wanting to continue to exist",
+      "zh": "继续生存；存活；幸存；遗留物；幸存物；残存物"
+    },
+    {
+      "id": "28-055",
+      "word": "survive",
+      "start": 103.92,
+      "end": 105.18,
+      "ipa": {
+        "uk": "səˈvaɪv",
+        "us": "sɚˈvaɪv"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to continue to live or exist, especially after coming close to dying or being destroyed or after being in a difficult or threatening situation; to continue to live after someone, especially a member of your family, has died",
+      "zh": "继续生存；存活；（尤指）幸存；比（尤指家人）活得长"
+    },
+    {
+      "id": "28-056",
+      "word": "susceptible",
+      "start": 105.68,
+      "end": 107.22,
+      "ipa": {
+        "uk": "səˈseptəbəl",
+        "us": "səˈseptəbəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "easily influenced or harmed by something; used to describe someone who is easily emotionally influenced; (especially of an idea or statement) able to be understood, proved, explained, etc. in a particular way",
+      "zh": "易受影响的；易受伤害的；易受感动的；感情丰富的；多情的；（尤指想法或陈述）能被理解（或证明、解释）的"
+    },
+    {
+      "id": "28-057",
+      "word": "suspension",
+      "start": 107.72,
+      "end": 109.18,
+      "ipa": {
+        "uk": "səˈspenʃən",
+        "us": "səˈspenʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the act of stopping something happening, operating, etc. for a period of time; a punishment in which a person is temporarily not allowed to work, go to school, or take part in an activity; equipment attached to the wheels of a vehicle that reduces the uncomfortable effects of going over road surfaces that are not even",
+      "zh": "暂停；中止；（作为处罚的）暂令停职；暂令停学；暂令停止活动；（车辆的）悬架"
+    },
+    {
+      "id": "28-058",
+      "word": "suspicion",
+      "start": 109.68,
+      "end": 111.28,
+      "ipa": {
+        "uk": "səˈspɪʃən",
+        "us": "səˈspɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a belief or idea that something may be true; a feeling or belief that someone has committed a crime or done something wrong; doubt or lack of trust",
+      "zh": "怀疑；猜想；嫌疑；疑心；不信任"
+    },
+    {
+      "id": "28-059",
+      "word": "suspicious",
+      "start": 111.78,
+      "end": 113.16,
+      "ipa": {
+        "uk": "səˈspɪʃəs",
+        "us": "səˈspɪʃəs"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "making you feel that something illegal is happening or that something is wrong; feeling doubt or no trust in someone or something",
+      "zh": "可疑的；引起怀疑的；怀疑的；猜疑的；不信任的"
+    },
+    {
+      "id": "28-060",
+      "word": "sustain",
+      "start": 113.66,
+      "end": 114.67,
+      "ipa": {
+        "uk": "səˈsteɪn",
+        "us": "səˈsteɪn"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to cause or allow something to continue for a period of time; to keep alive; to suffer or experience, especially damage or loss",
+      "zh": "保持；维持；使持续；使继续；维持…的生命；供养"
+    },
+    {
+      "id": "28-061",
+      "word": "swamp",
+      "start": 115.17,
+      "end": 116.45,
+      "ipa": {
+        "uk": "swɒmp",
+        "us": "swɑːmp"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "(an area of) very wet, soft land; to cover a place or thing with a large amount of water; If something swamps a person, system, or place, more of it arrives than can be easily dealt with.",
+      "zh": "沼泽地；湿地；淹没；浸没；充斥；席卷"
+    },
+    {
+      "id": "28-062",
+      "word": "swap",
+      "start": 116.95,
+      "end": 118.23,
+      "ipa": {
+        "uk": "swɒp",
+        "us": "swɑːp"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to give something and be given something else instead; an exchange, or something that is going to be or has been exchanged",
+      "zh": "交换；交易；交换（物）；交易（物）"
+    },
+    {
+      "id": "28-063",
+      "word": "symbol",
+      "start": 118.73,
+      "end": 119.97,
+      "ipa": {
+        "uk": "ˈsɪmbəl",
+        "us": "ˈsɪmbəl"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a sign, shape, or object that is used to represent something else; something that is used to represent a quality or idea; a number, letter, or sign used in mathematics, music, science, etc.",
+      "zh": "标志；象征；（某种特性或思想的）代表；符号；代号；记号"
+    },
+    {
+      "id": "28-064",
+      "word": "symbolic",
+      "start": 120.47,
+      "end": 122.02,
+      "ipa": {
+        "uk": "sɪmˈbɒlɪk",
+        "us": "sɪmˈbɑːlɪk"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "representing something else; used to refer to an action that expresses or seems to express an intention or feeling, but has little practical influence on a situation",
+      "zh": "代表的；象征的；（行为举动）象征性的；没有什么实际影响的"
+    },
+    {
+      "id": "28-065",
+      "word": "symmetry",
+      "start": 122.52,
+      "end": 124.12,
+      "ipa": {
+        "uk": "ˈsɪmətri",
+        "us": "ˈsɪmətri"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the quality of having parts that match each other, especially in a way that is attractive, or similarity of shape or contents; in mathematics, the quality of having two parts that match exactly, either when one half is like an image of the other half in a mirror, or when one part can take the place of another if it is turned 90° or 180 °",
+      "zh": "对称（性）；匀称；（数学中的）对称（性）"
+    },
+    {
+      "id": "28-066",
+      "word": "sympathetic",
+      "start": 124.62,
+      "end": 125.97,
+      "ipa": {
+        "uk": "ˌsɪmpəˈθetɪk",
+        "us": "ˌsɪmpəˈθet̬ɪk"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "used to describe someone who shows, especially by what they say, that they understand and care about someone else's suffering; If a character in a book or film is sympathetic, they are described or shown in such a way that you are able to understand the character's feelings, with the result that you like them.; agreeing with or supporting",
+      "zh": "有同情心的；同情的；（书或电影中的人物）能引起共鸣的；让人同情的；让人有同感的；支持的"
+    },
+    {
+      "id": "28-067",
+      "word": "sympathy",
+      "start": 126.47,
+      "end": 127.68,
+      "ipa": {
+        "uk": "ˈsɪmpəθi",
+        "us": "ˈsɪmpəθi"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "(an expression of) understanding and care for someone else's suffering; to express your sadness to someone because a relation or friend of theirs has recently died; support and agreement",
+      "zh": "同情（心）；理解；慰问；吊唁；吊慰；支持"
+    },
+    {
+      "id": "28-068",
+      "word": "symphony",
+      "start": 128.18,
+      "end": 129.77,
+      "ipa": {
+        "uk": "ˈsɪmfəni",
+        "us": "ˈsɪmfəni"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a long piece of music for an orchestra, usually with four movements (= parts)",
+      "zh": "交响乐；交响曲"
+    },
+    {
+      "id": "28-069",
+      "word": "symposium",
+      "start": 130.27,
+      "end": 131.6,
+      "ipa": {
+        "uk": "sɪmˈpəʊziəm",
+        "us": "sɪmˈpoʊziəm"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an occasion at which people who have great knowledge of a particular subject meet in order to discuss a matter of interest",
+      "zh": "研讨会；论坛；专题讨论会"
+    },
+    {
+      "id": "28-070",
+      "word": "syndrome",
+      "start": 132.1,
+      "end": 133.26,
+      "ipa": {
+        "uk": "ˈsɪndrəʊm",
+        "us": "ˈsɪndroʊm"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a combination of medical problems that shows the existence of a particular disease or mental condition; used in the names of various illnesses; a type of negative behaviour or mental state that is typical of a person in a particular situation",
+      "zh": "综合征；征群；综合症状；（用于多种病名中）综合征；（特定情形下人的）典型负面特征；典型负面表现"
+    },
+    {
+      "id": "28-071",
+      "word": "synthesis",
+      "start": 133.76,
+      "end": 134.74,
+      "ipa": {
+        "uk": "ˈsɪnθəsɪs",
+        "us": "ˈsɪnθəsɪs"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the production of a substance from simpler materials after a chemical reaction; the mixing of different ideas, influences, or things to make a whole that is different, or new",
+      "zh": "合成；综合；融合"
+    },
+    {
+      "id": "28-072",
+      "word": "tack",
+      "start": 135.24,
+      "end": 136.58,
+      "ipa": {
+        "uk": "tæk",
+        "us": "tæk"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a small, sharp nail with a flat end; a long, loose stitch; all the objects that the rider of a horse needs, including saddles and bridles",
+      "zh": "图钉；大头钉；（为定样临时缝上的）粗缝针脚；假缝；鞍辔；马具"
+    },
+    {
+      "id": "28-073",
+      "word": "tackle",
+      "start": 137.08,
+      "end": 138.56,
+      "ipa": {
+        "uk": "ˈtækəl",
+        "us": "ˈtækəl"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to try to deal with something or someone; (especially in football or hockey) to try to take the ball from a player in the other team, or (in rugby or American football) to do this by taking hold of the player and making them fall; (especially in football or hockey) an act of tackling someone",
+      "zh": "对付；处理；与…交涉；（尤指足球或曲棍球中）阻截；铲球；（橄榄球中阻截时）擒抱并摔倒（对方持球队员）"
+    },
+    {
+      "id": "28-074",
+      "word": "tame",
+      "start": 139.06,
+      "end": 140.39,
+      "ipa": {
+        "uk": "teɪm",
+        "us": "teɪm"
+      },
+      "pos": [
+        "adjective",
+        "verb"
+      ],
+      "en": "(especially of animals) not wild or dangerous, either naturally or because of training or long involvement with humans; not interesting or exciting; to make a wild animal tame",
+      "zh": "（尤指动物）温顺的；驯化的；平淡的；乏味的；驯化；驯服（动物）"
+    },
+    {
+      "id": "28-075",
+      "word": "tan",
+      "start": 140.89,
+      "end": 142.03,
+      "ipa": {
+        "uk": "tæn",
+        "us": "tæn"
+      },
+      "pos": [
+        "noun",
+        "adjective",
+        "verb",
+        "abbreviation"
+      ],
+      "en": "brown skin caused by being in the sun; pale yellowish-brown in colour; to become brown, or to make someone's body or skin, etc. brown, from being in the sun",
+      "zh": "晒成棕褐色的肤色；棕黄色的；棕褐色的；鞣（革）；用鞣酸将（兽皮）制成皮革；切线"
+    },
+    {
+      "id": "28-076",
+      "word": "tangle",
+      "start": 142.53,
+      "end": 143.85,
+      "ipa": {
+        "uk": "ˈtæŋɡəl",
+        "us": "ˈtæŋɡəl"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "an untidy mass of things that are not in a state of order, or a state of confusion or difficulty; to become or form, or to make something into, an untidy mass",
+      "zh": "纠结的一团；纠结；混乱；使混乱；使起纠纷"
+    },
+    {
+      "id": "28-077",
+      "word": "tanker",
+      "start": 144.35,
+      "end": 145.61,
+      "ipa": {
+        "uk": "ˈtæŋkər",
+        "us": "ˈtæŋkɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a ship or vehicle that is built to carry liquid or gas",
+      "zh": "油船；槽车"
+    },
+    {
+      "id": "28-078",
+      "word": "target",
+      "start": 146.11,
+      "end": 147.58,
+      "ipa": {
+        "uk": "ˈtɑːɡɪt",
+        "us": "ˈtɑːrɡɪt"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "an object shot at during shooting practice, often a circle with a pattern of rings, or any object or place at which bullets, bombs, etc. are aimed; a person or a particular group of people that something is directed at, or that something is intended for; one or more people who are criticized or laughed at, or who experience unpleasant treatment from others",
+      "zh": "靶；靶子；（攻击、轰炸等的）目标；（有意针对的）对象；目标；（批评、嘲笑等的）对象"
+    },
+    {
+      "id": "28-079",
+      "word": "tariff",
+      "start": 148.08,
+      "end": 149.47,
+      "ipa": {
+        "uk": "ˈtærɪf",
+        "us": "ˈterɪf"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a charge or list of charges either for services or on goods entering a country",
+      "zh": "关税；关税表"
+    },
+    {
+      "id": "28-080",
+      "word": "tease",
+      "start": 149.97,
+      "end": 151.14,
+      "ipa": {
+        "uk": "tiːz",
+        "us": "tiːz"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to laugh at someone or say unkind things about them, either because you are joking or because you want to upset that person; to hold your hair away from your head and brush it towards your head with a comb, in order to make it look thicker; someone who is always teasing people",
+      "zh": "戏弄；逗弄；取笑；招惹；反梳（头发）使之蓬起；爱戏弄他人者"
+    },
+    {
+      "id": "28-081",
+      "word": "tedious",
+      "start": 151.64,
+      "end": 152.51,
+      "ipa": {
+        "uk": "ˈtiːdiəs",
+        "us": "ˈtiːdiəs"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "boring",
+      "zh": "单调乏味的；无趣的"
+    },
+    {
+      "id": "28-082",
+      "word": "telecommunications",
+      "start": 153.01,
+      "end": 154.91,
+      "ipa": {
+        "uk": "ˌtelɪkəˌmjuːnɪˈkeɪʃənz",
+        "us": "ˌteləkəˌmjuːnəˈkeɪʃənz"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the sending and receiving of messages over distance, especially by phone, radio, and television",
+      "zh": "电信；远距离通信；长途通信"
+    },
+    {
+      "id": "28-083",
+      "word": "temper",
+      "start": 155.41,
+      "end": 156.69,
+      "ipa": {
+        "uk": "ˈtempər",
+        "us": "ˈtempɚ"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "the tendency to become angry very quickly; to suddenly become angry; to succeed in staying calm and not becoming angry",
+      "zh": "脾气；易怒；发脾气；发火；不发脾气；保持冷静"
+    },
+    {
+      "id": "28-084",
+      "word": "temperament",
+      "start": 157.19,
+      "end": 158.7,
+      "ipa": {
+        "uk": "ˈtempərəmənt",
+        "us": "ˈtempɚəmənt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the part of your character that affects your moods and the way you behave",
+      "zh": "气质；性情；性格"
+    },
+    {
+      "id": "28-085",
+      "word": "tempo",
+      "start": 159.2,
+      "end": 160.39,
+      "ipa": {
+        "uk": "ˈtempəʊ",
+        "us": "ˈtempoʊ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the speed at which an event happens; the speed at which a piece of music is played",
+      "zh": "（事情发展的）节奏；步调；（音乐的）速度；节奏"
+    },
+    {
+      "id": "28-086",
+      "word": "tempt",
+      "start": 160.89,
+      "end": 162.08,
+      "ipa": {
+        "uk": "tempt",
+        "us": "tempt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to make someone want to have or do something, especially something that is unnecessary or wrong; to want something or to want to do something",
+      "zh": "引诱；诱惑；想要（某物）；想做（某事）"
+    },
+    {
+      "id": "28-087",
+      "word": "tenant",
+      "start": 162.58,
+      "end": 163.84,
+      "ipa": {
+        "uk": "ˈtenənt",
+        "us": "ˈtenənt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a person who pays rent for the use of land or a building",
+      "zh": "租户；佃户；房客"
+    },
+    {
+      "id": "28-088",
+      "word": "tendency",
+      "start": 164.34,
+      "end": 165.86,
+      "ipa": {
+        "uk": "ˈtendənsi",
+        "us": "ˈtendənsi"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "If someone has a tendency to do or like something, they will probably do it or like it.; If there is a tendency for something to happen, it is likely to happen or it often happens.; If there is a tendency to do something, it starts to happen more often or starts to increase.",
+      "zh": "（思想、行为等的）倾向；趋势；（某事发展的）倾向"
+    },
+    {
+      "id": "28-089",
+      "word": "tentative",
+      "start": 166.36,
+      "end": 168.13,
+      "ipa": {
+        "uk": "ˈtentətɪv",
+        "us": "ˈtent̬ət̬ɪv"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "(of a plan or idea) not certain or agreed, or (of a suggestion or action) said or done in a careful but uncertain way because you do not know if you are right",
+      "zh": "（计划、想法、建议、行动等）试验（性）的；试探（性）的；暂时的"
+    },
+    {
+      "id": "28-090",
+      "word": "terminate",
+      "start": 168.63,
+      "end": 170.12,
+      "ipa": {
+        "uk": "ˈtɜːmɪneɪt",
+        "us": "ˈtɝːməneɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to (cause something to) end or stop; to end a pregnancy intentionally, usually by a medical operation",
+      "zh": "（使…）结束；停止；终止；终止妊娠；人工流产"
+    },
+    {
+      "id": "28-091",
+      "word": "terrace",
+      "start": 170.62,
+      "end": 171.79,
+      "ipa": {
+        "uk": "ˈterəs",
+        "us": "ˈterəs"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a flat raised area; a flat area of stone or grass outside a house, where people sit and sometimes eat; one of several narrow strips of land that are built like steps on the slope of a hill, used for growing crops on",
+      "zh": "台地；露天平台；阳台；梯田；阶地；使…成梯田"
+    }
+  ],
+  "retired": []
+}

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>六级单词跟读</title>
+<meta name="description" content="六级词汇逐词跟读练习，可离线使用">
+<meta name="theme-color" content="#0F2A3A">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="单词跟读">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 11v2"/></svg>
+    <b>单词跟读</b>
+  </div>
+  <label class="pick">
+    <span class="sr">选择课程</span>
+    <select id="lesson" aria-label="选择课程"></select>
+  </label>
+  <button id="dl" class="ghost" type="button">离线下载</button>
+</header>
+
+<div id="update" class="banner" hidden role="status">
+  <span>有新版本可用</span>
+  <button id="reload" type="button">刷新</button>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+<main>
+  <div class="col">
+    <section class="card" aria-live="polite">
+      <div class="cpos" id="cPos"></div>
+      <div class="cword" id="cWord">加载中…</div>
+      <div class="cipa" id="cIpa"></div>
+      <button class="czh" id="cZh" type="button" aria-label="中文释义，点击显示或隐藏"></button>
+      <div class="cen" id="cEn"></div>
+      <div class="cmeta" id="cMeta"></div>
+    </section>
+
+    <section class="transport" aria-label="播放控制">
+      <button id="prev" class="round" type="button" aria-label="上一个">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 6v12M18 6l-9 6 9 6z"/></svg>
+      </button>
+      <button id="play" class="round primary" type="button" aria-label="播放">
+        <svg id="icPlay" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z"/></svg>
+        <svg id="icPause" viewBox="0 0 24 24" aria-hidden="true" hidden><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+      </button>
+      <button id="next" class="round" type="button" aria-label="下一个">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 6v12M6 6l9 6-9 6z"/></svg>
+      </button>
+    </section>
+
+    <section class="settings" aria-label="播放设置">
+      <div class="seg" id="mode" role="group" aria-label="播放方式">
+        <button type="button" data-v="one">单词</button>
+        <button type="button" data-v="list">连播</button>
+        <button type="button" data-v="loop">循环</button>
+      </div>
+      <div class="opts">
+        <label>每词重复
+          <select id="repeat">
+            <option value="1">1 遍</option><option value="2">2 遍</option><option value="3">3 遍</option><option value="5">5 遍</option><option value="0">一直重复</option>
+          </select>
+        </label>
+        <label>速度
+          <select id="rate">
+            <option value="0.6">0.6×</option><option value="0.75">0.75×</option><option value="0.9">0.9×</option><option value="1">1×</option><option value="1.15">1.15×</option><option value="1.3">1.3×</option><option value="1.5">1.5×</option>
+          </select>
+        </label>
+        <label>间隔
+          <select id="gap">
+            <option value="0">0 秒</option><option value="0.5">0.5 秒</option><option value="1">1 秒</option><option value="1.5">1.5 秒</option><option value="2">2 秒</option><option value="3">3 秒</option><option value="5">5 秒</option>
+          </select>
+        </label>
+      </div>
+      <div class="chk">
+        <label><input type="checkbox" id="hideZh">隐藏中文自测</label>
+        <label><input type="checkbox" id="starOnly">只练星标</label>
+      </div>
+    </section>
+    <p class="keys">快捷键：← → 切换单词，空格 播放/暂停，回车 重播，S 星标，H 隐藏中文。耳机和系统媒体键可切换上一个、下一个。</p>
+  </div>
+
+  <section class="listwrap" aria-label="词表">
+    <div class="listhead">
+      <b id="count"></b>
+      <span id="offline" class="badge" hidden>已离线</span>
+    </div>
+    <ol id="list" class="list"></ol>
+  </section>
+</main>
+
+<audio id="audio" preload="auto"></audio>
+<script src="app.js" defer></script>
+</body>
+</html>

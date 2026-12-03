@@ -1,0 +1,1638 @@
+{
+  "lesson": 30,
+  "title": "Lesson 30",
+  "audio": "lesson30.mp3",
+  "duration": 182.91,
+  "words": [
+    {
+      "id": "30-001",
+      "word": "uneven",
+      "start": 0.0,
+      "end": 1.26,
+      "ipa": {
+        "uk": "ʌnˈiːvən",
+        "us": "ʌnˈiːvən"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "not level, equal, flat, or continuous; different in quality; often used to avoid saying bad",
+      "zh": "不平整的；参差不齐的；不平等的；不平坦的；不连续的；（质量）不稳定的"
+    },
+    {
+      "id": "30-002",
+      "word": "unfold",
+      "start": 1.76,
+      "end": 3.05,
+      "ipa": {
+        "uk": "ʌnˈfəʊld",
+        "us": "ʌnˈfoʊld"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to open or spread out something that has been folded; If a situation or story unfolds, it develops or becomes clear to other people.; to tell a story or explain something such as a plan",
+      "zh": "打开；展开；摊开；（形势或故事）发展；展现；呈现"
+    },
+    {
+      "id": "30-003",
+      "word": "unify",
+      "start": 3.55,
+      "end": 4.43,
+      "ipa": {
+        "uk": "ˈjuːnɪfaɪ",
+        "us": "ˈjuːnəfaɪ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to bring together; combine",
+      "zh": "整合；统一；使成一体"
+    },
+    {
+      "id": "30-004",
+      "word": "unique",
+      "start": 4.93,
+      "end": 6.22,
+      "ipa": {
+        "uk": "juːˈniːk",
+        "us": "juːˈniːk"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "being the only existing one of its type or, more generally, unusual, or special in some way",
+      "zh": "独一无二的；与众不同的；唯一的；独特的；罕见的"
+    },
+    {
+      "id": "30-005",
+      "word": "unity",
+      "start": 6.72,
+      "end": 8.09,
+      "ipa": {
+        "uk": "ˈjuːnəti",
+        "us": "ˈjuːnət̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the state of being joined together or in agreement",
+      "zh": "联合；一致；团结；和睦"
+    },
+    {
+      "id": "30-006",
+      "word": "universe",
+      "start": 8.59,
+      "end": 10.06,
+      "ipa": {
+        "uk": "ˈjuːnɪvɜːs",
+        "us": "ˈjuːnəvɝːs"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "everything that exists, especially all physical matter, including all the stars, planets, galaxies, etc. in space; a universe that could be imagined to exist outside our own; the world, or the world that you are familiar with",
+      "zh": "宇宙；天地万物；万象；（想象中的）人类世界以外的另外一个世界；世界；领域"
+    },
+    {
+      "id": "30-007",
+      "word": "update",
+      "start": 10.56,
+      "end": 11.75,
+      "ipa": {
+        "uk": "ʌpˈdeɪt",
+        "us": "ʌpˈdeɪt"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to make something more modern or suitable for use now by adding new information or changing its design; to give someone the most recent information; an act of updating something or someone with new information",
+      "zh": "更新；使升级；使现代化；为…提供最新信息；新信息；新情况"
+    },
+    {
+      "id": "30-008",
+      "word": "upgrade",
+      "start": 12.25,
+      "end": 13.84,
+      "ipa": {
+        "uk": "ʌpˈɡreɪd",
+        "us": "ʌpˈɡreɪd"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to improve the quality or usefulness of something, or change it for something newer or of a better standard; a piece of software or equipment that improves the quality or usefulness of a computer or machine",
+      "zh": "使（机器、计算机程序等）升级；提升；提拔（某人）；（能提高电脑等效能的）软件（或设备）"
+    },
+    {
+      "id": "30-009",
+      "word": "uphold",
+      "start": 14.34,
+      "end": 15.42,
+      "ipa": {
+        "uk": "ʌpˈhəʊld",
+        "us": "ʌpˈhoʊld"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to defend or keep a principle or law, or to say that a decision that has already been made, especially a legal one, is correct",
+      "zh": "支持；维护；赞成（尤指法律上的决议）"
+    },
+    {
+      "id": "30-010",
+      "word": "upright",
+      "start": 15.92,
+      "end": 17.4,
+      "ipa": {
+        "uk": "ˈʌpraɪt",
+        "us": "ˈʌpraɪt"
+      },
+      "pos": [
+        "adjective",
+        "adverb",
+        "noun"
+      ],
+      "en": "straight up or vertical; used to refer to something that is taller than it is wide; honest, responsible, and moral",
+      "zh": "直立的；挺直的；竖的；立式的；诚实的；负责的"
+    },
+    {
+      "id": "30-011",
+      "word": "urban",
+      "start": 17.9,
+      "end": 18.87,
+      "ipa": {
+        "uk": "ˈɜːbən",
+        "us": "ˈɝːbən"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "of or in a city or town",
+      "zh": "城市的；城镇的"
+    },
+    {
+      "id": "30-012",
+      "word": "urge",
+      "start": 19.37,
+      "end": 20.22,
+      "ipa": {
+        "uk": "ɜːdʒ",
+        "us": "ɝːdʒ"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a strong wish, especially one that is difficult or impossible to control; to strongly advise or try to persuade someone to do a particular thing",
+      "zh": "（尤指难以或无法控制的）欲望；冲动；敦促；驱策；力劝"
+    },
+    {
+      "id": "30-013",
+      "word": "utility",
+      "start": 20.72,
+      "end": 22.76,
+      "ipa": {
+        "uk": "juːˈtɪləti",
+        "us": "juːˈtɪlət̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a service that is used by the public, such as an electricity or gas supply; the usefulness of something, especially in a practical way",
+      "zh": "公用事业；（电、煤气、铁路等）公共设施；有用性；（尤指）实用性"
+    },
+    {
+      "id": "30-014",
+      "word": "utilize",
+      "start": 23.26,
+      "end": 25.17,
+      "ipa": {
+        "uk": "ˈjuːtəlaɪz",
+        "us": "ˈjuːt̬əlaɪz"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to use something in an effective way",
+      "zh": "使用；利用；应用"
+    },
+    {
+      "id": "30-015",
+      "word": "utmost",
+      "start": 25.67,
+      "end": 27.66,
+      "ipa": {
+        "uk": "ˈʌtməʊst",
+        "us": "ˈʌtmoʊst"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "used to emphasize how important or serious something is; the greatest amount or degree possible",
+      "zh": "最大的；极度的；最大量；最高程度"
+    },
+    {
+      "id": "30-016",
+      "word": "utopian",
+      "start": 28.16,
+      "end": 30.28,
+      "ipa": {
+        "uk": "juːˈtəʊpiən",
+        "us": "juːˈtoʊpiən"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "relating to or aiming for a perfect society in which everyone works well with each other and is happy",
+      "zh": "乌托邦似的；完美世界的；以乌托邦为目标的"
+    },
+    {
+      "id": "30-017",
+      "word": "vacuum",
+      "start": 30.78,
+      "end": 31.79,
+      "ipa": {
+        "uk": "ˈvækjuːm",
+        "us": "ˈvækjuːm"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a space from which most or all of the matter has been removed, or where there is little or no matter; a lack of something; kept separate from other people and activities",
+      "zh": "真空；缺乏；空白；似在真空中；与世隔绝；用吸尘器清扫"
+    },
+    {
+      "id": "30-018",
+      "word": "vague",
+      "start": 32.29,
+      "end": 33.3,
+      "ipa": {
+        "uk": "veɪɡ",
+        "us": "veɪɡ"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "not clearly expressed, known, described, or decided; not clear in shape, or not clearly seen; A vague person is not able to think clearly, or gives an impression of not thinking clearly in order to hide their real thoughts.",
+      "zh": "含糊的；不明确的；（轮廓等）模糊的；不清楚的；（人）迷糊的；含糊其词的"
+    },
+    {
+      "id": "30-019",
+      "word": "vain",
+      "start": 33.8,
+      "end": 34.57,
+      "ipa": {
+        "uk": "veɪn",
+        "us": "veɪn"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "unsuccessful; of no value; unsuccessfully; too interested in your own appearance or achievements",
+      "zh": "徒劳的；枉然的；无用的；徒劳地；枉然地；无用地"
+    },
+    {
+      "id": "30-020",
+      "word": "valid",
+      "start": 35.07,
+      "end": 35.87,
+      "ipa": {
+        "uk": "ˈvælɪd",
+        "us": "ˈvælɪd"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "based on truth or reason; able to be accepted; A ticket or other document is valid if it is based on or used according to a set of official conditions that often include a time limit; having legal force",
+      "zh": "确凿的；合理的；有根据的；让人信服的；（票或其他文件）有效的；正式认可的"
+    },
+    {
+      "id": "30-021",
+      "word": "valve",
+      "start": 36.37,
+      "end": 37.61,
+      "ipa": {
+        "uk": "vælv",
+        "us": "vælv"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a device that opens and closes to control the flow of liquids or gases, or a similar structure in the heart and the veins that controls the flow of blood; part of a musical instrument such as a trumpet that changes the sound by controlling the flow of air",
+      "zh": "阀；活门；（心脏或血管的）瓣膜；（喇叭等乐器的）阀键；活塞"
+    },
+    {
+      "id": "30-022",
+      "word": "van",
+      "start": 38.11,
+      "end": 38.95,
+      "ipa": {
+        "uk": "væn",
+        "us": "væn"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a medium-sized road vehicle, used especially for carrying goods, that often has no windows in the sides at the back; a medium-sized vehicle with windows all round, used for carrying more people than an ordinary car; at the front, or in the most advanced position, of something",
+      "zh": "厢形货车；有盖小货车；（载客）厢形车；在…方面领先；处在…的前沿"
+    },
+    {
+      "id": "30-023",
+      "word": "variation",
+      "start": 39.45,
+      "end": 40.83,
+      "ipa": {
+        "uk": "ˌveəriˈeɪʃən",
+        "us": "ˌveriˈeɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a change in amount or level; something that is slightly different from the usual form or arrangement; one of several short tunes that are based on the same simple tune, but are different from it and from the others",
+      "zh": "变化；变动；变种；变体；变化了的东西；变奏曲"
+    },
+    {
+      "id": "30-024",
+      "word": "various",
+      "start": 41.33,
+      "end": 42.85,
+      "ipa": {
+        "uk": "ˈveəriəs",
+        "us": "ˈveriəs"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "many different",
+      "zh": "各种不同的；各种各样的"
+    },
+    {
+      "id": "30-025",
+      "word": "vary",
+      "start": 43.35,
+      "end": 45.27,
+      "ipa": {
+        "uk": "ˈveəri",
+        "us": "ˈveri"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "If things of the same type vary, they are different from each other, and if you vary them, you cause them to be different from each other.; to change or cause something to change in amount or level, especially from one occasion to another",
+      "zh": "（使）不同；（使）呈现差异；改变；更改"
+    },
+    {
+      "id": "30-104",
+      "word": "vast",
+      "start": 45.77,
+      "end": 47.05,
+      "ipa": {
+        "uk": "vɑːst",
+        "us": "væst"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "extremely big",
+      "zh": "巨大的；广大的"
+    },
+    {
+      "id": "30-026",
+      "word": "vehicle",
+      "start": 47.55,
+      "end": 49.1,
+      "ipa": {
+        "uk": "ˈvɪəkəl",
+        "us": "ˈviːəkəl"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a machine, usually with wheels and an engine, used for transporting people or goods, especially on land; a way of achieving, producing, or expressing something; a show, film, exhibition, etc. that is used to show the special skills or qualities of one particular performer or artist",
+      "zh": "（陆上）交通工具；车辆；机动车；（实现、产生或表达…的）方法；手段；媒介"
+    },
+    {
+      "id": "30-027",
+      "word": "veil",
+      "start": 49.6,
+      "end": 50.34,
+      "ipa": {
+        "uk": "veɪl",
+        "us": "veɪl"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a piece of thin material worn by women to cover the face or head; A Christian woman who takes the veil becomes a nun.; A Muslim woman who takes or adopts the veil decides to wear traditional Muslim clothing.",
+      "zh": "面纱；面罩；成为修女；决定穿戴穆斯林女性的传统服装；用幕遮掩；（尤指）用面纱遮住"
+    },
+    {
+      "id": "30-028",
+      "word": "vein",
+      "start": 50.84,
+      "end": 51.76,
+      "ipa": {
+        "uk": "veɪn",
+        "us": "veɪn"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a tube that carries blood to the heart from the other parts of the body; the frame of a leaf or an insect's wing; a narrow layer of a substance that forms in or fills a crack in rock",
+      "zh": "静脉；叶脉；（昆虫的）翅脉；矿脉；矿层；岩脉"
+    },
+    {
+      "id": "30-029",
+      "word": "velocity",
+      "start": 52.26,
+      "end": 53.4,
+      "ipa": {
+        "uk": "vəˈlɒsəti",
+        "us": "vəˈlɑːsət̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the speed at which an object is travelling",
+      "zh": "速度；速率"
+    },
+    {
+      "id": "30-030",
+      "word": "velvet",
+      "start": 53.9,
+      "end": 55.16,
+      "ipa": {
+        "uk": "ˈvelvɪt",
+        "us": "ˈvelvɪt"
+      },
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "en": "a cloth usually made from silk or cotton with a thick, soft surface; made of velvet; Something that is velvety has a beautiful soft, smooth quality or appearance, usually something dark or deep.",
+      "zh": "丝绒；平绒；天鹅绒；天鹅绒制的；天鹅绒的；柔软光滑的"
+    },
+    {
+      "id": "30-031",
+      "word": "vent",
+      "start": 55.66,
+      "end": 56.39,
+      "ipa": {
+        "uk": "vent",
+        "us": "vent"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a small opening that allows air, smoke, or gas to enter or leave a closed space; a cut in the bottom of a piece of clothing to allow the person wearing it to move more easily; to express a negative emotion in a forceful and often unfair way",
+      "zh": "通风口；排气口；（衣物的）开衩；衩口；（常指不公地）发泄（负面情绪）；发泄"
+    },
+    {
+      "id": "30-032",
+      "word": "ventilate",
+      "start": 56.89,
+      "end": 58.8,
+      "ipa": {
+        "uk": "ˈventɪleɪt",
+        "us": "ˈvent̬əleɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to cause fresh air to enter and move around a closed space; to express an opinion or mention a subject so that it can be discussed by others",
+      "zh": "使通风；使空气流通；说出；提到；发表"
+    },
+    {
+      "id": "30-033",
+      "word": "venture",
+      "start": 59.3,
+      "end": 60.26,
+      "ipa": {
+        "uk": "ˈventʃər",
+        "us": "ˈventʃɚ"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a new activity, usually in business, that involves risk or uncertainty; to risk going somewhere or doing something that might be dangerous or unpleasant, or to risk saying something that might be criticized",
+      "zh": "（有风险的）企业；投机活动；商业冒险；冒险去（或做）；冒昧地说"
+    },
+    {
+      "id": "30-034",
+      "word": "verbal",
+      "start": 60.76,
+      "end": 61.82,
+      "ipa": {
+        "uk": "ˈvɜːbəl",
+        "us": "ˈvɝːbəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "spoken rather than written; relating to words",
+      "zh": "口头的；非书面的；用言辞的；文字的"
+    },
+    {
+      "id": "30-035",
+      "word": "verdict",
+      "start": 62.32,
+      "end": 63.78,
+      "ipa": {
+        "uk": "ˈvɜːdɪkt",
+        "us": "ˈvɝːdɪkt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an opinion or decision made after judging the facts that are given, especially one made at the end of a trial",
+      "zh": "（根据事实作出的）意见；决定；（尤指）判决；裁决"
+    },
+    {
+      "id": "30-036",
+      "word": "verge",
+      "start": 64.28,
+      "end": 65.88,
+      "ipa": {
+        "uk": "vɜːdʒ",
+        "us": "vɝːdʒ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the edge or border of something; the strip of land that borders a road or path",
+      "zh": "边；边缘；边沿；路边；路肩"
+    },
+    {
+      "id": "30-037",
+      "word": "verify",
+      "start": 66.38,
+      "end": 68.07,
+      "ipa": {
+        "uk": "ˈverɪfaɪ",
+        "us": "ˈverəfaɪ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to prove that something exists or is true, or to make certain that something is correct",
+      "zh": "证明；证实"
+    },
+    {
+      "id": "30-038",
+      "word": "versatile",
+      "start": 68.57,
+      "end": 69.97,
+      "ipa": {
+        "uk": "ˈvɜːsətaɪl",
+        "us": "ˈvɝːsət̬əl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "able to change easily from one activity to another or able to be used for many different purposes",
+      "zh": "多种用途的；万用的；多才多艺的"
+    },
+    {
+      "id": "30-039",
+      "word": "version",
+      "start": 70.47,
+      "end": 71.47,
+      "ipa": {
+        "uk": "ˈvɜːʃən",
+        "us": "ˈvɝːʒən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a particular form of something that is slightly different from other forms of the same thing",
+      "zh": "版本；说法"
+    },
+    {
+      "id": "30-040",
+      "word": "versus",
+      "start": 71.97,
+      "end": 73.97,
+      "ipa": {
+        "uk": "ˈvɜːsəs",
+        "us": "ˈvɝːsəs"
+      },
+      "pos": [
+        "preposition"
+      ],
+      "en": "used to say that one team or person is competing against another; used when naming the two sides in a legal case; used to compare two things or ideas, especially when you have to choose between them",
+      "zh": "以…为对手；对；（诉讼案中）诉；（尤指进行选择时）与…相比"
+    },
+    {
+      "id": "30-041",
+      "word": "vertical",
+      "start": 74.47,
+      "end": 75.48,
+      "ipa": {
+        "uk": "ˈvɜːtɪkəl",
+        "us": "ˈvɝːt̬əkəl"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "standing or pointing straight up or at an angle of 90° to a horizontal surface or line; a vertical line, surface, or position",
+      "zh": "竖直的；垂直的；立式的；垂直线；垂直面；竖直位置"
+    },
+    {
+      "id": "30-042",
+      "word": "veteran",
+      "start": 75.98,
+      "end": 76.73,
+      "ipa": {
+        "uk": "ˈvetərən",
+        "us": "ˈvet̬ɚən"
+      },
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "en": "a person who has had a lot of experience of a particular activity; someone who has been in the armed forces during a war; having been involved in a particular activity for a long time",
+      "zh": "经验丰富的人；老手；老兵；退伍军人；资深的；经验丰富的"
+    },
+    {
+      "id": "30-043",
+      "word": "veto",
+      "start": 77.23,
+      "end": 78.11,
+      "ipa": {
+        "uk": "ˈviːtəʊ",
+        "us": "ˈviːt̬oʊ"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "an official power or right to refuse to accept or allow something; to refuse to allow something",
+      "zh": "否决；禁止"
+    },
+    {
+      "id": "30-044",
+      "word": "vice",
+      "start": 78.61,
+      "end": 79.52,
+      "ipa": {
+        "uk": "vaɪs",
+        "us": "vaɪs"
+      },
+      "pos": [
+        "prefix",
+        "noun"
+      ],
+      "en": "used as part of the title of particular positions. The person who holds one of these positions is next below in authority to the person who holds the full position and can act for them; a moral fault or weakness in someone's character; illegal and immoral activities, especially involving illegal sex, drugs, etc.",
+      "zh": "副职的；副的；堕落；邪恶；不良习气；恶习"
+    },
+    {
+      "id": "30-045",
+      "word": "vicinity",
+      "start": 80.02,
+      "end": 81.07,
+      "ipa": {
+        "uk": "vɪˈsɪnəti",
+        "us": "vəˈsɪnət̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the area around a place or where the speaker is",
+      "zh": "周围地区；邻近地区；附近"
+    },
+    {
+      "id": "30-046",
+      "word": "vicious",
+      "start": 81.57,
+      "end": 82.83,
+      "ipa": {
+        "uk": "ˈvɪʃəs",
+        "us": "ˈvɪʃəs"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "Vicious people or actions show an intention or wish to hurt someone or something very badly.; used to describe an object, condition, or remark that causes great physical or emotional pain",
+      "zh": "邪恶的；恶毒的；凶暴的；严重的；剧烈的"
+    },
+    {
+      "id": "30-047",
+      "word": "victim",
+      "start": 83.33,
+      "end": 84.31,
+      "ipa": {
+        "uk": "ˈvɪktɪm",
+        "us": "ˈvɪktəm"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "someone or something that has been hurt, damaged, or killed or has suffered, either because of the actions of someone or something else, or because of illness or chance; to be hurt, damaged, or killed because of something or someone",
+      "zh": "受害者；罹难者；牺牲者；牺牲品；成为…的受害者；被…所伤（或所害）"
+    },
+    {
+      "id": "30-048",
+      "word": "vigorous",
+      "start": 84.81,
+      "end": 86.02,
+      "ipa": {
+        "uk": "ˈvɪɡərəs",
+        "us": "ˈvɪɡɚəs"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "very forceful or energetic; healthy and strong",
+      "zh": "充满活力的；有力量的；精力旺盛的；健壮的；强壮的"
+    },
+    {
+      "id": "30-049",
+      "word": "violate",
+      "start": 86.52,
+      "end": 88.26,
+      "ipa": {
+        "uk": "ˈvaɪəleɪt",
+        "us": "ˈvaɪəleɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to break or act against something, especially a law, agreement, principle, or something that should be treated with respect; to go, especially forcefully, into a place or situation which should be treated with respect and in which you are not wanted or not expected to be; to rape someone",
+      "zh": "违反；违背；违犯（尤指法律、协议、原则等）；侵犯；打扰；强暴"
+    },
+    {
+      "id": "30-050",
+      "word": "violent",
+      "start": 88.76,
+      "end": 90.08,
+      "ipa": {
+        "uk": "ˈvaɪələnt",
+        "us": "ˈvaɪələnt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "using force to hurt or attack; used to describe a situation or event in which people are hurt or killed; sudden and powerful",
+      "zh": "使用暴力的；强暴的；暴力的；暴力引起的；猛烈的；强烈的"
+    },
+    {
+      "id": "30-051",
+      "word": "virgin",
+      "start": 90.58,
+      "end": 92.16,
+      "ipa": {
+        "uk": "ˈvɜːdʒɪn",
+        "us": "ˈvɝːdʒɪn"
+      },
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "en": "someone who has never had sex; a person with no experience of a particular activity; A virgin forest or area of land has not yet been cultivated (= used to grow crops) or used by people.",
+      "zh": "处女；童男；从未有过…经历的人；新手；（森林等）未开发的；原始状态的"
+    },
+    {
+      "id": "30-052",
+      "word": "virtual",
+      "start": 92.66,
+      "end": 94.5,
+      "ipa": {
+        "uk": "ˈvɜːtʃuəl",
+        "us": "ˈvɝːtʃuəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "almost a particular thing or quality; created by computer technology and appearing to exist but not existing in the physical world",
+      "zh": "几乎…的；实质上的；（通过计算机）虚拟的"
+    },
+    {
+      "id": "30-053",
+      "word": "virtually",
+      "start": 95.0,
+      "end": 96.39,
+      "ipa": {
+        "uk": "ˈvɜːtʃuəli",
+        "us": "ˈvɝːtʃuəli"
+      },
+      "pos": [
+        "adverb"
+      ],
+      "en": "almost; using computer technology over the internet, and not involving people physically going somewhere",
+      "zh": "几乎；实际上；实质上；（用计算机）虚拟地"
+    },
+    {
+      "id": "30-054",
+      "word": "virtue",
+      "start": 96.89,
+      "end": 98.19,
+      "ipa": {
+        "uk": "ˈvɜːtʃuː",
+        "us": "ˈvɝːtʃuː"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a good moral quality in a person, or the general quality of being morally good; an advantage or good thing; because of; as a result of",
+      "zh": "美德；高尚品德；优点；好处；因为；由于"
+    },
+    {
+      "id": "30-055",
+      "word": "visa",
+      "start": 98.69,
+      "end": 100.16,
+      "ipa": {
+        "uk": "ˈviːzə",
+        "us": "ˈviːzə"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an official mark, usually made in a passport, that allows you to enter or leave a particular country",
+      "zh": "签证"
+    },
+    {
+      "id": "30-056",
+      "word": "visceral",
+      "start": 100.66,
+      "end": 101.64,
+      "ipa": {
+        "uk": "ˈvɪsərəl",
+        "us": "ˈvɪsərəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "based on deep feeling and emotional reactions rather than on reason or thought; relating to the large organs inside the body, including the heart, stomach, lungs, and intestines",
+      "zh": "发自内心的；发自肺腑的；内脏；脏腑"
+    },
+    {
+      "id": "30-057",
+      "word": "vision",
+      "start": 102.14,
+      "end": 103.06,
+      "ipa": {
+        "uk": "ˈvɪʒən",
+        "us": "ˈvɪʒən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an idea or mental image of something; an experience in which you see things that do not exist physically, when your mind is affected powerfully by something such as deep religious thought or drugs or mental illness; the ability to imagine how a country, society, industry, etc. could develop in the future and to plan for this",
+      "zh": "幻景；幻像；幻觉；眼光；远见；眼力"
+    },
+    {
+      "id": "30-058",
+      "word": "visual",
+      "start": 103.56,
+      "end": 104.39,
+      "ipa": {
+        "uk": "ˈvɪʒuəl",
+        "us": "ˈvɪʒuəl"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "relating to seeing; something such as a picture, photograph, or piece of film used to give a particular effect or to explain something",
+      "zh": "视觉的；视力的；视觉材料（展示或说明用的图画、照片、影片等）"
+    },
+    {
+      "id": "30-059",
+      "word": "visualize",
+      "start": 104.89,
+      "end": 106.25,
+      "ipa": {
+        "uk": "ˈvɪʒuəlaɪz",
+        "us": "ˈvɪʒuəlaɪz"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to form a picture of someone or something in your mind, in order to imagine or remember them",
+      "zh": "使形象化；使能被看见"
+    },
+    {
+      "id": "30-060",
+      "word": "vital",
+      "start": 106.75,
+      "end": 108.02,
+      "ipa": {
+        "uk": "ˈvaɪtəl",
+        "us": "ˈvaɪt̬əl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "necessary for the success or continued existence of something; extremely important; energetic; relating to life",
+      "zh": "必不可少的；极其重要的；生机勃勃的；充满生气的；生命的"
+    },
+    {
+      "id": "30-061",
+      "word": "vitality",
+      "start": 108.52,
+      "end": 110.27,
+      "ipa": {
+        "uk": "vaɪˈtæləti",
+        "us": "vaɪˈtælət̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "energy and strength",
+      "zh": "生命力；活力"
+    },
+    {
+      "id": "30-062",
+      "word": "vivid",
+      "start": 110.77,
+      "end": 111.53,
+      "ipa": {
+        "uk": "ˈvɪvɪd",
+        "us": "ˈvɪvɪd"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "Vivid descriptions, memories, etc. produce very clear, powerful, and detailed images in the mind; very brightly coloured",
+      "zh": "（描述、记忆等）栩栩如生的；鲜活的；生动的；（颜色）鲜艳的；明亮的"
+    },
+    {
+      "id": "30-063",
+      "word": "vocal",
+      "start": 112.03,
+      "end": 112.85,
+      "ipa": {
+        "uk": "ˈvəʊkəl",
+        "us": "ˈvoʊkəl"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "relating to or produced by the voice, either in singing or speaking; often expressing opinions and complaints in speech; the singing in a piece of popular music",
+      "zh": "嗓音的；发声的；喜欢畅所欲言的；直言不讳的；（流行音乐中的）演唱部分"
+    },
+    {
+      "id": "30-064",
+      "word": "vocational",
+      "start": 113.35,
+      "end": 114.43,
+      "ipa": {
+        "uk": "vəʊˈkeɪʃənəl",
+        "us": "voʊˈkeɪʃənəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "(of an educational course or a qualification) providing knowledge and skills that prepare you for a particular job",
+      "zh": "职业的；业务的"
+    },
+    {
+      "id": "30-065",
+      "word": "void",
+      "start": 114.93,
+      "end": 115.73,
+      "ipa": {
+        "uk": "vɔɪd",
+        "us": "vɔɪd"
+      },
+      "pos": [
+        "noun",
+        "adjective",
+        "verb"
+      ],
+      "en": "a large hole or empty space; a feeling of unhappiness because someone or something is missing; having no legal authority and therefore unacceptable",
+      "zh": "空洞；空间；空白；空虚感；失落感；不合法的"
+    },
+    {
+      "id": "30-066",
+      "word": "volume",
+      "start": 116.23,
+      "end": 117.46,
+      "ipa": {
+        "uk": "ˈvɒljuːm",
+        "us": "ˈvɑːljuːm"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the amount of space that is contained within an object or solid shape; the number or amount of something in general; the level of sound produced by a television, radio, etc., or the switch or other device controlling this",
+      "zh": "容积；体积；容量；总数；总量；总额"
+    },
+    {
+      "id": "30-067",
+      "word": "voluntary",
+      "start": 117.96,
+      "end": 119.39,
+      "ipa": {
+        "uk": "ˈvɒləntəri",
+        "us": "ˈvɑːlənteri"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "done, made, or given willingly, without being forced or paid to do it; A voluntary organization is controlled and supported by people who give their time and money to it without being paid, and that exists to help other people.",
+      "zh": "自愿的；志愿的；（社会组织）志愿的；公益性的"
+    },
+    {
+      "id": "30-068",
+      "word": "volunteer",
+      "start": 119.89,
+      "end": 121.01,
+      "ipa": {
+        "uk": "ˌvɒlənˈtɪər",
+        "us": "ˌvɑːlənˈtɪr"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a person who does something, especially helping other people, willingly and without being forced or paid to do it; to offer to do something that you do not have to do, often without having been asked to do it and/or without expecting payment; to give information without being asked",
+      "zh": "自愿参加者；（尤指帮助别人的）志愿者；自愿做；无偿做；作志愿者；主动提出做"
+    },
+    {
+      "id": "30-069",
+      "word": "vulgar",
+      "start": 121.51,
+      "end": 122.53,
+      "ipa": {
+        "uk": "ˈvʌlɡər",
+        "us": "ˈvʌlɡɚ"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "not suitable, simple, dignified or beautiful; not in the style preferred by the upper classes of society; rude and likely to upset or anger people, especially by referring to sex and the body in an unpleasant way",
+      "zh": "粗俗的；庸俗的；不雅的；（尤指）下流的；猥亵的"
+    },
+    {
+      "id": "30-070",
+      "word": "vulnerable",
+      "start": 123.03,
+      "end": 124.11,
+      "ipa": {
+        "uk": "ˈvʌlnərəbəl",
+        "us": "ˈvʌlnɚəbəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "able to be easily physically or mentally hurt, influenced, or attacked",
+      "zh": "易受伤的；易受影响（或攻击）的；脆弱的"
+    },
+    {
+      "id": "30-071",
+      "word": "wallet",
+      "start": 124.61,
+      "end": 125.97,
+      "ipa": {
+        "uk": "ˈwɒlɪt",
+        "us": "ˈwɑːlɪt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a small folding case for carrying paper money, credit cards and other flat objects, that can be carried in a pocket and is used especially by men; a small container for carrying coins, paper money, and credit cards, used especially by women; a flat, folding bag that is used for holding documents, for example passports",
+      "zh": "（尤指男士的）钱包；钱夹子；（女式）钱包；文件夹；硬纸夹"
+    },
+    {
+      "id": "30-072",
+      "word": "ward",
+      "start": 126.47,
+      "end": 127.21,
+      "ipa": {
+        "uk": "wɔːd",
+        "us": "wɔːrd"
+      },
+      "pos": [
+        "noun",
+        "suffix"
+      ],
+      "en": "one of the parts or large rooms into which a hospital is divided, usually with beds for patients; one of the parts into which a prison is divided; (in many countries) one of the areas into which a city or town is divided, having its own elected political representative or its own organizations for managing services",
+      "zh": "病房；病室；牢房；囚室；（城镇或村庄的）区；选区"
+    },
+    {
+      "id": "30-073",
+      "word": "wardrobe",
+      "start": 127.71,
+      "end": 129.28,
+      "ipa": {
+        "uk": "ˈwɔːdrəʊb",
+        "us": "ˈwɔːrdroʊb"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a tall cupboard in which you hang your clothes; all of the clothes that a person owns; a department in a theatre, film company, etc. that is in charge of the clothes that the actors wear on stage, making certain that they are clean, repairing them and sometimes making them",
+      "zh": "衣橱；衣柜；（某人的）全部衣服；（剧院等的）服装保管部；戏装部"
+    },
+    {
+      "id": "30-074",
+      "word": "warehouse",
+      "start": 129.78,
+      "end": 130.92,
+      "ipa": {
+        "uk": "ˈweəhaʊs",
+        "us": "ˈwerhaʊs"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a large building for storing things before they are sold, used, or sent out to shops, or; a large shop selling large numbers of a particular product at a cheap rate; to store something in a warehouse",
+      "zh": "货仓；仓库；仓库批发店；大型零售商店；仓储"
+    },
+    {
+      "id": "30-075",
+      "word": "warfare",
+      "start": 131.42,
+      "end": 132.54,
+      "ipa": {
+        "uk": "ˈwɔːfeər",
+        "us": "ˈwɔːrfer"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the activity of fighting a war, often including the weapons and methods that are used",
+      "zh": "战争；作战；交战"
+    },
+    {
+      "id": "30-076",
+      "word": "warrant",
+      "start": 133.04,
+      "end": 133.96,
+      "ipa": {
+        "uk": "ˈwɒrənt",
+        "us": "ˈwɔːrənt"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to make a particular activity necessary; used to say that you are certain about something; an official document, signed by a judge or other person in authority, that gives the police permission to search someone's home, arrest a person, or take some other action",
+      "zh": "使有必要；担保；保证；许诺；（由法官或官员签署的）搜查令；逮捕状"
+    },
+    {
+      "id": "30-077",
+      "word": "watertight",
+      "start": 134.46,
+      "end": 135.66,
+      "ipa": {
+        "uk": "ˈwɔːtətaɪt",
+        "us": "ˈwɑːt̬ɚtaɪt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "having no openings to allow water to get in; (of a theory, plan, or agreement) formed very carefully in every detail so that nothing is uncertain or in doubt; If a football team has a watertight defence, it stops an opponent from scoring a goal.",
+      "zh": "防水的；水密的；不透水的；（理论、计划或协议）严密的；无懈可击的；毫无破绽的"
+    },
+    {
+      "id": "30-078",
+      "word": "watt",
+      "start": 136.16,
+      "end": 136.93,
+      "ipa": {
+        "uk": "wɒt",
+        "us": "wɑːt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the standard measure of electrical power",
+      "zh": "瓦；瓦特（电功率单位）"
+    },
+    {
+      "id": "30-079",
+      "word": "wax",
+      "start": 137.43,
+      "end": 138.37,
+      "ipa": {
+        "uk": "wæks",
+        "us": "wæks"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a solid substance containing a lot of fat that becomes soft and melts when warm; the soft, yellowish substance inside your ears; to put a thin layer of wax on the surface of something, either to make it waterproof or to improve its appearance",
+      "zh": "蜡；耳屎；耳垢；给…上（或打）蜡；热蜡除毛；（月亮）渐圆"
+    },
+    {
+      "id": "30-080",
+      "word": "wealth",
+      "start": 138.87,
+      "end": 139.35,
+      "ipa": {
+        "uk": "welθ",
+        "us": "welθ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a large amount of money or valuable possessions that someone has; a large amount of something good",
+      "zh": "财富；钱财；大量；丰富；充裕"
+    },
+    {
+      "id": "30-081",
+      "word": "wealthy",
+      "start": 139.85,
+      "end": 142.5,
+      "ipa": {
+        "uk": "ˈwelθi",
+        "us": "ˈwelθi"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "rich; rich people",
+      "zh": "富有的；有钱的；有钱人"
+    },
+    {
+      "id": "30-082",
+      "word": "weary",
+      "start": 143.0,
+      "end": 144.29,
+      "ipa": {
+        "uk": "ˈwɪəri",
+        "us": "ˈwɪri"
+      },
+      "pos": [
+        "adjective",
+        "verb"
+      ],
+      "en": "very tired, especially after working hard for a long time; bored with something because you have experienced too much of it; to make someone feel tired",
+      "zh": "（尤指长时间辛苦工作后）筋疲力尽的；极为疲倦的；对…感到厌倦的；使疲劳；使疲倦；（对…）开始厌倦"
+    },
+    {
+      "id": "30-083",
+      "word": "web",
+      "start": 144.79,
+      "end": 145.7,
+      "ipa": {
+        "uk": "web",
+        "us": "web"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a net used to catch insects, made by a spider from the sticky thread that its body produces; the skin connecting the toes of some birds and other animals living by or on water that helps them when swimming; the system of connected documents on the internet",
+      "zh": "（蜘蛛）网；（某些水禽或水生动物的）蹼；万维网"
+    },
+    {
+      "id": "30-084",
+      "word": "wedge",
+      "start": 146.2,
+      "end": 148.0,
+      "ipa": {
+        "uk": "wedʒ",
+        "us": "wedʒ"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a piece of metal, wood, rubber, etc. with a pointed edge at one end and a wide edge at the other, either pushed between two objects to keep them still or forced into something to break pieces off it; a piece of something, especially food, in the shape of a triangle; women's shoes with a heel all the way under the shoe",
+      "zh": "（金属、木头或橡胶等制成的）楔子；三角木；楔形物；三角形物（尤指食物）；整个鞋底都有鞋跟的女鞋；坡跟鞋"
+    },
+    {
+      "id": "30-085",
+      "word": "weird",
+      "start": 148.5,
+      "end": 149.9,
+      "ipa": {
+        "uk": "wɪəd",
+        "us": "wɪrd"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "very strange and unusual, unexpected, or not natural",
+      "zh": "怪异的；不寻常的；出乎意料的；超自然的"
+    },
+    {
+      "id": "30-086",
+      "word": "whereas",
+      "start": 150.4,
+      "end": 151.78,
+      "ipa": {
+        "uk": "weərˈæz",
+        "us": "werˈæz"
+      },
+      "pos": [
+        "conjunction"
+      ],
+      "en": "compared with the fact that; but",
+      "zh": "尽管；但是；却"
+    },
+    {
+      "id": "30-087",
+      "word": "whereby",
+      "start": 152.28,
+      "end": 153.39,
+      "ipa": {
+        "uk": "weəˈbaɪ",
+        "us": "werˈbaɪ"
+      },
+      "pos": [
+        "adverb",
+        "conjunction"
+      ],
+      "en": "by which way or method; in which, or with which",
+      "zh": "由此；从而；借以；在…的情况下；处于…的位置"
+    },
+    {
+      "id": "30-088",
+      "word": "whirl",
+      "start": 153.89,
+      "end": 154.61,
+      "ipa": {
+        "uk": "wɜːl",
+        "us": "wɝːl"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to (cause something to) turn around in circles; a continuous and exciting period of activity; the action of turning around in circles or something that turns around in circles",
+      "zh": "（使…）旋转；（使…）回旋转；接连不断的某种活动；旋转；回旋"
+    },
+    {
+      "id": "30-089",
+      "word": "widespread",
+      "start": 155.11,
+      "end": 156.23,
+      "ipa": {
+        "uk": "ˌwaɪdˈspred",
+        "us": "ˌwaɪdˈspred"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "existing or happening in many places and/or among many people",
+      "zh": "广泛的；普遍的；遍布的"
+    },
+    {
+      "id": "30-090",
+      "word": "willful",
+      "start": 156.73,
+      "end": 157.75,
+      "ipa": {
+        "uk": "ˈwɪlfəl",
+        "us": "ˈwɪlfəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "(of something bad) done intentionally or (of a person) determined to do exactly as you want, even if you know it is wrong",
+      "zh": "故意的；任性的；固执的"
+    },
+    {
+      "id": "30-091",
+      "word": "withdraw",
+      "start": 158.25,
+      "end": 159.17,
+      "ipa": {
+        "uk": "wɪðˈdrɔː",
+        "us": "wɪðˈdrɑː"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to take or move out or back, or to remove; to stop talking to other people and start thinking thoughts that are not related to what is happening around you",
+      "zh": "抽回；取回；提取；撤回；撤离；退出"
+    },
+    {
+      "id": "30-092",
+      "word": "withhold",
+      "start": 159.67,
+      "end": 160.97,
+      "ipa": {
+        "uk": "wɪðˈhəʊld",
+        "us": "wɪðˈhoʊld"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to refuse to give something or to keep back something",
+      "zh": "拒绝给与；扣留"
+    },
+    {
+      "id": "30-105",
+      "word": "witness",
+      "start": 161.47,
+      "end": 162.86,
+      "ipa": {
+        "uk": "ˈwɪtnəs",
+        "us": "ˈwɪtnəs"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a person who sees an event happening, especially a crime or an accident; to see something happen; someone who is asked to be present at a particular event and sign their name in order to prove that things have been done correctly",
+      "zh": "（尤指犯罪或事故的）目击者；看到；目睹；见证人；连署人；目击"
+    },
+    {
+      "id": "30-093",
+      "word": "workshop",
+      "start": 163.36,
+      "end": 165.22,
+      "ipa": {
+        "uk": "ˈwɜːkʃɒp",
+        "us": "ˈwɝːkʃɑːp"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a room or building where things are made or repaired using machines and/or tools; a meeting of people to discuss and/or perform practical work in a subject or activity; to prepare a play for being shown in a theatre by discussing and working on different versions of it",
+      "zh": "车间；厂房；作坊；专题讨论会；研讨会；（正式演出前）预演（常伴有讨论、对不同版本的修改等）"
+    },
+    {
+      "id": "30-094",
+      "word": "worthwhile",
+      "start": 165.72,
+      "end": 166.87,
+      "ipa": {
+        "uk": "ˌwɜːθˈwaɪl",
+        "us": "ˌwɝːθˈwaɪl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "useful, important, or good enough to be a suitable reward for the money or time spent or the effort made",
+      "zh": "值得的；值得花钱（或时间、精力）的"
+    },
+    {
+      "id": "30-095",
+      "word": "worthy",
+      "start": 167.37,
+      "end": 168.21,
+      "ipa": {
+        "uk": "ˈwɜːði",
+        "us": "ˈwɝːði"
+      },
+      "pos": [
+        "adjective",
+        "noun",
+        "suffix"
+      ],
+      "en": "deserving respect, admiration, or support; deserving to be given attention, noticed, etc.; Something that is worthy is not very interesting but should be admired for its good and useful qualities.",
+      "zh": "值得尊敬的；值得钦佩的；值得支持的；值得注意的；有内在价值（但乏味）的；（尤指小城镇中的）要人"
+    },
+    {
+      "id": "30-096",
+      "word": "wreck",
+      "start": 168.71,
+      "end": 169.77,
+      "ipa": {
+        "uk": "rek",
+        "us": "rek"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to destroy or badly damage something; to spoil something completely; a vehicle or ship that has been destroyed or badly damaged",
+      "zh": "破坏；毁坏；毁掉；完全破坏；严重损毁的交通工具；沉船"
+    },
+    {
+      "id": "30-097",
+      "word": "wrench",
+      "start": 170.27,
+      "end": 171.16,
+      "ipa": {
+        "uk": "rentʃ",
+        "us": "rentʃ"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to pull and twist something suddenly or violently away from its position; to twist part of your body badly, such as your arm or leg, and injure it; to suddenly take someone from people they love, causing them great unhappiness",
+      "zh": "猛拉；猛扭；猛扯；扭伤（身体部位）；夺走（某人）；拆散"
+    },
+    {
+      "id": "30-098",
+      "word": "wrestle",
+      "start": 171.66,
+      "end": 172.76,
+      "ipa": {
+        "uk": "ˈresəl",
+        "us": "ˈresəl"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to fight with someone (especially as a sport) by holding them and trying to throw them to the ground",
+      "zh": "（尤指作为运动）（与…）摔跤；角力；（将…）摔倒"
+    },
+    {
+      "id": "30-106",
+      "word": "wretched",
+      "start": 173.26,
+      "end": 174.36,
+      "ipa": {
+        "uk": "ˈretʃɪd",
+        "us": "ˈretʃɪd"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "unpleasant or of low quality; very ill or very unhappy; used to express anger when something annoying happens",
+      "zh": "苦恼的；不幸的；质量差的；病得厉害的；不愉快的；（表示憎恶）讨厌的"
+    },
+    {
+      "id": "30-099",
+      "word": "wrinkle",
+      "start": 174.86,
+      "end": 175.91,
+      "ipa": {
+        "uk": "ˈrɪŋkəl",
+        "us": "ˈrɪŋkəl"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a small line in the skin caused by old age; a small line or fold in cloth; a problem, usually a small one",
+      "zh": "（年老时皮肤上的）皱纹；（布料上的）褶皱；小问题；小麻烦；（使）起皱纹；（使）起褶皱"
+    },
+    {
+      "id": "30-100",
+      "word": "yacht",
+      "start": 176.41,
+      "end": 177.78,
+      "ipa": {
+        "uk": "jɒt",
+        "us": "jɑːt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a boat with sails and sometimes an engine, used for either racing or travelling on for pleasure",
+      "zh": "帆船；快艇；游艇"
+    },
+    {
+      "id": "30-101",
+      "word": "yell",
+      "start": 178.28,
+      "end": 179.73,
+      "ipa": {
+        "uk": "jel",
+        "us": "jel"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to shout something or make a loud noise, usually when you are angry, in pain, or excited",
+      "zh": "（通常指生气、疼痛或激动时）叫喊；吼叫（着说）"
+    },
+    {
+      "id": "30-102",
+      "word": "yield",
+      "start": 180.23,
+      "end": 181.63,
+      "ipa": {
+        "uk": "jiːld",
+        "us": "jiːld"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to supply or produce something positive such as a profit, an amount of food or information; to give up the control of or responsibility for something, often because you have been forced to; to bend or break under pressure",
+      "zh": "产生；出产；得出；（常指被迫）放弃；让出；（受压）弯曲"
+    },
+    {
+      "id": "30-103",
+      "word": "yoke",
+      "start": 182.13,
+      "end": 182.91,
+      "ipa": {
+        "uk": "jəʊk",
+        "us": "joʊk"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a wooden bar that is fastened over the necks of two animals, especially cattle, and connected to the vehicle or load that they are pulling; a fitted part of a piece of clothing, especially a strip that goes around the shoulders or waist, to which is sewn a looser piece of material; something that connects two things or people, usually in a way that unfairly limits freedom",
+      "zh": "轭；（尤指）牛轭；上衣抵肩；裙腰；纽带；联结"
+    }
+  ],
+  "retired": []
+}

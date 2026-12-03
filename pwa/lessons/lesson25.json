@@ -1,0 +1,1616 @@
+{
+  "lesson": 25,
+  "title": "Lesson 25",
+  "audio": "lesson25.mp3",
+  "duration": 206.24,
+  "words": [
+    {
+      "id": "25-001",
+      "word": "reclaim",
+      "start": 0.0,
+      "end": 1.31,
+      "ipa": {
+        "uk": "rɪˈkleɪm",
+        "us": "rɪˈkleɪm"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to take back something that was yours; to make land, such as desert or areas covered by water, suitable for farming or building; to treat waste materials in order to get useful materials, such as glass or paper, that can be used again",
+      "zh": "取回；拿回；收回；（对土地等）开垦；开拓；改造"
+    },
+    {
+      "id": "25-002",
+      "word": "recognition",
+      "start": 1.81,
+      "end": 3.55,
+      "ipa": {
+        "uk": "ˌrekəɡˈnɪʃən",
+        "us": "ˌrekəɡˈnɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "agreement that something is true or legal; If you are given recognition, people show admiration and respect for your achievements.; the fact of knowing someone or something because you have seen or heard him or her or experienced it before",
+      "zh": "承认；认可；接受；赏识；赞赏；表彰"
+    },
+    {
+      "id": "25-003",
+      "word": "reconcile",
+      "start": 4.05,
+      "end": 5.62,
+      "ipa": {
+        "uk": "ˈrekənsaɪl",
+        "us": "ˈrekənsaɪl"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to find a way in which two situations or beliefs that are opposed to each other can agree and exist together; When two people are reconciled, they become friendly again after they have argued",
+      "zh": "调和；调解；使一致"
+    },
+    {
+      "id": "25-004",
+      "word": "reconciliation",
+      "start": 6.12,
+      "end": 7.88,
+      "ipa": {
+        "uk": "ˌrekənˌsɪliˈeɪʃən",
+        "us": "ˌrekənˌsɪliˈeɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a situation in which two people or groups of people become friendly again after they have argued; the process of making two opposite beliefs, ideas, or situations agree",
+      "zh": "和解；和好；修好；调和；和谐；一致"
+    },
+    {
+      "id": "25-005",
+      "word": "recover",
+      "start": 8.38,
+      "end": 9.59,
+      "ipa": {
+        "uk": "rɪˈkʌvər",
+        "us": "rɪˈkʌvɚ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to become completely well again after an illness or injury; to become successful or normal again after being damaged or having problems; to get back something lost or spent",
+      "zh": "（在疾病或受伤之后）完全恢复健康；（在被破坏或出现问题之后）恢复正常；再获成功；失而复得；重新得到"
+    },
+    {
+      "id": "25-006",
+      "word": "recovery",
+      "start": 10.09,
+      "end": 11.31,
+      "ipa": {
+        "uk": "rɪˈkʌvəri",
+        "us": "rɪˈkʌvɚi"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the process of becoming well again after an illness or injury; the process of becoming successful or normal again after problems; the process of getting something back",
+      "zh": "（在疾病或受伤之后）恢复健康；（在出现问题之后）再获成功；恢复正常；寻回；找回；追回"
+    },
+    {
+      "id": "25-007",
+      "word": "recreation",
+      "start": 11.81,
+      "end": 13.52,
+      "ipa": {
+        "uk": "ˌrekriˈeɪʃən",
+        "us": "ˌrekriˈeɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "(a way of) enjoying yourself when you are not working; the act of making something exist or happen again; something that has been made or done to be the same as something that happened or existed in the past",
+      "zh": "娱乐；消遣（方式）；再现；复制"
+    },
+    {
+      "id": "25-008",
+      "word": "recruit",
+      "start": 14.02,
+      "end": 15.23,
+      "ipa": {
+        "uk": "rɪˈkruːt",
+        "us": "rɪˈkruːt"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to persuade someone to work for a company or become a new member of an organization, especially the army; a new member of an organization, especially the army",
+      "zh": "招聘；吸收；（尤指军队）征募新兵；新成员；新来的人；（尤指）新兵"
+    },
+    {
+      "id": "25-009",
+      "word": "rectangular",
+      "start": 15.73,
+      "end": 17.19,
+      "ipa": {
+        "uk": "rekˈtæŋɡjələr",
+        "us": "rekˈtæŋɡjəlɚ"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "shaped like a rectangle",
+      "zh": "长方形的；矩形的"
+    },
+    {
+      "id": "25-010",
+      "word": "rectify",
+      "start": 17.69,
+      "end": 18.89,
+      "ipa": {
+        "uk": "ˈrektɪfaɪ",
+        "us": "ˈrektəfaɪ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to correct something or make something right; to make a substance pure; to change an electrical current from AC to DC",
+      "zh": "纠正；矫正；改正；蒸馏；整（流）；把（电流）由交流变成直流"
+    },
+    {
+      "id": "25-011",
+      "word": "recur",
+      "start": 19.39,
+      "end": 20.57,
+      "ipa": {
+        "uk": "rɪˈkɜːr",
+        "us": "rɪˈkɝː"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to happen many times or to happen again",
+      "zh": "反复出现；再次发生；重新产生"
+    },
+    {
+      "id": "25-012",
+      "word": "recycle",
+      "start": 21.07,
+      "end": 22.49,
+      "ipa": {
+        "uk": "ˌriːˈsaɪkəl",
+        "us": "ˌriːˈsaɪkəl"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to sort and collect rubbish in order to treat it and produce useful materials that can be used again; to use something again for a different purpose",
+      "zh": "分拣收集（垃圾）用于回收再用；（出于别的目的）再次利用"
+    },
+    {
+      "id": "25-013",
+      "word": "redundant",
+      "start": 22.99,
+      "end": 24.64,
+      "ipa": {
+        "uk": "rɪˈdʌndənt",
+        "us": "rɪˈdʌndənt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "(especially of a word, phrase, etc.) unnecessary because it is more than is needed; having lost your job because your employer no longer needs you",
+      "zh": "（尤指词、短语等）多余的；不需要的；累赘的；啰唆的；失业的；被解雇的"
+    },
+    {
+      "id": "25-014",
+      "word": "reel",
+      "start": 25.14,
+      "end": 26.14,
+      "ipa": {
+        "uk": "rɪəl",
+        "us": "rɪəl"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a round, wheel-shaped object on which sewing thread, fishing wire, film, etc. can be rolled, or the amount of thread, etc. stored on one of these; a fast Scottish or Irish dance, or the music for this; to walk, moving from side to side, looking like you are going to fall",
+      "zh": "卷轴；卷筒；卷盘；绕在卷轴上的线；里尔舞（一种轻快的苏格兰或爱尔兰舞蹈）；里尔舞曲"
+    },
+    {
+      "id": "25-015",
+      "word": "referee",
+      "start": 26.64,
+      "end": 27.62,
+      "ipa": {
+        "uk": "ˌrefəˈriː",
+        "us": "ˌrefəˈriː"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a person who is in charge of a sports game and who makes certain that the rules are followed; a person or organization that helps to find a fair answer to a disagreement; a person who knows you and who is willing to describe and, usually, praise you, in order to support you when you are trying to get a job, etc.",
+      "zh": "裁判；裁判员；仲裁人；调停人；（通常指给予褒扬的）证明人；介绍人"
+    },
+    {
+      "id": "25-016",
+      "word": "reference",
+      "start": 28.12,
+      "end": 29.42,
+      "ipa": {
+        "uk": "ˈrefərəns",
+        "us": "ˈrefɚəns"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a mention of something; a writer or a book, article, etc. that is mentioned in a piece of writing, showing you where particular information was found; in a business letter, a number that tells you who to speak to or where to look for more information",
+      "zh": "提到；谈到；论及；引文出处；参考书目；（商务信函中为方便查询所用的）标识"
+    },
+    {
+      "id": "25-017",
+      "word": "reflect",
+      "start": 29.92,
+      "end": 31.06,
+      "ipa": {
+        "uk": "rɪˈflekt",
+        "us": "rɪˈflekt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "If a surface reflects light, heat, sound, or an image, it sends the light, etc. back and does not absorb it.; to show, express, or be a sign of something; to think carefully, especially about possibilities and opinions",
+      "zh": "反射（光、热、声等）；反映；映出（影像）；显示；表达；深思"
+    },
+    {
+      "id": "25-018",
+      "word": "reform",
+      "start": 31.56,
+      "end": 32.95,
+      "ipa": {
+        "uk": "rɪˈfɔːm",
+        "us": "rɪˈfɔːrm"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to make an improvement, especially by changing a person's behaviour or the structure of something; an improvement, especially in a person's behaviour or in the structure of something",
+      "zh": "（尤指通过改变人的行为或事物的构造而）改革；改进；改造；（尤指人的行为或事物构造方面的）改革；改良"
+    },
+    {
+      "id": "25-019",
+      "word": "refrain",
+      "start": 33.45,
+      "end": 34.64,
+      "ipa": {
+        "uk": "rɪˈfreɪn",
+        "us": "rɪˈfreɪn"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to avoid doing or stop yourself from doing something; a short part of a song or poem that is repeated, especially between the verses (= the separate parts); a phrase that is often repeated",
+      "zh": "避免；忍住；节制；（尤指不同的节之间的）副歌；叠歌；一再重复的话"
+    },
+    {
+      "id": "25-020",
+      "word": "refresh",
+      "start": 35.14,
+      "end": 36.4,
+      "ipa": {
+        "uk": "rɪˈfreʃ",
+        "us": "rɪˈfreʃ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to make someone less hot or tired; to make the most recent information on an internet page appear, usually by clicking a button on the computer screen",
+      "zh": "使凉爽；使恢复精力；使振作精神；（通常指通过点击电脑屏幕上的按钮来）刷新；更新（网页）"
+    },
+    {
+      "id": "25-021",
+      "word": "refreshment",
+      "start": 36.9,
+      "end": 38.26,
+      "ipa": {
+        "uk": "rɪˈfreʃmənt",
+        "us": "rɪˈfreʃmənt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "(small amounts of) food and drink",
+      "zh": "茶点；点心和饮料"
+    },
+    {
+      "id": "25-022",
+      "word": "refuge",
+      "start": 38.76,
+      "end": 40.22,
+      "ipa": {
+        "uk": "ˈrefjuːdʒ",
+        "us": "ˈrefjuːdʒ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "(a place that gives) protection or shelter from danger, trouble, unhappiness, etc.",
+      "zh": "避难（所）；庇护（所）；慰藉"
+    },
+    {
+      "id": "25-023",
+      "word": "refund",
+      "start": 40.72,
+      "end": 42.08,
+      "ipa": {
+        "uk": "ˈriːfʌnd",
+        "us": "ˈriːfʌnd"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "an amount of money that is given back to you, especially because you are not happy with a product or service that you have bought; to give someone a refund",
+      "zh": "（尤指因为对购买的产品或服务不满意而追回的）退款；返还款；偿还金额；退还；退（款）；偿付"
+    },
+    {
+      "id": "25-024",
+      "word": "refusal",
+      "start": 42.58,
+      "end": 44.02,
+      "ipa": {
+        "uk": "rɪˈfjuːzəl",
+        "us": "rɪˈfjuːzəl"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the act of refusing to do or accept something",
+      "zh": "拒绝；回绝"
+    },
+    {
+      "id": "25-025",
+      "word": "refute",
+      "start": 44.52,
+      "end": 45.99,
+      "ipa": {
+        "uk": "rɪˈfjuːt",
+        "us": "rɪˈfjuːt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to say or prove that a person, statement, opinion, etc. is wrong or false",
+      "zh": "驳斥；反驳；否认…的正确性（或真实性）"
+    },
+    {
+      "id": "25-026",
+      "word": "regenerate",
+      "start": 46.49,
+      "end": 48.01,
+      "ipa": {
+        "uk": "rɪˈdʒenəreɪt",
+        "us": "rɪˈdʒenəreɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to improve a place or system, especially by making it more active or successful; to grow again",
+      "zh": "（尤指通过使得更加活跃或成功而）革新；重建；复兴；（使）再生"
+    },
+    {
+      "id": "25-027",
+      "word": "regime",
+      "start": 48.51,
+      "end": 49.84,
+      "ipa": {
+        "uk": "reɪˈʒiːm",
+        "us": "reɪˈʒiːm"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a particular government or a system or method of government; a particular way of operating or organizing a business, etc.; a regimen formal",
+      "zh": "政府；政权；政体；组织方法；管理体制；体系"
+    },
+    {
+      "id": "25-028",
+      "word": "regiment",
+      "start": 50.34,
+      "end": 51.72,
+      "ipa": {
+        "uk": "ˈredʒɪmənt",
+        "us": "ˈredʒəmənt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a large group of soldiers, or (more generally) any large number of things or people",
+      "zh": "（军队的）团；大批；大群（事物或人）"
+    },
+    {
+      "id": "25-029",
+      "word": "region",
+      "start": 52.22,
+      "end": 53.49,
+      "ipa": {
+        "uk": "ˈriːdʒən",
+        "us": "ˈriːdʒən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a particular area or part of the world, or any of the large official areas into which a country is divided; an area of a country, especially one that has a particular characteristic or is known for something; a particular part of someone's body",
+      "zh": "区域；地区；（国家的）行政区；（一个国家内）有…特色；以…知名的地区；（身体）部位"
+    },
+    {
+      "id": "25-030",
+      "word": "register",
+      "start": 53.99,
+      "end": 55.17,
+      "ipa": {
+        "uk": "ˈredʒɪstər",
+        "us": "ˈredʒəstɚ"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to put information, especially your name, into an official list or record; to record, show, or express something; If something registers, someone realizes it and if someone registers something, they realize it.",
+      "zh": "（尤指把姓名）登记；注册；记录；显示；指示；表达"
+    },
+    {
+      "id": "25-031",
+      "word": "regulation",
+      "start": 55.67,
+      "end": 57.2,
+      "ipa": {
+        "uk": "ˌreɡjəˈleɪʃən",
+        "us": "ˌreɡjəˈleɪʃən"
+      },
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "en": "an official rule or the act of controlling something; according to the rules or the usual way of doing things",
+      "zh": "规则；条例；法规；控制；管理；一般的"
+    },
+    {
+      "id": "25-032",
+      "word": "rehearsal",
+      "start": 57.7,
+      "end": 58.79,
+      "ipa": {
+        "uk": "rəˈhɜːsəl",
+        "us": "rəˈhɝːsəl"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a time when all the people involved in a play, dance, etc. practise in order to prepare for a performance",
+      "zh": "排练；排演；彩排"
+    },
+    {
+      "id": "25-033",
+      "word": "reign",
+      "start": 59.29,
+      "end": 60.48,
+      "ipa": {
+        "uk": "reɪn",
+        "us": "reɪn"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to be the king or queen of a country; to be the main feeling or quality in a situation or person; the period of time when a king or queen rules a country",
+      "zh": "为王；为君；当政；统治；主宰；起支配作用"
+    },
+    {
+      "id": "25-034",
+      "word": "rein",
+      "start": 60.98,
+      "end": 62.31,
+      "ipa": {
+        "uk": "reɪn",
+        "us": "reɪn"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a long, thin piece of material, especially leather, that helps you to control and direct a horse; a strap that is put around a small child's body or wrist and held at the other end by an adult so that the adult can stop the child running away",
+      "zh": "（尤指皮质的）缰绳；（领幼儿走路时防止其走失的）安全绳套；保护带"
+    },
+    {
+      "id": "25-035",
+      "word": "reinforce",
+      "start": 62.81,
+      "end": 64.39,
+      "ipa": {
+        "uk": "ˌriːɪnˈfɔːs",
+        "us": "ˌriːɪnˈfɔːrs"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to make something stronger; If something reinforces an idea or opinion, it provides more proof or support for it and makes it seem true.; to provide an army with more soldiers or weapons to make it stronger",
+      "zh": "加固；使更结实；强化；加深；进一步证实（观点、看法等）；增援"
+    },
+    {
+      "id": "25-036",
+      "word": "reject",
+      "start": 64.89,
+      "end": 66.42,
+      "ipa": {
+        "uk": "rɪˈdʒekt",
+        "us": "rɪˈdʒekt"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to refuse to accept, use, or believe something or someone; to not give someone the love and attention they want and are expecting from you; If your body rejects an organ that has been put in during a medical operation, it fails to accept it and tries to attack and destroy it.",
+      "zh": "拒绝接受；拒收；不录用；不相信；拒绝…的求爱；嫌弃"
+    },
+    {
+      "id": "25-037",
+      "word": "reject",
+      "start": 66.92,
+      "end": 68.58,
+      "ipa": {
+        "uk": "ˈriːdʒekt",
+        "us": "ˈriːdʒekt"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to refuse to accept, use, or believe something or someone; to not give someone the love and attention they want and are expecting from you; If your body rejects an organ that has been put in during a medical operation, it fails to accept it and tries to attack and destroy it.",
+      "zh": "拒绝接受；拒收；不录用；不相信；拒绝…的求爱；嫌弃"
+    },
+    {
+      "id": "25-038",
+      "word": "rejection",
+      "start": 69.08,
+      "end": 70.49,
+      "ipa": {
+        "uk": "rɪˈdʒekʃən",
+        "us": "rɪˈdʒekʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the act of refusing to accept, use, or believe someone or something; a letter, etc. that tells you that you have not been successful in getting a job, a place on a course of study, etc.; the act of not giving someone the love and attention they want and expect",
+      "zh": "拒绝；拒收；摈弃；拒绝相信；（工作或课程申请等的）拒绝信；拒绝（给予爱和关怀）"
+    },
+    {
+      "id": "25-039",
+      "word": "rejoice",
+      "start": 70.99,
+      "end": 72.53,
+      "ipa": {
+        "uk": "rɪˈdʒɔɪs",
+        "us": "rɪˈdʒɔɪs"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to feel or show great happiness about something",
+      "zh": "非常高兴；深感欣喜；充满喜悦"
+    },
+    {
+      "id": "25-040",
+      "word": "relative",
+      "start": 73.03,
+      "end": 74.56,
+      "ipa": {
+        "uk": "ˈrelətɪv",
+        "us": "ˈrelət̬ɪv"
+      },
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "en": "a member of your family; being judged or measured in comparison with something else; true to a particular degree when compared with other things",
+      "zh": "亲戚；亲属；相比较而言的；比较的；相对的；相比之下有的"
+    },
+    {
+      "id": "25-041",
+      "word": "relay",
+      "start": 75.06,
+      "end": 76.15,
+      "ipa": {
+        "uk": "ˌrɪˈleɪ",
+        "us": "ˌrɪˈleɪ"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to repeat something you have heard, or to broadcast a signal, message, or programme on television or radio; a group of people who continue an activity that others from the same team or organization have been doing previously; a running or swimming race between two or more teams in which each person in the team runs or swims part of the race",
+      "zh": "传达；转发；播放；转播；接替的一组人；轮换的一队人"
+    },
+    {
+      "id": "25-042",
+      "word": "release",
+      "start": 76.65,
+      "end": 77.62,
+      "ipa": {
+        "uk": "rɪˈliːs",
+        "us": "rɪˈliːs"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to give freedom or free movement to someone or something; to move a device from a fixed position to allow it to move freely; to fire a bomb or a missile (= flying weapon), or to allow it to fall",
+      "zh": "释放；放走；放开；松开；拉开；发射"
+    },
+    {
+      "id": "25-043",
+      "word": "relegate",
+      "start": 78.12,
+      "end": 79.31,
+      "ipa": {
+        "uk": "ˈrelɪɡeɪt",
+        "us": "ˈreləɡeɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to put someone or something into a lower or less important rank or position; If a football team is relegated, it is moved down to a lower division.",
+      "zh": "贬职；使降级；降低…的地位；使（足球队）降级"
+    },
+    {
+      "id": "25-044",
+      "word": "relevant",
+      "start": 79.81,
+      "end": 81.11,
+      "ipa": {
+        "uk": "ˈreləvənt",
+        "us": "ˈreləvənt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "connected with what is happening or being discussed; correct or suitable for a particular purpose",
+      "zh": "有关的；相关联的；切题的；正确的；适宜的"
+    },
+    {
+      "id": "25-045",
+      "word": "reliable",
+      "start": 81.61,
+      "end": 82.95,
+      "ipa": {
+        "uk": "rɪˈlaɪəbəl",
+        "us": "rɪˈlaɪəbəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "Someone or something that is reliable can be trusted or believed because he, she, or it works or behaves well in the way you expect.",
+      "zh": "可信赖的；可靠的；真实可信的"
+    },
+    {
+      "id": "25-046",
+      "word": "reliance",
+      "start": 83.45,
+      "end": 84.76,
+      "ipa": {
+        "uk": "rɪˈlaɪəns",
+        "us": "rɪˈlaɪəns"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the state of depending on or trusting in something or someone",
+      "zh": "依赖；依靠；信任；信赖"
+    },
+    {
+      "id": "25-047",
+      "word": "relief",
+      "start": 85.26,
+      "end": 86.55,
+      "ipa": {
+        "uk": "rɪˈliːf",
+        "us": "rɪˈliːf"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a feeling of happiness that something unpleasant has not happened or has ended; food, money, or services that provide help for people in need; a method of raising shapes above a flat surface so that they appear to stand out slightly from it",
+      "zh": "（不快过后的）宽慰；宽心；轻松；解脱；救济；救济品"
+    },
+    {
+      "id": "25-048",
+      "word": "relief",
+      "start": 87.05,
+      "end": 88.41,
+      "ipa": {
+        "uk": "rɪˈliːf",
+        "us": "rɪˈliːf"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a feeling of happiness that something unpleasant has not happened or has ended; food, money, or services that provide help for people in need; a method of raising shapes above a flat surface so that they appear to stand out slightly from it",
+      "zh": "（不快过后的）宽慰；宽心；轻松；解脱；救济；救济品"
+    },
+    {
+      "id": "25-049",
+      "word": "religion",
+      "start": 88.91,
+      "end": 90.14,
+      "ipa": {
+        "uk": "rɪˈlɪdʒən",
+        "us": "rɪˈlɪdʒən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the belief in and worship of a god or gods, or any such system of belief and worship; an activity that someone is extremely enthusiastic about and does regularly",
+      "zh": "宗教信仰；宗教；痴迷的活动；极爱好的活动"
+    },
+    {
+      "id": "25-050",
+      "word": "religious",
+      "start": 90.64,
+      "end": 91.81,
+      "ipa": {
+        "uk": "rɪˈlɪdʒəs",
+        "us": "rɪˈlɪdʒəs"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "relating to religion; having a strong belief in a god or gods",
+      "zh": "宗教的；宗教上的；笃信宗教的；虔诚的"
+    },
+    {
+      "id": "25-051",
+      "word": "relish",
+      "start": 92.31,
+      "end": 93.3,
+      "ipa": {
+        "uk": "ˈrelɪʃ",
+        "us": "ˈrelɪʃ"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to like or enjoy something; If you relish the idea or thought of something, you feel pleasure that it is going to happen.; a type of sauce that is eaten with food to add flavour to it",
+      "zh": "享受；喜欢；期盼；憧憬；指望；佐料"
+    },
+    {
+      "id": "25-052",
+      "word": "reluctance",
+      "start": 93.8,
+      "end": 95.27,
+      "ipa": {
+        "uk": "rɪˈlʌktəns",
+        "us": "rɪˈlʌktəns"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an unwillingness to do something",
+      "zh": "勉强；不情愿"
+    },
+    {
+      "id": "25-053",
+      "word": "reluctant",
+      "start": 95.77,
+      "end": 97.15,
+      "ipa": {
+        "uk": "rɪˈlʌktənt",
+        "us": "rɪˈlʌktənt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "not willing to do something and therefore slow to do it",
+      "zh": "勉强的；不情愿的"
+    },
+    {
+      "id": "25-054",
+      "word": "rely",
+      "start": 97.65,
+      "end": 99.11,
+      "ipa": {
+        "uk": "rɪˈlaɪ",
+        "us": "rɪˈlaɪ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to need a particular thing or the help and support of someone or something in order to continue, to work correctly, or to succeed; to trust someone or something or to expect him, her, or it to behave in a particular way",
+      "zh": "依赖；依靠；依仗；信赖；信任；指望"
+    },
+    {
+      "id": "25-055",
+      "word": "remain",
+      "start": 99.61,
+      "end": 101.45,
+      "ipa": {
+        "uk": "rɪˈmeɪn",
+        "us": "rɪˈmeɪn"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to stay in the same place or in the same condition; to continue to exist when other parts or other things no longer exist",
+      "zh": "停留；留下；保持不变；仍然是；剩余；余留"
+    },
+    {
+      "id": "25-056",
+      "word": "remainder",
+      "start": 101.95,
+      "end": 103.32,
+      "ipa": {
+        "uk": "rɪˈmeɪndər",
+        "us": "rɪˈmeɪndɚ"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "the part of something that is left after the other parts have gone, been used, or been taken away; in mathematics, the amount that is left when one number cannot be exactly divided by another; to sell a book cheaply because it has not sold well and no more copies of it will be produced",
+      "zh": "剩余部分；其余；剩余物；差数；余数；削价出售（滞销或剩余的图书）"
+    },
+    {
+      "id": "25-057",
+      "word": "remedy",
+      "start": 103.82,
+      "end": 105.24,
+      "ipa": {
+        "uk": "ˈremədi",
+        "us": "ˈremədi"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a successful way of curing an illness or dealing with a problem or difficulty; a way of solving a problem or ordering someone to make a payment for harm or damage they have caused, using a decision made in a law court; to do something to correct or improve something that is wrong",
+      "zh": "疗法；治疗；补救（办法）；纠正（办法）；补救；纠正"
+    },
+    {
+      "id": "25-058",
+      "word": "remnant",
+      "start": 105.74,
+      "end": 106.83,
+      "ipa": {
+        "uk": "ˈremnənt",
+        "us": "ˈremnənt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a small piece or amount of something that is left from a larger original piece or amount",
+      "zh": "残余（部分）；剩余（部分）；零头；零料"
+    },
+    {
+      "id": "25-059",
+      "word": "remote",
+      "start": 107.33,
+      "end": 108.68,
+      "ipa": {
+        "uk": "rɪˈməʊt",
+        "us": "rɪˈmoʊt"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "far away in distance; A remote area, house, or village is a long way from any towns or cities.; remote computer systems are available to users in another part of a building or in another place, for example through a network",
+      "zh": "远的；遥远的；久远的；关系疏远的；边远的；偏僻的"
+    },
+    {
+      "id": "25-060",
+      "word": "renaissance",
+      "start": 109.18,
+      "end": 110.51,
+      "ipa": {
+        "uk": "rəˈneɪsəns",
+        "us": "ˈrenəsɑːns"
+      },
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "en": "a new growth of activity or interest in something, especially art, literature, or music; the period of new growth of interest and activity in the areas of art, literature, and ideas in Europe during the 15th and 16th centuries; from or relating to the period when there was a new increase in interest and activity in art, literature, and ideas in Europe during the 15th and 16th centuries",
+      "zh": "（尤指艺术、文学或音乐的）复兴；（15和16世纪时欧洲；尤指意大利北部的）文艺复兴；文艺复兴时期；文艺复兴的"
+    },
+    {
+      "id": "25-061",
+      "word": "render",
+      "start": 111.01,
+      "end": 111.82,
+      "ipa": {
+        "uk": "ˈrendər",
+        "us": "ˈrendɚ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to cause someone or something to be in a particular state; to change words into a different language or form; to give something such as a service, a personal opinion or expression, or a performance of a song or poem, etc. to people",
+      "zh": "使成为；使变得；使处于某种状态；翻译；把…译成；给予"
+    },
+    {
+      "id": "25-062",
+      "word": "repay",
+      "start": 112.32,
+      "end": 113.61,
+      "ipa": {
+        "uk": "rɪˈpeɪ",
+        "us": "rɪˈpeɪ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to pay back or to reward someone or something",
+      "zh": "付还；偿还；酬报；报答"
+    },
+    {
+      "id": "25-063",
+      "word": "repel",
+      "start": 114.11,
+      "end": 115.49,
+      "ipa": {
+        "uk": "rɪˈpel",
+        "us": "rɪˈpel"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to force someone or something to stop moving towards you or attacking you; to have a magnetic field that pushes away something with a similar magnetic field; People or things that repel you make you feel strongly that you do not want to be near, see, or think about them",
+      "zh": "驱逐；逐回；击退；抗御；排斥；相斥"
+    },
+    {
+      "id": "25-064",
+      "word": "repetitive",
+      "start": 115.99,
+      "end": 117.7,
+      "ipa": {
+        "uk": "rɪˈpetətɪv",
+        "us": "rɪˈpet̬ət̬ɪv"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "involving doing or saying the same thing several times, especially in a way that is boring",
+      "zh": "（尤指以乏味的方式）重复的；反复的"
+    },
+    {
+      "id": "25-065",
+      "word": "represent",
+      "start": 118.2,
+      "end": 120.47,
+      "ipa": {
+        "uk": "ˌreprɪˈzent",
+        "us": "ˌreprɪˈzent"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to speak, act, or be present officially for another person or people; to be the Member of Parliament, or of Congress, etc. for a particular area; to be the person from a country, school, etc. that is in a competition",
+      "zh": "作为…的代表（或代理人）；作为…的代言人；（在议会或国会中等）代表某一地区；代表（国家；学校等参加比赛）"
+    },
+    {
+      "id": "25-066",
+      "word": "repression",
+      "start": 120.97,
+      "end": 122.44,
+      "ipa": {
+        "uk": "rɪˈpreʃən",
+        "us": "rɪˈpreʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the use of force or violence to control a group of people; the process and effect of keeping particular thoughts and wishes out of your conscious mind in order to defend or protect it",
+      "zh": "（尤指通过武力进行的）镇压；压制；压抑；抑制"
+    },
+    {
+      "id": "25-067",
+      "word": "reproach",
+      "start": 122.94,
+      "end": 124.76,
+      "ipa": {
+        "uk": "rɪˈprəʊtʃ",
+        "us": "rɪˈproʊtʃ"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to criticize someone, especially for not being successful or not doing what is expected; something that you say or do to criticize someone, especially for not being successful or for not doing what is expected",
+      "zh": "（尤指因为某人没成功或没达到预期目标而）责备；责怪；批评"
+    },
+    {
+      "id": "25-068",
+      "word": "reputation",
+      "start": 125.26,
+      "end": 126.91,
+      "ipa": {
+        "uk": "ˌrepjəˈteɪʃən",
+        "us": "ˌrepjəˈteɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the opinion that people in general have about someone or something, or how much respect or admiration someone or something receives, based on past behaviour or character",
+      "zh": "名誉；声望；名望"
+    },
+    {
+      "id": "25-069",
+      "word": "resemblance",
+      "start": 127.41,
+      "end": 128.64,
+      "ipa": {
+        "uk": "rɪˈzembləns",
+        "us": "rɪˈzembləns"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the fact that two people or things look like each other or are similar in some other way",
+      "zh": "相似；形似；相貌相似"
+    },
+    {
+      "id": "25-070",
+      "word": "resent",
+      "start": 129.14,
+      "end": 130.81,
+      "ipa": {
+        "uk": "rɪˈzent",
+        "us": "rɪˈzent"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to feel angry because you have been forced to accept someone or something that you do not like",
+      "zh": "感到愤恨；不满；憎恶"
+    },
+    {
+      "id": "25-071",
+      "word": "reservation",
+      "start": 131.31,
+      "end": 133.09,
+      "ipa": {
+        "uk": "ˌrezəˈveɪʃən",
+        "us": "ˌrezɚˈveɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an arrangement in which something such as a seat on an aircraft or a table at a restaurant is kept for you; an area of land made available for a particular group of people to live in; an area of land in which wild animals are protected",
+      "zh": "预订；预约；居留地；保留地；野生动物保护区；自然保护区"
+    },
+    {
+      "id": "25-072",
+      "word": "reserve",
+      "start": 133.59,
+      "end": 134.94,
+      "ipa": {
+        "uk": "rɪˈzɜːv",
+        "us": "rɪˈzɝːv"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to keep something for a particular purpose or time; If you reserve something such as a seat on an aircraft or a table at a restaurant, you arrange for it to be kept for your use.; the habit of not showing your feelings or thoughts",
+      "zh": "把…专门留给；把…留作；保留；预订；预约；拘谨"
+    },
+    {
+      "id": "25-073",
+      "word": "reside",
+      "start": 135.44,
+      "end": 136.37,
+      "ipa": {
+        "uk": "rɪˈzaɪd",
+        "us": "rɪˈzaɪd"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to live, have your home, or stay in a place",
+      "zh": "居住；定居"
+    },
+    {
+      "id": "25-074",
+      "word": "resident",
+      "start": 136.87,
+      "end": 138.21,
+      "ipa": {
+        "uk": "ˈrezɪdənt",
+        "us": "ˈrezədənt"
+      },
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "en": "a person who lives or has their home in a place; a doctor who is still training, and who works in a hospital; living or staying in a place",
+      "zh": "居民；住户；（美国的）高级专科住院实习医生；居住的；定居的；居留的"
+    },
+    {
+      "id": "25-075",
+      "word": "residential",
+      "start": 138.71,
+      "end": 139.94,
+      "ipa": {
+        "uk": "ˌrezɪˈdenʃəl",
+        "us": "ˌrezəˈdenʃəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "A residential road, area, etc. has only private houses, not offices and factories.; A residential job, position, course, etc. is one for which you live at the same place where you work or study.; relating to where you live or have lived",
+      "zh": "居民区的；（为工作或学习而）在某处居住的；寄宿的；住宿在任所的；居住的；定居的"
+    },
+    {
+      "id": "25-076",
+      "word": "resign",
+      "start": 140.44,
+      "end": 142.13,
+      "ipa": {
+        "uk": "rɪˈzaɪn",
+        "us": "rɪˈzaɪn"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to give up a job or position by telling your employer that you are leaving; In the game of chess, you resign when you cannot see any way to avoid being beaten.",
+      "zh": "辞职；辞去（职务）；放弃（工作）；（在国际象棋中；当看到没有任何方法避免失败时）放弃；投子认输"
+    },
+    {
+      "id": "25-077",
+      "word": "resistant",
+      "start": 142.63,
+      "end": 143.71,
+      "ipa": {
+        "uk": "rɪˈzɪstənt",
+        "us": "rɪˈzɪstənt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "not wanting to accept something, especially changes or new ideas; not harmed or affected by something",
+      "zh": "（尤指对变化和新思想）抵制的；阻止的；抗拒的；对…有抵抗能力的；抵抗…的；耐…的"
+    },
+    {
+      "id": "25-078",
+      "word": "resolve",
+      "start": 144.21,
+      "end": 145.51,
+      "ipa": {
+        "uk": "rɪˈzɒlv",
+        "us": "rɪˈzɑːlv"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to solve or end a problem or difficulty; to make a decision formally or with determination; strong determination",
+      "zh": "解决；解除；消除；决定；决心；决意"
+    },
+    {
+      "id": "25-079",
+      "word": "resort",
+      "start": 146.01,
+      "end": 147.73,
+      "ipa": {
+        "uk": "rɪˈzɔːt",
+        "us": "rɪˈzɔːrt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a place where many people go for rest, sport, or another stated purpose; the fact that you have to do something because there is no other way of achieving something",
+      "zh": "度假胜地；旅游胜地；诉诸；凭借；采用"
+    },
+    {
+      "id": "25-080",
+      "word": "respective",
+      "start": 148.23,
+      "end": 149.7,
+      "ipa": {
+        "uk": "rɪˈspektɪv",
+        "us": "rɪˈspektɪv"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "relating or belonging to each of the separate people or things you have just mentioned",
+      "zh": "各自的；各个的；分别的"
+    },
+    {
+      "id": "25-081",
+      "word": "respond",
+      "start": 150.2,
+      "end": 151.34,
+      "ipa": {
+        "uk": "rɪˈspɒnd",
+        "us": "rɪˈspɑːnd"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to say or do something as a reaction to something that has been said or done; If diseases or patients respond to treatment, the treatment begins to cure them",
+      "zh": "回答；作答；回应；作出反应"
+    },
+    {
+      "id": "25-082",
+      "word": "response",
+      "start": 151.84,
+      "end": 154.88,
+      "ipa": {
+        "uk": "rɪˈspɒns",
+        "us": "rɪˈspɑːns"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an answer or reaction; any of the parts sung or said, in some religious ceremonies, by the people in answer to the parts said or sung by the priest",
+      "zh": "回答；回应；反应；（宗教礼拜仪式中会众对牧师的）唱和；应答"
+    },
+    {
+      "id": "25-083",
+      "word": "responsible",
+      "start": 155.38,
+      "end": 157.77,
+      "ipa": {
+        "uk": "rɪˈspɒnsəbəl",
+        "us": "rɪˈspɑːnsəbəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "to have control and authority over something or someone and the duty of taking care of it, him, or her; to be controlled by someone or something; to be the person who caused something to happen, especially something bad",
+      "zh": "负责…；掌管…；向…负责；对（尤指坏事）负责任；应对…承担责任"
+    },
+    {
+      "id": "25-084",
+      "word": "restore",
+      "start": 158.27,
+      "end": 160.2,
+      "ipa": {
+        "uk": "rɪˈstɔːr",
+        "us": "rɪˈstɔːr"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to return something or someone to an earlier good condition or position; If you restore a quality or ability that someone has not had for a long time, you make it possible for them to have that quality or ability again.; to bring back into use something that has been absent for a period of time",
+      "zh": "修复；使复位；使复职；使恢复；使复原；重新采用"
+    },
+    {
+      "id": "25-085",
+      "word": "restrain",
+      "start": 160.7,
+      "end": 162.63,
+      "ipa": {
+        "uk": "rɪˈstreɪn",
+        "us": "rɪˈstreɪn"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to control the actions or behaviour of someone by force, especially in order to stop them from doing something, or to limit the growth or force of something",
+      "zh": "阻止；制止；遏制"
+    },
+    {
+      "id": "25-086",
+      "word": "restraint",
+      "start": 163.13,
+      "end": 164.62,
+      "ipa": {
+        "uk": "rɪˈstreɪnt",
+        "us": "rɪˈstreɪnt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "calm and controlled behaviour; something that limits the freedom of someone or something, or that prevents something from growing or increasing; to keep a violent person in a way that prevents them from moving freely",
+      "zh": "克制；平心静气；冷静；阻止；抑制；遏制"
+    },
+    {
+      "id": "25-087",
+      "word": "restrict",
+      "start": 165.12,
+      "end": 166.22,
+      "ipa": {
+        "uk": "rɪˈstrɪkt",
+        "us": "rɪˈstrɪkt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to limit the movements or actions of someone, or to limit something and reduce its size or prevent it from increasing",
+      "zh": "限制；限定；妨碍"
+    },
+    {
+      "id": "25-088",
+      "word": "resultant",
+      "start": 166.72,
+      "end": 168.54,
+      "ipa": {
+        "uk": "rɪˈzʌltənt",
+        "us": "rɪˈzʌltənt"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "caused by the event or situation that you have just mentioned; the total when two or more vectors are added",
+      "zh": "因而发生的；作为结果的；合向量；合矢量"
+    },
+    {
+      "id": "25-089",
+      "word": "resume",
+      "start": 169.04,
+      "end": 169.95,
+      "ipa": {
+        "uk": "rɪˈzjuːm",
+        "us": "rɪˈzuːm"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "If an activity resumes, or if you resume it, it starts again after a pause.; If you resume a place or position that you have left for a period of time, you return to it.; a short statement of the important details of something",
+      "zh": "（中断后）继续；重新开始；恢复；重新回到；重返（某地或某位置）；摘要"
+    },
+    {
+      "id": "25-090",
+      "word": "retain",
+      "start": 170.45,
+      "end": 171.65,
+      "ipa": {
+        "uk": "rɪˈteɪn",
+        "us": "rɪˈteɪn"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to keep or continue to have something; If a substance retains something, such as heat or water, it continues to hold or contain it.; to get the services of a lawyer by paying them before you need them",
+      "zh": "保持；保留；保有；保存；留住；容纳"
+    },
+    {
+      "id": "25-091",
+      "word": "retention",
+      "start": 172.15,
+      "end": 173.71,
+      "ipa": {
+        "uk": "rɪˈtenʃən",
+        "us": "rɪˈtenʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the continued use, existence, or possession of something or someone",
+      "zh": "保留；保持；维持"
+    },
+    {
+      "id": "25-092",
+      "word": "retort",
+      "start": 174.21,
+      "end": 175.43,
+      "ipa": {
+        "uk": "rɪˈtɔːt",
+        "us": "rɪˈtɔːrt"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to answer someone quickly in an angry or funny way; a quick answer that is angry or funny",
+      "zh": "（愤怒或风趣地）反驳；回嘴；（愤怒或风趣的）反驳"
+    },
+    {
+      "id": "25-093",
+      "word": "retrieve",
+      "start": 175.93,
+      "end": 177.77,
+      "ipa": {
+        "uk": "rɪˈtriːv",
+        "us": "rɪˈtriːv"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to find and bring back something",
+      "zh": "找回；取回；挽回"
+    },
+    {
+      "id": "25-094",
+      "word": "retrospect",
+      "start": 178.27,
+      "end": 179.83,
+      "ipa": {
+        "uk": "ˈretrəspekt",
+        "us": "ˈretrəspekt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "thinking now about something in the past",
+      "zh": "回顾；回想"
+    },
+    {
+      "id": "25-095",
+      "word": "reunion",
+      "start": 180.33,
+      "end": 181.53,
+      "ipa": {
+        "uk": "ˌriːˈjuːnjən",
+        "us": "ˌriːˈjuːnjən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a social event for a group of people who have not seen each other for a long time; a situation when people meet again after they have not seen each other for a long time",
+      "zh": "团聚；聚会；重聚；重逢"
+    },
+    {
+      "id": "25-096",
+      "word": "reveal",
+      "start": 182.03,
+      "end": 183.86,
+      "ipa": {
+        "uk": "rɪˈviːl",
+        "us": "rɪˈviːl"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to make known or show something that is surprising or that was previously secret; to allow something to be seen that, until then, had been hidden; an occasion at the end of a television programme, etc. when something that has been hidden or kept secret until then is shown to the audience",
+      "zh": "揭露；泄露；透露；使显露；展现；显示"
+    },
+    {
+      "id": "25-097",
+      "word": "revelation",
+      "start": 184.36,
+      "end": 186.0,
+      "ipa": {
+        "uk": "ˌrevəˈleɪʃən",
+        "us": "ˌrevəˈleɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the act of making something known that was secret, or a fact that is made known; to be an extremely pleasant surprise",
+      "zh": "暴露；被揭示的真相；被揭露的内情；让人大开眼界；令人耳目一新；出乎意料地使人惊喜"
+    },
+    {
+      "id": "25-098",
+      "word": "revenge",
+      "start": 186.5,
+      "end": 187.63,
+      "ipa": {
+        "uk": "rɪˈvendʒ",
+        "us": "rɪˈvendʒ"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "harm done to someone as a punishment for harm that they have done to someone else; to harm someone as a punishment for harm that they have done to you",
+      "zh": "报复；报仇；向…报仇"
+    },
+    {
+      "id": "25-099",
+      "word": "revenue",
+      "start": 188.13,
+      "end": 189.46,
+      "ipa": {
+        "uk": "ˈrevənjuː",
+        "us": "ˈrevənuː"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the income that a government or company receives regularly",
+      "zh": "（政府的）税收；岁入；（公司的）收益"
+    },
+    {
+      "id": "25-100",
+      "word": "reverse",
+      "start": 189.96,
+      "end": 191.89,
+      "ipa": {
+        "uk": "rɪˈvɜːs",
+        "us": "rɪˈvɝːs"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to change the direction, order, position, result, etc. of something to its opposite; to drive a vehicle backwards; to make a phone call that is paid for by the person receiving it",
+      "zh": "（使）反向；（使）倒转；彻底改变；推翻；倒车；打对方付费电话"
+    },
+    {
+      "id": "25-101",
+      "word": "revolutionary",
+      "start": 192.39,
+      "end": 197.67,
+      "ipa": {
+        "uk": "ˌrevəˈluːʃənəri",
+        "us": "ˌrevəˈluːʃəneri"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "involved in or relating to a revolution; completely new and having a great effect; someone who tries to cause or take part in a revolution",
+      "zh": "革命的；革命性的；大变革的；完全创新的；革命者"
+    },
+    {
+      "id": "25-102",
+      "word": "revolve",
+      "start": 198.17,
+      "end": 199.58,
+      "ipa": {
+        "uk": "rɪˈvɒlv",
+        "us": "rɪˈvɑːlv"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to move or cause something to move around a central point or line",
+      "zh": "（使）旋转；（使）转动；（使）环绕；围绕"
+    },
+    {
+      "id": "25-103",
+      "word": "reward",
+      "start": 200.08,
+      "end": 201.58,
+      "ipa": {
+        "uk": "rɪˈwɔːd",
+        "us": "rɪˈwɔːrd"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "something given in exchange for good behaviour or good work, etc.; an amount of money given to someone who helps the police or who helps to return stolen property to its owner; to give someone a reward",
+      "zh": "报答；报偿；酬谢；奖赏；酬金；赏格"
+    },
+    {
+      "id": "25-104",
+      "word": "rhythm",
+      "start": 202.08,
+      "end": 204.45,
+      "ipa": {
+        "uk": "ˈrɪðəm",
+        "us": "ˈrɪðəm"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a strong pattern of sounds, words, or musical notes that is used in music, poetry, and dancing; a regular movement or pattern of movements; a regular pattern of change, especially one that happens in nature",
+      "zh": "（音乐、诗歌和舞蹈的）节奏；韵律；节律；规则的运动；（动作的）节奏；律动"
+    },
+    {
+      "id": "25-105",
+      "word": "ridiculous",
+      "start": 204.95,
+      "end": 206.24,
+      "ipa": {
+        "uk": "rɪˈdɪkjələs",
+        "us": "rɪˈdɪkjələs"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "stupid or unreasonable and deserving to be laughed at",
+      "zh": "愚蠢的；荒唐的；可笑的"
+    }
+  ],
+  "retired": []
+}

@@ -1,0 +1,1111 @@
+{
+  "lesson": 14,
+  "title": "Lesson 14",
+  "audio": "lesson14.mp3",
+  "duration": 127.07,
+  "words": [
+    {
+      "id": "14-001",
+      "word": "exotic",
+      "start": 0.0,
+      "end": 0.75,
+      "ipa": {
+        "uk": "ɪɡˈzɒtɪk",
+        "us": "ɪɡˈzɑːt̬ɪk"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "unusual and exciting because of coming (or seeming to come) from far away, especially a tropical country",
+      "zh": "异国风情的；外国情调的；奇异的"
+    },
+    {
+      "id": "14-002",
+      "word": "expand",
+      "start": 1.25,
+      "end": 2.7,
+      "ipa": {
+        "uk": "ɪkˈspænd",
+        "us": "ɪkˈspænd"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to increase in size, number, or importance, or to make something increase in this way",
+      "zh": "（使）（尺寸、数量或重要性）扩大；增加；（使）膨胀"
+    },
+    {
+      "id": "14-003",
+      "word": "expansion",
+      "start": 3.2,
+      "end": 4.42,
+      "ipa": {
+        "uk": "ɪkˈspænʃən",
+        "us": "ɪkˈspænʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the increase of something in size, number, or importance",
+      "zh": "（尺寸、数量或重要性的）扩大；增加；扩展"
+    },
+    {
+      "id": "14-004",
+      "word": "expectancy",
+      "start": 4.92,
+      "end": 6.35,
+      "ipa": {
+        "uk": "ɪkˈspektənsi",
+        "us": "ɪkˈspektənsi"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the feeling that something exciting or pleasant is going to happen",
+      "zh": "（对令人激动或愉快的事情的）期待；渴望；盼望"
+    },
+    {
+      "id": "14-005",
+      "word": "expedition",
+      "start": 6.85,
+      "end": 8.43,
+      "ipa": {
+        "uk": "ˌekspəˈdɪʃən",
+        "us": "ˌekspəˈdɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an organized journey for a particular purpose; the people, vehicles, animals, etc. taking part in an expedition; speed in doing something",
+      "zh": "远征；探险；考察；踏上征途的一批人（或车、动物等）；考察队；探险队"
+    },
+    {
+      "id": "14-006",
+      "word": "expel",
+      "start": 8.93,
+      "end": 10.19,
+      "ipa": {
+        "uk": "ɪkˈspel",
+        "us": "ɪkˈspel"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to force someone to leave a school, organization, or country; to force air or liquid out of something",
+      "zh": "驱逐；除名；开除；排出；喷出"
+    },
+    {
+      "id": "14-007",
+      "word": "expend",
+      "start": 10.69,
+      "end": 11.68,
+      "ipa": {
+        "uk": "ɪkˈspend",
+        "us": "ɪkˈspend"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to use or spend time, effort, or money",
+      "zh": "花费；消费；耗费（尤指时间、精力或钱）"
+    },
+    {
+      "id": "14-008",
+      "word": "expenditure",
+      "start": 12.18,
+      "end": 13.76,
+      "ipa": {
+        "uk": "ɪkˈspendɪtʃər",
+        "us": "ɪkˈspendətʃɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the total amount of money that a government or person spends; the act of using or spending energy, time, or money",
+      "zh": "（政府或个人的）全部开支；花费；（精力、时间或钱的）耗费"
+    },
+    {
+      "id": "14-009",
+      "word": "expense",
+      "start": 14.26,
+      "end": 15.53,
+      "ipa": {
+        "uk": "ɪkˈspens",
+        "us": "ɪkˈspens"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the use of money, time, or effort; something that makes you spend money; money that you spend when you are doing your job, that your employer will pay back to you",
+      "zh": "花钱；支付；耗费；花钱的东西（或缘由）；开销"
+    },
+    {
+      "id": "14-010",
+      "word": "expert",
+      "start": 16.03,
+      "end": 17.24,
+      "ipa": {
+        "uk": "ˈekspɜːt",
+        "us": "ˈekspɝːt"
+      },
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "en": "a person with a high level of knowledge or skill relating to a particular subject or activity; having or showing a lot of knowledge or skill",
+      "zh": "专家；内行；行家；专家的；内行的"
+    },
+    {
+      "id": "14-011",
+      "word": "expertise",
+      "start": 17.74,
+      "end": 19.27,
+      "ipa": {
+        "uk": "ˌekspɜːˈtiːz",
+        "us": "ˌekspɝːˈtiːz"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a high level of knowledge or skill",
+      "zh": "专门技能（知识）；专长"
+    },
+    {
+      "id": "14-012",
+      "word": "expire",
+      "start": 19.77,
+      "end": 20.83,
+      "ipa": {
+        "uk": "ɪkˈspaɪər",
+        "us": "ɪkˈspaɪr"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "If something that lasts for a fixed length of time expires, it comes to an end or stops being in use.; to die",
+      "zh": "到期；期满；结束；逝世；亡故"
+    },
+    {
+      "id": "14-013",
+      "word": "explicit",
+      "start": 21.33,
+      "end": 22.65,
+      "ipa": {
+        "uk": "ɪkˈsplɪsɪt",
+        "us": "ɪkˈsplɪsɪt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "clear and exact; showing or talking about sex or violence in a very detailed way",
+      "zh": "清楚明白的；明确的；不含糊的；（描绘性或暴力）赤裸裸的；露骨的"
+    },
+    {
+      "id": "14-014",
+      "word": "exploit",
+      "start": 23.15,
+      "end": 24.45,
+      "ipa": {
+        "uk": "ɪkˈsplɔɪt",
+        "us": "ɪkˈsplɔɪt"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to use something in a way that helps you; to use someone or something unfairly for your own advantage; something unusual, brave, or funny that someone has done",
+      "zh": "利用；开发；发挥；（出于私利）利用；剥削；不寻常的行为"
+    },
+    {
+      "id": "14-015",
+      "word": "exploit",
+      "start": 24.95,
+      "end": 26.48,
+      "ipa": {
+        "uk": "ˈeksplɔɪt",
+        "us": "ˈeksplɔɪt"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to use something in a way that helps you; to use someone or something unfairly for your own advantage; something unusual, brave, or funny that someone has done",
+      "zh": "利用；开发；发挥；（出于私利）利用；剥削；不寻常的行为"
+    },
+    {
+      "id": "14-016",
+      "word": "explore",
+      "start": 26.98,
+      "end": 28.21,
+      "ipa": {
+        "uk": "ɪkˈsplɔːr",
+        "us": "ɪkˈsplɔːr"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to search a place and discover things about it; to think about, talk about, or study something, or to experience it, in order to find out more about it",
+      "zh": "探测；勘查；探索；研究；仔细研究；探究"
+    },
+    {
+      "id": "14-017",
+      "word": "expose",
+      "start": 28.71,
+      "end": 30.07,
+      "ipa": {
+        "uk": "ɪkˈspəʊz",
+        "us": "ɪkˈspoʊz"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to remove what is covering something so that it can be seen; If a man exposes himself, he shows his sexual organs in a public place to people he does not know.; to make public something bad or dishonest",
+      "zh": "暴露；露出；使曝光；（男性由于病态心理在公共场合）裸露性器官；露阴；揭露"
+    },
+    {
+      "id": "14-018",
+      "word": "exposition",
+      "start": 30.57,
+      "end": 32.1,
+      "ipa": {
+        "uk": "ˌekspəˈzɪʃən",
+        "us": "ˌekspəˈzɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a clear and full explanation of an idea or theory; a show in which industrial goods, works of art, etc. are shown to the public",
+      "zh": "清楚详尽的解释；详细阐述；展览会；博览会；商品交易会"
+    },
+    {
+      "id": "14-019",
+      "word": "expression",
+      "start": 32.6,
+      "end": 34.05,
+      "ipa": {
+        "uk": "ɪkˈspreʃən",
+        "us": "ɪkˈspreʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the act of saying what you think or showing how you feel using words or actions; the look on someone's face, showing what they feel or think; a word or group of words used in a particular situation or by particular people",
+      "zh": "表示；表达；表露；表情；神色；词"
+    },
+    {
+      "id": "14-020",
+      "word": "exquisite",
+      "start": 34.55,
+      "end": 35.85,
+      "ipa": {
+        "uk": "ɪkˈskwɪzɪt",
+        "us": "ɪkˈskwɪzɪt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "very beautiful and delicate; used to describe feelings such as pleasure or pain that are extremely strong, or qualities that are extremely good; great",
+      "zh": "精美的；精致的；优雅的；（感觉）剧烈的；强烈的；（品质）完美的"
+    },
+    {
+      "id": "14-021",
+      "word": "extensive",
+      "start": 36.35,
+      "end": 38.04,
+      "ipa": {
+        "uk": "ɪkˈstensɪv",
+        "us": "ɪkˈstensɪv"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "covering a large area; having a great range",
+      "zh": "广阔的；大面积的；覆盖范围广的"
+    },
+    {
+      "id": "14-022",
+      "word": "extent",
+      "start": 38.54,
+      "end": 39.64,
+      "ipa": {
+        "uk": "ɪkˈstent",
+        "us": "ɪkˈstent"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "area or length; amount; the degree to which something happens or is likely to happen; so strongly that",
+      "zh": "面积；范围；长度；数量"
+    },
+    {
+      "id": "14-023",
+      "word": "external",
+      "start": 40.14,
+      "end": 41.45,
+      "ipa": {
+        "uk": "ɪkˈstɜːnəl",
+        "us": "ɪkˈstɝːnəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "of, on, for, or coming from the outside",
+      "zh": "外面的；外表的；来自外部的"
+    },
+    {
+      "id": "14-024",
+      "word": "extinct",
+      "start": 41.95,
+      "end": 43.09,
+      "ipa": {
+        "uk": "ɪkˈstɪŋkt",
+        "us": "ɪkˈstɪŋkt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "not now existing; An extinct volcano is one that is not now active (= will not explode again).",
+      "zh": "灭绝的；绝种的；消失的；（火山）死的；不活跃的"
+    },
+    {
+      "id": "14-025",
+      "word": "extinguish",
+      "start": 43.59,
+      "end": 44.93,
+      "ipa": {
+        "uk": "ɪkˈstɪŋɡwɪʃ",
+        "us": "ɪkˈstɪŋɡwɪʃ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to stop a fire or a light burning; to stop or get rid of an idea or feeling",
+      "zh": "熄灭；扑灭（火或光）；使（想法或感情）破灭；使消亡"
+    },
+    {
+      "id": "14-026",
+      "word": "extract",
+      "start": 45.43,
+      "end": 46.81,
+      "ipa": {
+        "uk": "ɪkˈstrækt",
+        "us": "ɪkˈstrækt"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to remove or take out something; to make someone give you something when they do not want to; a substance taken from a plant, flower, etc. and used especially in food or medicine",
+      "zh": "取出；拔出；提取；强索；设法获取；（尤指食物或药物的）提出物"
+    },
+    {
+      "id": "14-027",
+      "word": "extract",
+      "start": 47.31,
+      "end": 48.37,
+      "ipa": {
+        "uk": "ˈekstrækt",
+        "us": "ˈekstrækt"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to remove or take out something; to make someone give you something when they do not want to; a substance taken from a plant, flower, etc. and used especially in food or medicine",
+      "zh": "取出；拔出；提取；强索；设法获取；（尤指食物或药物的）提出物"
+    },
+    {
+      "id": "14-028",
+      "word": "extraordinary",
+      "start": 48.87,
+      "end": 51.33,
+      "ipa": {
+        "uk": "ɪkˈstrɔːdɪnəri",
+        "us": "ɪkˈstrɔːrdəneri"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "very unusual, special, unexpected, or strange; a special meeting that happens between regular meetings",
+      "zh": "非凡的；特别的；意想不到的；令人惊奇的"
+    },
+    {
+      "id": "14-029",
+      "word": "extravagant",
+      "start": 51.83,
+      "end": 53.27,
+      "ipa": {
+        "uk": "ɪkˈstrævəɡənt",
+        "us": "ɪkˈstrævəɡənt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "spending too much money, or using too much of something; extreme and unreasonable",
+      "zh": "奢侈的；铺张的；浪费的；过度的；不切实际的"
+    },
+    {
+      "id": "14-030",
+      "word": "extreme",
+      "start": 53.77,
+      "end": 55.22,
+      "ipa": {
+        "uk": "ɪkˈstriːm",
+        "us": "ɪkˈstriːm"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "very large in amount or degree; very severe or bad; Extreme beliefs and political parties are considered by most people to be unreasonable and unacceptable.",
+      "zh": "极大的；极度的；极端的；极严厉的；严重的；极糟的"
+    },
+    {
+      "id": "14-031",
+      "word": "fabric",
+      "start": 55.72,
+      "end": 56.66,
+      "ipa": {
+        "uk": "ˈfæbrɪk",
+        "us": "ˈfæbrɪk"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "cloth or material for making clothes, covering furniture, etc.; the structure or parts of something",
+      "zh": "布；织物"
+    },
+    {
+      "id": "14-032",
+      "word": "fabricate",
+      "start": 57.16,
+      "end": 58.63,
+      "ipa": {
+        "uk": "ˈfæbrɪkeɪt",
+        "us": "ˈfæbrɪkeɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to invent or produce something false in order to deceive someone",
+      "zh": "捏造；虚构；伪造"
+    },
+    {
+      "id": "14-033",
+      "word": "facet",
+      "start": 59.13,
+      "end": 60.21,
+      "ipa": {
+        "uk": "ˈfæsɪt",
+        "us": "ˈfæsət"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "one part of a subject, situation, etc. that has many parts; one of the small flat surfaces cut on a precious stone; a flat surface on a bone or tooth, either occurring naturally or caused by continued use",
+      "zh": "（问题、形势等的）方面；部分；（宝石的）琢面；小平面；（骨或牙上的）小平面"
+    },
+    {
+      "id": "14-034",
+      "word": "facilitate",
+      "start": 60.71,
+      "end": 62.13,
+      "ipa": {
+        "uk": "fəˈsɪlɪteɪt",
+        "us": "fəˈsɪləteɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to make something possible or easier",
+      "zh": "促进；促使；使便利"
+    },
+    {
+      "id": "14-035",
+      "word": "factor",
+      "start": 62.63,
+      "end": 63.56,
+      "ipa": {
+        "uk": "ˈfæktər",
+        "us": "ˈfæktɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a fact or situation that influences the result of something; in mathematics, any whole number that is produced when you divide a larger number by another whole number; a particular level on some systems of measurement",
+      "zh": "因素；要素；因数；因子；系数"
+    },
+    {
+      "id": "14-036",
+      "word": "faculty",
+      "start": 64.06,
+      "end": 65.13,
+      "ipa": {
+        "uk": "ˈfækəlti",
+        "us": "ˈfækəlt̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a natural ability to hear, see, think, move, etc.; a special ability to do a particular thing; the people who teach in a university, college, or US high school, or in one of its departments",
+      "zh": "官能；机能；能力；才能；（高等院校中院系的）全体教师"
+    },
+    {
+      "id": "14-037",
+      "word": "faith",
+      "start": 65.63,
+      "end": 66.79,
+      "ipa": {
+        "uk": "feɪθ",
+        "us": "feɪθ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "great trust or confidence in something or someone; a particular religion; strong belief in God or a particular religion",
+      "zh": "信任；信心；（某一）宗教；宗教信仰"
+    },
+    {
+      "id": "14-038",
+      "word": "fake",
+      "start": 67.29,
+      "end": 68.24,
+      "ipa": {
+        "uk": "feɪk",
+        "us": "feɪk"
+      },
+      "pos": [
+        "noun",
+        "adjective",
+        "verb"
+      ],
+      "en": "an object that is made to look real or valuable in order to deceive people; someone who is not what or who they claim to be; not real, but made to look or seem real",
+      "zh": "赝品；假货；冒充者；骗子；假的；伪造的"
+    },
+    {
+      "id": "14-039",
+      "word": "falsehood",
+      "start": 68.74,
+      "end": 69.94,
+      "ipa": {
+        "uk": "ˈfɒlshʊd",
+        "us": "ˈfɑːlshʊd"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "lying; a lie or a statement that is not correct",
+      "zh": "说谎；谎言；谬误"
+    },
+    {
+      "id": "14-040",
+      "word": "famine",
+      "start": 70.44,
+      "end": 71.63,
+      "ipa": {
+        "uk": "ˈfæmɪn",
+        "us": "ˈfæmɪn"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a situation in which there is not enough food for a great number of people, causing illness and death, or a particular period when this happens",
+      "zh": "饥荒；饥荒时期"
+    },
+    {
+      "id": "14-041",
+      "word": "fantastic",
+      "start": 72.13,
+      "end": 73.42,
+      "ipa": {
+        "uk": "fænˈtæstɪk",
+        "us": "fænˈtæstɪk"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "extremely good; strange and imaginary, or not reasonable; very unusual, strange, or unexpected",
+      "zh": "极好的；幻想的；怪诞的；荒诞不经的；非同寻常的；奇怪的"
+    },
+    {
+      "id": "14-042",
+      "word": "fantasy",
+      "start": 73.92,
+      "end": 75.24,
+      "ipa": {
+        "uk": "ˈfæntəsi",
+        "us": "ˈfæntəsi"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a pleasant situation that you enjoy thinking about but is unlikely to happen, or the activity of imagining things like this; a type of story or literature that is set in an imaginary world, often involving traditional myths and magical creatures and sometimes ideas or events from the real world, especially from the medieval period of history",
+      "zh": "幻想；想象；魔幻故事；奇幻文学"
+    },
+    {
+      "id": "14-043",
+      "word": "fascinate",
+      "start": 75.74,
+      "end": 77.05,
+      "ipa": {
+        "uk": "ˈfæsəneɪt",
+        "us": "ˈfæsəneɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to interest someone a lot",
+      "zh": "深深吸引；迷住"
+    },
+    {
+      "id": "14-044",
+      "word": "fatal",
+      "start": 77.55,
+      "end": 78.71,
+      "ipa": {
+        "uk": "ˈfeɪtəl",
+        "us": "ˈfeɪt̬əl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "A fatal illness, accident, etc. causes death.; very serious and having an important bad effect in the future",
+      "zh": "致命的；灾难性的；毁灭性的"
+    },
+    {
+      "id": "14-045",
+      "word": "fatigue",
+      "start": 79.21,
+      "end": 80.52,
+      "ipa": {
+        "uk": "fəˈtiːɡ",
+        "us": "fəˈtiːɡ"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "extreme tiredness; weakness in something, such as a metal part or structure, often caused by repeated bending; a loose, brownish-green uniform worn by soldiers",
+      "zh": "疲惫；劳累；（金属部件的）疲劳；使极度疲劳"
+    },
+    {
+      "id": "14-046",
+      "word": "feasible",
+      "start": 81.02,
+      "end": 82.24,
+      "ipa": {
+        "uk": "ˈfiːzəbəl",
+        "us": "ˈfiːzəbəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "able to be made, done, or achieved",
+      "zh": "可行的；行得通的；做得到的"
+    },
+    {
+      "id": "14-047",
+      "word": "feast",
+      "start": 82.74,
+      "end": 84.03,
+      "ipa": {
+        "uk": "fiːst",
+        "us": "fiːst"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a special meal with very good food or a large meal for many people; something that is very enjoyable to see, hear, experience, etc.; a collection of something to be enjoyed",
+      "zh": "盛宴；宴会；（感官）享受；令人喜爱的事物"
+    },
+    {
+      "id": "14-048",
+      "word": "feature",
+      "start": 84.53,
+      "end": 85.8,
+      "ipa": {
+        "uk": "ˈfiːtʃər",
+        "us": "ˈfiːtʃɚ"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a typical quality or an important part of something; a part of a building or of an area of land; one of the parts of someone's face that you notice when you look at them",
+      "zh": "特色；特征；特点；（建筑物的）外部特征；地形；面容的一部分"
+    },
+    {
+      "id": "14-049",
+      "word": "federal",
+      "start": 86.3,
+      "end": 87.41,
+      "ipa": {
+        "uk": "ˈfedərəl",
+        "us": "ˈfedɚəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "relating to the central government, and not to the government of a region, of some countries such as the US; A federal system of government consists of a group of regions that are controlled by a central government.",
+      "zh": "联邦政府的；联邦（制）的"
+    },
+    {
+      "id": "14-050",
+      "word": "federation",
+      "start": 87.91,
+      "end": 89.24,
+      "ipa": {
+        "uk": "ˌfedərˈeɪʃən",
+        "us": "ˌfedəˈreɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a group of organizations, countries, regions, etc. that have joined together to form a larger organization or government; the act of forming a federation",
+      "zh": "同盟；联盟；联邦；结成联邦；结盟"
+    },
+    {
+      "id": "14-051",
+      "word": "feeble",
+      "start": 89.74,
+      "end": 90.95,
+      "ipa": {
+        "uk": "ˈfiːbəl",
+        "us": "ˈfiːbəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "weak and without energy, strength, or power; not effective or good",
+      "zh": "虚弱的；衰弱的；无力的；无效的；不佳的"
+    },
+    {
+      "id": "14-052",
+      "word": "fellowship",
+      "start": 91.45,
+      "end": 92.51,
+      "ipa": {
+        "uk": "ˈfeləʊʃɪp",
+        "us": "ˈfeloʊʃɪp"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a group of people or an organization with the same purpose; a friendly feeling that exists between people who have a shared interest or are doing something as a group; the position of a fellow (= a teacher of high rank at a college)",
+      "zh": "团体；协会；伙伴关系；交情；友谊；（学院或大学的）研究员职位"
+    },
+    {
+      "id": "14-053",
+      "word": "feminine",
+      "start": 93.01,
+      "end": 94.29,
+      "ipa": {
+        "uk": "ˈfemɪnɪn",
+        "us": "ˈfemənɪn"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "having characteristics that are traditionally thought to be typical of or suitable for a woman; belonging to the group of nouns that, in some languages, are not masculine or neuter; used to refer to a particular form of a noun in English, such as \" actress \", that refers only to a female person. These feminine forms are now being used less often.",
+      "zh": "（举止或气质）女性特有的；女性的；（某些语言中的名词）阴性的；（英语中表示女性的词）阴性的"
+    },
+    {
+      "id": "14-054",
+      "word": "femininity",
+      "start": 94.79,
+      "end": 96.48,
+      "ipa": {
+        "uk": "ˌfeməˈnɪnəti",
+        "us": "ˌfeməˈnɪnət̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the fact or quality of having characteristics that are traditionally thought to be typical of or suitable for a woman",
+      "zh": "女性气质；女性特点"
+    },
+    {
+      "id": "14-055",
+      "word": "ferry",
+      "start": 96.98,
+      "end": 97.86,
+      "ipa": {
+        "uk": "ˈferi",
+        "us": "ˈferi"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a boat or ship for taking passengers and often vehicles across an area of water, especially as a regular service; to transport people or goods in a vehicle, especially regularly and often",
+      "zh": "（尤指定期的）渡船；轮渡；（尤指定期）渡运；运送"
+    },
+    {
+      "id": "14-056",
+      "word": "fertilizer",
+      "start": 98.36,
+      "end": 99.68,
+      "ipa": {
+        "uk": "ˈfɜːtɪlaɪzər",
+        "us": "ˈfɝːt̬əlaɪzɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a natural or chemical substance that is spread on the land or given to plants, to make plants grow well",
+      "zh": "肥料"
+    },
+    {
+      "id": "14-057",
+      "word": "fiction",
+      "start": 100.18,
+      "end": 101.39,
+      "ipa": {
+        "uk": "ˈfɪkʃən",
+        "us": "ˈfɪkʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the type of book or story that is written about imaginary characters and events and not based on real people and facts; a false report or statement that you pretend is true",
+      "zh": "小说；虚构的事；谎言"
+    },
+    {
+      "id": "14-058",
+      "word": "figure",
+      "start": 101.89,
+      "end": 102.91,
+      "ipa": {
+        "uk": "ˈfɪɡər",
+        "us": "ˈfɪɡjɚ"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "the symbol for a number or an amount expressed in numbers; between 1 and 9/between 10 and 99; the shape of the human body, or a person",
+      "zh": "数字；外形；轮廓；人影；认为；认定"
+    },
+    {
+      "id": "14-059",
+      "word": "finance",
+      "start": 103.41,
+      "end": 105.12,
+      "ipa": {
+        "uk": "ˈfaɪnæns",
+        "us": "ˈfaɪnæns"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "(the management of) a supply of money; the money that a person or company has; to provide the money needed for something to happen",
+      "zh": "资金；财务管理；财政；金融；向…提供资金"
+    },
+    {
+      "id": "14-060",
+      "word": "financial",
+      "start": 105.62,
+      "end": 106.89,
+      "ipa": {
+        "uk": "faɪˈnænʃəl",
+        "us": "faɪˈnænʃəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "relating to money or how money is managed",
+      "zh": "财务的；财政的；金融的"
+    },
+    {
+      "id": "14-061",
+      "word": "finite",
+      "start": 107.39,
+      "end": 108.71,
+      "ipa": {
+        "uk": "ˈfaɪnaɪt",
+        "us": "ˈfaɪnaɪt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "having a limit or end; in a form that shows the tense and subject of a verb, rather than the infinitive form or a participle",
+      "zh": "有限的；有限制的；有尽的；（动词的形式）限定的"
+    },
+    {
+      "id": "14-062",
+      "word": "fitting",
+      "start": 109.21,
+      "end": 110.29,
+      "ipa": {
+        "uk": "ˈfɪtɪŋ",
+        "us": "ˈfɪt̬ɪŋ"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "suitable or right for a particular situation or occasion; an occasion when someone who is having clothes made for them puts on the clothes before they are finished to make certain they will fit; a small part or thing",
+      "zh": "适合（某情况或场合）的；恰当的；试衣；小配件；附件；可拆除装置（如炊具或架子）"
+    },
+    {
+      "id": "14-063",
+      "word": "fixture",
+      "start": 110.79,
+      "end": 111.98,
+      "ipa": {
+        "uk": "ˈfɪkstʃər",
+        "us": "ˈfɪkstʃɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a permanently fixed piece of furniture in a house, such as a bath, that would not be taken by someone when moving to a new home; a day and usually a time agreed for a sports event",
+      "zh": "（房屋内的）固定装置；（定时举办的）体育活动；体育赛事"
+    },
+    {
+      "id": "14-064",
+      "word": "flank",
+      "start": 112.48,
+      "end": 113.58,
+      "ipa": {
+        "uk": "flæŋk",
+        "us": "flæŋk"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "the area of the body between the ribs and the hips of an animal or a person; the side of something; to be at the side of someone or something",
+      "zh": "（动物或人体的）胁腹；侧面；在…侧面"
+    },
+    {
+      "id": "14-065",
+      "word": "flap",
+      "start": 114.08,
+      "end": 115.26,
+      "ipa": {
+        "uk": "flæp",
+        "us": "flæp"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to wave something, especially wings when or as if flying; to behave in a nervous and excited way; a piece of cloth or other material fixed along one edge, especially used for covering or closing something",
+      "zh": "振（翅）；扑打翅膀；拍打；摆动；激动；焦躁"
+    },
+    {
+      "id": "14-066",
+      "word": "flare",
+      "start": 115.76,
+      "end": 116.87,
+      "ipa": {
+        "uk": "fleər",
+        "us": "fler"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to burn brightly either for a short time or not regularly; When something bad such as violence, pain, or anger flares (up), it suddenly starts or gets much worse.; to (cause to) become wider",
+      "zh": "（短暂地）旺烧；（摇曳着）燃烧；（暴力、疼痛或愤怒）爆发；突发；加剧；（使）张开"
+    },
+    {
+      "id": "14-067",
+      "word": "flask",
+      "start": 117.37,
+      "end": 118.63,
+      "ipa": {
+        "uk": "flɑːsk",
+        "us": "flæsk"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a special container that keeps drinks hot or cold; a flat bottle that is used to carry alcohol in your pocket; a glass container for liquids with a wide base and a narrow neck, used in scientific work",
+      "zh": "保温瓶；（装于口袋里的）扁酒瓶；长颈瓶；烧瓶"
+    },
+    {
+      "id": "14-068",
+      "word": "flat",
+      "start": 119.13,
+      "end": 120.23,
+      "ipa": {
+        "uk": "flæt",
+        "us": "flæt"
+      },
+      "pos": [
+        "adjective",
+        "noun",
+        "adverb"
+      ],
+      "en": "level and smooth, with no curved, high, or hollow parts; level but having little or no height; Flat bread is made without yeast, and therefore does not rise.",
+      "zh": "水平的；平坦的；扁平的；（面包）未发酵的；公寓；单元房"
+    },
+    {
+      "id": "14-069",
+      "word": "flatter",
+      "start": 120.73,
+      "end": 122.08,
+      "ipa": {
+        "uk": "ˈflætər",
+        "us": "ˈflæt̬ɚ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to praise someone in order to make them feel attractive or important, sometimes in a way that is not sincere; to believe something good about yourself although it might not be true; to give the appearance of being better than the true situation",
+      "zh": "奉承；讨好；自命不凡"
+    },
+    {
+      "id": "14-070",
+      "word": "flaw",
+      "start": 122.58,
+      "end": 123.54,
+      "ipa": {
+        "uk": "flɔː",
+        "us": "flɑː"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a fault, mistake, or weakness, especially one that happens while something is being planned or made, or that causes something not to be perfect; to cause something to be not perfect",
+      "zh": "错误；缺点；缺陷；瑕疵；使有瑕疵"
+    },
+    {
+      "id": "14-071",
+      "word": "flexible",
+      "start": 124.04,
+      "end": 125.44,
+      "ipa": {
+        "uk": "ˈfleksəbəl",
+        "us": "ˈfleksəbəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "able to change or be changed easily according to the situation; able to bend or to be bent easily without breaking",
+      "zh": "可变动的；灵活的；可变通的；可弯曲的；柔韧的；有弹性的"
+    },
+    {
+      "id": "14-072",
+      "word": "fling",
+      "start": 125.94,
+      "end": 127.07,
+      "ipa": {
+        "uk": "flɪŋ",
+        "us": "flɪŋ"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to throw something or someone suddenly and with a lot of force; to move or do something quickly and energetically; to say something angrily",
+      "zh": "猛扔；猛投；猛掷；迅猛移动；猛地做…；气呼呼地说"
+    }
+  ],
+  "retired": []
+}

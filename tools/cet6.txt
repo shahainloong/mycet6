@@ -1,0 +1,6666 @@
+# CET4 + CET6 word list, merged and sorted.
+# Source: https://github.com/KyleBing/english-vocabulary (files '4 六级-乱序.txt', '3 四级-乱序.txt')
+# License: BSD-3-Clause, Copyright (c) KyleBing. Format: word<TAB>level<TAB>gloss
+a	cet4	art. 一（个）；每一（个）
+abandon	cet6	vt. 离弃， 丢弃； 遗弃； 抛弃； 放弃
+abandonment	cet6	n. 放弃
+abbreviation	cet6	n. 节略，缩写，缩短
+abide	cet6	v. 忍受；遵守
+ability	cet4	n. 能力；能耐；本领
+able	cet4	adj. 有能力的；出色的
+abnormal	cet6	adj. 反常的， 异常的
+abnormally	cet6	adv. 不正常地
+aboard	cet4	adv. 在船（车）上；上船
+abolish	cet6	v. 废除，取消
+abolition	cet6	n. 废除
+abortion	cet6	n. 流产， 堕胎
+about	cet4	prep. 关于；在…周围
+above	cet4	prep. 在…上面；高于
+abroad	cet4	adv. （在）国外
+abrupt	cet6	adj. 突然的， 意外的； 唐突的， 鲁莽的
+abruptly	cet4	adv. 突然地
+absence	cet6	n. 缺席， 不在； 缺席的时间， 外出期； 缺乏， 不存在
+absent	cet6	adj. 不在的
+absolute	cet4	adj. 纯粹的；绝对的
+absolutely	cet6	adv. 当然
+absorb	cet6	vt. 吸收； 吸引…的注意， 使全神贯注； 把…并入， 同化
+absorption	cet6	n. 吸收；专注
+abstract	cet6	adj. 抽象的
+absurd	cet6	adj. 不合理的，荒唐的
+abundance	cet6	n. 丰富，充裕
+abundant	cet6	adj. 丰富的， 富裕的； 大量的， 充足的
+abuse	cet6	n. 虐待 v. 滥用
+academic	cet6	adj. 学院的；学术的；纯理论的，不切实际的 n. 大学教师
+academy	cet4	n. 专科院校；私立中学
+accelerate	cet6	v. 加速
+acceleration	cet4	n. 加速；加速度
+accent	cet4	n. 口音，腔调；重音
+accept	cet4	v. 接受；同意
+acceptable	cet4	adj. 可接受的，合意的
+acceptance	cet6	n. 接受， 承认； 容忍
+access	cet6	v. 取得，获取
+accessary	cet4	n. 同谋，从犯
+accessible	cet4	adj. 易接近的
+accessory	cet6	n. 同谋，帮凶 adj. 附属的
+accident	cet6	n. 意外， 事故
+accidental	cet4	adj. 偶然的；非本质的
+accidentally	cet6	adv. 偶然地，意外地
+accommodate	cet6	v. 容纳；适应
+accommodation	cet6	n. 住处， 膳宿
+accompany	cet6	v. 陪同， 伴随； 为…伴奏
+accomplish	cet6	v. 实现
+accord	cet6	n. 符合；协议
+accordance	cet6	n. 一致， 和谐， 符合
+according	cet4	adj. 相等的， 一致的， 依…而定的
+accordingly	cet4	adv. 照着；因此，所以
+account	cet6	vi. 说明…的原因； 占… n. 记述；解释；账目
+accountable	cet6	adj. 应负责的，有责任的
+accountancy	cet4	n. 会计工作； 会计学
+accountant	cet6	n. 会计
+accrue	cet6	v. 积累
+accumulate	cet6	v. 积累
+accuracy	cet4	n. 准确（性）；准确度
+accurate	cet6	adj. 精确的
+accusation	cet4	n. 谴责； 【律】 指控
+accuse	cet6	v. 指控
+accustom	cet6	v. 使习惯
+accustomed	cet6	adj. 惯常的， 习惯的
+ache	cet4	v. 痛 n. 疼痛
+achieve	cet6	v. 达到，实现
+achievement	cet6	n. 完成； 成就， 成绩
+acid	cet6	adj. 酸的， 酸性的； 尖刻的， 刻薄的 n. 酸
+acknowledge	cet6	v. 承认；告知收到
+acquaint	cet6	v. 使认识，使了解
+acquaintance	cet6	n. 熟人
+acquire	cet6	vt. 取得， 获得； 学到
+acquisition	cet4	n. 取得， 获得， 习得； 获得物， 增添的人
+acre	cet4	n. 英亩
+across	cet4	prep. 横过；在…对面
+act	cet4	v. 行动；见效 n. 行为
+action	cet6	n. 行动
+activate	cet6	v. 激活
+active	cet4	adj. 活跃的；积极的
+activity	cet4	n. 活动；活力；行动
+actor	cet4	n. 演剧的人
+actress	cet4	n. 女演员
+actual	cet4	adj. 实际的
+actually	cet4	adv. 实际上；竟然
+acute	cet6	adj. 严重的； 急性的； 灵敏的， 敏锐的； 精明的
+acutely	cet6	adv. 强烈地
+ad	cet4	n. 广告
+adapt	cet6	vt. 使适应； 改编
+adaptation	cet6	n. 改编版；适应
+add	cet4	v. 添加，附加，掺加
+addict	cet6	n. 吸毒上瘾者；对…着迷的人
+addiction	cet4	n. 上瘾
+addition	cet6	n. 加， 加法； 附加物
+additional	cet6	adj. 附加的， 追加的
+address	cet6	v. 解决
+adequate	cet6	adj. 足够的； 可以胜任的
+adhere	cet6	v. 粘附；追随；坚持
+adjacent	cet6	adj. 毗连的；紧接着的
+adjective	cet4	n. 形容词
+adjoin	cet6	v. 贴近，毗连；靠近
+adjust	cet6	vi. 适应 vt. 调整，调节；校正
+adjustable	cet6	adj. 可调整的，可校准的
+administration	cet6	n. 管理；政府
+administrative	cet4	adj. 管理的
+admiration	cet6	n. 钦佩；赞美，羡慕
+admire	cet4	v. 钦佩，称赞
+admission	cet4	n. 承认；准许进(加)入；入场费
+admit	cet6	vi. 承认 vt. 承认，供认；准许…进入
+adolescent	cet6	adj. 青春期的； 青少年的 n. 青少年
+adopt	cet6	v. 采纳
+adoption	cet6	n. 收养；采纳，采取
+adoptive	cet4	adj. 收养关系的； 采用的
+adore	cet6	v. 崇拜，爱慕；很喜欢
+adult	cet4	n. 成年人 adj. 成年的
+advance	cet4	n. 提前 v. 前进
+advanced	cet4	adj. 高级的
+advancement	cet4	n. 进步，提升
+advantage	cet6	n. 优点， 优势； 好处
+advantageous	cet6	adj. 有利的，有助的
+adventure	cet6	n. 冒险
+adventurer	cet6	n. 冒险者
+adverb	cet4	n. 副词
+adverse	cet6	adj. 不利的
+adversely	cet6	adv. 不利地
+adversity	cet6	n. 逆境
+advertise	cet6	v. 登广告
+advertisement	cet4	n. 广告
+advice	cet4	n. 建议
+advisable	cet6	adj. 可取的； 适当的
+advise	cet4	v. 劝告；建议；通知
+advisory	cet4	n. 报告，警告
+advocate	cet6	v. 拥护 n. 辩护律师
+advocator	cet4	n. 主张者，倡导者
+aerial	cet6	adj. 空气的；航空的
+aeroplane	cet4	n. 飞机
+aerospace	cet6	n. 航空航天工业
+aesthetic	cet6	adj. 美学的， 审美的； 悦目的， 雅致的
+affair	cet4	n. 事务；事情，事件
+affect	cet4	v. 影响；感动
+affection	cet6	n. 喜爱
+affectionate	cet4	adj. 深情的，柔情的
+affiliate	cet6	v. 使隶属于
+affiliation	cet6	n. 隶属关系，单位团体
+affirm	cet6	v. 断言，证实
+affirmation	cet4	n. 断言，肯定
+afflict	cet6	vt. 使苦恼， 折磨
+afford	cet6	vt. 担负得起； 提供
+afraid	cet4	adj. 害怕的；担心的
+Africa	cet4	n. 非洲
+African	cet4	adj. 非洲的 n. 非洲人
+after	cet4	prep. 在…以后；次于
+afternoon	cet4	n. 下午，午后
+afterward	cet4	adv. 后来，以后
+again	cet4	adv. 又一次；而且
+against	cet4	prep. 倚在；逆，对着
+age	cet4	n. 年龄；时代 v. 变老
+agency	cet4	n. 机构
+agenda	cet6	n. 议程
+agent	cet6	n. 代理人， 代理商； 政府代表； 动因， 原因； 剂
+aggravate	cet6	v. 加重，加剧
+aggregate	cet6	adj. 总计的， 合计的 n. 总数，合计 vt. 总计达， 合计； 使聚集， 使积聚
+aggressive	cet6	adj. 挑衅的
+agitation	cet6	n. 鼓动，煸动；搅动
+ago	cet4	adv. 以前
+agonize	cet6	v. 使痛苦
+agony	cet6	n. 痛苦
+agree	cet4	v. 同意；持相同意见
+agreeable	cet6	adj. 惬意的；同意的
+agreement	cet4	n. 协定，协议；同意
+agriculture	cet4	n. 农业，农艺；农学
+ahead	cet4	adv. 向前；在前；提前
+aid	cet6	v. 援助，有助于
+aim	cet4	v. 瞄准；针对；致力
+air	cet4	n. 空气；空中
+air-conditioning	cet6	n. 空调设备， 空调系统
+aircraft	cet4	n. 飞机，飞行器
+airline	cet4	n. 航空公司
+airplane	cet4	n. 飞机
+airport	cet4	n. 机场，航空站
+aisle	cet6	n. 过道， 通道
+alarm	cet6	n. 惊恐，忧虑，警报 vt. 使惊恐， 使担心
+alas	cet6	int. 唉，哎呀
+album	cet6	n. （收存照片或邮票的） 册子
+alcohol	cet6	n. 酒精， 乙醇
+alert	cet6	adj. 机警的 v. 提醒
+algebra	cet6	n. 代数学
+alien	cet6	adj. 陌生的
+alienate	cet6	vt. 使疏远， 使不友好， 离间； 转让， 让渡
+alignment	cet6	n. 排成直线；结盟，联合
+alike	cet4	adj. 相像；十分相似
+alive	cet4	adj. 活着的；活跃的
+all	cet4	det. 全部的 pron. 全部
+allege	cet6	vt. 断言， 宣称， 硬说
+allegedly	cet6	adv. 据说
+allergic	cet6	adj. 过敏的
+alleviate	cet6	v. 减轻，缓解
+alliance	cet6	n. 结盟； 联盟
+allied	cet6	adj. 联合的；联姻的
+allocate	cet6	vt. 分配； 分派， 把…拨给
+allow	cet4	v. 允许，准许；任
+allowance	cet6	n. 津贴，补助费
+alloy	cet6	n. 合金 vt. 将…铸成合金
+ally	cet6	n. 盟国；同盟者，伙伴
+almost	cet4	adv. 几乎，差不多
+alone	cet4	adj. 单独的 adv. 单独地
+along	cet4	prep. 沿着 adv. 向前
+alongside	cet6	prep. 在…旁边
+aloud	cet4	adv. 出声地；大声地
+alphabet	cet4	n. 字母表，字母系统
+alphabetical	cet6	adj. 按字母表顺序的
+already	cet4	adv. 早已，已经
+also	cet4	adv. 而且，还；亦，也
+alter	cet6	vt. 改变， 变更， 变动
+alteration	cet6	n. 变更，改变
+alternate	cet6	v. 使交替 adj. 交替的
+alternative	cet6	n. 代替品
+alternatively	cet6	adv. 二选一地；非此即彼
+although	cet4	conj. 尽管，虽然
+altitude	cet4	n. 海拔, 高度
+altogether	cet4	adv. 完全；总而言之
+aluminium	cet4	n. 铝
+always	cet4	adv. 总是，一直；永远
+amateur	cet6	adj. 业余的 n. 业余爱好者
+amaze	cet4	v. 使吃惊
+ambassador	cet6	n. 大使，使节
+ambient	cet6	adj. 周围的，包围着的
+ambiguous	cet6	adj. 模棱两可的；分歧的
+ambition	cet6	n. 野心，报复
+ambitious	cet6	adj. 有雄心的；热望的
+ambulance	cet4	n. 救护车
+amend	cet6	v. 修订
+America	cet4	n. 美洲；美国
+American	cet4	adj. 美洲的 n. 美国人
+amid	cet4	prep. 在…中间， 在…之中， 被…围绕
+ammunition	cet6	n. 弹药， 军火
+among	cet4	prep. 在…之中
+amongst	cet4	prep. 在…之中（among）
+amount	cet4	n. 总数；数量；和
+ampere	cet4	n. 安培
+ample	cet6	adj. 足够的；宽敞的
+amplify	cet6	vt. 放大， 增强； 扩大； 详述， 进一步阐述
+amplitude	cet6	n. 振幅；广大；充足
+amuse	cet4	v. 逗…乐；给…娱乐
+amusement	cet6	n. 乐趣；娱乐，消遣
+amusing	cet4	adj. 有趣的，好玩儿的
+analogous	cet6	adj. 类似的， 相似的； 可比拟的
+analogue	cet6	n. 类似物
+analogy	cet6	n. 相似，类似；比拟
+analyse	cet6	vt. 分析； 分解， 解析
+analysis	cet6	n. 分析， 分析报告； 分解， 解析
+analytical	cet6	adj. 分析的
+analyze	cet4	v. 分析
+ancestor	cet6	n. 祖宗， 祖先； 原型； 先驱
+anchor	cet4	n. 锚 v. 抛锚，停泊
+ancient	cet6	adj. 古代的
+and	cet4	conj. 和，又，并；则，那么
+angel	cet4	n. 天使；安琪儿，天使〔指仁慈、善良或美丽的人〕
+anger	cet4	n. 怒，愤怒 v. 使发怒
+angle	cet4	n. 角，角度
+angry	cet4	adj. 愤怒的，生气的
+animal	cet4	n. 动物，兽 adj. 兽欲/动物本能等（animal urges/instincts）
+ankle	cet6	n. 脚踝
+anniversary	cet6	n. 周年纪念日
+announce	cet6	v. 报告…的来到
+announcer	cet4	n. 播音员
+annoy	cet6	vt. 使恼怒； 打搅
+annual	cet6	adj. 每年的，一年一次的 n. 年报， 年鉴； 一年生的植物
+annually	cet6	adv. 年年，每年
+anode	cet6	n. 阳极，正极，板极
+anonymous	cet6	adj. 匿名的
+another	cet4	det. 再一个的；别的
+answer	cet6	v. 符合，适合
+ant	cet4	n. 蚂蚁
+antenna	cet6	n. 触角；天线
+anticipate	cet6	v. 期望，预期
+antique	cet6	adj. 古代的 n. 古物
+anxiety	cet6	n. 焦虑
+anxious	cet4	adj. 忧虑的；渴望的
+any	cet4	adj. 什么，一些；任何的
+anybody	cet6	n. 重要人物
+anyhow	cet4	adv. 无论如何
+anyone	cet4	pron. 任何人
+anything	cet4	pron. 任何事物；一切
+anyway	cet4	adv. 无论如何
+anywhere	cet4	adv. 在什么地方
+apart	cet4	adv. 相隔；分开；除去
+apartment	cet6	n. 公寓
+apathy	cet6	n. 冷漠
+apologize	cet6	v. 道歉
+apology	cet6	n. 道歉， 认错， 谢罪
+apparatus	cet6	n. 器械， 器具， 仪器； 机构， 组织
+apparent	cet6	adj. 显然的
+appeal	cet6	n. 请求，呼吁,；上诉
+appealing	cet4	adj. 吸引人的
+appear	cet4	v. 似乎；出现；来到
+appearance	cet6	n. 出现， 来到； 外观
+appease	cet6	vt. 平息， 抚慰； 姑息
+appendix	cet6	n. 附录；阑尾
+appetite	cet4	n. 欲望, 胃口
+applaud	cet6	v. 鼓掌；喝彩
+applause	cet6	n. 喝彩；夸奖，称赞
+apple	cet4	n. 苹果
+appliance	cet6	n. 用具， 器具， 器械
+applicable	cet6	adj. 可应用的
+applicant	cet6	n. 申请者
+application	cet6	n. 申请， 申请书； 施用， 涂抹； 应用， 实施； 实用性
+apply	cet6	vi. 应用，实施，使用；适用；申请，请求 vt. 涂， 敷， 施
+appoint	cet6	v. 任命
+appointment	cet4	n. 约会
+appraisal	cet6	n. 估计， 估量； 评价
+appreciable	cet6	adj. 可察觉的
+appreciate	cet4	v. 感激；欣赏
+appreciation	cet6	n. 欣赏；感激
+appreciative	cet6	adj. 表示赞赏的，感谢的
+approach	cet6	n. 方法
+appropriate	cet6	adj. 适当的
+appropriation	cet6	n. 挪用
+approval	cet6	n. 赞成， 同意； 认可， 批准
+approve	cet6	v. 赞同
+approximate	cet4	adj. 近似的 v. 近似
+approximately	cet6	adv. 大约
+April	cet4	n. 四月
+apt	cet6	adj. 恰当的；聪明的
+aptly	cet6	adv. 适当地
+Arabian	cet4	adj. 阿拉伯的
+arbitrary	cet6	adj. 随心所欲的； 专断的
+arc	cet6	n. 弧，弓形物；弧光
+arch	cet6	n. 拱门 v. （使）拱起
+architect	cet6	n. 建筑师；创造者
+architecture	cet4	n. 建筑式样；建筑学
+archive	cet4	n. 档案馆，档案室；档案
+arctic	cet6	adj. 北极的 n. 北极
+area	cet4	n. 地区；面积；领域
+arena	cet6	n. 表演场地， 竞技场； 活动场所
+argue	cet6	vi. 争论，争辩，辩论 vt. 主张； 说服
+argument	cet4	n. 争论，辩论；理由
+arise	cet6	v. 出现
+arithmetic	cet4	n. 算术；四则运算
+arm	cet6	v. 装备，武装
+armor	cet6	n. 盔甲， 装甲； 保护物
+army	cet4	n. 军队；陆军
+around	cet4	prep. 在…周围
+arouse	cet6	v. 唤起
+arrange	cet6	v. 安排， 准备； 整理
+arrangement	cet6	n. 整理， 排列； 安排； 准备工作
+array	cet6	v. （美观地）排列 n. 陈列
+arrest	cet6	vt. 逮捕，拘留；停止，阻止；吸引 n. 逮捕， 拘留， 扣留
+arrival	cet4	n. 到达；到来；到达者
+arrive	cet4	v. 到达；来临；达到
+arrogant	cet6	adj. 傲慢无礼的
+arrow	cet4	n. 箭；箭状物；〔指示方向的〕箭号，箭头（符号）
+art	cet4	n. 艺术，美术；技术
+artery	cet6	n. 动脉； 干线， 要道
+article	cet4	n. 文章；物品；条款
+articulate	cet6	adj. 善于表达的， 发音清晰的； 表达得清楚有力的 vt. 明确有力地表达； 清楚地吐， 清晰地发
+artificial	cet6	adj. 人造的；虚伪的
+artillery	cet6	n. 火炮， 大炮； 炮兵
+artist	cet4	n. 艺术家，美术家
+artistic	cet4	adj. 艺术的；艺术家的
+as	cet4	conj. 当…的时候
+ascend	cet6	v. 上升
+ascertain	cet6	vt. 查明，确定，弄清
+ascribe	cet6	v. 把…归于
+ash	cet4	n. 灰，灰末；骨灰
+ashamed	cet4	adj. 羞耻的；内疚的；惭愧的
+ashore	cet6	adv. 在岸上，上岸
+Asia	cet4	n. 亚洲
+Asian	cet4	adj. 亚洲的 n. 亚洲人
+aside	cet4	adv. 在旁边，到旁边
+ask	cet4	v. 问；要求；邀请
+asleep	cet4	adj. 睡着的，睡熟的
+aspect	cet6	n. 方面
+aspiration	cet6	n. 强烈的愿望； 志向， 抱负
+aspirational	cet6	adj. 渴望成功的的
+ass	cet6	n. 傻瓜，蠢笨的人；驴
+assassinate	cet6	v. 刺杀，暗杀
+assassination	cet6	n. 刺杀， 暗杀
+assault	cet6	n. 攻击
+assemble	cet6	v. 收集，组装
+assembly	cet4	n. 装配
+assert	cet6	v. 主张，断言
+assertive	cet6	adj. 断定的； 过分自信的
+assess	cet6	vt. 对估价； 评价， 评论
+assessment	cet6	n. 评估，评价
+asset	cet6	n. 资产， 财产； 有价值的特性或技能， 优点
+assign	cet6	vt. 指派， 分配； 布置； 指定
+assignment	cet6	n. 任务； 指定的作业； 分配， 指派
+assimilate	cet6	v. 同化
+assimilation	cet6	n. 同化， 同化作用； 消化
+assist	cet4	v. 援助，帮助
+assistance	cet6	n. 协助， 援助
+assistant	cet4	n. 助手，助理；助教
+associate	cet6	v. 把…联系在一起；使联合，结合；交往	[ə'səuʃiət] adj. 副的 n. 伙伴，同事
+association	cet6	n. 联系
+assume	cet6	v. 假定，认为
+assumption	cet6	n. 假设
+assurance	cet6	n. 保证
+assure	cet6	vt. 使确信； 确保， 向…保证
+astonish	cet4	v. 使惊讶，使大为吃惊
+astonishment	cet6	n. 惊奇，惊讶
+astronaut	cet4	n. 宇宙航行员，宇航员
+astronomical	cet6	adj. 天文数字的
+astronomy	cet6	n. 天文学
+astrophysics	cet4	n. 天体物理学
+at	cet4	prep. 在…里；在…时
+athlete	cet6	n. 运动员， 体育家
+athletic	cet6	adj. 强壮的；擅长运动的；运动的，运动员的
+athletics	cet6	n. 体育运动
+Atlantic	cet4	adj. 大西洋的 n. 大西洋
+atlas	cet6	n. 地图集
+atmosphere	cet6	n. 气氛；大气（层）
+atmospheric	cet4	adj. 大气的；大气层的
+atom	cet6	n. 原子
+atomic	cet4	adj. 原子的；原子能的
+attach	cet6	vt. 缚， 系， 贴， 附加； 使依恋， 使喜爱； 使附属； 认为有
+attachment	cet6	n. 爱慕；附件；连接物
+attack	cet6	n&vt. 攻击， 进攻； 突然发作
+attain	cet6	vt. 达到， 获得； 完成
+attempt	cet6	vt. 尝试， 试图， 努力
+attend	cet4	v. 出席；照顾，护理
+attendance	cet6	n. 到场；出席人数
+attendant	cet6	n. 服务人员
+attention	cet4	n. 注意，留心；注意力
+attentive	cet4	adj. 注意的；有礼貌的
+attitude	cet6	n. 态度， 看法； 姿势
+attorney	cet6	n. 代理人；辩护律师
+attract	cet6	vt. 吸引， 引起…注意
+attraction	cet4	n. 吸引；吸引力；引力
+attractive	cet6	adj. 有吸引力的， 引起注意的
+attribute	cet6	v. 归因于
+auction	cet6	n&vt. 拍卖
+audience	cet6	n. 正式会见；拜会
+audio	cet4	adj. 听觉的， 声音的
+August	cet4	n. 八月
+aunt	cet4	n. 伯母，婶母，姑母
+aural	cet4	adj. 耳的，听觉的
+Australia	cet4	n. 澳大利亚
+Australian	cet4	adj. 澳大利亚的
+authentic	cet6	adj. 真的， 真正的； 可靠的， 可信的
+author	cet6	n. 创造者，创始人
+authoritative	cet6	adj. 有权威性的， 可信的； 专断的， 命令式的
+authorities	cet6	n. 当局
+authority	cet6	n. 权威；当局
+authorization	cet6	n. 授权
+authorize	cet6	vt. 授权， 批准
+auto	cet4	n. （口语）汽车
+automate	cet6	v. 使自动化
+automatic	cet6	adj. 自动的
+Automatically	cet6	adv. 自动地；不经思考地
+automation	cet4	n. 自动，自动化
+automobile	cet4	n. 汽车，机动车
+autonomous	cet6	adj. 自治的； 独立自主的
+autonomy	cet6	n. 自治， 自治权； 人身自由， 自主权
+autumn	cet4	n. 秋，秋季
+auxiliary	cet6	adj. 辅助的
+avail	cet6	v. 有益于，有用 n. 效用
+availability	cet6	n. 有效（性）；可得性
+available	cet6	adj. 可获得的，可利用的
+avenue	cet4	n. 大街；林荫道，道路
+average	cet4	adj. 平常的
+avert	cet6	vt. 防止， 避免； 转移
+aviate	cet4	v. 驾驶飞机
+aviation	cet6	n. 飞行（术）
+avoid	cet6	vt. 避免， 躲开； 撤销
+await	cet4	v. 等候，期待
+awake	cet6	v. 认识到
+award	cet6	n. 奖，奖品；判定 vt. 授予， 给予； 判给， 裁定
+aware	cet6	adj. 知道的， 意识到的
+awareness	cet6	n. 意识
+away	cet4	adv. 离开，远离；…去
+awesome	cet6	adj. 令人敬畏的,令人赞叹的；极好的
+awful	cet6	adj. 威严的；令人崇敬的
+awfully	cet4	adv. 令人畏惧的；很
+awkward	cet6	adj. 尴尬的；棘手的；笨拙的
+ax	cet4	n. 斧子
+axial	cet6	adj. 轴的；轴向的
+axis	cet6	n. 轴，轴线
+axle	cet6	n. （轮）轴，车轴，心棒
+baby	cet6	n. 一家中年龄最小的人
+bachelor	cet6	n. 未婚男子；学士
+back	cet4	adv. 回原处；回；在后
+background	cet6	n. 出身背景， 经历； 背景资料； 背景， 底子
+backslide	cet4	v. 倒退，退步
+backup	cet6	n. 后补，援助
+backward	cet4	adv. 向后
+bacon	cet6	n. 咸猪肉，熏猪肉
+bacteria	cet6	n. 细菌
+bacterium	cet6	n. 细菌
+bad	cet4	adj. 坏的，恶的；严重的
+badge	cet6	n. 标记, 徽章
+badly	cet4	adv. 坏，差；严重地
+badminton	cet4	n. 羽毛球
+baffle	cet6	v. 使迷惑，困惑
+bag	cet4	n. 袋，包，钱包，背包
+baggage	cet4	n. 行李
+bait	cet6	n. 饵；引诱物
+bake	cet4	v. 烤，烘，焙；烧硬
+bakery	cet4	n. 面包店
+balance	cet4	v. 使平衡 n. 天平
+balcony	cet6	n. 阳台；楼厅，楼座
+bald	cet6	adj. 秃头的；无毛的
+ball	cet4	n. 球；球状物；舞会
+ballet	cet6	n. 芭蕾
+balloon	cet4	n. 气球，玩具气球
+bamboo	cet6	n. 竹；竹杆，竹棍
+ban	cet4	v. 禁止
+banana	cet4	n. 香蕉；芭蕉属植物
+band	cet6	n. 乐队；群，伙；带；条纹；波段 vt. 用带绑扎
+bandage	cet6	n. 绷带，包带
+bandit	cet6	n. 土匪，盗匪，歹徒
+bang	cet6	v. 猛击， 猛撞； 发出砰的一声， 砰砰地响； 砰地敲 n. 巨响；枪声；猛击
+bank	cet6	v. 把钱存入银行
+banker	cet6	n. 银行家
+bankrupt	cet6	adj. 破产的 v. 使破产
+banner	cet4	n. 横幅；旗，旗帜
+banquet	cet6	n. 宴会，盛会，酒席
+bar	cet4	n. 酒吧间；条，杆；栅
+barber	cet4	n. 理发师
+bare	cet4	adj. 赤裸的；仅仅的
+barely	cet6	adv. 几乎不，仅仅
+bargain	cet6	vi. 讨价还价 n. 特价商品；协议，交易
+barge	cet6	n. 驳船；大型游船
+bark	cet4	n. 吠叫声 v. 吠，叫
+barley	cet6	n. 大麦
+barn	cet4	n. 谷仓；牲口棚
+barometer	cet6	n. 气压计，睛雨表
+baron	cet6	n. 男爵；贵族；巨商
+barrel	cet4	n. 桶；圆筒；枪管
+barren	cet6	adj. 贫瘠的；不孕的
+barricade	cet6	n. 路障，栅栏，障碍 vt. 设路障于， 挡住
+barrier	cet6	n. 障碍，阻碍
+base	cet4	n. 基础，底层；基地
+baseball	cet6	n. 棒球运动；棒球
+basement	cet6	n. 地下室；地窖；底层
+basic	cet4	adj. 基本的，基础的
+basically	cet4	adv. 基本上
+basin	cet6	n. 内海；盆地；流域
+basis	cet6	n. 基础， 根据； 原则
+basket	cet4	n. 篮，篓，筐
+basketball	cet4	n. 篮球运动；篮球
+bat	cet4	n. 球拍；蝙蝠
+batch	cet6	n. 一批， 一组， 一群； 一批生产量
+bath	cet4	n. 浴，洗澡；浴缸
+bathe	cet4	v. 给…洗澡
+bathroom	cet4	n. 浴室；盥洗室
+batter	cet6	v. 连续猛击 n. 面糊
+battery	cet6	n. 电池
+battle	cet6	n. 激战，战役
+bay	cet4	n. 湾
+bazaar	cet6	n. 集市，廉价商店
+be	cet4	v. 是；在
+beach	cet4	n. 海滩，湖滩，河滩
+bead	cet6	n. 有孔小珠；水珠；露珠
+beam	cet6	v. 发光，发热；开怀大笑
+bean	cet4	n. 豆，蚕豆
+bear	cet4	n. 熊；粗鲁的人
+beard	cet4	n. 胡须，络腮胡子
+bearing	cet6	n. 方位；（机器的）承座；轴承；忍受
+beast	cet4	n. 兽，野兽
+beat	cet4	v. 打，敲；打败
+beautiful	cet4	adj. 美的，美丽的
+beauty	cet4	n. 美，美丽；美人
+because	cet4	conj. 由于，因为
+become	cet4	v. 变得；变成；成为
+bed	cet6	n. 河床，（湖）底
+bee	cet4	n. 蜂，密蜂；忙碌的人
+beef	cet4	n. 牛肉；菜牛
+beer	cet4	n. 啤酒
+beetle	cet6	n. 甲虫
+before	cet4	prep. 在…以前
+beforehand	cet6	adv. 预先；提前地
+beg	cet4	v. 乞求；请求
+beggar	cet4	n. 乞丐，穷人
+begin	cet4	v. 开始
+beginner	cet4	n. 初学者，生手
+beginning	cet4	n. 开始，开端；起源
+behalf	cet4	n. 代表某人
+behave	cet6	vi. 表现，举止；运转，做出反应 vt. 检点自己的行为
+behavior	cet6	n. 行为， 举止， 表现
+behind	cet4	prep. 在…后面
+being	cet4	n. 存在；生物；生命
+belief	cet4	n. 信念；信任，相信
+believe	cet4	v. 相信；认为
+bell	cet4	n. 钟，铃，门铃；钟声
+belly	cet6	n. 肚子， 腹部
+belong	cet4	v. 属于
+beloved	cet4	adj. 为…所爱的 n. 爱人
+below	cet4	prep. 在…下面（以下）
+belt	cet4	n. 带，腰带；皮带；区
+bemoan	cet6	v. 抱怨；惋惜
+bench	cet4	n. 长凳，条凳
+bend	cet6	v. 使屈从，屈从
+beneath	cet4	prep. 在…下方
+beneficial	cet6	adj. 有利的， 有益的
+benefit	cet6	vi. 得益 n. 利益，恩惠；救济金，保险金，津贴 vt. 有益于
+berry	cet4	n. 浆果（如草莓等）
+beside	cet4	prep. 在…旁边
+besides	cet4	adv,prep. 而且；除…之外
+best	cet4	adj. 最好的；最大的
+bestow	cet6	v. 把…赠与
+bet	cet4	v. 打赌 n. 打赌
+betray	cet6	vt. 背叛， 出卖； 失信于， 辜负； 泄露； 暴露， 显露
+better	cet4	adj. 较好的 adv. 更好地
+between	cet6	adv. 当中，中间
+beverage	cet6	n. 饮料
+beware	cet6	v. 谨防，当心
+bewilder	cet6	v. 迷惑，把…弄糊涂
+beyond	cet6	adv. 在更远处， 再往后 prep. 在…的那边，远于；迟于；越出
+bias	cet6	n. 偏见
+Bible	cet4	n. 基督教《圣经》
+bibliography	cet6	n. 参考书目； 书目
+bicycle	cet4	n. 自行车，脚踏车
+bid	cet6	v. 报价；命令
+big	cet4	adj. 大的，巨大的
+bike	cet4	n. 自行车 v. 骑自行车
+bill	cet4	n. 账单；票据；招贴
+billion	cet4	num. 万亿（英）
+bind	cet4	v. 捆绑；包扎；装订
+biochemistry	cet6	n. 生物化学
+biodiversity	cet6	n. 生物多样性
+biography	cet6	n. 传记
+biological	cet4	adj. 生物的
+biology	cet4	n. 生物学
+biotechnology	cet4	n. 生物工艺学
+bipartisan	cet6	adj. 两党的
+bird	cet4	n. 鸟，禽
+birth	cet4	n. 分娩，出生；出身
+birthday	cet4	n. 生日；诞生的日期
+biscuit	cet4	n. （英）饼干；（美）软饼
+bishop	cet6	n. （基督教的）主教
+bit	cet4	n. 一点，一些，小片
+bite	cet4	v. 咬；咬，叮，螫；剌穿
+bitter	cet6	adj. 痛苦的
+bitterly	cet4	adv. 苦苦地；悲痛地
+bitterness	cet6	n. 苦味，辛酸，苦难
+bizarre	cet6	adj. 古怪的；奇怪的
+black	cet4	adj. 黑色的；黑暗的
+blackboard	cet4	n. 黑板
+blacksmith	cet6	n. 铁匠，锻工
+blade	cet4	n. 刀刃，刀片；叶片
+blame	cet6	v. 谴责
+blank	cet6	adj. 空白的；茫然的，无表情的 n. 空白； 空白表格
+blanket	cet4	n. 毛毯，毯子，羊毛毯
+blast	cet6	n. 管乐器的声音
+blaze	cet6	v. 使燃烧，燃烧
+bleach	cet6	v. 漂白，变白
+bleak	cet6	adj. 荒凉的
+bleed	cet6	vi. 出血，流血；泌脂 vt. 勒索…的钱
+blend	cet4	v. 混和 n. 混和物
+bless	cet4	v. 保佑，祝福
+blind	cet6	n. 百叶窗；窗帘；遮帘
+blink	cet6	vi. 眨眼睛；闪亮，闪烁 n. 眨眼睛； 一瞬间
+block	cet6	n. 阻塞；障碍物
+blond	cet6	n. 白肤金发碧眼的人
+blood	cet4	n. 血，血液；血统
+bloody	cet4	adv. [用于加强语气]非常，很 adj. [用于加强语气]非常的；该死的；流血的；嗜杀的 vt. 血染
+bloom	cet6	v. 开花，茂盛
+blossom	cet6	vi. 开花； 发展， 长成 n. 花
+blouse	cet6	n. 女衬衫
+blow	cet4	v. 吹；吹动；吹响
+blue	cet6	adj. 伤心的；下流的
+blueprint	cet6	n. 蓝图，设计图
+blunder	cet6	v. 犯大错 n. 大错
+blunt	cet6	adj. 钝的；率直的，直言不讳的 vt. 使迟钝； 使减弱； 使钝
+blur	cet6	v. 变模糊 n. 模糊，模糊的东西
+blush	cet6	v. 脸红，害臊 n. 脸红
+board	cet6	n. 董事会
+boast	cet6	v. 自夸
+boat	cet4	n. 小船，艇
+body	cet6	n. 物体
+bogus	cet4	adj. 假冒的
+boil	cet4	v. 沸腾；汽化；煮沸
+boiler	cet6	n. 锅炉
+bold	cet4	adj. 大胆的；冒失的
+bolt	cet4	n. 插销；螺栓 v. 闩门
+bomb	cet4	n. 炸弹 v. 轰炸
+bond	cet4	n. 债券，公债；联结，联系
+bone	cet4	n. 骨，骨骼
+bonus	cet6	n. 奖金， 红利； 额外给予的东西
+book	cet4	n. 书，书籍 v. 预定
+booklet	cet6	n. 小册子
+boom	cet6	n. 繁荣
+boost	cet6	v. 提高
+boot	cet4	n. 靴子，长统靴
+booth	cet6	n. 小房间， 公用电话亭， 岗亭； 售货棚， 货摊
+border	cet6	vi. 近似， 与…接壤 n. 边，边缘，边界 vt. 给…加上边，围；邻接
+bore	cet6	n. 讨厌的人；麻烦事
+boring	cet6	adj. 令人厌烦的， 乏味的， 无聊的
+born	cet4	adj. 天生的；出生的
+borrow	cet4	v. 借，借用，借人
+bosom	cet4	n. 胸，胸部；内心
+boss	cet4	n. 老板，上司 v. 指挥
+botanical	cet6	adj. 植物学的
+both	cet4	pron. 两者（都）
+bother	cet6	v. 困扰
+bottle	cet4	n. 瓶，酒瓶；一瓶
+bottom	cet4	n. 底，底部，根基
+bough	cet4	n. 树枝
+bounce	cet6	v. 弹起，反弹，颠跳 n. 弹， 反弹
+bound	cet6	adj. 应当的；必定的
+boundary	cet4	n. 分界线，边界
+bourgeois	cet6	adj. 中产阶级的；庸俗的；资产阶级的
+bow	cet4	v. 鞠躬
+bowel	cet6	n. 肠； 内部， 深处
+bowl	cet4	n. 碗，钵；碗状物
+box	cet6	n. （法庭的）专席
+boy	cet4	n. 男孩，少年；家伙
+boycott	cet6	v. 联合抵制 n. 抵制行动，受抵制时期
+brace	cet6	n. 支柱 v. 拉紧，撑牢
+bracket	cet6	n. 括号；等级段，档次；壁架，托架 vt. 把…置于括号内； 把…归入同一类
+brain	cet4	n. 脑，脑髓；脑力
+brake	cet4	n. 闸，刹车 v. 制动
+branch	cet6	n. 分支，分公司
+brand	cet6	v. 在…上打烙印
+brandy	cet4	n. 白兰地酒
+brass	cet4	n. 黄铜；黄铜器
+brave	cet4	adj. 勇敢的；极好的
+breach	cet6	n. 破坏，违反；破裂，不和；缺口，裂口 vt. 攻破， 在…造成缺口； 破坏， 违反
+bread	cet4	n. 面包；食物，粮食
+breadth	cet4	n. 宽度，幅度；幅面
+break	cet4	v. 打破；损坏；破坏
+breakdown	cet6	n. 崩溃，倒塌，失败
+breakfast	cet6	v. 吃早餐
+breakthrough	cet6	n. 突破性进展
+breast	cet4	n. 乳房；胸脯，胸膛
+breath	cet4	n. 气息，呼吸
+breathe	cet4	v. 呼吸
+breed	cet6	v. 繁殖；导致
+breeze	cet4	n. 微风，和风
+breezy	cet6	adj. 轻松愉快的
+brew	cet6	vi. 冲泡；酝酿，行将发生 vt. 酿造；冲泡 n. 冲泡的饮料
+bribe	cet6	v. 贿赂
+brick	cet4	n. 砖，砖块；砖状物
+bride	cet6	n. 新娘
+bridegroom	cet6	n. 新郎
+bridge	cet6	v. 架桥于…之上；缩小
+bridle	cet6	n. 马笼头；马勒 v. 束缚；抑制
+brief	cet6	adj. 简短的，短暂的 vt. 向…介绍基本情况，做…的提要 n. 概要， 摘要
+briefcase	cet6	n. 公文包， 公事包
+bright	cet4	adj. 明亮的；聪明的
+brighten	cet4	v. 使发光；使快活
+brightness	cet6	n. 明亮，辉煌，聪明
+brilliant	cet6	adj. 才华横溢的；极好的
+brim	cet4	n. 边，边缘；帽沿
+bring	cet4	v. 带来；引出；促使
+brink	cet6	n. 边缘， 边沿
+brisk	cet6	adj. 轻快的， 生气勃勃的； 兴隆的， 繁忙活跃的； 寒冷而清新的
+bristle	cet4	n. 短而硬的毛；鬃毛
+Britain	cet4	n. 不列颠，英国
+British	cet4	adj. 不列颠的，英联邦的
+brittle	cet4	adj. 脆的；易损坏的
+broad	cet4	adj. 宽的
+broadcast	cet4	n. 广播，播音
+broaden	cet6	v. 放宽，变阔
+brochure	cet6	n. 小册子
+broken	cet4	adj. 被打碎的；骨折的
+bronze	cet6	n. 青铜色
+brood	cet6	v. 沉思，郁闭地沉思
+brook	cet4	n. 小河，溪流
+broom	cet4	n. 扫帚
+brother	cet4	n. 兄弟；同事，同胞
+brow	cet4	n. 额；眉，眉毛
+brown	cet4	n. 褐色，棕色
+bruise	cet6	v. 使碰伤，擦伤
+brush	cet4	n. 刷子，毛刷；画笔
+brutal	cet6	adj. 残酷的
+brute	cet4	n. 禽兽，畜生
+bubble	cet6	vi. 冒泡， 起泡， 沸腾 n. 泡，泡沫，水泡，气泡；幻想的计划
+buck	cet6	v. 反对 n. 美元
+bucket	cet4	n. 水桶；吊桶；铲斗
+bud	cet6	vi. 发芽， 萌芽 n. 花蕾，叶芽
+Buddhism	cet6	n. 佛教，释教
+budget	cet6	n. 预算；〔政府的〕
+buffalo	cet6	n. 水牛；水陆坦克
+bug	cet6	n. 虫子；臭虫
+bugle	cet6	n. 军号，喇叭
+build	cet4	v. 建筑；建立；创立
+building	cet4	n. 建筑物，大楼；建筑
+bulb	cet4	n. 电灯泡
+bulk	cet6	v. 变得越来越大； 使更大 n. 物体，体积；大批
+bull	cet6	n. 买空的证券投机商
+bullet	cet4	n. 枪弹，子弹，弹丸
+bulletin	cet6	n. 告示，公告，公报
+bully	cet6	n. 恃强欺弱者 vt. 威吓， 欺负
+bump	cet6	v. 颠簸
+bunch	cet4	n. 束，串；一群
+bundle	cet4	n. 捆，包，束；包袱
+burden	cet6	n. 负担
+bureau	cet4	n. 局
+bureaucracy	cet6	n. 官僚主义
+burglar	cet6	n. 夜盗，窃贼
+burial	cet6	n. 埋葬
+burn	cet4	v. 烧，燃烧 n. 烧伤
+burner	cet6	n. 煤气头
+burst	cet4	v. 使爆裂 n. 爆炸
+bury	cet4	v. 埋葬，葬；埋藏
+bus	cet4	n. 公共汽车
+bush	cet4	n. 灌木，灌木丛，矮树
+bushel	cet6	n. 蒲式耳（容量单位）
+business	cet4	n. 商业，生意；事务；事务
+bust	cet6	vi. 爆裂，坏掉 vt. 打破，打碎 n. 胸像， 半身像； 胸部， 胸围
+busy	cet4	adj. 忙的；繁忙的
+but	cet4	conj. 但是，可是
+butcher	cet4	n. 屠夫；屠杀者
+butt	cet6	n. 大酒桶，桶
+butter	cet4	n. 黄油；奶油
+butterfly	cet4	n. 蝴蝶
+button	cet4	n. 扣子；按钮 v. 扣紧
+buy	cet4	v. 买，购买
+buzz	cet6	v. （蜂等）嗡嗡叫
+by	cet4	prep. 在…旁；被，由
+bypass	cet6	n. 旁通管 v. 绕过
+cabbage	cet4	n. 洋白菜，卷心菜
+cabin	cet6	n. 小屋； 船舱， 机舱
+cabinet	cet6	n. 橱， 柜； 内阁
+cable	cet6	n. 电缆
+cafe	cet4	n. 咖啡馆；小餐厅
+cafeteria	cet6	n. 自助餐厅
+cage	cet4	n. 笼；鸟笼，囚笼
+cake	cet4	n. 饼，糕，蛋糕
+calcium	cet6	n. 钙
+calculate	cet6	v. 计算， 推算； 计划， 打算
+calculation	cet6	n. 计算
+calculator	cet4	n. 计算器，计算者
+calculus	cet6	n. 微积分；结石
+calendar	cet4	n. 日历，历书；历法
+calibration	cet6	n. 校准；标定，刻度
+call	cet4	v. 把…叫做；叫，喊
+calm	cet4	adj. 静的，平静的
+calorie	cet6	n. 卡路里
+camel	cet4	n. 骆驼
+camera	cet4	n. 照相机，摄影机
+camp	cet4	n. 野营，营地，兵营
+campaign	cet6	n. 活动
+campus	cet4	n. 校园，学校场地
+can	cet6	v. 装罐头
+Canada	cet4	n. 加拿大
+Canadian	cet4	adj. 加拿大的
+canal	cet4	n. 运河；沟渠；管
+cancel	cet6	v. 取消
+cancer	cet6	n. 癌， 癌症， 肿瘤
+candidate	cet6	n. 候选人， 投考者， 申请求职者
+candle	cet4	n. 蜡烛
+candy	cet4	n. 糖果
+cane	cet6	n. （藤等）茎；手杖
+cannon	cet6	n. 加农炮， 大炮， 火炮
+canoe	cet4	n. 独木舟，皮艇，划子
+canteen	cet4	n. 食堂
+canvas	cet6	n. 帆布； 帆布画布， 油画
+cap	cet4	n. 帽子，便帽；帽状物
+capability	cet6	n. 能力，才能
+capable	cet6	adj. 有能力的
+capacitance	cet6	n. 电容，电容量
+capacitor	cet6	n. 电容器
+capacity	cet6	n. 能力；容量
+cape	cet6	n. 披肩，斗篷；海角
+capital	cet6	adj. 资金的，资本的
+capsule	cet6	n. 胶囊； 航天舱， 密封舱
+captain	cet4	n. 陆军上尉；队长
+caption	cet6	n. 说明文字， 字幕
+captive	cet6	adj. 被俘虏的
+capture	cet6	v. 逮捕；捕捉
+car	cet4	n. 汽车，小汽车，轿车
+carbon	cet4	n. 碳
+card	cet4	n. 卡；卡片；名片
+cardinal	cet6	adj. 最重要的； 基本的 n. 红衣主教；【数】基数
+care	cet4	v. 介意；关心 n. 小心
+career	cet4	n. 生涯，职业；经历
+careful	cet4	adj. 仔细的；细致的
+caregiver	cet4	n. 照料者
+careless	cet4	adj. 粗心的
+cargo	cet4	n. 船货，货物
+carpenter	cet6	n. 木匠
+carpentry	cet6	n. 木工活
+carpet	cet4	n. 地毯，毡毯，毛毯
+carriage	cet4	n. 四轮马车；客车厢
+carrier	cet4	n. 运输工具；运载工具
+carrot	cet4	n. 胡萝卜
+carry	cet6	v. 刊登
+cart	cet4	n. 二轮运货马车
+cartoon	cet6	n. 动画片；漫画
+cartridge	cet6	n. 弹药筒
+carve	cet6	vt. 切， 把…切碎； 雕刻， 刻
+case	cet4	n. 情况；病例；事实
+cash	cet4	n. 现金，现款
+cashier	cet4	n. 出纳
+cassette	cet4	n. 盒式录音带
+cast	cet6	v. 投掷，扔
+castle	cet4	n. 城堡；巨大建筑物
+casual	cet6	adj. 偶然的； 非正式的； 临时的， 不定期的； 漠不关心的， 冷淡的
+casualty	cet6	n. 伤亡人数
+cat	cet4	n. 猫，；猫科动物
+catalog	cet4	n. 目录，目录册
+catalogue	cet6	v. 为…编目录
+catalyst	cet6	n. 催化剂；刺激因素
+catastrophe	cet6	n. 大灾难， 灾祸
+catch	cet4	v. 捉住；赶上；领会
+category	cet6	n. 种类
+cater	cet6	v. 迎合
+cathedral	cet6	n. 大教堂
+Catholic	cet6	adj. 天主教的 n. 天主教徒
+catholic	cet6	adj. [C-]天主教的；普遍的，广泛的 n. [C-]天主教徒
+cattle	cet4	n. 牛；牲口，家畜
+cause	cet4	n. 原因；理由；事业
+caution	cet6	n. 小心 v. 告诫，警告
+cautious	cet6	adj. 谨慎的
+cave	cet4	n. 山洞，洞穴，窑洞
+cavity	cet6	n. 洞，穴，空腔
+cease	cet4	v. 停止，停息 n. 停止，停息
+ceiling	cet4	n. 天花板，顶蓬
+celebrate	cet4	v. 庆祝；歌颂，赞美
+cell	cet4	n. 细胞；小房间
+cellar	cet6	n. 地窖， 地下室； 酒窖
+cement	cet6	v. 粘结
+cemetery	cet6	n. 墓地， 公墓
+censor	cet6	v. 审查，检查
+census	cet6	n. 人口普查， 统计
+cent	cet4	n. 分；分币
+center	cet4	n. 圆心， 正中； 中心
+centigrade	cet4	adj. 百分度的
+centimetre	cet4	n. 公分，厘米
+central	cet4	adj. 中心的；主要的
+centre	cet4	n. 中心；中枢 v. 集中
+century	cet4	n. 世纪；百年
+ceramic	cet6	adj. 陶器的 n. 陶瓷器
+cereal	cet6	n. 谷类，五谷，禾谷
+ceremony	cet4	n. 典礼，仪式
+certain	cet4	adj. 肯定的；确实的
+certainly	cet4	adv. 一定，必定；当然
+certainty	cet6	n. 确实性，确信，确实
+certificate	cet4	n. 证书，证件，执照；（毕业）文凭，合格证书
+certification	cet6	n. 证书
+certify	cet6	v. 保证，证明
+chain	cet6	n. 连锁店
+chair	cet4	n. 椅子；主席
+chairman	cet4	n. 主席；议长，会长
+chalk	cet4	n. 白垩；粉笔
+challenge	cet6	n. 艰巨任务
+chamber	cet4	n. 〔人体内或某些机器中的〕室，腔；会议室；房间
+champagne	cet6	n. 香槟酒
+champion	cet6	v. 支持，拥护
+chance	cet4	n. 机会，机遇；可能性
+change	cet4	n. 改变，变化；零钱
+channel	cet4	n. 海峡；渠道；频道
+chant	cet6	vt. 反复有节奏地喊叫；吟诵，咏唱 n. 反复有节奏的喊叫； 赞美诗， 圣歌
+chaos	cet6	n. 混乱
+chap	cet4	n. 小伙子，小家伙，家伙
+chapel	cet6	n. 小教堂， 祈祷室
+chapter	cet4	n. 章，回，篇
+character	cet6	n. 角色；某物的特色
+characteristic	cet6	adj. 特有的，典型的 n. 特性
+characterize	cet6	v. 表现…的特性
+charcoal	cet6	n. 炭，木炭；生物炭
+charge	cet6	n. 负荷；充电 v. 装满
+charity	cet4	n. 慈善机构
+charm	cet6	n. 魅力；妩媚 v. 迷人
+charming	cet4	adj. 迷人的，可爱的
+chart	cet4	n. 图，图表；海图
+charter	cet6	v. 包租（飞机、船等）
+chase	cet6	n&vt. 追逐， 追赶， 追求
+chat	cet4	v. 聊天
+chatter	cet6	v. 喋喋不休 n. 喋喋不休
+cheap	cet4	adj. 廉价的；劣质的
+cheat	cet6	n. 欺诈；骗取
+check	cet6	v. 检查；阻止
+cheek	cet4	n. 脸颊
+cheer	cet4	v. 使振作；欢呼
+cheerful	cet4	adj. 快乐的，愉快的
+cheese	cet4	n. 奶酪，干酪
+chef	cet4	n. 厨师
+chemical	cet4	adj. 化学的 n. 化学制品
+chemist	cet4	n. 化学家；药剂师
+chemistry	cet4	n. 化学
+cheque	cet4	n. 支票
+cherish	cet6	v. 珍爱；怀有（感情）
+cherry	cet4	n. 樱桃；樱桃树
+chess	cet4	n. 棋；国际象棋
+chest	cet4	n. 胸腔，胸膛；箱子
+chestnut	cet6	n. 栗子；栗树；栗色
+chew	cet6	v. 咀嚼；深思
+chicken	cet4	n. 鸡；鸡肉
+chief	cet6	adj. 主要的，为首的；总的 n. 首领， 长官； 酋长， 族长
+child	cet4	n. 小孩，儿童；儿子/女儿
+childhood	cet4	n. 童年，幼年；早期
+childish	cet4	adj. 孩子的；幼稚的
+chill	cet6	v. 感到寒冷；冷藏
+chimney	cet4	n. 烟囱，烟筒
+chin	cet4	n. 颏，下巴
+China	cet4	n. 中国
+Chinese	cet4	adj. 中国的 n. 中国人
+chip	cet6	n. 薄片，碎片
+chocolate	cet4	n. 巧克力；巧克力糖
+choice	cet6	n. 入选者 adj. 优等的
+choke	cet4	v. 使窒息
+cholesterol	cet6	n. 胆固醇
+choose	cet4	v. 选择，挑选；情愿
+chop	cet6	n. 一块排骨，肉块
+chord	cet6	n. 和弦
+chorus	cet6	v. 合唱，齐声说
+Christ	cet6	n. 救世主（耶稣基督）
+Christian	cet6	adj. 基督教的
+Christmas	cet4	n. 圣诞节
+chronic	cet6	adj. 长期的；慢性的
+chronically	cet6	adv. 慢性地；持久地
+chronicle	cet6	v. 记录
+chunk	cet6	n. 厚片， 大块； 相当大的部分
+church	cet4	n. 教堂，礼拜堂；教会
+cigar	cet6	n. 雪茄烟，叶卷烟
+cigaret	cet4	n. 香烟，纸烟，卷烟
+cigarette	cet4	n. 香烟， 纸烟， 卷烟
+cinema	cet4	n. 电影院；电影，影片
+circle	cet4	n. 圆；圆周；圈子
+circuit	cet4	n. 环行；电路
+circular	cet6	n. 传单，通报，通函
+circulate	cet4	v. 使循环
+circulation	cet6	n. 发行量
+circumference	cet4	n. 圆周，周长，圆周线
+circumstance	cet6	n. 情况，环境
+circus	cet6	n. 马戏；马戏团
+citation	cet6	n. 引文
+cite	cet6	v. 引证；引用；〔法院〕传召，传讯
+citizen	cet4	n. 市民，城镇居民；公民
+citizenship	cet6	n. 公民的身份, 公民的职责和权力
+city	cet4	n. 城市，都市
+civil	cet4	adj. 公民的；普通公民的；平民的
+civilian	cet6	n. 平民 adj. 平民的
+civilization	cet4	n. 文明
+civilize	cet4	v. 使文明；教育
+civilized	cet4	adj. 文明的
+claim	cet6	v. 声称；索取
+clamp	cet6	v. 夹住，夹紧 n. 夹子
+clan	cet6	n. 宗族， 家族
+clap	cet6	n. 拍手喝采声；霹雳声
+clarify	cet6	v. 澄清，明确
+clarity	cet6	n. 清晰，清楚
+clash	cet6	n. 冲突，抵触；碰撞声
+clasp	cet6	v. 扣住，扣紧，钩住
+class	cet4	n. 班，班级；阶级；等级
+classic	cet6	n. 名著 adj. 不朽的
+classical	cet6	adj. 古典的， 经典的
+classification	cet6	n. 分类， 分级， 分类法； 类别， 级别
+classify	cet6	v. 分类
+classmate	cet4	n. 同班同学
+classroom	cet4	n. 教室，课堂
+clatter	cet6	n. 得得声，卡嗒声
+clause	cet6	n. 条款
+claw	cet4	n. 爪，脚爪，螯
+clay	cet4	n. 粘土，泥土
+clean	cet4	adj. 清洁的；纯洁的
+cleanliness	cet6	n. 清洁
+clear	cet4	adj. 清晰的 v. 清除
+clearance	cet6	n. 净空， 余隙； 许可， 批准； 票据交换， 清算； 清除， 清理， 出空
+clearing	cet6	n. （森林中的）空旷地
+clearly	cet4	adv. 明白地，清晰地
+clerk	cet6	n. 店员； 办事员， 职员
+clever	cet4	adj. 聪明的；机敏的
+click	cet4	v. 发出咔嗒声；点击 n. 咔嗒声
+client	cet6	n. 顾客；诉讼委托人
+cliff	cet6	n. 悬崖， 峭壁
+climate	cet6	n. 气候； 风土， 地带； 风气， 气氛
+climax	cet6	n. 顶点
+climb	cet4	v. 攀登，爬
+cling	cet6	v. 粘住；依附；坚持
+clinic	cet6	n. 诊所，医务室；会诊；会诊时间；门诊时间
+clip	cet6	v. 剪；剪辑报刊
+cloak	cet6	v. 掩盖，掩饰；覆盖，笼罩
+clock	cet4	n. 钟，仪表
+clockwise	cet6	adv. 顺时针方向转地 adj. 顺时针方向转的
+clone	cet6	v. 无性繁殖， 克隆 n. 无性繁殖系，克隆；复制品，翻版
+close	cet4	v. 关，闭；结束
+closely	cet4	adv. 紧密地；接近地
+closet	cet6	n. 小房间；壁碗橱
+cloth	cet4	n. 布；衣料；桌布
+clothe	cet4	v. 给…穿衣服
+clothes	cet4	n. 衣服，服装
+clothing	cet4	n. 衣服
+cloud	cet4	n. 云；云状物；阴影
+cloudy	cet6	adj. 混浊的；模糊不清的
+clown	cet6	n. （马戏的）小丑，丑角
+club	cet4	n. 〔职业体育的〕俱乐部；俱乐部；夜总会
+clue	cet6	n. 线索
+clumsy	cet4	adj. 笨拙的，不圆滑的
+cluster	cet6	n. 串，束，簇；群，组 v. 群聚；聚集
+clutch	cet6	v. 抓住，掌握，攫
+coach	cet6	n. 教练
+coal	cet4	n. 煤；煤块
+coalition	cet6	n. 结合体， 同盟； 结合， 联合
+coarse	cet6	adj. 粗的， 粗糙的； 粗劣的； 粗俗的
+coast	cet4	n. 海岸，海滨（地区）
+coastal	cet6	adj. 海滨的
+coat	cet4	n. 外套，上衣；皮毛
+cocaine	cet6	n. 可卡因， 古柯碱
+cock	cet6	n. 公鸡
+cocktail	cet6	n. 鸡尾酒； 餐前开胃小吃； 混合物
+code	cet6	n. 代号，密码
+coefficient	cet6	n. 协同因素；系数，率
+coffee	cet4	n. 咖啡，咖啡茶
+coffin	cet6	n. 棺材，灵柩
+cognitive	cet6	adj. 认知的
+coherent	cet6	adj. （文章、观点等）连贯的，有条理的，一致的
+coil	cet4	n. （一）卷；线圈 v. 卷
+coin	cet6	v. 铸造（硬币）
+coincide	cet6	v. 相巧合；相符合
+coincidence	cet6	n. 巧合， 巧事； 一致， 符合
+coke	cet6	n. 焦炭
+cold	cet4	adj. 冷的；冷淡的 n. 冷
+collaborate	cet6	v. 合作
+collaboration	cet6	n. 合作， 协作； 勾结
+collaborative	cet6	adj. 合作的
+collapse	cet6	v. 坍塌，崩塌
+collar	cet4	n. 衣领；项圈
+colleague	cet6	n. 同事， 同僚
+collect	cet4	v. 收集；收款
+collection	cet4	n. 收藏品；搜集，收集
+collective	cet6	adj. 共同的
+college	cet4	n. 学院；大学
+collide	cet6	v. 撞击，碰撞
+collision	cet6	n. 碰撞； 冲突， 抵触
+colonel	cet4	n. 陆军上校；中校
+colonial	cet6	adj. 殖民地的，殖民的
+colonist	cet6	n. 移民；殖民地居民
+colony	cet4	n. 殖民地；侨居地
+color	cet4	n. 颜色，彩色；颜料
+column	cet6	n. 专栏
+comb	cet4	n. 梳子 v. 梳理
+combat	cet6	v. 跟…战斗，格斗
+combination	cet6	n. 组合，结合
+combine	cet6	v. 结合，联合；化合 n. 联合企业； 联合收割机
+combustion	cet6	n. 燃烧
+come	cet4	v. 来，来到；出现
+comedy	cet6	n. 喜剧；喜剧场面
+comet	cet6	n. 彗星
+comfort	cet4	n. 舒适；安慰 v. 安慰
+comfortable	cet4	adj. 舒适的
+comic	cet6	adj. 喜剧的，滑稽的 n. 连环漫画； 喜剧演员
+command	cet6	n&vt. 命令， 指挥； 控制
+commander	cet4	n. 司令官，指挥员
+commemorate	cet6	vt. 纪念， 庆祝
+commence	cet6	v. 开始；获得学位
+commencement	cet4	n. 毕业典礼
+commend	cet6	v. 称赞，表扬；推荐
+comment	cet4	n. 评论
+commentary	cet6	n. 实况报道， 解说词； 评论， 评论文章
+commentator	cet6	n. 评论员
+commerce	cet6	n. 商业
+commercial	cet6	adj. 商业的， 商务的； 商品化的， 商业性的
+commission	cet6	n. 委托，委任；委托状
+commit	cet6	vt. 犯， 干； 使承诺； 把…托付给； 调拨…供使用， 拨出
+commitment	cet6	n. 承诺
+committee	cet6	n. 委员会， 全体委员
+commodity	cet6	n. 商品
+common	cet4	adj. 普通的；共同的
+commonly	cet4	adv. 普通地，一般地
+commonplace	cet6	adj. 平凡的 n. 平常话
+commonsense	cet6	adj. 有常识的
+commonwealth	cet6	n. 联邦
+communicate	cet6	v. 通讯， 交际， 交流； 连接， 相通； 传达， 传播； 传染
+communication	cet6	n. 通讯， 交流， 交际； 通信工具， 交通联系
+communism	cet4	n. 共产主义
+communist	cet4	n. 共产党员
+community	cet6	n. 社区， 社会， 公社； 团体， 界； 群落
+commute	cet6	vi. 乘公交车上下班，经常乘车往返于两地 vt. 减； 折合， 折偿； 上下班交通
+compact	cet6	adj. 紧密的，紧凑的
+companion	cet6	n. 同伴， 共事者； 伴侣
+company	cet4	n. 公司，商号；同伴
+comparable	cet6	adj. 可比较的；类似的
+comparative	cet4	adj. 比较的；相对的
+compare	cet6	vt. 比较， 对照； 把…比作
+comparison	cet6	n. 比较， 对照； 比拟， 比喻
+compartment	cet6	n. 车厢, 隔间
+compass	cet4	n. 罗盘，指南针；圆规
+compassion	cet4	n. 同情， 怜悯
+compatible	cet6	adj. 兼容的
+compel	cet6	v. 强迫
+compelling	cet6	adj. 引人注目的
+compensate	cet6	v. 弥补
+compensation	cet6	n. 补偿，赔偿，赔偿费
+compete	cet6	vi. 比赛， 竞争， 对抗
+competence	cet6	n. 能力
+competent	cet6	adj. 能胜任的，有能力的
+competition	cet6	n. 比赛； 竞争
+competitive	cet6	adj. 竞争的，比赛的
+competitiveness	cet4	n. 竞争力
+competitor	cet6	n. 竞争者，敌手
+compile	cet6	vt. 汇编； 编制， 编纂
+complacency	cet4	n. 自满，满足
+complain	cet6	vi. 抱怨， 诉苦； 控告， 投诉
+complaint	cet6	n. 抱怨，投诉
+complement	cet6	n. 补充
+complete	cet4	v. 完成 adj. 完整的，彻底的
+completely	cet4	adv. 十分，完全地
+completion	cet6	n. 完成，结束，完满
+complex	cet6	adj. 由许多部分组成的，复合的；复杂的，难懂的 n. 综合体， 集合体； 情结， 夸大的情绪反应
+complexion	cet6	n. 肤色， 面色； 局面； 性质
+complexity	cet6	n. 复杂（性）
+complicate	cet4	v. 使复杂；使陷入
+complicated	cet6	adj. 复杂的
+complication	cet6	n. 复杂，混乱；并发症
+compliment	cet6	n. 致意，问候 v. 赞美，祝贺
+comply	cet6	v. 应允，遵照，照做
+component	cet6	adj. 组成的， 构成的 n. 组成部分，部件，组件
+compose	cet6	vt. 组成， 构成； 创作， 为…谱曲； 使平静， 使镇静
+composer	cet6	n. 作曲家
+composite	cet6	adj. 合成的 n. 合成物
+composition	cet6	n. 作文
+compound	cet6	adj. 复合的，化合的 n. 化合物，复合物；复合词 vt. 使恶化， 加重； 使化合， 使合成
+comprehend	cet6	v. 了解，理解，领会
+comprehension	cet6	n. 理解， 理解力， 领悟； 理解力测验
+comprehensive	cet6	adj. 综合的，全面的
+compress	cet4	v. 压紧，压缩
+compression	cet6	n. 压缩，压紧，浓缩
+comprise	cet4	v. 包含，包括；构成
+compromise	cet6	v. 妥协
+compulsory	cet6	adj. 强迫的，义务的
+compute	cet6	v. 计算， 估算
+computer	cet4	n. 计算机，电脑
+comrade	cet4	n. 亲密的同伴；同志
+conceal	cet4	v. 把…隐藏起来
+concede	cet6	vi. 让步， 认输 vt. 承认，承认…为真；承认失败；允许，让予
+conceit	cet6	n. 自负，自高自大
+conceive	cet6	v. 设想，以为；怀孕
+concentrate	cet6	v. 浓缩，提浓
+concentration	cet6	n. 集中； 专注， 专心； 浓缩； 浓度
+concept	cet6	n. 概念， 观念； 设想
+conception	cet6	n. 概念，观念，想法
+concern	cet6	n. 所关切的事；商行
+concerning	cet4	prep. 关于
+concert	cet6	n. 一齐，一致，协作
+concession	cet6	n. 妥协
+concise	cet6	adj. 简明的， 简要的
+conclude	cet6	vi. 结束， 终了 vt. 推断出，推论出；缔结，议定
+conclusion	cet4	n. 结论
+conclusive	cet6	adj. 得出结论的
+concrete	cet6	adj. 具体的
+condemn	cet6	vt. 谴责， 指责； 判…刑， 宣告…有罪
+condense	cet6	vt. 使冷凝， 使凝结； 浓缩， 压缩， 简缩
+condition	cet4	n. 状况，状态；环境
+conduct	cet6	v. 进行，实行
+conductor	cet4	n. 售票员；（乐队）指挥
+confer	cet6	v. 授予
+conference	cet6	n. 会议， 讨论会； 讨论， 商谈
+confess	cet6	v. 承认
+confidence	cet6	n. 私房话，秘密，机密
+confident	cet6	adj. 确信的， 肯定的； 自信的
+confidential	cet6	adj. 机密的
+configuration	cet6	n. 配置， 布局， 构造
+confine	cet6	v. 限制
+confirm	cet6	vt. 证实， 肯定； 确认； 批准
+confirmation	cet6	n. 证实，确定；确认
+conflict	cet6	n. 冲突
+conform	cet6	v. 使遵守；一致
+conformity	cet6	n. 一致
+confront	cet6	v. 使面对；使对证
+confrontation	cet4	n. 冲突，对抗
+confrontational	cet6	adj. 对抗的，有敌意的
+confuse	cet4	v. 使混淆，迷惑
+confusion	cet6	n. 困惑， 糊涂； 混淆； 骚乱
+congratulate	cet4	v. 祝贺，向…道喜
+congratulation	cet4	n. 祝贺；祝贺词
+congress	cet6	n. 代表大会； 国会， 议会
+conjunction	cet4	n. 接合，连接；连接词
+connect	cet4	v. 连接，连结；联系
+connection	cet6	n. 连接； 联系； 连接物， 连接点； 亲戚
+connectivity	cet4	n. 连接，联系
+connexion	cet4	n. connection的英式拼法
+conquer	cet6	v. 征服
+conqueror	cet6	n. 征服者，胜利者
+conquest	cet4	n. 攻取，征服；克服
+conscience	cet4	n. 良心
+conscientious	cet6	adj. 有良心的，认真负责的
+conscious	cet6	adj. 意识到的， 自觉的； 神志清醒的； 有意的， 存心的
+consciousness	cet6	n. 意识；知觉
+consecutive	cet6	adj. 连续的， 连贯的
+consensus	cet6	n. 共识，一致
+consent	cet6	n. 同意
+consequence	cet6	n. 重要（性），重大意义
+consequent	cet6	adj. 作为结果的；必然的
+consequently	cet6	adv. 因此， 因而， 所以
+conservation	cet6	n. 保护
+conservative	cet6	adj. 保守的
+conserve	cet6	v. 保留，保护
+consider	cet4	v. 考虑；认为；关心
+considerable	cet6	adj. 相当多的
+considerably	cet4	adv. 相当地，非常地
+considerate	cet6	adj. 考虑周到的， 体贴的， 体谅的
+consideration	cet4	n. 考虑，思考；体贴
+considering	cet4	prep. 鉴于， 考虑到， 顾及
+consist	cet6	vi. 由…组成； 在于； 一致
+consistent	cet6	adj. 一致的
+console	cet6	v. 安慰
+consolidate	cet6	v. 巩固；合并
+conspicuous	cet6	adj. 显著的
+constant	cet6	adj. 不断的
+constantly	cet4	adv. 不断地，时常地
+constituent	cet6	adj. 构成的 n. 选民
+constitute	cet6	v. 构成，组成
+constitution	cet6	n. （人的）体格，素质
+constrain	cet6	v. 限制
+constraint	cet6	n. 限制，束缚，约束
+construct	cet6	vt. 建造； 构思 n. 建筑物； 构想； 观念
+construction	cet6	n. 建筑
+constructive	cet4	adj. 建设的，建设性的
+consul	cet6	n. 领事
+consult	cet6	v. 咨询
+consultancy	cet6	n. 咨询公司
+consultant	cet6	n. 顾问； 会诊医师， 专科医生
+consultation	cet6	n. 商议
+consume	cet6	vi. 消灭， 毁灭 vt. 消费；吃完，喝光
+consumer	cet6	n. 消费者，用户
+consumption	cet6	n. 消耗；消费
+contact	cet6	n. 接触，联系，交往 vt. 与…接触， 与…取得联系
+contain	cet4	v. 包含，容纳
+container	cet4	n. 容器；集装箱
+contaminate	cet6	v. 污染，弄脏
+contamination	cet6	n. 污染
+contemplate	cet6	vt. 盘算， 计议； 思量， 对…周密考虑； 注视， 凝视
+contemporary	cet6	adj. 现代的， 当代的； 同时代的
+contempt	cet6	n. 轻视， 蔑视
+contend	cet6	v. 竞争；坚决主张
+content	cet6	adj. 满意的
+contention	cet6	n. 争论
+contest	cet6	n. 竞赛， 争夺 vt. 争夺， 与…竞争； 对…提出质疑， 辩驳
+contestant	cet6	n. 参赛者
+context	cet6	n. 上下文；来龙去脉
+continent	cet4	n. 大陆；陆地；洲
+continental	cet6	adj. 大陆的，大陆性的
+continual	cet6	adj. 连续的； 频频的
+continue	cet4	v. 继续，连续；延伸
+continuity	cet6	n. 连续， 持续
+continuous	cet4	adj. 连续不断的，持续的
+contract	cet6	v. 缩小； 订合同； 感染， 染上 n. 契约， 合同
+contradict	cet6	v. 反驳，否认
+contradiction	cet6	n. 矛盾， 不一致； 否认， 反驳
+contrary	cet6	adj. 相反的
+contrast	cet6	v. 使对比；形成对比
+contribute	cet6	v. 有助于，促成；捐赠
+contribution	cet6	n. 贡献
+contrive	cet6	vt. 谋划， 策划； 设法做到； 设计， 想出
+control	cet4	v. 控制；克制 n. 控制
+controversial	cet6	adj. 受到争议的
+controversy	cet6	n. 争议
+convene	cet6	vi. 开会，集合 vt. 召集
+convenience	cet6	n. 方便； 便利设施
+convenient	cet4	adj. 方便的
+convention	cet6	n. 公约，（换俘等）协定
+conventional	cet6	adj. 传统的
+converge	cet6	vi. 会合， 互相靠拢； 聚集， 集中； 趋近
+conversation	cet4	n. 会话，非正式会谈
+conversely	cet4	adv. 相反地
+conversion	cet6	n. 转变
+convert	cet6	v. 转换，改变
+convey	cet6	v. 传达；传播；转让
+convict	cet6	v. 证明……有罪
+conviction	cet6	n. 确信，信服，深信
+convince	cet6	v. 使……相信
+convincing	cet6	adj. 令人信服的
+cook	cet4	v. 烹调，煮；烧菜
+cool	cet4	adj. 凉的；冷静的
+cooperate	cet4	v. 合作，协作；配合
+cooperative	cet6	adj. 合作的 n. 合作社
+coordinate	cet6	adj. 同等的
+coordination	cet6	n. 协调；（肌肉的）协调
+cop	cet4	n. 警察
+cope	cet6	vi. 应付， 处理
+copper	cet4	n. 铜；铜币
+copy	cet4	n. 抄件 v. 抄写，复制
+copyright	cet4	n. 版权
+cord	cet6	n. 细绳， 粗线， 索； 灯芯绒裤
+cordial	cet6	adj. 热情友好的， 热诚的
+core	cet4	n. 果实的心；核心
+cork	cet6	n. 软木，软木塞 vt. 用瓶塞塞住
+corn	cet4	n. 谷物；（英）小麦
+corner	cet4	n. 角；边远地区
+cornerstone	cet6	n. 基石
+corporate	cet6	adj. 法人团体的， 公司的； 全体的， 共同的
+corporation	cet4	n. 公司，企业；社团
+corps	cet6	n. 队， 部队； 一组
+corpse	cet6	n. 死尸， 尸体
+correct	cet4	adj. 正确的 v. 纠正
+correction	cet4	n. 改正，纠正，修改
+correctly	cet6	adv. 正确地，恰当地
+correlate	cet6	n. 互相关联的事物
+correlation	cet6	n. 相关，关联
+correspond	cet4	v. 相符合；相当
+correspondence	cet6	n. 通信；相关；相似
+correspondent	cet4	n. 通讯员；通信者
+corresponding	cet6	adj. 相应的， 符合的
+corridor	cet4	n. 走廊，回廊，通路
+corrode	cet6	v. 腐蚀， 侵蚀
+corrosion	cet6	n. 腐蚀，侵蚀；锈
+corrupt	cet6	v. 使腐化 adj. 腐败的
+corruption	cet6	n. 腐败
+cosmic	cet6	adj. 宇宙的；广大无边的，极大的
+cosmos	cet6	n. 宇宙
+cost	cet4	n. 价格；代价；成本
+costly	cet4	adj. 昂贵的；代价高的
+costume	cet6	n. 服装
+cottage	cet4	n. 村舍，小屋
+cotton	cet4	n. 棉；棉线；棉布
+couch	cet6	n. 睡椅，长沙发椅
+cough	cet4	v. 咳，咳嗽 n. 咳嗽
+could	cet4	modal. 能，会，可以（can的过去式）
+council	cet6	n. 理事会， 委员会
+counsel	cet6	v. 建议，忠告
+counseling	cet4	n. 咨询服务
+counselor	cet6	n. 咨询顾问
+count	cet6	n. 起拆理由，罪状
+counter	cet6	adv. 相反地 adj. 相反的
+countermeasure	cet6	n. 对策
+counterpart	cet6	n. 对等物
+country	cet4	n. 国家，国土；农村
+countryside	cet4	n. 乡下，农村
+county	cet4	n. 英国的郡，美国的县
+couple	cet4	n. 夫妻，情侣
+coupon	cet6	n. 礼券， 优惠券； 配给券， 票证
+courage	cet4	n. 勇气，胆量，胆识
+courageous	cet6	adj. 勇敢的，无畏的
+course	cet4	n. 课程；过程；一道菜
+court	cet6	n. 法院， 法庭； 庭院； 宫廷； 球场
+courteous	cet6	adj. 有礼貌的，谦恭的
+courtesy	cet6	n. 礼貌，谦恭
+courtyard	cet4	n. 庭院， 院子
+cousin	cet4	n. 堂（或表）兄弟（姐妹）
+cover	cet6	v. 遮盖，遮蔽
+coverage	cet6	n. 报道
+cow	cet4	n. 母牛，奶牛；母兽
+coward	cet6	adj. 懦怯的，胆小的
+cozy	cet6	adj. 舒适的
+crab	cet6	n. 蟹；蟹肉 v. 捕蟹
+crack	cet6	v. 发出爆裂声
+cradle	cet6	n. 摇篮；发源地
+craft	cet6	n. 手艺 v. 精巧地制作
+crane	cet4	n. 起重机，摄影升降机
+crank	cet6	n. 曲柄 v. 用曲柄转动
+crash	cet6	v. （发出巨响的） 猛撞
+crawl	cet6	n&v. 爬行， 蠕动； 缓慢行进
+crazy	cet4	adj. 疯狂的，荒唐的
+cream	cet4	n. 奶油，乳脂；奶油色
+create	cet4	v. 创造；引起，产生
+creation	cet6	n. 创造， 创建； 创造的作品， 产物； 宇宙， 天地万物
+creative	cet4	adj. 创造性的，创作的
+creativity	cet4	n. 创造力
+creature	cet4	n. 生物，动物
+credible	cet6	adj. 可信的， 可靠的
+credit	cet6	v. 相信，信任 n. 相信，信任
+creep	cet4	v. 爬行；缓慢地行进
+crew	cet6	n. 机组人员
+cricket	cet4	n. 板球；蟋蟀
+crime	cet6	n. 罪， 罪行， 犯罪
+criminal	cet6	adj. 犯罪的 n. 罪犯
+criminology	cet4	n. 犯罪学， 刑事学
+cripple	cet6	n. 残疾，跛子
+crisis	cet6	n. 危机；转折点
+crisp	cet6	adj. 脆的
+criteria	cet6	n. 标准
+criterion	cet6	n. 标准，准则，尺度
+critic	cet6	n. 批评家， 爱挑剔的人
+critical	cet6	adj. 批评的；关键的
+criticism	cet6	n. 批评
+criticize	cet6	vt. 批评， 评论， 非难
+crooked	cet6	adj. 弯的，歪的；畸形的
+crop	cet4	n. 农作物，庄稼；一熟：一季的收成
+cropland	cet6	n. 农田
+cross	cet6	adj. 恼怒的
+crossing	cet4	n. 人行横道， 交叉口； 横渡
+crow	cet4	n. 鸦，乌鸦 v. 啼
+crowd	cet6	vi. 聚集， 挤， 涌 n. 群，一批 vt. 挤；挤满
+crown	cet4	n. 王冠，冕；花冠
+crucial	cet6	adj. 关键的
+crude	cet4	adj. 简陋的；天然的
+cruel	cet4	adj. 残忍的，残酷的
+cruelty	cet6	n. 残酷；残酷行为
+cruise	cet6	v. 巡航，巡航于…
+crumble	cet6	vi. 崩溃， 瓦解 vt. 弄碎
+crush	cet6	v. 压碎，压榨
+crust	cet4	n. 面包皮；硬外皮
+cry	cet4	v. 哭，哭泣；叫喊
+crystal	cet4	n. 结晶体；晶粒；水晶
+crystallize	cet6	v. 结晶； 变得清晰而明确； 使具体化
+cube	cet4	n. 立方形；立方
+cubic	cet6	adj. 立方体的；立方的
+cuckoo	cet6	n. 杜鹃，布谷鸟
+cucumber	cet6	n. 黄瓜
+cue	cet4	n. 暗示，信号；提示 vt. 提示； 暗示
+culminate	cet6	vi. 告终
+cultivate	cet6	v. 培养
+culture	cet6	n. 文化， 文明； 教养； 培养； 培养菌
+cumulative	cet6	adj. 积累的
+cunning	cet4	adj. 狡猾的，狡诈的
+cup	cet4	n. 杯子；（一）杯；奖杯
+cupboard	cet4	n. 碗柜，碗碟橱；食橱
+curb	cet6	v. 限制，控制
+cure	cet4	v. 医治；消除 n. 治愈
+curiosity	cet4	n. 好奇心
+curious	cet4	adj. 好奇的
+curl	cet4	n. 卷毛；螺旋 v. 卷曲
+curly	cet6	adj. 卷曲的；有卷毛的
+currency	cet6	n. 货币
+current	cet6	adj. 当前的，通用的；流行的，流传的 n. 潮流； 电流； 趋势， 倾向
+currently	cet6	adv. 当前
+curriculum	cet6	n. 课程
+curse	cet6	v. 诅咒，咒骂，天谴 n. 祸害， 祸根； 咒骂， 诅咒， 咒语
+curtain	cet4	n. 帘，窗帘；幕（布）
+curve	cet4	n. 曲线；弯 v. 弄弯
+cushion	cet4	n. 垫子，坐垫，靠垫
+custom	cet6	n. 海关
+customary	cet6	adj. 通常的；照惯例的
+customer	cet4	n. 顾客，主顾
+cut	cet4	v. 切，割，剪；减少
+cute	cet6	adj. 漂亮的， 娇小可爱的； 聪明伶俐的， 精明的
+cutter	cet6	n. 用于切割的器械
+cycle	cet6	n&v. 自行车、 摩托车； 循环
+cylinder	cet6	n. 圆筒；柱（面）；汽缸
+cynical	cet6	adj. 愤世嫉俗的， 怀疑的
+daily	cet4	adj. 每日的 n. 日报
+dairy	cet4	n. 牛奶场 adj. 乳制品
+dam	cet4	n. 水坝，水堤；障碍物
+damage	cet4	v. 损害，毁坏 n. 损害
+damn	cet6	v. 谴责
+damp	cet4	adj. 潮湿的，有湿气的
+dampen	cet4	v. 抑制
+dance	cet4	v. 跳舞；摇晃 n. 舞
+danger	cet4	n. 危险；危险事物
+dangerous	cet4	adj. 危险的，不安全的
+dare	cet6	v. 勇敢，敢于做
+daring	cet4	adj. 大胆的，勇敢的
+dark	cet4	adj. 暗的；黑色的
+darling	cet4	n. 亲爱的人；宠儿
+dart	cet6	vi. 猛冲，飞奔 vt. 投射 n. 飞镖， 飞镖游戏； 急驰， 飞奔
+dash	cet4	v. 使猛撞；溅 n. 猛冲
+data	cet4	n. 数据；资料
+database	cet6	n. 数据库
+date	cet4	n. 日期 v. 注…日期
+datum	cet6	n. 资料；数据；已知数
+daughter	cet4	n. 女儿
+dawn	cet4	n. 黎明；开端 v. 破晓
+day	cet4	n. （一）天；白昼，白天
+daylight	cet4	n. 白昼，日光；黎明
+dazzle	cet6	v. 使目眩；使倾倒
+dead	cet4	adj. 死的，无生命的
+deadline	cet6	n. 最后期限
+deadly	cet6	adv. 非常， 极度地 adj. 致死的，致命的；不共戴天的；极度的，十足的
+deaf	cet4	adj. 聋的；不愿听的
+deafen	cet6	v. 使聋
+deal	cet6	v. 买卖毒品
+dealer	cet6	n. 商人；毒品贩；发牌者
+dean	cet6	n. （大学）院长，系主任
+dear	cet4	adj. 亲爱的 int. 啊
+death	cet4	n. 死，死亡；灭亡
+debate	cet6	n&v. 争论， 辩论
+debris	cet6	n. 残骸，碎片
+debt	cet4	n. 债务
+decade	cet6	n. 十年， 十年期
+decay	cet6	v. 使腐朽，使腐烂
+deceit	cet4	n. 欺骗，欺诈
+deceive	cet6	vi. 行骗 vt. 欺骗，蒙蔽
+December	cet4	n. 十二月
+decency	cet6	n. 得体；宽容，大方；正派，合乎礼仪，体面；
+decent	cet6	adj. 像样的；正派的，规矩的
+deception	cet4	n. 欺骗； 诡计， 骗局
+decide	cet4	v. 决定，决心；解决
+decidedly	cet6	adv. 明确地，坚决地
+decimal	cet6	adj. 小数的，十进制的
+decision	cet4	n. 决定，决心；果断
+decisive	cet6	adj. 决定性的
+deck	cet4	n. 甲板；舱面；层面
+declaration	cet6	n. 宣布，宣言
+declare	cet4	v. 断言；声明；表明
+decline	cet6	v. 拒绝
+decode	cet6	v. 解码
+decompose	cet6	v. 腐败；分解
+decorate	cet6	vt. 装饰， 装潢， 修饰
+decorative	cet6	adj. 装饰的；可作装饰的
+decrease	cet6	v. 减少 n. [dI'kriːs]
+decree	cet6	n. 法令，政令
+dedicate	cet6	v. 奉献；献身
+deduce	cet6	vt. 推论， 推断， 演绎
+deduct	cet6	v. 减去， 扣除
+deduction	cet6	n. 扣款
+deed	cet4	n. 行为；功绩；劣迹；契约
+deem	cet6	v. 认为
+deep	cet4	adj. 深的；纵深的
+deepen	cet6	vt. （使色泽等）加浓
+deer	cet4	n. 鹿
+default	cet6	n. 不履行义务 v. 不履行义务
+defeat	cet6	n&vt. 战胜， 挫败
+defect	cet6	n. 缺点
+defence	cet4	n. 防御；防务；辩护
+defend	cet4	v. 保卫，防守
+defendant	cet6	n. 被告
+defensive	cet6	adj. 防守的，防御的
+deferential	cet6	adj. 恭敬的， 恭顺的
+defiance	cet6	n. 违抗； 藐视
+deficiency	cet6	n. 缺乏；不足
+deficient	cet6	adj. 不足的，缺乏的
+deficit	cet6	n. 赤字
+define	cet6	v. 规定；立（界限）
+definite	cet6	adj. 一定的，确切的
+definitely	cet6	adv. 一定地， 明确地
+definition	cet6	n. 定义， 释义， 定界； 清晰， 鲜明
+definitive	cet6	adj. 最可靠的， 权威性的； 决定性的
+deflect	cet6	v. （使）偏斜
+deflection	cet6	n. 偏斜，歪斜；偏差
+deforestation	cet6	n. 砍伐森林
+deform	cet6	v. 损坏…的形状
+deformation	cet6	n. 损坏；变形；畸形
+defy	cet6	v. 违背，违抗
+degenerate	cet6	vi. 衰退，堕落，蜕化 adj. 衰退的，堕落的 n. 堕落者
+degeneration	cet6	n. 退化，变质
+degradation	cet6	n. 降级；退化；衰变
+degrade	cet6	v. 使降低；使堕落
+degree	cet4	n. 程度
+delay	cet4	v. 推迟，延期
+delegate	cet6	n. 代表，委员，特派员
+delegation	cet4	n. 代表团
+delete	cet4	v. 删除；擦掉
+deliberate	cet6	adj. 故意的
+deliberately	cet6	adv. 故意地；审慎地
+delicate	cet6	adj. 细微的；精细的
+delicious	cet4	adj. 美味的；怡人的
+delight	cet4	n. 高兴
+delightful	cet4	adj. 高兴的
+deliver	cet6	v. 递送；发表演讲
+delivery	cet4	n. 投递；交付；分娩
+delusion	cet6	n. 欺骗； 哄骗
+demand	cet6	vt. 要求，需要；询问 n. 要求， 需要
+democracy	cet6	n. 民主
+democratic	cet4	adj. 民主的
+demonstrate	cet6	vt. 说明， 论证； 表露
+demonstration	cet6	n. 展示；游行
+denationalize	cet6	v. 使非国有化
+denial	cet6	n. 否定；拒绝相信
+denote	cet6	v. 指示，意味着
+denounce	cet6	v. 谴责，声讨；告发
+dense	cet4	adj. 密集的；浓厚的
+density	cet6	n. 密度
+dental	cet4	adj. 牙齿的， 牙科的
+dentist	cet6	n. 牙科医生
+deny	cet6	v. 否认
+depart	cet4	v. 离开，起程；出发
+department	cet4	n. 部门
+departure	cet4	n. 离开，出发，起程
+depend	cet4	v. 依靠，依赖；相信
+dependant	cet6	n. 受赡养者
+dependent	cet4	adj. 依靠的，依赖的
+depict	cet6	vt. 描绘， 描述
+deport	cet6	vt. 把…驱逐出境
+deposit	cet6	v. 存放 n. 存款
+deposition	cet6	n. 免职，罢免
+depress	cet6	vt. 使沮丧， 使不景气； 按下
+depressed	cet4	adj. 萧条的；沮丧的
+depressing	cet4	adj. 令人沮丧的
+depression	cet6	n. 消沉；不景气萧条期
+deprivation	cet6	n. 剥夺，匮乏
+deprive	cet6	v. 剥夺
+depth	cet4	n. 深度；深厚；深处
+deputy	cet6	n. 代理人 adj. 副的
+derail	cet6	v. 脱轨
+derivation	cet6	n. 引出；起源；衍生
+derive	cet6	v. 获得
+descend	cet6	vi. 下来，下降 vt. 走下， 爬下
+descendant	cet6	n. 子孙后代
+descent	cet6	n. 血统, 后裔
+describe	cet6	vt. 形容， 描写； 画出
+description	cet4	n. 描写，形容；种类
+descriptive	cet6	adj. 描写的，描述的
+desert	cet6	v. 放弃，抛弃
+deserve	cet6	v. 值得
+design	cet6	vt. 设计；预定，指定 n. 设计， 构想； 图样； 企图
+designate	cet6	v. 指定，委派
+desirable	cet6	adj. 吸引人的， 可取的
+desire	cet6	vt. 想要，渴望 n. 愿望， 欲望
+desk	cet4	n. 书桌，办公桌
+desolate	cet6	adj. 荒芜的；孤独的
+despair	cet4	n. 绝望 v. 绝望
+desperate	cet6	adj. 绝望的，不顾一切的
+despise	cet6	vt. 鄙视， 看不起
+despite	cet6	prep. 不管， 不顾
+dessert	cet6	n. 甜点心
+destination	cet6	n. 目的地
+destine	cet6	v. 命定，注定；预定
+destined	cet6	adj. 命中注定的， 预定的； 以…为目的地的
+destiny	cet6	n. 命运，天数
+destroy	cet4	v. 破坏；消灭；打破
+destruction	cet6	n. 破坏， 毁灭； 消灭
+destructive	cet6	adj. 破坏性的，毁灭性的
+detach	cet6	v. 分开；派遣（军队）
+detached	cet6	adj. 冷静的，超然的
+detail	cet6	n. 琐碎，小事
+detailed	cet4	adj. 细节的，详细的
+detain	cet6	v. 扣押，拘留；耽搁
+detect	cet6	v. 发现
+detection	cet6	n. 察觉， 发觉； 侦查， 探测
+detective	cet6	n. 侦探
+detector	cet6	n. 发觉者，探测器
+deteriorate	cet6	v. 恶化
+deterioration	cet6	n. 恶化，退化
+determination	cet4	n. 意志
+determine	cet6	v. 决定
+develop	cet6	v. 使（底片）显影
+development	cet4	n. 发展；生长；开发
+developmental	cet4	adj. 发展的
+deviate	cet6	v. 偏离
+deviation	cet6	n. 背离，偏离；偏差
+device	cet6	n. 器械， 装置； 设计； 手段， 策略
+devil	cet4	n. 魔鬼，恶魔
+devise	cet6	vt. 设计， 发明
+devote	cet6	vt. 将…奉献给， 把…专用
+devotion	cet6	n. 献身，热诚，专心
+devour	cet6	v. 吞食；吞灭，毁灭
+dew	cet4	n. 露，露水
+diagnose	cet6	v. 诊断
+diagram	cet4	n. 图解，图表，简图
+dial	cet4	n. 钟面；拨号盘 v. 拨
+dialect	cet4	n. 方言，土语，地方话
+dialog	cet4	n. 对话，对白
+diameter	cet4	n. 直径
+diamond	cet4	n. 金钢石，钻石；菱形
+diary	cet4	n. 日记，日记簿
+dictate	cet6	v. ['dIkteIt] n. 口授； 命令， 规定， 要求
+dictation	cet4	n. 口授笔录；听写
+dictator	cet6	n. 独裁者，专政者
+dictionary	cet4	n. 词典，字典
+die	cet4	v. 死，死亡；灭亡
+diesel	cet6	n. 柴油发动机，内燃机
+diet	cet6	n. 日常饮食，日常食物
+differ	cet4	v. 不同，相异
+difference	cet4	n. 差别；差；分歧
+different	cet4	adj. 差异的；各种的
+differentiate	cet6	vi. 区分，区别 vt. 区分， 区别； 使不同， 使有差异
+differentiation	cet6	n. 区别
+difficult	cet6	adj. 难以满足的
+difficulty	cet4	adj. 困难；难事；困境
+diffuse	cet6	v. 扩散， 弥漫； 传播， 散布 adj. 冗长的， 漫无边际的； 四散的， 弥漫的
+dig	cet4	v. 掘，挖；采掘
+digest	cet6	vt. 消化， 领会 n. 文摘
+digital	cet4	adj. 数字的，计数的
+dignity	cet6	n. 庄重；尊严；体面
+dilemma	cet6	n. 窘境， 困境
+diligence	cet6	n. 勤奋
+diligent	cet6	adj. 勤勉的， 勤奋的
+dilute	cet6	v. 稀释，冲淡
+dim	cet6	adj. 暗淡的；愚蠢的
+dimension	cet6	n. 尺寸；维
+diminish	cet6	v. 减少
+dine	cet6	v. 吃饭
+dinner	cet4	n. 正餐，主餐；宴会
+dioxide	cet6	n. 二氧化物
+dip	cet4	v. 浸，蘸
+diploma	cet6	n. 毕业文凭，学位证书
+diplomat	cet6	n. 外交官， 外交家； 有交际手腕的人， 圆滑的人
+diplomatic	cet6	adj. 外交的；有策略的
+direct	cet4	adj. 直接的；直率的
+direction	cet4	n. 方向，方位；指导
+directly	cet4	adv. 直接地；立即
+director	cet4	n. 理事；导演；指导者；负责人
+directory	cet6	n. 姓名地址录
+dirt	cet4	n. 尘，污物，污垢；土
+dirty	cet4	adj. 脏的；下流的
+disable	cet6	vt. 丧失能力， 伤残
+disadvantage	cet6	n. 缺点，不利条件
+disagree	cet4	v. 有分歧；不一致
+disagreement	cet6	n. 争论；不一致
+disappear	cet6	v. 消失
+disappearance	cet6	n. 消失，消散；失踪
+disappoint	cet4	v. 使失望，使受挫折
+disappointing	cet4	adj. 令人失望的
+disapproval	cet6	n. 不赞成
+disarm	cet6	v. 解除，消除
+disaster	cet6	n. 灾难， 灾祸， 天灾； 彻底的失败
+disastrous	cet6	adj. 灾难性的；悲惨的
+discard	cet6	vt. 丢弃， 抛弃， 遗弃
+discern	cet6	v. 识别
+discharge	cet6	v. 释放，排出；卸货 n. 释放， 放电
+discipline	cet6	n. 训练，管教
+disclose	cet6	vt. 揭露， 泄露， 透露
+disconnect	cet6	v. 断开
+discount	cet6	n. 折扣 v. 打折扣卖
+discourage	cet6	v. 阻止；使气馁
+discourse	cet6	n. 讲话，演说，讲道
+discover	cet4	v. 发现
+discovery	cet4	n. 发现；被发现的事物
+discreet	cet6	adj. 谨慎的， 慎重的， 审慎的
+discrepancy	cet6	n. 不符合， 不一致
+discrete	cet6	adj. 分离的， 不相关联的
+discriminate	cet6	v. 歧视；区别
+discrimination	cet6	n. 歧视
+discuss	cet4	v. 讨论，谈论；论述
+discussion	cet4	n. 讨论，谈论；论述
+disease	cet6	n. 病， 疾病； 不健全， 弊端
+disengagement	cet6	n. 分离
+disgrace	cet6	n. 失宠，耻辱，丢脸
+disguise	cet6	vt. 假扮，化装，伪装；掩盖，掩饰 n. 用来伪装的东西； 伪装， 掩饰
+disgust	cet6	n&vt. 厌恶， 憎恶
+dish	cet4	n. 碟，盘子；菜肴
+dishonest	cet6	adj. 不诚实的
+dishonour	cet4	n. 不光彩；丢脸的人
+dishwasher	cet4	n. 洗碗机
+disillusion	cet6	v. 觉醒，使觉醒
+disintegration	cet6	n. 破裂， 分裂； 瓦解
+disk	cet4	n. 圆盘，唱片；磁盘
+dislike	cet4	v. 不喜爱，厌恶 n. 不喜爱，厌恶
+dismantle	cet6	vt. 拆开， 拆卸
+dismay	cet6	n. 惊慌，沮丧，灰心
+dismiss	cet6	v. 解雇
+disorder	cet6	n. 疾病，小病
+disorderly	cet4	adj. 杂乱的
+dispatch	cet6	v. 发送，派遣
+dispensable	cet6	adj. 可有可无的
+disperse	cet6	v. （使）分散；驱散
+displace	cet6	v. 取代
+displacement	cet6	n. 移置；免职；置换
+display	cet6	n&vt. 陈列， 展览； 显示
+displease	cet4	v. 使不愉快，使生气
+disposable	cet6	adj. 可任意使用的 n. 一次性物品， 不回收物品
+disposal	cet6	n. 处理；支配
+dispose	cet6	v. 去掉， 销毁； 处理， 解决； 使倾向于
+disposition	cet6	n. 性情， 性格； 意向， 倾向； 排列， 部署
+disproportionately	cet6	adv. 比例不均地，不成比例地
+dispute	cet4	n. 辩论，争论 v. 辩论，争论
+disregard	cet6	v. 不管，不顾 n. 忽视
+disrupt	cet6	vt. 使中断； 扰乱
+dissatisfaction	cet6	n. 不满，不平
+dissatisfy	cet4	v. 不满意
+disservice	cet6	n. 危害
+dissipate	cet6	v. 驱散；消散；浪费
+dissolve	cet6	v. 解除（婚约等）
+distance	cet4	n. 距离
+distant	cet4	adj. 遥远的
+distill	cet6	vt. 蒸馏， 用蒸馏法提取； 吸取， 提炼
+distinct	cet6	adj. 清楚的
+distinction	cet6	n. 区分
+distinctive	cet6	adj. 与众不同的
+distinctly	cet6	adv. 显然，清楚地
+distinguish	cet6	v. 使显出特色，使杰出
+distinguished	cet4	adj. 显著的，杰出的
+distort	cet6	v. 歪曲；扭曲
+distortion	cet6	n. 歪曲；畸变
+distract	cet6	v. 分心，分散注意
+distracted	cet4	adj. 分心的
+distraction	cet4	n. 分心；消遣
+distress	cet4	v. 使痛苦，悲痛
+distribute	cet4	v. 分发
+distribution	cet6	n. 分布，分配
+district	cet4	n. 区
+disturb	cet4	v. 打扰，扰乱；弄乱
+disturbance	cet6	n. 动乱；干扰
+ditch	cet4	n. 沟，沟渠，渠道
+dive	cet4	v. 跳水；潜水；俯冲
+diverge	cet6	v. 分岔；分歧
+diverse	cet6	adj. 各种各样的
+diversion	cet6	n. 转移；娱乐
+diversity	cet6	n. 多样性
+divert	cet6	v. 使转向；转移注意力
+divide	cet4	v. 分开
+dividend	cet6	n. 分红，红利
+divine	cet6	adj. 神的；敬神的
+division	cet6	n. 分歧
+divorce	cet6	n. 离婚，离异 vt. 离婚； 分离， 脱离
+dizzy	cet6	adj. 头晕眼花的，眩晕的
+do	cet4	aux. （用于实义动词前构成否定句和疑问句） v. 做，干，办
+dock	cet6	v. 把…引入船坞
+doctor	cet4	n. 医生，医师；博士
+doctoral	cet4	adj. 博士的
+doctrine	cet6	n. 教义，主义；学说
+document	cet4	n. 文件
+documentary	cet6	n. 纪录片
+dodge	cet6	vi. 闪身躲开 vt. 回避，逃避 n. 托辞， 伎俩； 躲闪， 躲避
+dog	cet4	n. 狗，犬；犬科动物
+dole	cet6	n. 救济，救济金 vt. 发放， 发给
+dollar	cet4	n. 元〔美国、加拿大、澳大利亚等国的货币单位〕
+dolphin	cet6	n. 海豚
+domain	cet6	n. 领域
+dome	cet6	n. 圆屋顶，拱顶
+domestic	cet6	adj. 国内的
+dominant	cet6	adj. 统治的 n. 主因
+dominate	cet6	v. 主导，主宰
+domination	cet4	n. 主导
+donate	cet6	vt. 捐赠， 赠送
+donation	cet6	n. 捐款， 捐赠物； 捐赠， 赠送
+donkey	cet4	n. 驴
+donor	cet6	n. 捐赠者
+doom	cet6	n. 厄运，毁灭 v. 注定
+door	cet4	n. 门；通道；一家
+dorm	cet6	n. 宿舍
+dormitory	cet4	n. 宿舍
+dose	cet4	n. 剂量，用量；一剂
+dot	cet4	n. 点，圆点 v. 打点于
+double	cet4	adj. 双的；两倍的
+doubt	cet4	n. 怀疑；疑虑 v. 怀疑
+doubtful	cet4	adj. 难以预测的；怀疑的
+doubtless	cet6	adv. 无疑地；很可能
+dove	cet6	n. 鸽子，斑鸠
+down	cet4	adv. 向下；在下面
+downfall	cet4	n. （雨等的）大下特下
+download	cet4	v. 下载
+downsize	cet4	v. 裁员
+downstairs	cet4	adv. 在楼下 adj. 楼下的
+downward	cet4	adj. 向下的 adv. 向下地
+dozen	cet4	n. 一打，十二个
+draft	cet6	n. 草稿；汇票；征兵；通风 vt. 起草； 征募
+drag	cet6	v. 拖，拉；迫使，硬拉；拖着脚步走 n. 累赘； 一吸， 一抽
+dragon	cet4	n. 龙
+drain	cet6	v. （水等）流掉
+drainage	cet6	n. 排水；下水道
+drama	cet6	n. 戏剧性事件；戏剧性
+dramatic	cet6	adj. 引人注目的， 激动人心的； 戏剧的
+dramatically	cet6	adv. 大幅度地；戏剧性地
+drastic	cet6	adj. 激烈的；严厉的
+drastically	cet6	adv. 激烈地，猛烈地
+draught	cet4	n. 穿堂风，冷风 adj. 〔啤酒〕桶装的，散装的
+draw	cet4	v. 画，划
+drawback	cet6	n. 妨碍；弊端
+drawer	cet4	n. 抽屉
+drawing	cet4	n. 图画，素描；绘图
+dread	cet6	vt. 担忧，忧虑；惧怕 n. 担忧， 畏惧
+dreadful	cet6	adj. 可怕的；令人畏惧的
+dream	cet4	n. 梦；梦想 v. 做梦
+dress	cet4	n. 服装
+drift	cet6	v. 漂流
+drill	cet6	v. 钻， 打； 训练 n. 钻头；操练，训练
+drink	cet4	v. 饮 n. 饮料
+drip	cet4	v. 滴下；漏水 n. 水滴
+drive	cet4	v. 驾驶；打入；驱
+driver	cet4	n. 驾驶员，司机
+drop	cet4	v. 使落下；降低
+dropout	cet6	n. 辍学学生
+drought	cet6	n. 干旱
+drown	cet6	v. 溺水
+drug	cet4	n. 药，药物，药材
+drum	cet4	n. 鼓；鼓状物；圆桶
+drummer	cet6	n. 鼓手
+drunk	cet4	adj. 醉的；陶醉的
+dry	cet6	adj. 干巴巴的，枯燥的
+dual	cet6	adj. 双的， 两重的
+dub	cet6	vt. 给…起绰号， 把…称为； 为配音， 译制
+dubious	cet6	adj. 怀疑的， 犹豫不决的， 无把握的； 有问题的； 靠不住的
+duck	cet4	n. 鸭；中文释义: 雌鸭；鸭肉
+due	cet4	adj. 到期的
+duke	cet6	n. 公爵；君主
+dull	cet4	adj. 枯燥的；不鲜明的
+dumb	cet4	adj. 哑的；无言的
+dump	cet4	v. 扔下，倾倒；倾销
+duplicate	cet6	n. 副本，复制品
+duplication	cet6	n. 复制品
+durability	cet4	n. 持久
+durable	cet4	adj. 持久的，耐用的
+duration	cet4	n. 持续，持久
+during	cet4	prep. 在…期间
+dusk	cet4	n. 薄暮，黄昏，幽暗
+dust	cet6	n. 灰尘
+dutiful	cet6	adj. 恭敬顺从的； 尽职的
+duty	cet4	n. 责任；职责；税
+dwarf	cet6	n. 矮子，侏儒
+dwell	cet6	v. 居住；凝思，细想
+dweller	cet6	n. 居住者
+dwelling	cet4	n. 住处，寓所
+dye	cet4	v. 染 n. 染料；染色
+dying	cet4	adj. 垂死的；临终的
+dynamic	cet6	adj. 动力的， 动力学的； 动态的； 有活力的， 有生气的
+dynamics	cet6	n. 动力学
+dynamo	cet6	n. 发电机
+dysfunction	cet6	n. 失常
+each	cet4	det,pron. 各，各自
+eager	cet4	adj. 渴望的，热切的
+eagle	cet6	n. 鹰
+ear	cet6	n. （稻麦等的）穗
+early	cet4	adv. 早 adj. 早的，早期的
+earn	cet4	v. 赚得，挣得；获得
+earnest	cet4	adj. 认真的，诚恳的
+earnings	cet6	n. 工资，收入；收益
+earth	cet4	n. 地球；陆地，地面
+earthenware	cet6	n. 陶器
+earthquake	cet4	n. 地震；大震荡
+ease	cet4	n. 轻松，舒适
+easily	cet4	adv. 容易地
+east	cet4	n. 东；东部 adv. 在东方
+Easter	cet6	n. 复活节
+eastern	cet4	adj. 朝东的；东方的
+eastward	cet6	adv. 向东
+easy	cet4	adj. 容易的；安逸的
+easygoing	cet4	adj. 脾气随和的，温和的
+eat	cet4	v. 吃
+eccentric	cet6	adj. 古怪的
+echo	cet6	v. 随声附和，发出回声
+eclipse	cet6	n. （日，月）食
+ecological	cet6	adj. 生态学的
+ecology	cet6	n. 生态学；个体生态学
+economic	cet6	adj. 经济的；经济学的 n. 经济学； 经济状况
+economical	cet6	adj. 节约的； 经济学的
+economically	cet6	adv. 在经济上；节约地
+economics	cet6	n. 经济学；经济
+economy	cet6	n. 经济； 节约， 节省
+ecosystem	cet6	n. 生态系统
+edge	cet4	n. 边缘，边；刀口
+edible	cet6	adj. 可以吃的， 可食用的
+edit	cet6	v. 编校；编辑；剪辑
+edition	cet4	n. 版本；版；版次
+editor	cet4	n. 编辑，编者，校订者
+editorial	cet6	n. 社论，期刊的社论
+educate	cet4	v. 教育；培养；训练；教导
+education	cet4	n. 教育；训导
+educational	cet6	adj. 教育的， 教育性的
+effect	cet4	n. 影响
+effective	cet6	adj. 有效的； 有影响的
+efficiency	cet6	n. 效率； 功效， 效能
+efficient	cet6	adj. 效率高的； 有能力的
+efficiently	cet4	adj. 有效地
+effort	cet4	n. 努力；努力的成果
+egg	cet4	n. 蛋，卵；蛋，鸡蛋
+ego	cet6	n. 自我， 自己， 自尊
+Egyptian	cet6	adj. 埃及的 n. 埃及人
+eight	cet4	num. 八，八个
+eighteen	cet4	num. 十八，十八个
+eighth	cet4	num. 第八 n. 八分之一
+eighty	cet4	num. 八十，八十个
+either	cet4	det,pron. （两者）任何一个
+eject	cet6	v. 逐出，排斥；喷射
+elaborate	cet6	adj. 复杂的； 精心制作的 v. 详述， 详细制定
+elaborately	cet6	adv. 复杂地，精心设计地
+elapse	cet6	v. （时间）过去，消逝
+elastic	cet6	adj. 有弹性的； 灵活的 n. 松紧带
+elbow	cet6	v. 用肘挤，挤进
+elder	cet4	adj. 年龄较大的 n. 长者
+elderly	cet4	adj. 较老的，年长的 n. 到了晚年的人， 老年人
+elect	cet4	v. 选举，推选；选择
+election	cet6	n. 选举
+elective	cet4	adj. 选举的，有选举权的；可任意选择的 n. 选修课程
+electric	cet6	adj. 电的， 电动的
+electrical	cet6	adj. 电的； 电气科学的
+electrician	cet6	n. 电工，电气技师
+electricity	cet6	n. 电
+electrify	cet6	vt. 使充电， 使电气化； 使激动， 使兴奋
+electrode	cet6	n. 电极；电焊条
+electron	cet6	n. 电子
+electronic	cet6	adj. 电子的 n. 电子学； 电子设备
+electronics	cet6	n. 电子学
+elegant	cet6	adj. 高雅的，雅致的
+element	cet6	n. 成分， 要素， 元素； 基础， 纲要； 自然力
+elemental	cet6	adj. 基本的；自然力的
+elementary	cet6	adj. 基本的， 初级的
+elephant	cet4	n. 象
+elevate	cet6	v. 提升；举起
+elevation	cet6	n. 高度，海拔
+elevator	cet4	n. 电梯；升降机
+eleven	cet4	num. 十一，十一个
+eleventh	cet4	adj. 第十一（个）
+elicit	cet6	vt. 诱出， 探出
+eligible	cet6	adj. 适合的；胜任的
+eliminate	cet6	v. 消除
+elimination	cet6	n. 消除，淘汰
+elite	cet6	n. 精英
+elliptical	cet6	adj. 椭圆的；省略的
+eloquence	cet6	n. 雄辩；口才，修辞
+eloquent	cet6	adj. 口才好的，雄辩的
+else	cet4	adv. 其它，另外 adj. 别的
+elsewhere	cet4	adv. 在别处，向别处
+embark	cet6	vi. 上船； 着手， 开始工作
+embarrass	cet6	v. 使…陷入困境
+embarrassed	cet4	adj. 尴尬的；窘迫的
+embassy	cet6	n. 大使馆；大使的职务
+embed	cet6	vt. 把…嵌入， 扎牢； 使深留脑中
+embody	cet6	v. 体现
+embrace	cet6	v. 采纳，接受
+embroidery	cet6	n. 绣花，刺绣；绣制品
+emerge	cet6	v. 出现
+emergence	cet4	n. 出现，发生
+emergency	cet6	n. 紧急情况， 突然事件
+emigrate	cet6	v. 永久移居国外
+emission	cet6	n. 散发；传播；发出物
+emit	cet4	v. 发出，排出
+emotion	cet6	n. 情感， 感情； 激动
+emotional	cet4	adj. 情绪(上)的，情感(上)的；激起感情的； 敏感的；情绪激动的〔尤指哭泣〕
+emperor	cet4	n. 皇帝
+emphasis	cet6	n. 强调； 重视； 重要性
+emphasize	cet6	v. 强调
+empire	cet4	n. 帝国
+empirical	cet6	adj. 经验主义的
+employ	cet4	v. 雇用；用；使忙于
+employee	cet4	n. 受雇者，雇员，雇工
+employer	cet4	n. 雇佣者，雇主
+employment	cet6	n. 工作； 雇用； 使用
+empower	cet4	vt. 授权于； 使能够
+empty	cet4	adj. 空的；空洞的
+enable	cet4	v. 使能够……
+enchant	cet6	v. 迷住；用魔法迷惑
+enclose	cet4	v. 附上；围住，圈起
+enclosure	cet6	n. 围场，围栏；围绕
+encounter	cet6	v. 遭遇
+encourage	cet6	v. 鼓励
+end	cet6	n. 目标，目的
+endanger	cet6	v. 使……危险
+endeavor	cet6	v. 努力，尽力 n. 努力，尝试
+ending	cet4	n. 结尾，结局
+endless	cet6	adj. 无限的，没完没了的
+endorsement	cet6	n. 支持
+endow	cet6	v. 资助；赋予
+endurance	cet6	n. 耐久力，持久力
+endure	cet6	v. 忍受
+enemy	cet4	n. 敌人；仇敌；敌兵
+energetic	cet6	adj. 积极的；精力旺盛的
+energize	cet6	v. 供给…能量
+energy	cet4	n. 活力；精力；能；能量
+enforce	cet6	v. 强迫，迫使
+engage	cet6	v. 忙于，从事；雇佣
+engagement	cet6	n. 婚约；约会
+engine	cet6	n. 引擎， 发动机； 机车
+engineer	cet4	n. 工程师，技师
+engineering	cet4	n. 工程；工程学
+England	cet4	n. 英格兰；英国
+English	cet4	n. 英语 adj. 英国人的
+Englishman	cet4	n. 英国男子
+enhance	cet6	v. 提高，增加；改进
+enjoy	cet4	v. 享受；欣赏，喜爱
+enlarge	cet4	v. 扩大，扩展；放大
+enlighten	cet6	v. 启发，开导；启蒙
+enlightenment	cet6	n. 启发， 开导； 开明， 文明
+enormous	cet6	adj. 巨大的
+enough	cet4	det. 足够的 adv. 足够地
+enquire	cet4	v. 询问
+enquiry	cet4	n. 询问
+enrich	cet6	v. 丰富，使富裕
+enroll	cet6	v. 登记，招收，参军
+enrollment	cet6	n. 入学人数
+ensue	cet6	vi. 接着发生， 接踵而来， 因而产生
+ensure	cet4	v. 确保
+entail	cet6	v. 使需要，使必须
+enter	cet4	v. 走进，进入；参加
+enterprise	cet6	n. 艰巨的事业；事业心
+entertain	cet4	v. 使欢乐；招待
+entertaining	cet4	adj. 有趣的，使人愉快的
+entertainment	cet6	n. 招待，招待会
+enthusiasm	cet6	n. 热情， 热心， 热忱； 巨大兴趣
+enthusiastic	cet6	adj. 热情的
+entire	cet4	adj. 全部的，整个的
+entitle	cet6	v. 使具有资格
+entity	cet6	n. 实体， 独立存在体， 实际存在物
+entrance	cet4	n. 入口，门口；进入
+entreat	cet6	v. 恳求
+entrepreneur	cet6	n. 企业家
+entrepreneurship	cet6	n. 企业管理
+entry	cet6	n. 入口，通道；条目
+envelope	cet4	n. 信封；封套；封皮
+enviable	cet6	adj. 值得羡慕的
+environment	cet6	n. 环境； 外界； 围绕
+environmental	cet6	adj. 环境的，环境产生的
+envisage	cet6	vt. 想象， 设想
+envy	cet4	v. 妒忌；羡慕 n. 妒忌；羡慕
+epidemic	cet6	n. 流行病
+episode	cet6	n. （人生的）一段经历；（小说的）片段，插曲
+epoch	cet6	n. （新）时代；历元
+equal	cet4	adj. 相等的，平等的
+equality	cet6	n. 等同； 平等； 相等
+equation	cet6	n. 平衡；反应式
+equator	cet6	n. 赤道，天球赤道
+equilibrium	cet6	n. 平衡，均衡；均衡论
+equip	cet6	vt. 装备， 配备； 使有准备
+equipment	cet4	n. 装备，设备；配备
+equivalence	cet4	n. 等值，相等
+equivalent	cet6	adj. 等面（体）积的
+era	cet4	n. 纪元，年代
+eradicate	cet6	v. 根除
+erect	cet6	v. 建立
+erosion	cet6	n. 腐蚀，侵蚀；糜烂
+errand	cet6	n. 差使，差事
+erroneous	cet6	adj. 错误的
+error	cet4	n. 错误，谬误；差错
+erupt	cet6	v. 爆发；喷出
+escape	cet4	v. 逃跑；逸出 n. 逃跑
+escort	cet6	v. 护卫，护送 n. 护卫者，护送车辆
+especially	cet4	adv. 尤其；特别，格外
+essay	cet4	n. 散文，文章
+essence	cet6	n. 本质，本体
+essential	cet6	adj. 必须的；本质的
+essentially	cet4	adv. 本质上，根本上
+establish	cet6	v. 使…被接受
+establishment	cet4	n. 确立
+estate	cet6	n. 财产，产业；房地产
+esteem	cet6	v. 尊重
+esthetic	cet6	adj. 美学的， 审美的； 悦目的， 雅致的
+estimate	cet6	vt. 估计； 评价 n. 估计； 评价； 看法
+eternal	cet6	adj. 永久的；不朽的
+ethnic	cet6	adj. 种族的
+Europe	cet4	n. 欧洲
+European	cet4	adj. 欧洲的 n. 欧洲人
+evaluate	cet6	v. 评价
+evaluation	cet6	n. 评价
+evaporate	cet6	v. 使脱水，发散蒸气
+eve	cet4	n. 前夜，前夕
+even	cet6	adj. 平稳的，均匀的
+evening	cet4	n. 傍晚，黄昏，晚上
+evenly	cet6	adv. 一致地；平静地
+event	cet4	n. 事件，大事；事变
+eventually	cet4	adv. 终于；最后
+ever	cet4	adv. 在任何时候；曾经
+everlasting	cet6	adj. 永久的；持久的
+every	cet4	det. 每一的；每隔…的
+everybody	cet4	pron. 每人，人人
+everyday	cet4	adj. 每天的，日常的
+everyone	cet4	pron. 每人，人人
+everything	cet4	pron. 每件事，事事
+everywhere	cet4	adv. 到处，处处
+evidence	cet6	n. 根据， 证据； 证人
+evident	cet6	adj. 明显的， 明白的
+evidently	cet4	adv. 明显地， 显然
+evil	cet6	n. 邪恶，罪恶；祸害
+evoke	cet6	vt. 唤起， 引起， 使人想起
+evolution	cet6	n. 演变；发展；进化
+evolutionary	cet4	adj. 进化的；演变的
+evolve	cet6	v. 进化
+exact	cet4	adj. 确切的；精确的
+exactly	cet4	adv. 确切地；恰恰正是
+exaggerate	cet6	v. 夸张
+exaggeration	cet6	n. 夸张； 夸大之词
+exam	cet4	n. 考试；检查，细查
+examination	cet4	n. 考试；检查，细查
+examine	cet4	v. 检查，仔细观察
+example	cet4	n. 例子，实例；模范
+exceed	cet6	v. 超过
+exceedingly	cet6	adv. 极端地， 非常
+excel	cet6	v. 胜过，杰出
+excellent	cet4	adj. 卓越的，杰出的，极好的
+except	cet6	v. 把…除外，除去
+exception	cet6	n. 例外， 除外
+exceptional	cet6	adj. 例外的
+excess	cet6	n. 过量，过度
+excessive	cet6	adj. 过度的
+excessively	cet6	adv. 过分，极端地
+exchange	cet6	n&vt. 交换； 交流； 兑换
+excite	cet4	v. 使激动；引起
+excitement	cet4	n. 刺激， 激动， 兴奋； 令人兴奋的事， 刺激的因素
+exciting	cet4	adj. 令人兴奋的
+exclaim	cet6	vi. 呼喊， 惊叫
+exclamation	cet6	n. 呼喊，惊叫；感叹
+exclude	cet6	vt. 把…排除在外
+exclusive	cet6	adj. 除外的
+exclusively	cet4	adv. 专门地
+excursion	cet6	n. （尤指集体）远足，短途旅行
+excuse	cet6	v. 为…辩解；使免除
+execute	cet6	vt. 将…处死； 实施
+execution	cet6	n. 实行，执行；处死刑
+executive	cet6	n. 执行官
+exemplary	cet6	adj. 可作楷模的， 典范的
+exemplify	cet6	v. 举例证明（解释）
+exempt	cet6	adj. 被免除的， 被豁免的 vt. 免除，豁免
+exercise	cet4	n. 锻炼；训练 v. 练习
+exert	cet6	v. 施加
+exertion	cet6	n. 运用
+exhaust	cet6	vt. 使筋疲力尽，用尽；详尽论述 n. 排气装置； 废气
+exhibit	cet6	vt. 显示；陈列，展览 n. 展览品
+exhibition	cet4	n. 展览
+exile	cet6	v. 流放 n. 被流放者
+exist	cet4	v. 存在；生存，生活
+existence	cet6	n. 存在；生存
+exit	cet4	n. 出口；退场 v. 退出
+exotic	cet6	adj. 异域的，外国的
+expand	cet6	v. 扩大， 膨胀
+expansion	cet6	n. 扩张；扩大
+expect	cet6	v. 料想，认为
+expectancy	cet6	n. 预料； 期待； 盼望
+expectation	cet6	n. 期望
+expedition	cet6	n. 探险，远征
+expel	cet6	v. 开除，驱逐
+expend	cet6	vt. 花费， 消费； 消耗
+expenditure	cet6	n. 费用，花销
+expense	cet6	n. 花费， 消费， 费用； 开支， 业务费用
+expensive	cet4	adj. 昂贵的，花钱多的
+experience	cet4	n. 经验，感受；经历
+experiment	cet4	n. 实验；试验
+experimental	cet4	adj. 实验的，试验的
+experimentally	cet6	adv. 实验上，实验性地
+experimentation	cet6	n. 实验；试验
+expert	cet6	adj. 熟练的 n. 专家
+expertise	cet6	n. 专业知识
+expire	cet6	v. 满期，到期；断气
+explain	cet4	v. 解释；为…辩解
+explanation	cet4	n. 解释，说明；辩解
+explicit	cet6	adj. 明晰的；直率的
+explicitly	cet4	adv. 直接地，明确地
+explode	cet4	v. 使爆炸
+exploit	cet6	v. 开发，开采
+exploration	cet6	n. 考察；勘探；探查
+explore	cet6	v. 探险， 探索； 仔细查阅， 探究
+explosion	cet4	n. 爆炸
+explosive	cet4	n. 炸药 adj. 会爆炸的
+export	cet4	v. 出口；输出
+expose	cet6	vt. 使暴露， 揭露
+exposition	cet6	n. 说明，解释；展览会，博览会
+exposure	cet4	n. 暴露；揭露
+express	cet4	v. 表示 n. 快车；快递
+expression	cet6	n. 词语； 表达， 表情
+expressiveness	cet4	n. 表达
+exquisite	cet6	adj. 精美的， 精致的； 敏锐的， 有高度鉴赏力的； 剧烈的， 感觉强烈的
+extend	cet6	v. 延伸；延期
+extension	cet4	n. 分机
+extensive	cet6	adj. 广阔的； 广泛的
+extensively	cet4	adv. 广泛地
+extent	cet6	n. 程度
+exterior	cet4	adj. 外部的
+external	cet6	adj. 外部的， 外面的
+extinct	cet6	adj. 绝种的
+extinction	cet6	n. 灭绝
+extinguish	cet6	v. 熄灭；使消亡
+extra	cet6	n. 附加物；额外的东西
+extract	cet6	v. 取出；提取 n. 摘录
+extraction	cet6	n. 抽出；提取法
+extracurricular	cet6	adj. 课外的
+extraordinarily	cet6	adv. 非常地，特别地
+extraordinary	cet6	adj. 非同寻常的， 特别的
+extravagant	cet6	adj. 奢侈的；过度的
+extreme	cet6	adj. 极端的
+extremely	cet4	adv. 极端，极其，非常
+eye	cet4	n. 眼睛；眼力
+eyesight	cet4	n. 视力，目力
+eyewitness	cet6	n. 目击者
+fable	cet4	n. 寓言；虚构的故事
+fabric	cet6	n. 布料
+fabricate	cet6	v. 捏造；制作
+fabrication	cet6	n. 捏造；制作
+face	cet4	n. 脸；表面
+facet	cet6	n. 一个方面； 面
+facilitate	cet6	v. 使便利；促进
+facility	cet6	n. 设施
+fact	cet4	n. 事实；实际，实情
+faction	cet6	n. 派别，宗派，小集团
+factor	cet6	n. 因素， 因子； 系数
+factory	cet4	n. 工厂，制造厂
+faculty	cet6	n. 〔大学的〕全体教员
+fade	cet6	v. 褪色
+Fahrenheit	cet4	n. 华氏温度
+fail	cet4	v. 失败；不能；失灵
+failure	cet4	n. 失败；失败的人
+faint	cet4	adj. 微弱的；虚弱的
+fair	cet6	adj. 美丽的
+fairly	cet4	adv. 相当；公平地
+fairy	cet4	n. 小精灵， 小仙子
+faith	cet6	n. 信任， 信心； 信仰， 信条
+faithful	cet4	adj. 忠诚的；如实的
+fake	cet6	n. 假货
+fall	cet6	v. 变成，成为，陷入
+false	cet4	adj. 不真实的；伪造的
+falsehood	cet6	n. 谬误， 虚假； 谎言， 说谎
+fame	cet4	n. 名声，名望
+familiar	cet4	adj. 熟悉的
+family	cet4	n. 家，家庭；家族
+famine	cet6	n. 饥荒； 严重的缺乏
+famous	cet4	adj. 著名的，出名的
+fan	cet4	n. （运动等）狂热爱好者
+fancy	cet4	adj. 华丽的；别致的
+fantasize	cet4	v. 想象，幻想
+fantastic	cet6	adj. 空想的；奇异的
+fantasy	cet6	n. 想象， 幻想； 想象的产物
+far	cet4	adj. 远的 adv. 远，遥远
+fare	cet4	n. 车费，船费，票价
+farewell	cet4	int. 再会 n. 告别
+farm	cet4	n. 农场，农庄；饲养场
+farmer	cet4	n. 农民，农夫；农场主
+farther	cet4	adv. 更远地 adj. 更远的
+fascinate	cet6	v. 使着迷
+fascinating	cet4	adj. 迷人的， 有极大吸引力的
+fascination	cet4	n. 魅力；入迷
+fashion	cet4	n. 风尚；方式
+fashionable	cet4	adj. 流行的，时髦的
+fast	cet4	adj. 快的；偏快的 adv. 快
+fasten	cet4	v. 扎牢，扣住
+fastener	cet6	n. 扣件，钮扣，揿钮
+fatal	cet6	adj. 致命的
+fate	cet4	n. 命运
+father	cet4	n. 父亲；神父；创始人
+fatigue	cet6	n. 疲惫
+fault	cet6	n. 过失
+faultless	cet6	adj. 无过失的；无缺点的
+faulty	cet4	adj. 有缺点的；有错误的
+favor	cet6	v. 恩惠；善意的行为
+favorable	cet4	adj. 赞同的
+favour	cet4	n. 恩惠；赞同
+favourable	cet4	adj. 赞成的；有利的
+favourite	cet4	adj. 特别受喜爱的
+fear	cet4	n. 害怕；担心 v. 害怕
+fearful	cet4	adj. 害怕的，可怕的
+fearless	cet6	adj. 无畏的，大胆的
+fearlessly	cet6	adv. 无畏地，大胆地
+feasibility	cet6	n. 可行
+feasible	cet6	adj. 可行的
+feast	cet6	vi. 尽情地吃， 宴饮； 参加宴会 n. 盛宴，筵席；节日
+feather	cet4	n. 羽毛；翎毛；羽状物
+feature	cet6	n. 特征，特色；面貌；特写，专题节目；故事片 vt. 突出； 由…主演
+February	cet4	n. 二月
+federal	cet6	adj. 联邦的， 联盟的
+federation	cet6	n. 联合会； 联邦
+fee	cet4	n. 费，酬金；赏金
+feeble	cet6	adj. 虚弱的， 衰弱的， 无力的； 无效的， 无益的
+feed	cet4	v. 喂（养）；吃饲料
+feedback	cet4	n. 反馈
+feel	cet6	v. 摸起来
+feeling	cet4	n. 感觉，知觉；感情
+fell	cet6	v. 砍倒（树等）；砍伐
+fellow	cet4	n. 家伙；伙伴
+fellowship	cet6	n. 伙伴关系；联谊会
+female	cet4	n. 雌性的动物；女性
+feminine	cet6	adj. 女性的；女子气的
+femininity	cet6	n. 女性气质
+fence	cet6	n. 击剑（术），击剑
+ferrous	cet6	adj. 铁的；亚铁的
+ferry	cet6	n. 渡船 v. 运送
+fertile	cet6	adj. （创造力）丰富的
+fertility	cet6	n. 多产，肥沃
+fertilizer	cet6	n. 肥料
+festival	cet4	n. 〔电影、戏剧、音乐等的〕节，节庆，会演；节日
+fetch	cet4	v. 取回
+fever	cet4	n. 发热，发烧；狂热
+few	cet4	adj. 很少的；少数的
+fibre	cet4	n. 纤维质；纤维
+fiction	cet6	n. 小说； 虚构， 杜撰
+field	cet4	n. 田野；田；运动场
+fierce	cet6	adj. 激烈的
+fifteen	cet4	num. 十五；十五个
+fifth	cet4	num. 第五 n. 五分之一
+fifty	cet4	num. 五十，五十个
+fight	cet4	v. 打（仗）；斗争
+fighter	cet6	n. 战斗机；斗争者
+figure	cet6	n. 数字
+filament	cet6	n. 细丝；长丝；灯丝
+file	cet4	n. 档案 v. 把…归档
+fill	cet6	v. 担任（职务）；填补
+film	cet4	n. 影片；胶卷；薄层
+filter	cet6	v. 过滤
+filth	cet6	n. 污秽，污物；淫猥；淫猥
+final	cet4	adj. 最后的；决定性的
+finally	cet4	adv. 最后
+finance	cet6	v. 提供资金
+financial	cet6	adj. 财政的， 金融的
+find	cet4	v. 找到；找出；发觉
+finding	cet4	n. 发现；调查的结果
+fine	cet4	v. 罚款
+finely	cet6	adv. 精细地；美好地
+finger	cet4	n. 手指；指状物
+finish	cet4	v. 完成；结束 n. 结尾
+finite	cet6	adj. 有限的；有尽的
+fire	cet4	n. 火；火灾 v. 开火
+fireman	cet4	n. 消防队员
+fireplace	cet6	n. 壁炉
+firework	cet6	n. 爆竹，花炮，烟火
+firm	cet4	n. 商行，商号，公司
+firmness	cet6	n. 坚固，坚定，稳固
+first	cet4	num. 第一 adv. 最初
+fiscal	cet6	adj. 财政的
+fish	cet4	n. 鱼；鱼肉 v. 钓鱼
+fisherman	cet4	n. 渔民，渔夫，打鱼人
+fission	cet6	n. 裂开；分裂生殖
+fist	cet4	n. 拳（头）
+fit	cet4	v. 适合；安装
+fitness	cet6	n. 适当，恰当；健康
+fitting	cet6	adj. 适当的 n. 配件
+five	cet4	num. 五，五个，第五
+fix	cet4	v. 决定；使固定
+fixture	cet6	n. 固定装置
+flag	cet4	n. 旗，旗帜
+flake	cet6	n. 片，薄片
+flame	cet6	n. 火焰
+flank	cet6	n. 肋，肋腹；侧面
+flannel	cet6	n. 法兰绒
+flap	cet6	v. 拍打 n. 拍打，拍动
+flare	cet6	vi. 闪耀，烧旺；突发，突然发怒 n. 闪光信号， 照明弹
+flash	cet4	n. 闪光 v. 闪，闪烁
+flask	cet6	n. 瓶
+flat	cet6	adj. 平的 n. 公寓
+flatten	cet6	v. 把…弄平；击倒
+flatter	cet6	v. 奉承，阿谀，谄媚
+flavor	cet6	n. 口味
+flavour	cet6	v. 给…调味
+flaw	cet6	n. 缺点，瑕疵
+flee	cet6	v. 离开
+fleet	cet4	n. 舰队；机群
+flesh	cet4	n. 肉，肌肉；肉体
+flexibility	cet4	n. 灵活性；适应性
+flexible	cet6	adj. 灵活的
+flight	cet6	n. 溃退，逃跑
+fling	cet6	v. （用力）扔，抛
+flip	cet6	adj. 〈口〉无理的， 轻率的， 轻浮的 vt. 快速翻动，转动 n. 捻掷，轻抛；轻拍
+float	cet6	v. 漂浮
+flock	cet6	v. 群集，聚集
+flood	cet4	n. 洪水 v. 淹没
+floor	cet4	n. 地板；楼层
+flour	cet4	n. 面粉，粉；粉状物质
+flourish	cet4	v. 繁荣，茂盛，兴旺
+flow	cet4	n. 流动 v. 流动
+flower	cet4	n. 花，花卉；开花
+flu	cet4	n. 流行性感冒
+fluctuate	cet6	v. 波动
+fluctuation	cet6	n. 波动
+fluent	cet4	adj. 流利的，流畅的
+fluently	cet6	adv. 流利地
+fluid	cet4	n. 流体，液体
+fluorescent	cet6	adj. 荧光的， 发荧光的
+flush	cet6	n. 脸红；一阵强烈情感；（流露出的）一阵激情
+flutter	cet6	v. （鸟）振翼；飘动
+flux	cet6	n. 流；涨潮；流量
+fly	cet6	v. 飞跑；逃跑，消失
+foam	cet6	n. 泡沫塑料；泡沫
+focus	cet6	v. 聚焦；集中 n. 焦点， 中心
+fog	cet4	n. 雾；烟雾，尘雾
+foil	cet6	n. 箔，金属薄片；陪衬，衬托 vt. 挫败， 使受挫折
+fold	cet6	vt. 折叠，合拢 n. 褶， 折叠的部分
+folk	cet4	n. 人们；家属，亲属
+follow	cet6	v. 从事（职业），经营
+follower	cet6	n. 信徒，追随者
+following	cet4	adj. 接着的；下列的
+fond	cet4	adj. 喜爱的；溺爱的
+food	cet4	n. 食物，食品；养料，精神食粮
+fool	cet4	n. 蠢人，傻子 v. 欺骗
+foolish	cet4	adj. 愚蠢的；鲁莽的
+foot	cet4	n. 脚；最下部；英尺
+football	cet4	n. 足球
+foothold	cet4	n. 立足处（攀登时脚踩的地方）
+footnote	cet6	n. 注脚
+footpath	cet6	n. 小路，人行道
+footstep	cet4	n. 脚步；脚步声；足迹
+for	cet4	prep. 给；为；因为
+forbid	cet4	v. 禁止，不许；阻止
+force	cet6	vt. 强迫；用力推动，用力打开 n. 军队， 兵力； 暴力， 武力； 力， 力气； 影响力， 效力
+fore	cet6	adv. 在（或向）船头；在（或向）飞行器头部
+forecast	cet6	n. 预报，预测
+forefinger	cet4	n. 食指
+forehead	cet4	n. 额头，前部
+foreign	cet6	adj. 外国的，国外的
+foreigner	cet4	n. 外国人
+foremost	cet6	adj. 最好的， 最著名的， 最重要的
+foresee	cet6	v. 预见，预知，看穿
+foreseeable	cet4	adj. 可以预见的
+forest	cet4	n. 森林；森林地带
+forever	cet4	adv. 永远；总是，老是
+forge	cet6	v. 伪造；锻造
+forget	cet4	v. 忘记，遗忘
+forgive	cet4	v. 原谅，饶恕，宽恕
+fork	cet4	n. 餐叉；叉；分叉
+form	cet4	n. 形式；形状 v. 形成
+formal	cet6	adj. 正规的；庄重的
+format	cet6	n. 形式
+formation	cet4	n. 形成；构成；形成物
+former	cet4	adj. 在前的 n. 前者
+formerly	cet6	adv. 以前，从前
+formidable	cet6	adj. 可怕的；令人敬畏的，令人惊叹的
+formula	cet6	n. 公式
+formulate	cet6	v. 制定，规划
+formulation	cet6	n. 表述方式
+forsake	cet6	v. 遗弃，抛弃；摒绝，摒弃
+fort	cet6	n. 要塞，堡垒
+forth	cet4	adv. 向前；向外，往外
+forthcoming	cet6	adj. 即将来临的
+fortnight	cet4	n. 两星期，十四天
+fortress	cet6	n. 堡垒，要塞
+fortunate	cet4	adj. 幸运的；侥幸的
+fortunately	cet4	adv. 幸运地
+fortune	cet4	n. 运气；巨款；命运
+forty	cet4	num. 四十，第四十
+forum	cet6	n. 论坛，讨论会
+forward	cet6	adv. 向前；向将来 v. 转递
+fossil	cet6	n. 化石
+foster	cet6	v. 促进；培养
+foul	cet6	adj. 肮脏的；丑恶的
+found	cet4	v. 创立，创办；建立
+foundation	cet6	n. 基金会
+fountain	cet4	n. 泉水，喷泉；源泉
+four	cet4	num. 四，四个，第四
+fourfold	cet4	adv. 四倍， 四重 adj. 四倍的，四重的
+fourteen	cet4	num. 十四
+fourth	cet4	pron. 第四 n. 四分之一
+fowl	cet6	n. 家禽；禽肉
+fox	cet4	n. 狐狸；狡猾的人
+fraction	cet6	n. 分数
+fracture	cet6	n. 破裂；裂痕 v. 破裂
+fragile	cet6	adj. 脆弱的；体质弱的
+fragment	cet4	n. 碎片，破片，碎块
+fragrance	cet6	n. 芳香， 香味； 香水
+fragrant	cet6	adj. 香的，芬芳的
+frail	cet6	adj. 脆弱的
+frame	cet6	v. 制定，拟定〔计划、体制等〕
+framework	cet6	n. 体制
+France	cet4	n. 法国，法兰西
+frank	cet4	adj. 坦白的，直率的
+frankly	cet6	adv. 坦率地
+frantic	cet6	adj. 疯狂的
+fraud	cet6	n. 欺诈， 诈骗； 骗子
+free	cet4	adj. 自由的；空闲的
+freedom	cet4	n. 自由；自主
+freely	cet4	adv. 自由地；直率地
+freeze	cet4	v. 冻；结冻
+freight	cet6	n. 货运；运费
+French	cet4	adj. 法国的 n. 法国人
+frequency	cet6	n. 频繁，屡次；频率
+frequent	cet6	adj. 常见的；频繁的
+frequently	cet4	adv. 时常，常常
+fresh	cet6	adj. 新颖的，新奇的
+freshen	cet6	v. 使显得新鲜
+fret	cet6	v. （使）烦恼
+friction	cet6	n. 摩擦
+Friday	cet4	n. 星期五
+fridge	cet4	n. 电冰箱
+friend	cet4	n. 朋友，友人
+friendly	cet4	adj. 友好的；友谊的
+friendship	cet4	n. 友谊；友好
+fright	cet6	n. 惊吓，恐怖
+frighten	cet6	v. 使害怕
+frightful	cet6	adj. 可怕的；讨厌的
+fringe	cet6	n. 穗，毛边；边缘
+fro	cet6	adv. 往，去，回，向后
+frock	cet6	n. （女）连衣裙
+frog	cet4	n. 蛙
+from	cet4	prep. 从…来
+front	cet4	adj. 前面的 n. 前部
+frontier	cet6	n. 边境
+frost	cet4	n. 冰冻，严寒；霜
+frown	cet4	v. 皱眉
+fruit	cet4	n. 水果；果实；成果
+fruitful	cet4	adj. 多产的；肥沃的
+frustrate	cet6	v. 使挫败，使沮丧
+frustration	cet6	n. 挫败， 挫折， 受挫
+fry	cet4	v. 油煎，油炸，油炒
+fuel	cet6	n. 燃料，燃料剂 vt. 给…加燃料； 刺激
+fulfil	cet4	v. 履行；满足；完成
+fulfill	cet6	v. 实现
+full	cet4	adj. 满的；完全的
+fun	cet4	n. 乐趣，娱乐；玩笑
+function	cet6	vi. 工作， 运行； 起作用 n. 功能，职务；【数】函数；重大聚会
+fund	cet6	n. 资金，基金；存款 vt. 为…提供资金
+fundamental	cet6	adj. 基础的，基本的 n. 基本原则
+fundamentally	cet4	adv. 根本上
+funeral	cet4	n. 葬礼，丧礼，丧葬
+funny	cet4	adj. 滑稽的；古怪的
+fur	cet4	n. 软毛；毛皮，裘皮
+furious	cet6	adj. 生气的；激烈的
+furnace	cet4	n. 炉子，熔炉；鼓风炉
+furnish	cet6	v. 提供
+furniture	cet6	n. 家具
+further	cet6	v. 增进
+furthermore	cet6	adv. 而且， 此外
+fury	cet6	n. 狂怒，暴怒；猛烈
+fuse	cet6	n. 保险丝；导火线
+fusion	cet6	n. 联合， 合并； 核聚变
+fuss	cet6	n. 小题大做
+fussy	cet4	adj. 爱挑剔的；
+future	cet4	n. 将来，未来；前途
+gain	cet4	v. 获得；增加 n. 增进
+galaxy	cet6	n. 星系； 银河系， 银河； 一群
+gallery	cet6	n. 美术馆
+gallon	cet4	n. 加仑
+gamble	cet6	n. 赌博 v. 冒…的险
+gambling	cet4	n. 赌博
+game	cet4	n. 游戏；比赛；猎物
+gang	cet4	n. 一帮，一伙
+gangster	cet6	n. 匪徒，歹徒，暴徒
+gaol	cet4	vt. 监禁 n. 监狱
+gap	cet6	n. 差距
+garage	cet6	n. 车库
+garbage	cet6	n. 垃圾， 废物； 废话； 无用的资料
+garden	cet4	n. 花园，菜园；公园
+gardener	cet4	n. 园丁，花匠
+garlic	cet6	n. 蒜，大蒜
+garment	cet6	n. 衣服；服装，衣着
+gas	cet4	n. 气体；煤气；汽油
+gaseous	cet4	adj. 气体的，气态的
+gasoline	cet4	n. （美）汽油
+gasp	cet6	vi. 喘气，倒抽气 vt. 喘着气说出 n. 喘气， 倒抽气
+gate	cet4	n. 大门；篱笆门
+gather	cet6	v. 推测，推断
+gathering	cet6	n. 集会，聚会，聚集
+gauge	cet6	n. 测量仪表；厚度，直径；规格、尺寸 vt. 估计， 判断； 计量， 度量
+gay	cet4	adj. 快乐的；鲜明的
+gaze	cet6	n&vi. 凝视， 盯， 注视
+gear	cet6	n. 齿轮，传动装置
+gender	cet6	n. 性别
+gene	cet4	n. 基因
+general	cet4	adj. 总的；一般的 n. 将军
+generalization	cet6	n. 一般化；概括，综合
+generalize	cet6	v. 概括出
+generally	cet4	adv. 一般地；通常地
+generate	cet6	v. 产生
+generation	cet4	n. 一代人；产生
+generator	cet4	n. 发电机；发生者
+generic	cet4	adj. 【生物】 属的， 类的； 一般的， 普通的
+generosity	cet6	n. 慷慨，宽宏大量
+generous	cet6	adj. 慷慨的
+genetic	cet6	adj. 基因的
+genius	cet6	n. 天才
+gentle	cet4	adj. 和蔼的；轻柔的
+gentleman	cet4	n. 绅士；有教养的人
+gently	cet4	adv. 有礼貌地；柔和地
+genuine	cet6	adj. 真的；由衷的
+geographic	cet4	adj. 地理的
+geographical	cet6	adj. 地理的；地区（性）的
+geography	cet4	n. 地理，地理学
+geology	cet6	n. 地质学
+geometrical	cet6	adj. 几何学的
+geometry	cet4	n. 几何，几何学
+germ	cet6	n. 细菌，病原菌；幼芽
+German	cet4	adj. 德国的 n. 德国人
+Germany	cet4	n. 德意志，德国
+gesture	cet6	n. 姿势，手势
+get	cet4	v. 获得，得到；到达；变成，成为
+ghost	cet4	n. 鬼，灵魂；鬼魂
+giant	cet4	n. 〔儿童故事中的〕巨人；巨人；巨物
+gift	cet4	n. 礼物；天赋
+gigantic	cet6	adj. 巨大的；巨人似的
+giggle	cet6	n. 咯咯笑， 傻笑
+ginger	cet6	n. 姜，生姜
+girl	cet4	n. 女孩子，姑娘；女儿
+give	cet4	v. 做，作；送给
+given	cet6	adj. 规定的，特定的；假设的，已知的；有癖好的，有倾向的 prep. 考虑到
+glad	cet4	adj. 高兴的；乐意的
+glamor	cet6	n. 魅力， 诱惑力
+glamorous	cet6	adj. 有魅力的，迷人的
+glance	cet6	vi. 看一下 n. 一瞥
+gland	cet6	n. 腺
+glare	cet6	vi. 怒目而视；发射强光，发出刺眼的光线 n. 强光； 怒视， 瞪眼； 炫耀， 张扬
+glass	cet4	n. 玻璃；玻璃杯
+gleam	cet6	n. 微光 v. 发微光
+glide	cet6	n. 滑行， 滑动； 滑翔
+glider	cet6	n. 滑翔机；滑翔导弹
+glimpse	cet4	v. 瞥见 n. 一瞥，一看
+glitter	cet6	vi. 闪闪发光，闪耀 n. 闪光， 灿烂的光辉； 耀眼， 辉煌
+global	cet6	adj. 全球的
+globe	cet4	n. 地球，世界；地球仪
+gloom	cet6	n. 昏暗， 阴暗； 忧郁， 沮丧
+gloomy	cet6	adj. 忧郁的， 沮丧的； 令人沮丧的； 昏暗的， 阴沉的
+glorify	cet6	v. 赞美；颂扬（上帝）
+glorious	cet4	adj. 辉煌的
+glory	cet6	n. 光荣，荣誉
+glossary	cet6	n. 词汇表；术语汇编
+glove	cet4	n. 手套
+glow	cet6	vi. 发光； 燃烧 n. 白热光；脸红；激情
+glue	cet6	v. 粘牢
+gnaw	cet6	v. 啃，咬断，啮
+go	cet4	v. 去；走；变为
+goal	cet4	n. 目的；球门；得分
+goat	cet4	n. 山羊
+God	cet4	n. 神，神像；上帝
+goddess	cet6	n. 女神
+gold	cet4	n. 金 adj. 金制的
+golden	cet4	adj. 金色的；极好的
+golf	cet4	n. 高尔夫球
+good	cet4	adj. 好的；有本事的
+goodness	cet6	n. 善良，善行，美德
+goods	cet4	n. 货物；商品
+goose	cet4	n. 鹅；雌鹅
+gorgeous	cet6	adj. 极其漂亮的，极其吸引人的；绚丽的，华丽的
+gorilla	cet6	n. 大猩猩
+gossip	cet6	n. 闲谈；碎嘴子；漫笔
+govern	cet6	v. 管理
+government	cet4	n. 政府；治理；政治
+governor	cet4	n. 州长；主管人员
+gown	cet6	n. 长袍
+grab	cet6	v. 攫取，抓取
+grace	cet4	n. 优美；文雅；雅致
+graceful	cet4	adj. 优美的，优雅的
+gracious	cet6	adj. 谦和的
+grade	cet4	v. 给…分等级 n. 等级
+gradient	cet6	n. 斜坡
+gradual	cet4	adj. 逐渐的；渐进的
+gradually	cet4	adv. 逐渐地，逐步地
+graduate	cet6	adj. 研究生的 v. 毕业 n. 毕业生；研究生
+grain	cet6	n. 谷物， 谷粒， 颗粒； 少量， 微量
+gram	cet4	n. 克
+grammar	cet4	n. 语法；语法书
+grammatical	cet4	adj. 语法上的
+gramme	cet4	n. 克（重量单位）
+gramophone	cet6	n. 留声机
+grand	cet6	adj. 壮丽的，极好的
+granddaughter	cet4	n. 孙女，外孙女
+grandfather	cet4	n. 祖父；外祖父
+grandmother	cet4	n. 祖母，外祖母
+grandson	cet4	n. 孙子，外孙子
+granite	cet6	adj. 花岗岩，花岗石
+grant	cet6	n. 拨款
+grape	cet4	n. 葡萄；葡萄藤
+graph	cet4	n. （曲线）图，图表
+graphic	cet6	adj. 生动的， 形象的； 绘画的， 文字的， 图表的
+graphite	cet6	n. 石墨，石墨电极
+grasp	cet6	v. 理解；抓住
+grass	cet4	n. 草；牧草；草地
+grasshopper	cet6	n. 蚱蜢，蝗虫，蚂蚱
+grassy	cet6	adj. 草多的
+grateful	cet6	adj. 感激的
+gratitude	cet6	n. 感激
+grave	cet6	adj. 严重的
+gravel	cet6	n. 砂跞；砂砾层；结石
+gravity	cet4	n. 重力，引力；严重性
+gray	cet4	adj. 灰色的 n. 灰色
+graze	cet6	v. 喂草；放牧（牲畜）
+grease	cet6	n. 动物脂，脂肪
+great	cet4	adj. 大的；伟大的
+greatly	cet4	adv. 大大地，非常
+greed	cet6	n. 贪心，贪婪
+greedy	cet6	adj. 贪婪的
+Greek	cet4	adj. 希腊的 n. 希腊人
+green	cet4	adj. 绿色的 n. 绿色
+greenhouse	cet4	n. 温室，玻璃暖房
+greet	cet4	v. 问候，招呼；反应
+greeting	cet4	n. 问候，招呼，致敬
+grey	cet4	adj. 灰色的 n. 灰色
+grid	cet4	n. 输电网
+grief	cet6	n. 悲哀，悲痛，悲伤
+grieve	cet6	vi. 感到悲痛，伤心 vt. 使伤心， 为…而伤心
+grim	cet6	adj. 严厉的
+grin	cet6	v. 咧着嘴笑
+grind	cet6	v. 磨碎，碾碎，把...磨成粉
+grip	cet6	n. 抓住
+groan	cet6	vi. 呻吟，抱怨；发出呻吟般的声音 n. 呻吟， 抱怨； 呻吟般的声音
+grocer	cet4	n. 食品商；杂货商
+grocery	cet6	n. 杂货店
+groove	cet6	n. 槽
+grope	cet6	v. （暗中）摸索，探索
+gross	cet6	adj. （语言、举止）粗俗的
+ground	cet4	n. 地；场地；根据
+groundless	cet6	adj. 无理由的，无根据的
+groundlessly	cet4	adv. 无缘无故地，无根据地
+groundsheet	cet4	n. 防潮布
+group	cet4	n. 小组，群 v. 聚集
+grove	cet6	n. 林子，小树林，园林
+grow	cet4	v. 增长；生长
+growl	cet6	v. （狗等）嗥叫；咆哮
+growth	cet4	n. 增长；增长量；生长
+grumble	cet6	v. 抱怨，发牢骚
+grunt	cet6	v. 作呼噜声；咕哝
+guarantee	cet6	v. 保证
+guard	cet6	v. 保护
+guardian	cet6	n. 监护人； 守卫者， 保护者
+guess	cet4	v. 猜测，推测 n. 猜测，推测
+guesstimate	cet6	n. 大概估计，瞎猜估计
+guest	cet4	n. 客人，宾客；旅客
+guidance	cet4	n. 引导，指导，领导
+guide	cet4	n. 导游者 v. 给某人领路，带领
+guideline	cet4	n. 指导原则
+guilt	cet6	n. 内疚；有罪，犯罪
+guilty	cet4	adj. 内疚的；有罪的
+guitar	cet6	n. 吉他，六弦琴
+gulf	cet4	n. 海湾
+gum	cet4	n. 牙龈
+gun	cet4	n. 枪，炮，手枪
+gunpowder	cet4	n. 黑色火药；有烟火药
+gust	cet6	n. 阵风，一阵狂风
+gutter	cet6	n. 沟，边沟；檐槽
+guy	cet4	n. 家伙， 伙计
+gym	cet4	n. 体育馆，健身房
+gymnasium	cet4	n. 体育馆，健身房
+habit	cet4	n. 习惯；习性
+habitual	cet6	adj. 习惯的
+hack	cet6	v. 黑客攻击
+hail	cet6	v. 向…欢呼，招呼
+hair	cet4	n. 头发；毛发；毛
+haircut	cet4	n. 理发
+half	cet4	n. 半，一半 adj. 一半的
+halfway	cet4	adv. 半路地； 在中途， 在半途 adj. 中途的；部分的；不彻底的
+hall	cet4	n. 门厅；过道；会堂
+halt	cet4	v. 停止；立定 n. 停住
+halve	cet6	v. 对分；平摊
+ham	cet6	n. 火腿
+hamburger	cet4	n. 汉堡包，牛肉饼
+hammer	cet4	n. 锤，榔头 v. 锤击
+hamper	cet6	v. 妨碍，阻碍，牵制
+hand	cet4	n. 手；指针
+handbag	cet4	n. 手提包
+handbook	cet6	n. 手册，便览，指南
+handful	cet4	n. 一把；少数，一小撮
+handgun	cet6	n. 手枪
+handicap	cet6	v. 妨碍，使不利
+handkerchief	cet4	n. 手帕
+handle	cet6	n. 把手
+handout	cet6	n. 施舍物，救济品
+handsome	cet4	adj. 英俊的；相当大的
+handwriting	cet4	n. 笔迹，手迹，书法
+handy	cet6	adj. 方便的；便于使用的
+hang	cet4	v. 挂，悬；吊死
+happen	cet4	v. 发生；碰巧，恰好
+happiness	cet4	n. 幸福，幸运；快乐
+happy	cet4	adj. 快乐的；幸福的
+harbour	cet6	v. 怀着（不好的想法、恐惧或希望）；包含，藏有；窝藏
+hard	cet6	adj. （酒）烈性的
+harden	cet6	v. 变硬
+hardly	cet4	adv. 几乎不，简直不
+hardship	cet6	n. 艰难
+hardware	cet4	n. 硬件；五金器具
+hardworking	cet4	adj. 苦干的，不辞辛劳的
+hardy	cet6	adj. 强壮的，耐劳的
+hare	cet4	n. 野兔
+harm	cet4	n. 损害；危害；伤害 v. 伤害，损害〔某事物〕
+harmful	cet4	adj. 有害的
+harmonious	cet6	adj. 和谐的，协调的
+harmony	cet6	n. 调和； 协调； 和谐
+harness	cet6	v. 利用，控制
+harp	cet6	n. 竖琴；天琴座
+harsh	cet6	adj. 严酷的，严峻的
+harvest	cet4	n. 丰收，收获
+haste	cet4	n. 急速，急忙；草率
+hasten	cet6	v. 加速
+hasty	cet6	adj. 匆忙的
+hat	cet4	n. 帽子（一般指有边的）
+hatch	cet6	v. 孵化
+hate	cet4	v. 恨，憎恨；不喜欢
+hateful	cet4	adj. 可恨的，可恶的
+hatred	cet6	n. 憎恶， 憎恨， 仇恨
+haughty	cet6	adj. 傲慢的，轻蔑的
+haul	cet6	v. 拖曳；拖运
+haunt	cet6	v. （鬼魂）经常出没
+have	cet4	aux v. （与过去分词连用构成完成时） v. 有；吃
+hawk	cet6	n. 鹰，隼；“鹰派”人物 vt. 叫卖， 兜售
+hay	cet4	n. 干草
+hazard	cet6	n. 危险
+hazardous	cet6	adj. 危险的
+he	cet4	pron. （主格）他
+head	cet6	v. 用头顶（球）；朝...行进
+headache	cet4	n. 头痛；头痛的事
+heading	cet6	n. 标题，题词，题名
+headline	cet4	n. 大字标题；新闻提要
+headlong	cet6	adv. 头向前地 adj. 头向前的
+headmaster	cet4	n. 校长
+headquarter	cet4	v. 设立总部，在…设立总部
+headquarters	cet6	n. 总部
+heal	cet4	v. 治愈；使和解
+health	cet4	n. 健康状况；健康
+healthy	cet4	adj. 健康的；有益健康的
+heap	cet6	n. 堆， 大量
+hear	cet4	v. 听见；听说；审讯
+hearing	cet4	n. 听力， 听觉； 听力所及之距离； 意见听取会； 申辩的机会
+heart	cet4	n. 心，内心；勇气
+hearth	cet6	n. 壁炉地面；炉边
+hearty	cet6	adj. 热情友好的；丰盛的
+heat	cet4	n. 热；炎热 v. 变热
+heater	cet6	n. 加热器
+heating	cet4	n. 加热，供暖
+heave	cet6	v. （用力地）举起；抛
+Heaven	cet6	n. 上帝，神
+heaven	cet4	n. 天堂；天，天空
+heavily	cet4	adv. 重重地；大量地
+heavy	cet4	adj. 重的；大的；充满的
+hedge	cet4	n. 篱笆，树篱
+heel	cet6	n. 脚后跟， 踵； 后跟
+height	cet4	n. 高，高度；高处
+heighten	cet6	v. 加高，提高；增加
+heir	cet6	n. 继承人
+helicopter	cet6	n. 直升飞机
+hell	cet4	n. 地狱；极大的痛苦
+hello	cet4	int. 喂
+helmet	cet4	n. 头盔，钢盔
+help	cet4	v. 帮助；援助 n. 帮手
+helpful	cet4	adj. 给予帮助的；有用的
+helpless	cet4	adj. 无助的；无能的
+hemisphere	cet6	n. 半球
+hen	cet4	n. 母鸡；雌禽
+hence	cet4	adv. 因此，所以；今后；今后
+henceforth	cet6	adv. 今后，从今以后
+her	cet4	pron. （宾格）她 determiner.. 她的
+herald	cet6	n. 传令官；通报者
+herb	cet6	n. 草本植物；香草
+herd	cet6	v. 成群；放牧
+here	cet4	adv. 这里；向这里
+heritage	cet6	n. 遗产； 继承物； 传统
+hero	cet4	n. 英雄；勇士；男主角
+heroic	cet4	adj. 英雄的；英勇的
+heroine	cet4	n. 女英雄；女主角
+hers	cet4	pron. 她的（所有物）
+herself	cet4	pron. 她自己；她亲自
+hesitant	cet4	adj. 犹豫的； 吞吞吐吐的
+hesitate	cet6	v. 犹豫
+heterogeneity	cet4	n. 异种， 异质， 不同成分
+hi	cet4	int. 嗨（表示问候等）
+hide	cet6	n. 生皮，兽皮，皮革
+hierarchy	cet6	n. 等级制度； 统治集团， 领导层
+high	cet4	adj. 高的；高级的 adv. 高
+highlight	cet6	vt. 强调，突出，使显著 n. 最精彩的部分， 最重要的事件
+highly	cet4	adv. 很，非常；高度地
+highway	cet4	n. 公路；大路
+hijack	cet6	v. 劫持
+hike	cet6	v. 作长途徒步旅行
+hill	cet4	n. 小山，山岗；丘陵
+hillside	cet4	n. （小山）山腰，山坡
+him	cet4	pron. （宾格）他
+himself	cet4	pron. 他自己；他亲自
+hinder	cet6	v. 阻碍
+hindrance	cet6	n. 障碍，妨碍
+hinge	cet6	n. 合页，折叶，铰链
+hint	cet4	n. 暗示，示意；建议
+hip	cet6	n. 臀部，髋
+hire	cet4	v. 雇佣
+his	cet4	pron. 他的，他的东西
+hiss	cet6	n. 嘶嘶声 v. 嘶嘶作声
+historian	cet6	n. 历史学家；编史家
+historic	cet6	adj. 历史的；历史性的
+historical	cet4	adj. 历史的，有关历史的
+history	cet4	n. 历史；个人经历
+hit	cet6	n. 轰动一时的人（或事）
+hitherto	cet6	adv. 迄今，到目前为止
+hoarse	cet6	adj. （声音）嘶哑的
+hobby	cet4	n. 业余爱好，癖好
+hoe	cet6	v. 锄地
+hoist	cet6	v. 升起，扯起来
+hold	cet4	v. 拿住；掌握；拥有
+hole	cet4	n. 洞；孔眼；裂开处
+holiday	cet4	n. 假期；假日，节日
+hollow	cet6	v. 凿空，挖空
+holy	cet4	adj. 神圣的；圣洁的
+home	cet4	n. 家；家乡 adj. 家庭的
+homely	cet6	adj. 家常的
+homemaker	cet4	n. 主妇
+homogeneous	cet6	adj. 同类的
+honest	cet4	adj. 诚实的
+honesty	cet4	n. 诚实
+honey	cet4	n. 蜜，蜂蜜
+honeymoon	cet4	n. 蜜月
+honor	cet4	n. 荣誉；崇敬，敬重，敬意
+honorary	cet6	adj. 荣誉的
+honour	cet4	n. 光荣；尊敬，敬意
+honourable	cet4	adj. 光荣的
+hook	cet6	v. （使）钩住，挂住
+hop	cet6	v. （人）单足跳
+hope	cet4	v. 希望 n. 希望
+hopeful	cet4	adj. 有希望的
+hopeless	cet4	adj. 没有希望的；绝望的
+horizon	cet6	n. 地平线
+horizontal	cet4	adj. 地平的；水平的
+horn	cet6	n. 角状物；喇叭形物
+horrible	cet4	adj. 令人恐惧的， 可怕的； 骇人听闻的； 极讨厌的， 使人不愉快的； 糟透的
+horror	cet4	n. 恐怖；战栗；憎恶
+horse	cet4	n. 马；马科动物
+horsepower	cet4	n. 马力
+hose	cet6	n. 软管；袜类（包括连裤袜、长筒袜、短袜）
+hospitable	cet4	adj. 热情友好的
+hospital	cet4	n. 医院
+hospitality	cet6	n. 友好
+hospitalize	cet4	v. 就医
+host	cet6	v. 主持
+hostage	cet6	n. 人质
+hostess	cet6	n. 女主人；旅馆女老板
+hostile	cet6	adj. 有敌意的
+hostility	cet6	n. 敌意
+hot	cet4	adj. 热的；刺激的；辣的
+hotel	cet4	n. 旅馆
+hound	cet6	n. 猎犬
+hour	cet4	n. 小时；时间；时刻
+house	cet6	n. 议院，会议厅
+household	cet6	n. 家庭，一家人
+housewife	cet4	n. 家庭主妇
+housing	cet4	n. 房屋， 住宅； 住房建筑， 住房供给； 外壳， 外罩
+hover	cet6	v. 徘徊；傍徨；翱翔；盘旋
+how	cet4	adv. 怎么；怎样；多少
+however	cet4	adv. 然而；不管怎样
+howl	cet6	n. 嚎叫；哀号；吠
+hub	cet4	n. 中心
+huddle	cet6	vi. 聚集在一起，挤作一团；把身子蜷成一团，蜷缩 vt. 使聚集在一起 n. 挤在一起的人； 一堆杂乱的东西
+hug	cet6	v. 搂 n. 紧紧拥抱
+huge	cet4	adj. 巨大的，庞大的
+hull	cet6	n. 外壳，豆荚；薄膜
+hum	cet6	n. 嗡嗡声 v. 哼曲子
+human	cet4	adj. 人的，人类的 n. 人
+humanistic	cet6	adj. 人文的
+humanitarian	cet6	adj. 博爱的 n. 慈善家
+humanity	cet6	n. 人类；人性，人情
+humble	cet6	adj. 谦逊的；地位低下的；简陋的 vt. 使谦恭； 使卑下
+humid	cet4	adj. 湿的，湿气重的
+humidity	cet6	n. 湿气；湿度
+humorous	cet6	adj. 幽默的
+humour	cet4	n. 幽默，诙谐，幽默感
+hundred	cet4	num. 百，百个 n. 许多
+hunger	cet4	n. 饿，饥饿；渴望
+hungry	cet4	adj. 饥饿的；渴望的
+hunt	cet4	n. 打猎；搜寻 v. 追猎
+hurl	cet6	v. 猛投
+hurrah	cet6	int. 好哇，万岁，乌拉
+hurricane	cet6	n. 飓风，十二级风
+hurry	cet4	v. 赶紧；催促
+hurt	cet6	n. （对感情造成的）伤害，创伤
+husband	cet4	n. 丈夫
+hush	cet6	n. 沉默 int. 嘘！
+hustle	cet6	v. 催促，赶紧做；猛推，挤，强迫 n. 忙碌， 奔忙； 挤
+hut	cet4	n. 小屋，棚屋
+hydraulic	cet6	adj. 水力的；水力学的
+hydrocarbon	cet6	n. 烃，碳氢化合物
+hydrogen	cet4	n. 氢
+hymn	cet6	n. 赞美诗，圣歌；赞歌
+hypothesis	cet6	n. 假设，假说
+hysterical	cet6	adj. 情绪异常激动的， 歇斯底里般的
+I	cet4	pron. （主格）我
+ice	cet6	v. 使成冰，结冰
+icy	cet6	adj. 冰冷的；冷冰冰的
+idea	cet4	n. 想法；思想；意见
+ideal	cet6	adj. 理想的，观念的，空想的 n. 理想， 理想的东西
+idealism	cet6	n. 唯心主义；理想主义
+ideally	cet6	adv. 理想地；理论上
+identical	cet6	adj. 相同的
+identification	cet6	n. 身份证；认出，鉴定
+identify	cet6	v. 认出，识别
+identity	cet4	n. 身份
+ideological	cet6	adj. 意识形态的
+ideologically	cet6	adv. 意识形态上地
+ideology	cet6	n. 意识形态
+idiom	cet6	n. 习语， 成语； 风格， 特色
+idiot	cet6	n. 白痴；傻子
+idle	cet4	adj. 空闲的；懒散的
+idleness	cet6	n. 懒惰；赋闲无事
+if	cet4	conj. 假如，如果
+ignite	cet6	v. 引燃，着火
+ignorance	cet6	n. 无知，无学，愚昧
+ignorant	cet4	adj. 无知的
+ignore	cet6	v. 忽视
+ill	cet4	adj. 有病的；坏的 adv. 恶劣地；讨厌地
+illegal	cet6	adj. 不合法的， 非法的
+illiterate	cet6	adj. 文盲的 n. 文盲
+illness	cet4	n. 病，疾病
+illuminate	cet6	v. 阐释，阐明
+illusion	cet6	n. 幻想；错觉；假象
+illustrate	cet6	v. 阐明，说明
+illustration	cet4	n. 说明，图解；例证
+image	cet4	n. 形象，声誉，；印象
+imaginary	cet6	adj. 想象中的， 假想的
+imagination	cet4	n. 想象；想象力；空想
+imaginative	cet6	adj. 富有想象力的， 爱想象的
+imagine	cet4	v. 想象，设想
+imbalance	cet6	n. 不平衡
+imitate	cet6	v. 模仿
+imitation	cet6	n. 仿制品，伪制物
+immeasurable	cet4	adj. 无法估量的
+immediate	cet4	adj. 立即的；直接的
+immediately	cet4	adv. 立即；（immediately involved）直接地
+immense	cet6	adj. 巨大的
+immensely	cet6	adv. 非常，极大地
+immerse	cet6	v. 沉浸；给…施洗礼
+immersive	cet6	adj. 沉浸的，身临其境的
+immigrant	cet6	n. 移民
+immigrate	cet6	v. （使）移居入境
+immigration	cet6	n. 移民
+imminent	cet6	adj. 即将来临的
+immobile	cet4	adj. 稳定的，不变的
+immortal	cet6	adj. 不朽的；永生的
+immune	cet6	adj. 免疫的， 有免疫力的， 不受影响的； 免除的， 豁免的
+impact	cet6	n. 影响
+impair	cet6	v. 损害
+impart	cet6	v. 传授，教授
+impartial	cet6	adj. 公正的，无偏见的
+impatient	cet6	adj. 不耐烦的， 急躁的； 热切的， 急切的
+imperative	cet6	adj. 必须的,必要的
+imperial	cet6	adj. 帝国的
+impermanency	cet4	n. 非永久性
+impermanent	cet4	adj. 非永久（性）的；不持久的，暂时的
+impetus	cet6	n. 推动， 促进， 刺激； 推动力
+implement	cet6	n. 工具 v. 贯彻
+implementation	cet4	n. 实现，履行
+implication	cet6	n. 含意， 暗示， 暗指； 卷入， 牵连
+implicit	cet6	adj. 不言明的， 含蓄的； 内含的， 固有的； 无疑问的
+implore	cet6	v. 乞求，恳求，哀求
+imply	cet6	vt. 暗示， 意指
+import	cet4	n. 进口 v. 进口
+importance	cet4	n. 重要；重要性
+important	cet4	adj. 重要的；有势力的
+impose	cet6	v. 强加于
+impossible	cet4	adj. 不可能的，办不到的
+impress	cet6	v. 盖印，在…打记号
+impression	cet4	n. 印象；印记
+impressive	cet4	adj. 给人印象深刻的
+imprison	cet6	v. 监禁
+improper	cet6	adj. 不适当的；不合理的
+improve	cet4	v. 改善；使更好
+improvement	cet4	n. 改进，改善；改进之处
+impulse	cet6	n. 冲动；推动
+impulsive	cet6	adj. 冲动的
+impurity	cet6	n. 杂质；不纯
+in	cet4	prep. 在…里；进，入
+inaccessible	cet6	adj. 达不到的，难接近的
+inaccurate	cet6	adj. 不精密的，不准确的
+inaction	cet6	n. 不作为
+inadequacy	cet4	n. 不足
+inadequate	cet6	adj. 不足的
+inanimate	cet6	adj. 无生命的
+inappropriate	cet4	adj. 不合适的
+inasmuch	cet6	adv. 因为，由于
+inaugurate	cet6	v. 使就职；开始
+incalculable	cet6	adj. 不可估量的，无法计算的
+incapable	cet6	adj. 无能力的；无资格的
+incense	cet6	n. 香，熏香；香气
+incentive	cet6	n. 刺激
+inch	cet4	n. 英寸
+incidence	cet6	n. 发生率
+incident	cet6	n. 发生的事， 事件
+incidentally	cet6	adv. 顺便地，附带
+inclination	cet6	n. 倾斜，点头；斜坡
+incline	cet6	n. 坡度
+include	cet4	v. 包含
+inclusive	cet6	adj. 包括的
+income	cet4	n. 收入；收益；进款
+incomparable	cet4	adj. 无比的，无可匹敌的
+incompatibility	cet6	n. 不兼容
+incompatible	cet6	adj. 不相容的
+incompetence	cet6	n. 无能
+incompetent	cet6	adj. 无能力的，不胜任的
+incomplete	cet6	adj. 不完全的，未完成的
+incorporate	cet6	v. 合并
+incorrect	cet4	adj. 不正确的，错误的
+increase	cet4	v. 增加 n. 增加
+increasingly	cet4	adv. 日益，越来越多地
+incredible	cet6	adj. 难以置信的，惊人的
+incur	cet6	v. 引起，导致
+indeed	cet4	adv. 确实；真正地
+indefinite	cet6	adj. 无限期的
+independence	cet6	n. 独立； 自主； 自立
+independent	cet4	adj. 独立的；自主的
+independently	cet4	adv. 独立地
+index	cet6	n. 指数；标志，指标
+India	cet4	n. 印度
+Indian	cet4	adj. 印度的 n. 印度人
+indicate	cet6	v. 表明
+indication	cet6	n. 指出， 指示； 迹象， 暗示
+indicative	cet6	adj. 指示的
+indifferent	cet6	adj. 冷漠的
+indignant	cet6	adj. 愤怒的， 愤慨的， 义愤的
+indignation	cet6	n. 愤怒，愤慨，义愤
+indirect	cet4	adj. 间接的；不坦率的
+indiscriminately	cet6	adv. 不加选择地，不加区分地
+indispensable	cet6	adj. 必不可少的
+individual	cet6	adj. 特殊的
+indoor	cet6	adj. 室内的；室内进行的
+indoors	cet4	adv. 在室内，在屋里
+induce	cet6	v. 劝诱；引起
+induction	cet6	n. 就职；归纳推理
+indulge	cet6	v. 放纵
+industrial	cet6	adj. 工业的， 产业的
+industrialize	cet4	v. 使工业化
+industrious	cet6	adj. 勤奋的
+industry	cet4	n. 工业，产业；勤劳
+ineffective	cet6	adj. 无效的
+inefficient	cet4	adj. 效率低的，无能的
+inertia	cet6	n. 惯性；无力
+inescapable	cet6	adj. 不可避免的
+inevitable	cet6	adj. 不可避免的
+inevitably	cet6	adv. 不可避免地
+inexhaustible	cet6	adj. 用不完的，无穷无尽的
+inexpensive	cet4	adj. 花费不多的，廉价的
+infant	cet6	n. 婴儿
+infect	cet6	v. 感染
+infectious	cet6	adj. 感染的，传染的
+infer	cet6	v. 推断
+inference	cet6	n. 推论；推断的结果
+inferior	cet6	adj. 比……差
+inferiority	cet6	n. 自卑； 次等
+infinite	cet6	n. 无限；无穷（大）
+infinitely	cet6	adv. 无限地，无边地
+infinity	cet6	n. 无穷大
+inflate	cet4	v. (使)膨胀
+inflation	cet6	n. 通货膨胀
+inflict	cet6	vt. 把…强加给； 使…遭受， 使…承担
+influence	cet6	n. 势力，权势
+influential	cet6	adj. 有影响力的
+inform	cet4	v. 通知，向…报告
+information	cet4	n. 消息，信息；通知
+ingenious	cet6	adj. 精巧制成的；机灵的
+ingenuity	cet6	n. 创造力
+ingredient	cet6	n. 配料，成分
+inhabit	cet6	vt. 居住于， 栖居于
+inhabitant	cet6	n. 居民， 住户
+inhale	cet6	v. 吸入
+inherent	cet6	adj. 固有的
+inherit	cet6	v. 继承
+inheritance	cet6	n. 继承；遗产
+inhibit	cet6	vt. 阻止， 妨碍， 抑制
+initial	cet6	adj. 初步的，最初的
+initially	cet6	adv. 最初，开始
+initiate	cet6	v. 开始，创始；启蒙
+initiative	cet6	n. 主动性
+inject	cet6	v. 注射；注满；喷射
+injection	cet4	n. 注射；注入
+injure	cet4	v. 使受伤
+injury	cet4	n. 损害，伤害；受伤处
+injustice	cet6	n. 不公正
+ink	cet4	n. 墨水，油墨
+inland	cet6	adj. 国内的；内地的
+inlet	cet6	n. 水湾；进口
+inn	cet4	n. 小旅店；小酒店
+inner	cet4	adj. 内部的；内心的
+innocent	cet4	adj. 无辜的；天真的
+innovate	cet4	v. 创新，革新
+innovation	cet6	n. 创新，革新；新观念；新方法；新发明
+innovative	cet4	adj. 创新的， 革新的
+innumerable	cet6	adj. 无数的，数不清的
+inorganic	cet6	adj. 无生物的；无机的
+input	cet6	v. 输入 n. 输入
+inquire	cet6	v. 询问
+inquiry	cet4	n. 询问
+insane	cet6	adj. 极蠢的， 荒唐的； 精神病的， 精神失常的， 疯狂的
+insect	cet6	n. 昆虫， 虫
+insecure	cet4	adj. 不安全的
+insert	cet6	v. 插入，放进
+inside	cet4	prep. 在…里面 n. 内部
+insight	cet6	n. 洞察力；洞悉，见识
+insignificant	cet6	adj. 无意义的；低微的
+insist	cet6	v. 坚持； 坚持要求； 坚决认为
+insistent	cet6	adj. 坚持的
+inspect	cet4	v. 检查，审查；检阅
+inspection	cet4	n. 检阅；检查，审查
+inspector	cet6	n. 检查员；巡官
+inspiration	cet6	n. 灵感；妙想；鼓舞
+inspire	cet6	v. 鼓励
+instability	cet6	n. 不稳定性
+install	cet6	vt. 安装， 设置； 使就职， 任命
+installation	cet4	n. 安装；就职；就职仪式
+installment	cet6	n. 分期付款
+instance	cet6	n. 例子， 实例， 事例
+instant	cet6	adj. 立即的
+instantaneous	cet6	adj. 即时的，瞬间的
+instantly	cet4	adv. 立即，即刻
+instead	cet4	adv. 代替，顶替；反而
+instinct	cet6	n. 本能； 直觉， 生性
+instinctively	cet6	adv. 本能地
+institute	cet6	n. 研究所，学会，学院
+institution	cet6	n. 机构
+instruct	cet6	vt. 教， 指示； 通知； 教育
+instruction	cet4	n. 用法说明；操作指南；命令，指示
+instructional	cet6	adj. 指导的， 教育的
+instructor	cet6	n. 指导者，教员
+instrument	cet6	n. 仪器， 工具； 乐器
+instrumental	cet6	adj. 器乐的；有帮助的
+insufficient	cet6	adj. 不足的
+insulate	cet6	v. 使绝缘，使绝热
+insulation	cet6	n. 绝缘
+insulator	cet6	n. 隔离者；绝缘体
+insult	cet4	v. 侮辱
+insurance	cet6	n. 保险； 保险费
+insure	cet4	v. 给…保险；确保
+insurer	cet6	n. 保险公司；承保人
+intact	cet6	adj. 完整无缺的； 未经触动的； 未受损伤的
+intake	cet6	n. 吸入；输入能量
+integral	cet6	adj. 必需的，不可缺少的
+integrate	cet6	v. 使结合，使并入
+integration	cet4	n. 综合
+integrity	cet6	n. 正直
+intellect	cet6	n. 理智，智力，才智
+intellectual	cet6	adj. 智力的 n. 知识分子
+intelligence	cet4	n. 智力，智慧，理解力
+intelligent	cet6	adj. 聪明的
+intelligible	cet6	adj. 可理解的， 明白易懂的， 清楚的
+intend	cet4	v. 打算
+intense	cet6	adj. 激烈的，强烈的
+intensely	cet6	adv. 强烈地
+intensify	cet6	v. 增强， 加剧
+intensity	cet4	n. 强烈，剧烈；〔光、声等的〕强度
+intensive	cet6	adj. 加强的； 精耕细作的
+intent	cet6	adj. 目不转睛的，热切的
+intention	cet4	n. 打算，意图
+intentional	cet4	adj. 故意的，有意识的
+interact	cet6	v. 互动
+interaction	cet6	n. 相互影响，相互作用；互动
+interactive	cet6	adj. 〔人与计算机程序、电视系统等〕交互的，互动的；合作的；相互交流的
+interconnect	cet6	v. 使互相联系
+intercourse	cet6	n. 交际，往来，交流
+interdependence	cet4	n. 相互依靠
+interest	cet4	n. 兴趣；利益；利息
+interesting	cet4	adj. 有趣的，引人入胜的
+interface	cet6	n. 分界面
+interfere	cet6	adj. 干涉；妨碍
+interference	cet6	n. 干涉
+interim	cet6	adj. 暂时的，临时的 n. 间歇， 过渡期间
+interior	cet6	n. 内部 adj. 内部的
+intermediate	cet6	n. 中间体；调解人
+intermittent	cet6	adj. 间歇的， 断断续续的
+internal	cet6	adj. 内的， 国内的； 内心的
+international	cet4	adj. 国际的，世界（性）的
+internship	cet4	n. 实习生身份； 实习医师期
+interpersonal	cet6	adj. 人与人之间的， 关于人与人之间关系的
+interpret	cet6	v. 口译；解释
+interpretation	cet6	n. 解释，理解
+interpreter	cet4	n. 译员，口译者
+interracial	cet6	adj. 种族间的
+interrupt	cet6	v. 打断， 中止； 打扰
+interruption	cet4	n. 打扰；中断
+intersection	cet6	n. 道路交叉口， 交点
+intertwine	cet6	v. 交织，纠缠
+interval	cet4	n. 间隔；休息；间距
+intervene	cet6	v. 干涉
+intervention	cet6	n. 干涉
+interview	cet6	v. 接见，会见，会谈
+intimate	cet6	adj. 亲密的
+intimidate	cet6	vt. 恐吓， 威胁
+into	cet4	prep. 进，入；进入到
+intolerant	cet6	adj. 无法容忍的
+intonation	cet6	n. 语调，声调；发声
+intricacy	cet6	n. 错综复杂；
+intricate	cet6	adj. 错综复杂的， 复杂精细的
+intrigue	cet6	vi. 耍阴谋，施诡计 vt. 激起…的好奇心，迷住 n. 阴谋， 诡计， 密谋
+intriguing	cet6	adj. 有趣的
+intrinsic	cet6	adj. 本质的，固有的
+introduce	cet6	v. 提出（议案等）
+introduction	cet4	n. 介绍；引进；引言
+intuition	cet6	n. 直觉； 由直觉获知的信息
+intuitive	cet6	adj. 直觉的
+invade	cet4	v. 侵入，侵略
+invalid	cet6	n. 病人
+invaluable	cet6	adj. 非常宝贵的， 极为贵重的， 无价的
+invariably	cet6	adv. 不变地，永恒地
+invasion	cet6	n. 入侵
+invasive	cet6	adj. 入侵的
+invent	cet4	v. 发明，创造；捏造
+invention	cet4	n. 发明，创造；捏造， 假话
+inventor	cet4	n. 发明者；发明家
+inventory	cet6	n. 详细目录， 存货清单
+inversely	cet6	adv. 相反地
+invert	cet6	vt. 使倒转， 使倒置， 使颠倒
+invest	cet6	v. 投资， 投入； 授予
+investigate	cet6	v. 调查， 研究
+investigation	cet4	n. 调查，调查研究
+investment	cet4	n. 投资，投资额；投入
+invincible	cet4	adj. 不能征服的， 无敌的
+invisible	cet6	adj. 看不见的， 无形的
+invitation	cet4	n. 邀请，招待；请柬
+invite	cet4	v. 邀请；（正式）邀请，请求
+invoice	cet6	n. 发票，发货清单
+involve	cet6	vt. 使卷入， 牵涉； 包含， 含有
+involvement	cet6	n. 连累； 包含
+inward	cet4	adj. 内心的 adv. 向内
+ion	cet6	n. 离子
+iron	cet4	n. 铁 v. 烫（衣）
+irony	cet6	n. 讽刺
+irrational	cet6	adj. 不合理的，不理性的
+irrationally	cet4	adv. 不合理地，无理性地
+irregular	cet4	adj. 不规律的
+irregularity	cet6	n. 不规则；不整齐
+irrelevant	cet6	adj. 无关的
+irrespective	cet6	adj. 不考虑的，不顾的
+irreversible	cet6	adj. 不可逆的；不可取消的
+irrigation	cet6	n. 灌溉
+irritate	cet6	v. 激怒
+Islam	cet6	n. 伊斯兰教，回教
+island	cet4	n. 岛，岛屿
+isle	cet6	n. 小岛， 岛
+isolate	cet6	v. 使隔离
+isolation	cet6	n. 隔绝，隔离
+issue	cet6	v. 发行； 分发， 发出 n. 问题；发行；分发
+it	cet4	pron. 这，那，它
+Italian	cet4	adj. 意大利的 n. 意大利人
+item	cet6	n. 条， 条款
+its	cet4	det.. 它的
+itself	cet4	pron. 它自己；自身
+ivory	cet6	n. 象牙（质）；乳白色
+jack	cet6	n. 起重器；传动装置
+jacket	cet4	n. 短上衣，茄克衫
+jail	cet6	n. 监狱
+jam	cet6	n. 堵塞 v. 使…堵塞
+January	cet4	n. 一月
+Japan	cet4	n. 日本，日本国
+Japanese	cet4	adj. 日本的 n. 日本人
+jar	cet4	n. 罐子，坛子，广口瓶
+jaw	cet4	n. 颌，颚
+jazz	cet4	n. 爵士音乐，爵士舞曲
+jealous	cet4	adj. 妒忌的
+jealousy	cet6	n. 妒忌，嫉妒，猜忌
+jean	cet6	n. 斜纹布；牛仔裤
+jeans	cet4	n. 工装裤， 牛仔裤
+jelly	cet6	n. 冻，果冻；胶状物
+jeopardize	cet6	v. 危害，危及
+jerk	cet6	v. 猛地一拉，急拉
+Jesus	cet6	n. 耶稣
+jet	cet4	n. 喷气式飞机；喷嘴
+jewel	cet4	n. 宝石；宝石饰物
+jewellery	cet6	n. 珠宝，珠宝饰物
+jewish	cet4	adj. 犹太人的
+jingle	cet6	v. （使）丁当响
+job	cet4	n. 职业；工作；零活
+jog	cet6	v. 慢跑（尤作为锻炼）
+join	cet4	v. 参加；连接
+joint	cet4	adj. 联合的
+joke	cet4	n. 笑话 v. 说笑话
+jolly	cet4	adj. 快活的；令人高兴的
+journal	cet4	n. 日报，杂志；日志
+journalist	cet4	n. 记者，新闻工作者
+journey	cet4	n. 旅行，旅程
+joy	cet4	n. 欢乐，喜悦；乐事
+joyful	cet4	adj. 十分喜悦的，快乐的
+judge	cet4	n. 法官；裁判员
+judgement	cet4	n. 判断，决定
+judicial	cet6	adj. 司法的
+jug	cet6	n. 带柄水罐，大壶
+juice	cet4	n. （水果等）汁，液
+July	cet4	n. 七月
+jump	cet4	v. 跳；暴涨
+junction	cet6	n. 连接点，汇合处
+June	cet4	n. 六月
+jungle	cet6	n. 丛林，密林，莽丛
+junior	cet6	n. 年少者；晚辈
+junk	cet6	n. 废旧物品，破烂 vt. 丢弃， 废弃
+Jupiter	cet6	n. 木星；丘庇特
+jury	cet6	n. 陪审团
+just	cet4	adv. 正好；只是；刚才
+justice	cet6	n. 公平
+justifiable	cet6	adj. 理所应当的
+justification	cet6	n. 正当的理由， 借口
+justified	cet6	adj. 正当的
+justify	cet6	vt. 证明…是正当的
+juvenile	cet6	adj. 少年的，少年特有的；幼稚的，不成熟的 n. 未成年人， 少年
+keen	cet6	adj. 敏锐的；浓厚的
+keenly	cet4	adv. 敏锐地
+keep	cet4	v. 保持；坚持
+keeper	cet4	n. 饲养员；看护人
+kernel	cet6	n. （果实的）核；谷粒
+kettle	cet4	n. 水壶；锅
+key	cet4	n. 钥匙；键；答案
+keyboard	cet4	n. 键盘
+kick	cet4	v. 踢 n. 踢
+kid	cet4	n. 小孩，儿童；少年
+kidnap	cet6	v. 绑架
+kidney	cet6	n. 肾，腰子
+kill	cet4	v. 杀死；扼杀；消磨
+kilogram	cet4	n. 千克，公斤
+kilometre	cet4	n. 千米，公里
+kilowatt	cet6	n. 千瓦（特）
+kind	cet4	n. 种类
+kindergarten	cet4	n. 幼儿园
+kindle	cet6	v. 点燃，着火
+kindness	cet4	n. 仁慈，好意
+kinetic	cet6	adj. 动力（学）的；活动的
+king	cet4	n. 国王，君主
+kingdom	cet4	n. 王国；界
+kiss	cet4	v. 吻 n. 吻
+kit	cet6	n. 成套工具；用具包
+kitchen	cet4	n. 厨房，灶间
+kite	cet4	n. 风筝
+knee	cet4	n. 膝，膝盖，膝关节
+kneel	cet4	v. 跪，跪下，跪着
+knife	cet4	n. 小刀，刀，餐刀
+knight	cet6	n. 骑士，武士；爵士
+knit	cet6	vi. 编结， 编织； 愈合 vt. 编结，编织；使紧密地结合，使紧凑；皱紧，皱
+knob	cet6	n. 球形把手， 球形柄； 旋钮； 小块
+knock	cet4	v. 敲，击，打 n. 敲，击，打
+knot	cet4	n. （绳的）结；（树的）节
+know	cet4	v. 知道；认识；通晓
+knowledge	cet4	n. 知识，学识；知道
+lab	cet4	n. 实验室，研究室
+label	cet6	n. 标签，标记，符号 vt. 贴标签于； 把…称为
+laboratory	cet4	n. 实验室，研究室
+laborious	cet4	adj. 费力的
+labour	cet4	n. 劳动；工作；劳工
+lace	cet6	v. 系带，用带子束紧
+lack	cet6	v. 缺少
+lad	cet4	n. 男孩， 小伙子
+ladder	cet4	n. 梯子，梯状物
+lady	cet4	n. 女士，夫人；贵妇人
+lag	cet6	v. 落后
+lake	cet4	n. 湖
+lamb	cet4	n. 羔羊，小羊；羔羊肉
+lame	cet6	adj. 跛的， 瘸的； 站不住脚的， 差劲的； 蹩脚的
+lamp	cet4	n. 灯
+land	cet4	n. 土地；陆地 v. 上岸
+landing	cet4	n. 上岸，登陆，着陆
+landlady	cet4	n. 女房东；女地主
+landlord	cet4	n. 地主；房东；店主
+landmark	cet6	n. 地标
+landscape	cet6	n. 风景，景色，景致
+lane	cet6	n. 小路， 跑道； 航道， 航线
+language	cet4	n. 语言；语言课程
+lantern	cet4	n. 提灯，灯笼
+lap	cet4	n. 〔坐着时的〕大腿部
+large	cet4	adj. 大的；巨大的
+largely	cet6	adv. 主要地
+laser	cet4	n. 激光
+lash	cet6	v. 将系牢；鞭打，抽打；猛烈打击；猛烈抨击，严厉斥责 n. 鞭打； 假睫毛； 鞭梢
+last	cet4	adj. 最后的 adv. 最后
+late	cet6	adj. 去世不久的
+lately	cet4	adv. 最近，不久前
+latent	cet6	adj. 存在但看不见的
+later	cet4	adv. 后来；过一会儿
+lathe	cet6	n. 车床 v. 用车床加工
+Latin	cet4	adj. 拉丁的 n. 拉丁语
+latitude	cet6	n. 纬度；黄纬
+latter	cet4	adj. （两者中）后者的
+lattice	cet6	n. 格子结构
+laugh	cet4	v. 笑，发笑 n. 笑
+laughter	cet4	n. 笑，笑声
+launch	cet6	v. 发布，推出
+laundry	cet6	n. 送洗衣店去洗的东西
+lavatory	cet4	n. 盥洗室，厕所
+law	cet4	n. 法律；法令；法则
+lawn	cet6	n. 草坪
+lawsuit	cet6	n. 诉讼
+lawyer	cet4	n. 律师；法学家
+lay	cet4	v. 置放；铺设；设置
+layer	cet6	n. 层， 层次
+layman	cet6	n. 门外汉
+layoff	cet6	n. 解雇； 裁员； 歇工期， 停工期
+layout	cet6	n. 布局，设计
+lazy	cet4	adj. 懒惰的，懒散的
+lead	cet4	n. 铅，铅制品
+leader	cet4	n. 领袖，领导人；首领
+leadership	cet4	n. 领导
+leading	cet4	adj. 最主要的
+leaf	cet4	n. 叶，叶子
+leaflet	cet6	n. 传单
+league	cet4	n. 联合会；同盟，联盟
+leak	cet4	v. 漏；泄露 n. 漏洞
+leakage	cet6	n. 漏，泄漏；漏出物
+lean	cet4	v. 倾斜，屈身；靠
+leap	cet4	v. 跳，跃 n. 跳跃
+learn	cet4	v. 学，学习
+learned	cet4	adj. 有学问的；学术上的
+learning	cet4	n. 学问，知识；学习
+lease	cet6	n. 租约，契约，租契
+least	cet4	det,pron. 最少的 adv. 最少
+leather	cet6	n. 皮革； 皮革制品
+leave	cet4	v. 离去
+lecture	cet4	n. 演讲，讲课 v. 演讲，讲课
+left	cet4	adj. 左边的
+leg	cet4	n. 腿，腿部
+legal	cet6	adj. 法律的； 合法的
+legalize	cet6	v. 合法化
+legend	cet6	n. 传奇
+legislation	cet6	n. 立法
+legislator	cet6	n. 立法者
+legitimate	cet6	adj. 合情合理的；合理的，法律认可的 vt. 使合法
+leisure	cet6	n. 空闲时间； 悠闲
+lemon	cet4	n. 柠檬，柠檬树
+lend	cet4	v. 把…借给；贷（款）
+length	cet6	n. 长度
+lengthen	cet6	v. 使延长，变长
+lengthy	cet4	adj. 长的，漫长的
+lens	cet6	n. 透镜， 镜片； 镜头
+leopard	cet6	n. 豹
+less	cet4	adj. 更少的 adv. 更少地
+lessen	cet6	v. 减少
+lesson	cet4	n. 功课，课；课程
+lest	cet6	conj. 以免
+let	cet4	v. 允许，让；使
+letter	cet4	n. 信；字母
+level	cet4	n. 水平面 adj. 水平的
+lever	cet6	n. 途径，工具，手段
+levy	cet6	vt. 征收 n. 征税， 税款
+liability	cet6	n. 责任；债务
+liable	cet6	adj. 有（法律）责任的
+liar	cet4	n. 说谎的人
+liberal	cet6	adj. 心胸宽大的， 慷慨的； 自由的， 自由主义的
+liberate	cet4	v. 解放；释放
+liberation	cet6	n. 解放
+liberty	cet4	n. 自由；释放；许可
+librarian	cet4	n. 图书馆馆长
+library	cet4	n. 图书馆；藏书
+license	cet4	n. 许可；执照 v. 准许
+lick	cet4	v. 舔；舔吃
+lid	cet4	n. 盖子，盖，囊盖
+lie	cet4	v. 躺；平放；位于
+lieutenant	cet6	n. 陆军中尉； 海军上尉
+life	cet4	n. 生命；一生；寿命
+lifetime	cet4	n. 一生，终身
+lift	cet4	v. 提起，提高 n. 电梯
+light	cet4	adj. 轻的；少量的
+lighten	cet4	v. 照亮，使明亮
+lighter	cet6	n. 打火机，引燃器
+lightly	cet4	adv. 轻轻地，轻松地
+lightning	cet4	n. 闪电，闪电放电
+like	cet4	v. 喜欢；喜爱；希望
+likelihood	cet6	n. 可能（性）
+likely	cet4	adj. 可能的 adv. 很可能
+likeness	cet6	n. 同样；类似，相似
+likewise	cet4	adv. 同样地；也，又
+lily	cet6	n. 百合，百合花
+limb	cet6	n. 肢；手臂；腿
+lime	cet4	n. 石灰
+limestone	cet6	n. 石灰石
+limit	cet4	n. 限度；限制；范围
+limitation	cet6	n. 限制， 限度； 局限
+limited	cet4	adj. 有限的
+limp	cet6	v. 蹒跚，跛行 n. 跛行
+line	cet6	v. 加衬里于
+linear	cet6	adj. 线的；长度的
+linen	cet6	n. 日用织品； 亚麻织品， 亚麻布
+liner	cet6	n. 班船，定期班机
+linger	cet6	v. 逗留，徘徊
+lining	cet6	n. （衣服里的）衬里
+link	cet4	v. 有环连接 n. 环
+lion	cet4	n. 狮子；勇猛的人
+lip	cet4	n. 嘴唇
+lipstick	cet6	n. 唇膏，口红
+liquid	cet4	n. 液体 adj. 液体的
+liquor	cet4	n. 酒
+list	cet4	n. 表，目录 v. 列举
+listen	cet4	v. 听，留神听；听从
+listener	cet4	n. 听众之一；听者
+liter	cet4	n. 升（容量单位）
+literacy	cet6	n. 识字， 有文化
+literal	cet6	adj. 字面的
+literally	cet6	adv. 照字义，逐字地
+literary	cet6	adj. 文学的
+literature	cet6	n. 文学， 文学作品； 文献， 图书资料
+litter	cet6	n. 废物；杂乱 v. 乱扔
+little	cet4	adj. 小的；少；幼小的
+live	cet4	v. 居住；活 adj. 活的
+lively	cet4	adj. 活泼的
+liver	cet4	n. 肝；肝脏
+living	cet4	adj. 活的 n. 生活，生计
+load	cet4	v. 装；装满 n. 负载
+loaf	cet4	n. 一条面包，一个面包
+loan	cet4	n. 贷款
+lobby	cet6	n. 游说
+lobbyist	cet6	n. 游说者
+local	cet4	adj. 地方的；局部的
+locality	cet6	n. 位置，地点，发生地
+locate	cet4	v. 位于，定位
+location	cet6	n. 定位，测位
+lock	cet4	n. 锁 v. 锁上，锁住
+locomotive	cet6	adj. 运动的；机动
+locust	cet6	n. 蝗虫
+lodge	cet4	v. 住宿，暂住
+lodging	cet6	n. 寄宿，住宿；住所
+lofty	cet6	adj. 高耸的；崇高的
+log	cet6	n. 航海日志；飞行日志
+logic	cet4	n. 逻辑
+logical	cet6	adj. 逻辑的， 合乎常理的
+logically	cet4	adv. 合乎情理地，符合逻辑地
+lonely	cet4	adj. 孤独的；荒凉的
+long	cet4	v. 渴望
+longevity	cet6	n. 长寿， 寿命
+longing	cet6	n. 渴望 adj. 显示渴望的
+longitude	cet6	n. 经线，经度
+look	cet4	v. 看，显得 n. 看
+loom	cet6	vi. 阴森地逼近， 隐现； 即将来临 n. 织布机
+loop	cet4	n. 圈，环，环孔
+loose	cet4	adj. 松的；宽松的
+loosely	cet6	adv. 松松地，松散地
+loosen	cet6	v. 变松
+lord	cet4	n. 贵族；上帝
+lorry	cet4	n. 运货汽车，卡车
+lose	cet4	v. 失去；迷失；输掉
+loss	cet4	n. 遗失；损失；失败
+lot	cet4	pron.. 许多，大量 n. 抽签，抓阄
+loud	cet4	adj. 响亮的；吵闹的
+loudspeaker	cet4	n. 扬声器，喇叭
+lounge	cet6	n. 休息室
+love	cet4	v. 爱，喜欢 n. 爱
+lovely	cet4	adj. 可爱的；令人愉快的
+lover	cet4	n. 情人；情侣；爱好者
+low	cet4	adj. 低的；矮的；低下的
+lower	cet4	adj. 较低的 v. 放下
+loyal	cet6	adj. 忠诚的， 忠心的
+loyalty	cet6	n. 忠诚， 忠心
+lubricate	cet6	v. 使润滑，加润滑油
+luck	cet4	n. 好运，幸运；运气
+lucky	cet4	adj. 幸运的；吉祥的
+luggage	cet6	n. 行李
+lumber	cet4	n. 木材；木料；制材
+luminous	cet6	adj. 发光的；夜明的
+lump	cet6	v. （使）成团，结块
+lunar	cet6	adj. 月亮的
+lunch	cet4	n. 午餐，（美）便餐
+luncheon	cet6	n. 午宴，午餐，便宴
+lung	cet4	n. 肺脏，肺
+lure	cet6	vt. 吸引，引诱，诱惑 n. 吸引力， 诱惑物； 诱饵， 鱼饵
+luxurious	cet6	adj. 奢侈的，豪华的
+luxury	cet6	n. 奢侈； 奢侈品
+machine	cet4	n. 机器；机械
+machinery	cet6	n. 机器， 机械
+mad	cet4	adj. 发疯的；恼火的
+madam	cet4	n. 夫人，女士，太太
+magazine	cet4	n. 杂志，期刊
+magic	cet4	n. 魔法，巫术；戏法
+magician	cet6	n. 魔法师；变戏法的人
+magistrate	cet6	n. 地方法官
+magnet	cet6	n. 有吸引力的人（或物）
+magnetic	cet6	adj. 磁的； 有吸引力的
+magnetism	cet6	n. 磁；魅力
+magnificent	cet6	adj. 壮丽的， 华丽的； 极好的
+magnify	cet6	v. 放大
+magnitude	cet6	n. 重大；星等
+maid	cet6	n. 少女；处女
+maiden	cet6	n. 少女，未婚女子
+mail	cet4	n. 邮件 v. 邮寄
+main	cet6	n. 总管道，干线
+mainframe	cet4	n. 主机， 大型机
+mainland	cet4	n. 大陆
+mainly	cet4	adv. 主要地，大体上
+mainstream	cet4	n. 主流
+maintain	cet6	vt. 维持； 维修， 保养； 主张； 赡养
+maintenance	cet6	n. 维修
+majesty	cet6	n. 雄伟，威严，庄严；陛下
+major	cet4	adj. 主要的 v. 主修
+majority	cet6	n. 大多数
+make	cet4	v. 做，制造；使
+makeup	cet6	n. 化妆品；性格；构造；组成
+male	cet4	adj. 男的，雄的 n. 男子
+malfunction	cet4	n. 失灵，故障
+malice	cet6	n. 恶意；蓄意犯罪
+malicious	cet6	adj. 恶毒的
+mall	cet6	n. 商场
+mammal	cet6	n. 哺乳动物
+man	cet4	n. 男人；人；人类
+manage	cet4	v. 管理；设法；成功应付，对付
+management	cet6	n. 管理； 处理； 管理部门， 管理人员
+manager	cet4	n. 经理，管理人
+maneuver	cet6	vi. 设法变动位置； 用策略， 耍花招 n. 谨慎而熟练的动作；策略，花招；演习 vt. 设法使变动位置；操纵，控制
+manifest	cet6	v. 表明
+manipulate	cet6	v. 操纵
+mankind	cet4	n. 人类
+manly	cet4	adj. 男子气概的，果断的
+manner	cet4	n. 方式；态度；礼貌
+mansion	cet6	n. 大厦，大楼；宅第
+manual	cet6	adj. 手工的；体力的
+manufacture	cet6	v. 生产，制造
+manufacturer	cet6	n. 制造商， 制造厂
+manuscript	cet6	n. 手稿
+many	cet4	det.. 许多的 pron. 许多人
+map	cet4	n. 地图；图；天体图
+maple	cet6	n. 槭树，枫树
+marble	cet6	n. 大理石； 弹子； 弹子游戏
+March	cet4	n. 三月
+margin	cet6	n. 利润
+marginal	cet6	adj. 边缘的；记在页边的
+marginalize	cet4	v. 边缘化，排斥
+marine	cet6	adj. 海洋的
+mark	cet4	n. 斑点；记号 v. 标明
+markedly	cet6	adv. 显著地
+market	cet6	v. 推销
+marriage	cet4	n. 结婚，婚姻；婚礼
+married	cet4	adj. 已婚的；婚姻的
+marry	cet4	v. 结婚；娶，嫁
+Mars	cet6	n. 火星
+marsh	cet6	n. 沼泽地，湿地
+marshal	cet6	n. 元帅；陆军元帅
+martyr	cet6	n. 烈士，殉难者
+marvel	cet6	n. 奇迹；惊奇 v. 惊奇
+marvellous	cet4	adj. 奇迹般的；了不起的
+marvelous	cet4	adj. 引起惊异的
+Marxism	cet4	n. 马克思主义
+Marxist	cet4	adj. 马克思主义的
+masculine	cet6	adj. 男性的
+mask	cet6	n. 面具 v. 掩饰，掩盖
+mass	cet6	adj. 大量的，大规模的 v. 聚集， 集中 n. 众多，大量；团，块，堆；群众；质量
+massacre	cet6	n. 大屠杀，残杀
+massive	cet6	adj. 粗大的；大而重的
+mast	cet6	n. 桅杆
+master	cet4	n. 能手；主人；硕士
+masterpiece	cet6	n. 杰作
+mat	cet4	n. 席子；草席；垫子
+match	cet4	n. 比赛，竞赛；对手
+mate	cet4	n. 伙伴，同事；配偶
+material	cet6	n. 材料
+materialism	cet6	n. 唯物主义
+materialize	cet6	v. 实现
+mathematical	cet4	adj. 数学的，数学上的
+mathematics	cet4	n. 数学
+maths	cet4	n. （英）数学
+matter	cet6	v. 重要；要紧
+mature	cet6	v. 使成熟，成熟
+maturity	cet6	n. 成熟
+maximum	cet6	adj. 最大的； 最高的； 顶点的 n. 最大量；顶点
+may	cet4	modal verb. 可能；可以；祝
+maybe	cet4	adv. 大概，或许；也许
+mayor	cet4	n. 市长
+me	cet4	pron. （宾格）我
+meadow	cet6	n. 草地
+meal	cet4	n. 膳食，一餐
+mean	cet4	v. 作…解释；意指
+meaning	cet4	n. 意义，意思；意图
+means	cet4	n. 方法
+meantime	cet4	n. 其时，其间 adv. 当时
+meanwhile	cet4	adv. 同时，当时
+measurable	cet4	adj. 可测量的
+measure	cet6	n. 措施
+measurement	cet6	n. （量得的）尺寸，大小
+meat	cet4	n. 肉
+mechanic	cet4	n. 机械师
+mechanical	cet6	adj. 机械的， 机械制造的， 机械学的， 力学的； 呆板的
+mechanically	cet4	adv. 机械地
+mechanics	cet6	n. 力学，机械学
+mechanism	cet6	n. 机制
+medal	cet4	n. 奖章，勋章，纪念章
+media	cet4	n. 新闻媒介， 传播媒介
+mediate	cet6	vi. 调解，斡旋 vt. 经调解解决； 经斡旋促成
+medical	cet4	adj. 医学的；内科的
+medication	cet6	n. 药物治疗； 药物
+medicine	cet4	n. 内服药；医学
+medieval	cet6	adj. 中世纪的； 中古的
+meditate	cet6	v. 沉思；冥想
+Mediterranean	cet4	n. 地中海 adj. 地中海的
+medium	cet6	adj. 中等的 n. 媒质，媒介物；传导体
+meet	cet4	v. 遇见
+meeting	cet4	n. 聚集，会合；会见
+melancholy	cet6	n. 忧郁的 adj. 忧郁，悲伤
+melody	cet6	n. 旋律，曲调；歌曲
+melon	cet4	n. 瓜，甜瓜
+melt	cet6	v. 融化
+member	cet4	n. 成员，会员
+membership	cet6	n. 成员资格；会员人数
+memo	cet6	n. 备忘录
+memorable	cet6	adj. 值得纪念的
+memorandum	cet6	n. 备忘录
+memorial	cet4	adj. 纪念的；记忆的
+memorize	cet6	v. 熟记
+memory	cet4	n. 记忆；回忆；存储
+menace	cet6	n. 威胁 v. （进行）威胁
+mend	cet6	v. 修理；改正
+mental	cet6	adj. 心理的， 精神的， 思想上的； 精神病的； 智力的
+mention	cet6	v. 提及
+menu	cet4	n. 菜单
+merchandise	cet6	n. 商品，货物
+merchant	cet4	n. 商人；零售商
+merciful	cet6	adj. 仁慈的，宽大的
+mercury	cet6	n. 汞，水银
+mercy	cet4	n. 仁慈，慈悲，恩惠
+mere	cet6	adj. 仅仅的， 纯粹的
+merely	cet6	adv. 仅仅， 只不过
+merge	cet6	v. 合并
+merit	cet6	v. 值得 n. 优点
+merry	cet4	adj. 欢乐的，愉快的
+mesh	cet6	n. 网眼，筛孔，网络
+mess	cet6	v. 弄脏，弄乱，搞糟
+message	cet6	n. 启示，要旨，教训
+messenger	cet6	n. 送信人， 信使
+metabolic	cet6	adj. 代谢作用的， 新陈代谢的
+metal	cet4	n. 金属，金属制品
+metallic	cet6	adj. 金属的
+metallurgy	cet6	n. 冶金学，冶金术
+meter	cet4	n. 计量器；计，表
+method	cet4	n. 方法，办法；教学法
+metre	cet4	n. 米，公尺
+metric	cet4	adj. 公制的，米制的
+metropolitan	cet6	adj. 大都市的
+microcomputer	cet4	n. 微型计算机，微机
+microphone	cet4	n. 话筒，麦克风
+microprocessor	cet6	n. 微信息处理机
+microscope	cet4	n. 显微镜
+microscopic	cet6	adj. 显微镜的；微观的，极小的
+microwave	cet6	n. 微波
+midday	cet4	n. 正午，中午
+middle	cet4	n. 中部 adj. 中部的
+midnight	cet4	n. 午夜，子夜，夜半
+midst	cet6	n. 中部； 中间； 当中
+might	cet4	v. 可能，会，也许
+mighty	cet6	adj. 强大的；巨大的
+migrant	cet6	n. 移居者， 移民； 候鸟， 迁移动物
+migrate	cet6	v. 移民；迁徙
+migration	cet6	n. 迁徙，移居
+mild	cet6	adj. 味淡的
+mile	cet4	n. 英里
+milestone	cet6	n. 里程碑
+militant	cet6	adj. 激进的；好斗的 n. 激进分子， 斗士
+military	cet6	adj. 军事的；军用的 n. 军队， 武装力量
+milk	cet4	n. 乳，牛奶 v. 挤（奶）
+milky	cet6	adj. 牛奶的；乳白色的
+mill	cet4	n. 工厂
+millimetre	cet4	n. 毫米
+million	cet4	num. 百万 n. 许多
+millionaire	cet6	n. 百分富翁，巨富
+mind	cet4	n. 头脑；理智；记忆
+mine	cet4	pron. 我的
+miner	cet4	n. 矿工
+mineral	cet4	n. 矿物
+mingle	cet6	vt. 使混合，混合起来
+miniature	cet6	adj. 微型的
+minibus	cet6	n. 小型公共汽车
+minimal	cet6	adj. 最低的，最小限度的
+minimize	cet6	v. 使减到最小
+minimum	cet6	adj. 最低的， 最小的 n. 最低限度，最小量
+mining	cet6	n. 采矿业
+minister	cet4	n. 部长，大臣；公使
+ministry	cet4	n. （政府的）部
+minor	cet6	adj. 次要的，小的
+minority	cet6	n. 少数，少数民族
+mint	cet6	n. 造币厂；巨额钱财
+minus	cet4	adj. 负面的；使显得有缺陷的 prep. 减（去）
+minute	cet4	n. 分，分钟；一会儿
+miracle	cet6	n. 奇迹
+mirror	cet6	n. 反映，借鉴
+miscalculation	cet4	n. 算错，误算
+mischief	cet6	n. 调皮，捣蛋，胡闹
+misconception	cet4	n. 误解
+miser	cet6	n. 守财奴，吝啬鬼
+miserable	cet4	adj. 痛苦的
+misery	cet6	n. 痛苦，悲惨，不幸
+misfortune	cet6	n. 不幸；灾祸，灾难
+misguide	cet4	v. 误导
+misguided	cet4	adj. 被误导的
+misinterpret	cet6	v. 误解
+mislead	cet4	v. 误导
+misled	cet6	v. (mislead过去式)误导
+mismanagement	cet6	n. 管理不当
+miss	cet4	n. 小姐
+missile	cet4	n. 导弹；发射物
+missing	cet4	adj. 失去的；缺掉的
+mission	cet6	n. 使命， 任务； 使团
+missionary	cet6	n. 传教士
+mist	cet6	n. 薄雾 v. 下薄雾
+mistake	cet4	n. 错误 v. 误解，弄错
+Mister	cet4	n. 先生
+mistress	cet6	n. 情妇，情人
+misunderstand	cet4	v. 误解
+mitten	cet6	n. 连指手套
+mix	cet4	v. 使混合，混淆
+mixer	cet6	n. 搅拌器
+mixture	cet4	n. 混合；混合物
+moan	cet6	vi. 呻吟，呜咽；抱怨，发牢骚 vt. 抱怨 n. 呻吟声， 呜咽声； 怨声， 牢骚
+mob	cet6	v. 团团围住（名人等）
+mobile	cet6	adj. 运动的；流动的；多变的 n. 移动电话
+mobility	cet6	n. 流动性；活动性
+mobilize	cet6	v. 动员，动员起来
+mock	cet6	v. 嘲弄，挖苦
+mode	cet4	n. 方式；样式
+model	cet4	n. 模型；模特儿
+moderate	cet4	adj. 温和的；有节制的
+moderately	cet6	adv. 适度地，适中
+modern	cet4	adj. 现代的，近代的
+modernization	cet4	n. 现代化
+modernize	cet6	v. 现代化
+modest	cet6	adj. 谦虚的； 适中的； 羞怯的
+modesty	cet6	n. 谦逊；端庄
+modification	cet6	n. 修改
+modify	cet6	v. 改变
+modulate	cet6	v. 调整，调节（声音）
+module	cet6	n. 模块；组件
+moist	cet6	adj. 潮湿的
+moisture	cet4	n. 潮湿，湿气
+mold	cet4	n. 霉，霉菌；模型，铸模；性格 vt. 用模子制作， 塑造； 使形成， 影响…的形成
+molecular	cet6	adj. 分子的；克分子的
+molecule	cet6	n. 分子
+moment	cet4	n. 时刻；片刻，瞬间
+momentary	cet6	adj. 瞬息间的，片刻的
+momentum	cet6	n. 动力，势头
+monarch	cet6	n. 君主，最高统治者
+Monday	cet4	n. 星期一
+monetary	cet6	adj. 货币的
+money	cet4	n. 货币；金钱；财富
+monitor	cet6	n. 班长；监视器，检测器；显示器 vt. 监听， 检测
+monk	cet6	n. 和尚，僧侣，修道士
+monkey	cet4	n. 猴子，猿
+monopolize	cet6	v. 垄断
+monopoly	cet6	n. 垄断
+monster	cet6	n. 怪物；畸形的动植物
+monstrous	cet6	adj. 极大的；可怕的
+month	cet4	n. 月，月份
+monthly	cet4	adj. 每月的 adv. 每月
+monument	cet4	n. 纪念碑；纪念馆
+mood	cet4	n. 心情
+moon	cet4	n. 月球，月亮；卫星
+moor	cet6	v. 使停泊；使固定
+mop	cet6	n. 拖把，墩布；洗碗刷
+moral	cet6	adj. 道德的，有道德的 n. 品行， 道德规范； 寓意
+morality	cet6	n. 道德，美德，品行
+more	cet4	adj. 更多的 adv. 更
+moreover	cet6	adv. 而且， 再者， 此外
+morning	cet4	n. 早晨，上午
+mortal	cet6	adj. 终有一死的；致命的；你死我活的，不共戴天的 n. 凡人， 人类
+mortality	cet6	n. 死亡率
+mortgage	cet6	n. 抵押贷款 v. 抵押
+Moslem	cet6	n. 穆斯林 adj. 穆斯林的
+mosque	cet6	n. 清真寺
+mosquito	cet4	n. 蚊子
+moss	cet6	n. 苔藓，地衣
+most	cet4	det,pron. 最多的 adv. 最，很
+mostly	cet4	adv. 主要的，大部分
+motel	cet6	n. 汽车旅馆
+mother	cet4	n. 母亲，妈妈
+motion	cet4	n. 运动；手势；提议
+motivate	cet6	vt. 作为…的动机； 激励， 激发
+motivation	cet6	n. 动力，积极性
+motive	cet6	adj. 发动的，运动的
+motor	cet4	n. 发动机；机动车
+motorway	cet6	n. 汽车道，快车路
+mould	cet4	n. 模子，模型 v. 浇铸
+mount	cet6	v. 增加
+mountain	cet4	n. 山，山岳；山脉
+mountainous	cet6	adj. 多山的；山一般的
+mourn	cet6	v. 哀悼
+mournful	cet6	adj. 悲哀的；令人惋惜的
+mouse	cet4	n. 鼠，耗子
+mouth	cet4	n. 嘴，口，口腔
+mouthful	cet4	n. 满口，一口
+move	cet6	n. 行动，步骤
+movement	cet4	n. 动作，活动；移动
+movie	cet4	n. 电影；电影院
+much	cet4	adv. 非常，很 det. 许多的
+mud	cet4	n. 软泥，泥浆
+muddy	cet6	adj. 泥泞的，沾满烂泥的；灰暗的，暗淡的；模糊的，糊涂的 vt. 使沾上烂泥； 使显得扑朔迷离
+mug	cet4	n. 大杯
+multicultural	cet4	adj. 融合多种文化的
+multiple	cet6	adj. 复合的；多重的，多样的 n. 倍数
+multiplication	cet6	n. 乘法；增加
+multiply	cet6	v. 增加， 繁殖； 乘
+multitude	cet6	n. 大批，大群；大量
+municipal	cet6	adj. 市政府的
+murder	cet4	n. 谋杀，凶杀 v. 谋杀，凶杀
+murderer	cet4	n. 杀人犯，凶手
+murmur	cet6	n. 低沉连续的声音
+muscle	cet4	n. 肌肉，肌；体力
+muscular	cet6	adj. 肌肉发达的，强健的
+muse	cet6	v. 沉思，默想，冥想
+museum	cet4	n. 博物馆；展览馆
+mushroom	cet4	n. 蘑菇，菌类植物
+music	cet4	n. 音乐，乐曲；乐谱
+musical	cet4	adj. 音乐的
+musician	cet4	n. 音乐家；作曲家
+must	cet4	v. 必须；必然要
+mustard	cet6	n. 芥子，芥末
+mute	cet6	n. 弱音器
+mutter	cet6	n&v. 轻声低语； 小声抱怨
+mutton	cet4	n. 羊肉
+mutual	cet6	adj. 相互的； 共同的
+mutually	cet4	adv. 互相地
+my	cet4	det. 我的
+myself	cet4	pron. 我自己；我亲自
+mysterious	cet4	adj. 神秘的；难以理解的
+mysteriously	cet6	adv. 神秘地
+mystery	cet6	n. 神秘小说，侦探小说
+myth	cet6	n. 杜撰出来的人； 神话
+nail	cet4	n. 钉；指甲 v. 钉
+naive	cet6	adj. 幼稚的； 天真的； 轻信的
+naked	cet4	adj. 裸体的；无遮敝的
+name	cet4	n. 名字；名誉 v. 说出
+namely	cet4	adv. 即，也就是
+nap	cet6	n. 小睡
+napkin	cet6	n. 餐巾（纸）
+narration	cet6	n. 叙述；故事；叙述法
+narrative	cet6	n. 叙述文， 故事； 叙述， 讲述
+narrow	cet6	v. 变窄，缩小
+nasty	cet6	adj. 令人讨厌的， 令人厌恶的； 难弄的， 困难的； 严重的， 恶劣的， 险恶的； 下流的， 道德败坏的
+nation	cet4	n. 国家；民族
+national	cet4	adj. 民族的；国家的
+nationality	cet4	n. 国籍；民族，族
+native	cet4	adj. 本土的 n. 本地人
+natural	cet4	adj. 自然界的；天然的
+naturally	cet4	adv. 自然地；天然地
+nature	cet4	n. 大自然；本性；性质
+naughty	cet4	adj. 顽皮的，淘气的
+naval	cet4	adj. 海军的，军舰的
+navigate	cet6	v. 航行，驾驶
+navigation	cet6	n. 航行， 航海， 航空； 导航， 领航
+navy	cet4	n. 海军
+near	cet4	adv. 近，接近 adj. 近的
+nearby	cet4	adj. 附近的 adv. 在附近
+nearly	cet4	adv. 差不多
+neat	cet4	adj. 整洁的
+necessarily	cet4	adv. 必然，必定
+necessary	cet4	adj. 必要的；必然的
+necessitate	cet6	vt. 成为必要， 需要
+necessity	cet6	n. 必须，必要性
+neck	cet4	n. 颈，脖子
+necklace	cet4	n. 项链，项圈
+need	cet4	v. 需要
+needle	cet6	n. 指针；针
+needless	cet4	adj. 不需要的
+needy	cet6	adj. 贫穷的
+negative	cet6	adj. 负的；（结果）阴性的
+neglect	cet6	v. 疏忽；忽视
+negligible	cet6	adj. 微不足道的
+negotiate	cet6	v. 谈判，交涉，议定
+negotiation	cet6	n. 协商
+Negro	cet4	n. 黑人
+neighborhood	cet6	n. 附近
+neighbour	cet4	n. 邻居，邻人；邻国
+neighbourhood	cet4	n. 附近地区（的居民）；邻近
+neighbouring	cet6	adj. 邻近的，接壤的
+neither	cet4	adj. （两者）都不的
+nephew	cet4	n. 侄子，外甥
+nerve	cet4	n. 神经；勇敢，胆量
+nervous	cet4	adj. 神经的；易激动的
+nest	cet6	v. 筑巢，为…筑巢
+net	cet6	v. 用网捕；用网覆盖
+network	cet6	n. 网络；广播网
+neutral	cet6	adj. 中立的， 中性的
+neutrality	cet6	n. 中立
+neutron	cet6	n. 中子
+never	cet4	adv. 永不，决不；不
+nevertheless	cet4	conj. 然而 adv. 仍然
+new	cet4	adj. 新的；新近出现的
+newly	cet4	adv. 新近，最近
+news	cet4	n. 新闻；消息
+newspaper	cet4	n. 报纸，报
+newsstand	cet4	n. 报摊， 杂志摊
+next	cet4	adj. 紧接的；贴近的
+nice	cet6	adj. 细微的，微妙的
+nickel	cet6	n. 镍；镍币
+nickname	cet6	n. 绰号，诨号
+niece	cet4	n. 侄女，外甥女
+night	cet4	n. 夜，夜间
+nightmare	cet6	n. 噩梦
+nil	cet6	n. 无， 零
+nine	cet4	num. 九，九个
+nineteen	cet4	num. 十九，十九个
+ninety	cet4	num. 九十，九十个
+ninth	cet4	num. 第九 n. 九分之一
+nitrogen	cet4	n. 氮
+no	cet4	adv. 不；并不 adj. 没有
+noble	cet4	adj. 贵族的；高尚的
+nobody	cet4	pron. 谁也不；无人
+nod	cet4	v. 点（头）；点头表示
+noise	cet4	n. 喧闹声；响声；噪声
+noisy	cet4	adj. 喧闹的；嘈杂的
+nominal	cet6	adj. 名义上的， 有名无实的； 很少的， 象征性的； 名词性的
+nominate	cet6	v. 提名
+none	cet4	pron. 没有人；没有一点 adv. 毫不
+nonetheless	cet6	adv. 尽管如此， 依然， 然而
+nonsense	cet4	n. 胡说，废话
+noon	cet4	n. 正午，中午
+nor	cet4	conj. 既不…也不…；也不
+norm	cet6	n. 标准，规范；平均数
+normal	cet4	adj. 正常的，普通的
+normalization	cet6	n. 正常化，标准化
+normally	cet4	adv. 通常；正常地
+north	cet4	n. 北，北方 adj. 北方的
+northeast	cet4	n. 东北 adj. 位于东北的
+northern	cet4	adj. 北方的，北部的
+northwest	cet4	n. 西北 adj. 位于西北的
+nose	cet6	n. 突出部分（如船头等）
+not	cet4	adv. 不，没有
+notable	cet6	adj. 值得注意的；著名的
+notably	cet6	adv. 显著地，尤其
+notation	cet6	n. 记号， 标记法
+note	cet4	n. 笔记；便条；注释
+notebook	cet4	n. 笔记本，期票簿
+noted	cet6	adj. 著名的
+nothing	cet4	n. 没有东西 adv. 毫不
+notice	cet4	v. 注意 n. 注意；通知
+noticeable	cet4	adj. 显而易见的
+notification	cet6	n. 通知， 告示； 通知书
+notify	cet6	v. 通知，告知；报告
+notion	cet6	n. 想法，观点
+notorious	cet6	adj. 臭名昭著的
+notoriously	cet6	adv. 臭名昭著地
+notwithstanding	cet6	prep. 尽管，虽然
+nought	cet6	n. 无，零
+noun	cet4	n. 名词
+nourish	cet6	v. 提供养分，养育
+nourishment	cet6	n. 食物；营养（情况）
+novel	cet6	adj. 新颖的
+novelty	cet6	n. 新颖；新奇的事物
+November	cet4	n. 十一月
+now	cet4	adv. 现在；立刻
+nowadays	cet4	adv. 现今，现在
+nowhere	cet4	adv. 任何地方都不
+nuclear	cet4	adj. 原子核的
+nucleus	cet6	n. 原子核，细胞核
+nuisance	cet6	n. 讨厌的人； 麻烦事
+number	cet6	v. 共计，达…之数
+numerical	cet6	adj. 数字的，数值的
+numerous	cet6	adj. 无数的
+nun	cet6	n. 修女，尼姑
+nurse	cet4	n. 护士；保姆 v. 看护
+nursery	cet6	n. 苗圃
+nurture	cet6	n&vt. 养育， 培育， 滋养
+nut	cet6	n. 螺帽，螺母
+nutrition	cet6	n. 营养
+nutritious	cet6	adj. 有营养的
+nylon	cet4	n. 尼龙，耐纶
+oak	cet6	n. 栎树， 橡树； 栎木， 橡木
+oar	cet6	n. 桨
+oath	cet6	n. 誓言，誓约，宣誓
+obedience	cet6	n. 服从，顺从
+obedient	cet6	adj. 服从的，顺从的
+obesity	cet6	n. 肥胖
+obey	cet4	v. 顺从
+object	cet6	vi. 反对， 不赞成 n. 实物， 物体； 目的， 目标； 对象， 客体； 宾语
+objection	cet6	n. 反对， 异议； 反对的理由
+objective	cet6	n. 目标，目的
+obligation	cet6	n. 义务，职责，责任
+oblige	cet6	v. 迫使
+obscene	cet6	adj. 淫秽的， 下流的； 可憎的， 可恶的
+obscure	cet6	adj. 无名的；鲜为人知的
+obscurity	cet6	n. 默默无闻
+observation	cet6	n. 意见，短评，按语
+observe	cet6	v. 说，评述，评论
+observer	cet4	n. 观察员，观测者
+obstacle	cet6	n. 阻碍
+obstinate	cet6	adj. 固执的；顽强的
+obtain	cet6	vi. 通用， 流行； 存在 vt. 获得
+obvious	cet4	adj. 明显的，显而易见的
+obviously	cet4	adv. 明显地，显然地
+occasion	cet4	n. 场合
+occasional	cet6	adj. 偶尔的， 间或发生的
+occasionally	cet4	adv. 偶然；非经常地
+occupation	cet6	n. 职业
+occupy	cet6	vt. 占领； 占； 占有
+occur	cet6	v. 发生
+occurrence	cet6	n. 发生的事
+ocean	cet4	n. 海洋；洋
+Oceania	cet4	n. 大洋洲
+October	cet4	n. 十月
+odd	cet4	adj. 奇数的；单只的
+odds	cet6	n. 可能性
+odor	cet6	n. 气味
+odour	cet4	n. 气味，味道
+of	cet4	prep. …的；由于
+off	cet4	adv. （离）开；（停）止
+offence	cet6	n. 犯罪，犯规；冒犯
+offend	cet4	v. 冒犯 v. 犯罪，违法
+offense	cet6	n. 冒犯
+offensive	cet6	adj. 冒犯的；进攻的
+offer	cet6	v. 出现
+office	cet4	n. 办公室；处，局，社
+officer	cet4	n. 官员；干事；军官
+official	cet4	adj. 官员的；官方的
+offset	cet6	v. 抵销
+offspring	cet6	n. 儿女，子孙，后代
+often	cet4	adv. 经常，常常
+oh	cet4	int. 嗬，哦，唉呀
+ohm	cet6	n. 欧姆
+oil	cet4	n. 油；石油 v. 加油于
+okay	cet4	convention. 对，好
+old	cet4	adj. 老的；…岁的
+olive	cet6	n. 橄榄；橄榄树
+omit	cet4	v. 省略，省去；遗漏
+on	cet4	prep. 在…上
+once	cet4	adv. 一次；曾经
+one	cet4	num. 一 pron. 一个人
+oneself	cet4	pron. 自己；亲自
+ongoing	cet6	adj. 持续的，不间断的
+onion	cet4	n. 洋葱，洋葱头
+only	cet4	adv. 只，仅仅 adj. 唯一的
+onto	cet4	prep. 到…上
+opaque	cet6	adj. 不透明的
+open	cet4	adj. 开的；开放的 v. 开
+opening	cet4	adj. 开始的 n. 开始
+opera	cet4	n. 歌剧
+operate	cet4	v. 操作；施行手术
+operation	cet6	n. 运算
+operational	cet4	adj. 操作上的；可使用的
+operator	cet4	n. 接线员；操作人员
+opinion	cet4	n. 意见，看法，主张
+opium	cet6	n. 鸦片；麻醉剂
+opponent	cet6	n. 反对者
+opportunity	cet4	n. 机会，良机
+oppose	cet6	v. 反对
+opposite	cet4	adj. 相反的
+opposition	cet6	n. 反对
+oppress	cet6	vt. 压迫， 压制； 使沉重， 使烦恼
+optical	cet6	adj. 光的；光学的
+optimism	cet6	n. 乐观
+optimistic	cet6	adj. 乐观的
+optimum	cet6	adj. 最优的，最适宜的
+option	cet6	n. 选择，取舍
+optional	cet4	adj. 可以任意选择的
+or	cet4	conj. 或，或者；即
+oral	cet4	adj. 口头的；口的
+orange	cet4	n. 橙（树）；柑（树）
+orbit	cet6	n. 轨道
+orchard	cet6	n. 果园
+orchestra	cet6	n. 管弦乐队
+order	cet4	n. 次序；整齐 v. 命令
+orderly	cet4	adj. 整洁的；有秩序的
+ordinarily	cet6	adv. 通常，大概
+ordinary	cet4	adj. 平常的；平凡的
+ore	cet6	n. 矿， 矿石
+organ	cet4	n. 器官
+organic	cet6	adj. 有机的
+organism	cet4	n. 生物体；有机体
+organization	cet4	n. 组织；团体，机构
+organize	cet4	v. 组织；编组
+orient	cet6	v. 使确定方向；使适应
+oriental	cet6	adj. 东方的； 东方人的； 东方文化的
+orientation	cet6	n. 定位；方向
+origin	cet6	n. 起源， 起因； 出身， 血统
+original	cet6	adj. 最初的；新颖的；原版的 n. 原件， 原作
+originate	cet6	v. 发源；首创
+ornament	cet6	n. 装饰物
+ornamental	cet6	adj. 装饰的
+orphan	cet4	n. 孤儿
+orthodox	cet6	adj. 传统的； 正统的， 正宗的
+other	cet4	adj. 另外的；其余的
+otherwise	cet6	adv. 另外；在其他方面
+ought	cet6	v. 早应该，本应
+ounce	cet4	n. 盎司，英两
+our	cet4	pron. 我们的
+ours	cet4	pron. 我们的
+ourselves	cet4	pron. 我们自己
+out	cet4	adv. 出，在外；现出来
+outbreak	cet6	n. （战争、愤怒等）爆发
+outcome	cet6	n. 结果
+outcry	cet6	n. 大声疾呼， 呐喊； 强烈抗议
+outdated	cet6	adj. 过时的
+outdoor	cet4	adj. 户外的，室外的
+outdoors	cet4	adv. 在户外，在野外
+outer	cet4	adj. 外部的，外面的
+outermost	cet6	adj. 最外面的，最远的
+outfit	cet6	n. 全套服装； 一组人； 全套装备， 全套工具
+outgoing	cet4	adj. 开朗的；外向的；外出的
+outlaw	cet6	n. 逃犯，歹徒
+outlet	cet6	n. 发泄（感情等）的方法
+outline	cet6	v. 概述，概括
+outlive	cet6	v. 比……活的时间长
+outlook	cet4	n. 观点，看法；展望
+outnumber	cet6	v. 超过
+outperform	cet6	v. 胜过
+output	cet6	n. 产量；输出，输出功率 vt. 输出
+outrage	cet6	n. 义愤，愤慨；暴行，骇人听闻的事件 vt. 激起…的义愤， 激怒
+outset	cet6	n. 开始， 开端
+outside	cet6	prep. 在…外，向…外
+outskirt	cet4	n. 外边，郊区
+outsource	cet6	v. 外包
+outstanding	cet4	adj. 突出的，杰出的
+outward	cet6	adv. 向外地 adj. 外面的，外表的
+outwards	cet4	adv. 向外，往海外
+outweigh	cet6	v. 超过
+oval	cet6	adj. 卵形的 n. 卵形
+oven	cet4	n. 炉，灶；烘箱
+over	cet6	prep. 在（做）…时
+overall	cet6	adj. 总的
+overcharge	cet6	v. 多收钱
+overcoat	cet4	n. 外衣，大衣
+overcome	cet6	vt. 战胜， 克服； 压倒， 使受不了
+overestimate	cet6	v. 高估
+overexcited	cet6	adj. 过于激烈的
+overflow	cet6	v. 从…中溢出
+overhang	cet6	v. 悬于…之上，悬垂
+overhead	cet6	adv. 在头顶上 adj. 在头顶上的；架空的 n. 经常费用， 管理费用
+overhear	cet6	v. 偶然听到；偷听
+overlap	cet6	v. 重叠
+overload	cet6	v. 使超载
+overlook	cet6	v. 眺望；看漏；宽容
+overnight	cet4	adv. 一夜；突然
+overpass	cet6	n. 天桥， 立交桥
+overseas	cet6	adv. 在海外，（向）国外
+overstate	cet6	v. 夸张
+overt	cet6	adj. 公开的， 不隐蔽的
+overtake	cet6	v. 突然发生；压倒
+overthrow	cet6	v. 推翻 n. 推翻，瓦解
+overtime	cet4	n. 加班；加班的时间
+overturn	cet6	v. 推翻
+overweight	cet4	adj. 超重的
+overwhelm	cet6	v. 压倒，战胜
+overwhelming	cet6	adj. 压倒性的
+owe	cet6	v. 欠钱
+owing	cet4	adj. 应付的， 未付的
+owl	cet6	n. 猫头鹰
+own	cet4	adj. 自己的 v. 有，拥有
+owner	cet4	n. 物主，所有人
+ownership	cet4	n. 所有（权），所有制
+ox	cet4	n. 阉牛；牛；公牛
+oxide	cet6	n. 氧化物
+oxidize	cet6	v. 氧化，使生锈
+oxygen	cet6	n. 氧， 氧气
+oyster	cet6	n. 牡蛎
+ozone	cet6	n. 臭氧
+pace	cet6	v. 踱步
+pacific	cet6	adj. 性情温和的
+pack	cet4	v. （把…）打包；（把…）装箱；挤满 n. 包
+package	cet6	n. 包裹，包装；一揽子交易 vt. 把…打包； 包装
+packet	cet4	n. 小包（裹），小捆
+pact	cet6	n. 契约， 协定， 条约
+pad	cet4	n. 垫；本子 v. 填塞
+page	cet4	n. 页
+pain	cet4	n. 痛，疼痛；辛苦
+painful	cet4	adj. 痛苦的，疼痛的，令人不快的
+paint	cet4	v. （给…）上油漆；画，绘画
+painter	cet4	n. 画家，绘画者；漆工
+painting	cet4	n. 油画；绘画；着色
+pair	cet4	n. 一对 v. 成对，配对
+pal	cet6	n. 好朋友；同谋
+palace	cet4	n. 宫，宫殿
+pale	cet4	adj. 苍白的；浅的
+palm	cet4	n. 手掌，手心
+pamphlet	cet6	n. 小册子
+pan	cet4	n. 平底锅；烤盘
+panel	cet6	n. （选定的）专门小组
+panic	cet6	n. 惊慌
+pant	cet6	v. 气喘
+panther	cet6	n. 豹，黑豹；美洲狮
+pantry	cet6	n. 食品柜，餐具室
+pants	cet6	n. 裤子；男用短衬裤
+paper	cet6	v. 贴壁纸
+paperback	cet6	n. 平装本， 简装本
+parachute	cet6	n. 降落伞
+parade	cet6	v. 夸耀（才能等）
+paradise	cet6	n. 天堂
+paradox	cet6	n. 悖论
+paragraph	cet6	n. （文章的）段，段落
+parallel	cet6	adj. 并列的，平行的；类似的；对应的；并联的 n. 可相比拟的事物，相似处；平行线，平行面；纬线 vt. 与…相似， 与… 相当， 比得上
+paralyse	cet6	v. 使麻痹，使瘫痪
+paralysis	cet6	n. 麻痹， 瘫痪， 中风； 无能， 无力
+paralyze	cet6	v. 瘫痪，麻痹
+parameter	cet6	n. 参（变）数；参量
+parasite	cet6	n. 寄生生物； 寄生虫
+parcel	cet4	n. 包裹，小包，邮包
+pardon	cet4	n. 原谅；赦免 v. 原谅
+parent	cet4	n. 父亲，母亲，双亲
+park	cet4	n. 公园；停车场
+parliament	cet4	n. 议会，国会
+part	cet4	n. 一部分；零件
+partial	cet6	adj. 部分的； 不公平的； 偏爱的， 偏袒的
+participant	cet6	n. 参加者
+participate	cet6	v. 参与
+particle	cet6	n. 粒子，微粒
+particular	cet6	adj. 特称的；苛求的
+particularly	cet4	adv. 特别，尤其，格外
+partition	cet6	n. 分开，分割；隔墙
+partly	cet4	adv. 部分地，不完全地
+partner	cet4	n. 配偶；伙伴；搭挡
+party	cet4	n. 聚会；党，党派
+pass	cet4	v. 经过；通过；度过
+passage	cet4	n. 通路，通道；通过
+passenger	cet4	n. 乘客，旅客
+passion	cet6	n. 激情， 热情； 酷爱
+passionate	cet4	adj. 热情的
+passive	cet6	adj. 被动的， 消极的
+passively	cet4	adv. 消极地
+passport	cet6	n. 达到目的的手段
+past	cet4	adj. 过去的 n. 过去
+paste	cet4	n. 糊；酱；糨糊
+pastime	cet6	n. 消遣， 娱乐
+pastry	cet6	n. 油酥面团， 酥皮糕点
+pasture	cet6	n. 牧场
+pat	cet4	v. 轻拍 n. 轻拍
+patch	cet4	n. 补丁；〔与周围部分不同的〕斑，小块 v. 修补，缝补
+patent	cet6	adj. 专利的 n. 专利
+paternity	cet6	n. 父权， 父子关系
+path	cet4	n. 路，小道；道路
+pathetic	cet6	adj. 哀婉动人的；可怜的
+patience	cet4	n. 忍耐，容忍，耐心
+patient	cet4	adj. 忍耐的 n. 病人
+patiently	cet4	adv. 耐心地
+patriot	cet6	n. 爱国者，爱国主义者
+patriotic	cet6	adj. 爱国的
+patrol	cet6	n. 巡逻，巡查
+patron	cet6	n. 庇护人；赞助人
+pattern	cet6	n. 模式
+pause	cet6	n. 暂停，迟疑
+pave	cet6	v. 铺路
+paw	cet4	n. 脚爪，爪子
+pay	cet4	v. 支付；付给；给予
+payment	cet4	n. 支付
+payroll	cet6	n. 工资总额
+pea	cet4	n. 豌豆；豌豆属植物
+peace	cet4	n. 和平；平静；和睦
+peaceful	cet4	adj. 平静的；和平的
+peach	cet4	n. 桃子，桃树
+peacock	cet6	n. 孔雀
+peak	cet6	n. （物体的）尖端
+pear	cet4	n. 梨子，梨树
+pearl	cet6	n. 珍珠； 珠状物； 珍品
+peasant	cet4	n. 农民
+peck	cet6	v. 啄，啄起
+peculiar	cet6	adj. 奇怪的；特有的
+peculiarity	cet6	n. 特性，独特性；怪癖
+pedal	cet6	n. （自行车的）踏脚，踏板，脚蹬；（汽车或机器的）踏板
+pedestrian	cet6	n. 行人，步行者
+pedlar	cet6	n. （挨户兜售的）小贩
+peel	cet6	n. 果皮，蔬菜皮
+peer	cet6	n. 同龄人
+peg	cet6	n. 小钉，栓，挂物钉；桩 vt. 用钉子钉， 用钉固定； 限定； 将…看成， 将…归入
+pen	cet4	n. 钢笔，自来水笔
+penalty	cet6	n. 惩罚
+pencil	cet4	n. 铅笔
+pendulum	cet6	n. （钟等的）摆
+penetrate	cet4	v. 穿过
+penetration	cet6	n. 穿入；渗透
+penguin	cet6	n. 企鹅
+peninsula	cet6	n. 半岛
+penny	cet4	n. （英）便士；（美）分
+pension	cet6	n. 养老金
+people	cet4	n. 人；人民，民族
+pepper	cet4	n. 胡椒，胡椒粉 vt. 在…上撒； 使布满
+per	cet4	prep. 每
+perceive	cet4	v. 察觉
+percent	cet4	adj. 百分之…
+percentage	cet4	n. 百分比，百分率
+perception	cet6	n. 看法；意识
+perch	cet6	n. （禽鸟的）栖木
+perfect	cet6	v. 使熟练，使改善
+perfection	cet6	n. 尽善尽美；无比精确
+perform	cet4	v. 演出；履行，执行
+performance	cet6	n. 演出； 履行， 执行， 完成； 工作情况， 表现， 工作性能
+perfume	cet6	n. 香水，香料，香气 vt. 使充满芳香； 洒香水于
+perhaps	cet4	adv. 也许，可能，多半
+peril	cet6	n. 危机；危险的事物
+perimeter	cet6	n. 周（边）；周长
+period	cet4	n. 时期；学时；句号
+periodic	cet6	adj. 周期的；一定时期的
+periodical	cet6	n. 期刊，杂志
+peripheral	cet6	adj. 外围的的；末梢的
+perish	cet6	v. 死亡
+permanent	cet6	adj. 永久的
+permeate	cet6	v. 渗透
+permissible	cet6	adj. 可允许的， 许可的
+permission	cet4	n. 允许，许可，同意
+permit	cet4	v. 允许 n. 执照
+perpendicular	cet6	adj. 垂直的
+perpetual	cet6	adj. 永久的
+perplex	cet6	v. 迷惑，困惑，难住
+persecute	cet6	v. 迫害，残害
+persevere	cet6	v. 坚持，不屈不挠
+persist	cet6	v. 持续，存留
+persistence	cet6	n. 坚持；持续，存留
+persistent	cet6	adj. 持续的；坚持不懈的
+person	cet4	n. 人；人身；本人
+personal	cet4	adj. 个人的；本人的
+personality	cet6	n. 人格，个性；名人
+personnel	cet6	n. 人事部门
+perspective	cet6	n. 视角，观点
+persuade	cet4	v. 说服
+persuasion	cet6	n. 劝说，说服
+persuasive	cet4	adj. 劝诱的； 有说服力的
+pertinent	cet6	adj. 恰当的；有关的
+pessimist	cet6	n. 悲观主义者
+pessimistic	cet6	adj. 悲观的
+pest	cet6	n. 害虫
+pet	cet4	n. 爱畜；宠儿
+petition	cet6	n. 请愿 v. 向…请愿
+petrol	cet4	n. （英）汽油
+petroleum	cet4	n. 石油
+petty	cet6	adj. 细小的；器量小的
+phase	cet6	n. 阶段； 方面； 相， 相位
+phenomenon	cet6	n. 现象
+philosopher	cet6	n. 哲学家
+philosophy	cet6	n. 哲学
+phone	cet4	n. 电话，电话机
+photo	cet4	n. 照片，相片
+photoelectric	cet6	adj. 光电的
+photograph	cet4	n. 照片，相片
+photography	cet6	n. 摄影术
+phrase	cet4	n. 短语；习惯用语
+physical	cet4	adj. 身体上的
+physically	cet6	adv. 身体上；体格上
+physician	cet4	n. 医生，内科医生
+physicist	cet4	n. 物理学家
+physics	cet4	n. 物理，物理学
+physiological	cet6	adj. 生理的， 生理学的
+piano	cet4	n. 钢琴
+pick	cet4	n. 镐，鹤嘴锄
+pickle	cet6	n. 腌制食品，泡菜
+picky	cet4	adj. 挑剔的
+picnic	cet4	n. 郊游，野餐 v. 野餐
+picture	cet4	n. 画，图片 v. 画
+pie	cet4	n. （西点）馅饼
+piece	cet4	n. 块；碎片 v. 拼合
+pier	cet6	n. 码头；（桥）墩
+pierce	cet6	v. 刺穿
+pig	cet4	n. 猪，小猪，野猪
+pigeon	cet4	n. 鸽子
+pile	cet4	n. 堆 v. 堆叠，累积
+pilgrim	cet6	n. 香客，朝圣者
+pill	cet4	n. 药丸，丸剂
+pillar	cet4	n. 柱，柱子；栋梁
+pillow	cet4	n. 枕头
+pilot	cet4	n. 飞行员；领航员
+pin	cet4	n. 针，饰针 v. 别住
+pinch	cet4	v. 捏，拧，掐掉
+pine	cet4	n. 松树；松木
+pineapple	cet6	n. 凤梨，波萝
+pink	cet4	n. 粉红色 adj. 粉红色的
+pint	cet4	n. 品脱
+pioneer	cet4	v. 开拓，开发
+pious	cet6	adj. 虔诚的；虔奉宗教的
+pipe	cet6	n. 管乐器
+pirate	cet6	n. 海盗
+pistol	cet6	n. 手枪
+piston	cet6	n. 活塞
+pit	cet4	n. 坑，地坑；煤矿
+pitch	cet6	n. 沥青
+pity	cet4	n. 遗憾；怜悯 v. 同情
+place	cet4	n. 地方，地点；住所
+plague	cet6	n. 瘟疫；鼠疫（尤指腺鼠疫）
+plain	cet6	adj. 坦白的；普通的
+plan	cet4	n. 计划，打算 v. 计划；打算
+plane	cet4	n. 飞机；平面
+planet	cet6	n. 行星
+planetary	cet6	n. 行星的
+plant	cet4	n. 工厂
+plantation	cet4	n. 种植园
+plaster	cet6	n. 灰浆，灰泥；石膏；橡皮膏，膏药 vt. 在…上抹灰泥， 厚厚地涂抹
+plastic	cet6	adj. 塑料的；塑性的
+plate	cet4	n. 盘 v. 电镀
+plateau	cet6	n. 高原；平稳时期
+platform	cet6	n. 政纲，党纲，宣言
+plausible	cet6	adj. 似有道理的， 似乎正确的， 貌似可信的
+play	cet4	v. 玩，游戏；演奏
+player	cet4	n. 游戏的人；比赛者
+playground	cet4	n. 操场，运动场
+plea	cet6	n. 请愿，请求，恳求
+plead	cet6	v. 为…辩护，抗辩
+pleasant	cet4	adj. 令人愉快的，舒适的
+please	cet4	v. 使高兴，请满意
+pleasure	cet4	n. 愉快，快乐；乐事
+pledge	cet6	n. 誓言 v. 使发誓
+plentiful	cet4	adj. 丰富的，富裕的
+plenty	cet4	pron. 丰富，充足，大量
+plot	cet6	n. 情节
+plough	cet6	n. 犁
+pluck	cet6	v. 鼓起（勇气），振作
+plug	cet4	n. 塞子；插头 v. 塞
+plump	cet6	adj. 丰满的
+plunder	cet6	v. 掠夺，劫掠 n. 掠夺，抢劫
+plunge	cet6	n&v. 纵身投入， 猛冲， 猛跌
+plural	cet4	adj. 复数的 n. 复数
+pluralism	cet4	n. 多重性； 兼职， 兼任
+plus	cet4	prep. 加，加上 adj. 正的
+pneumatic	cet6	adj. 空气的；气动的
+pocket	cet4	n. 衣袋 adj. 袖珍的
+poem	cet4	n. 诗，韵文，诗体文
+poet	cet4	n. 诗人
+poetry	cet6	n. 诗歌
+point	cet4	n. 点；要点；细目；分
+pointless	cet4	adj. 无意义的
+poison	cet4	v. 使中毒
+poisonous	cet6	adj. 有毒的； 恶毒的
+poke	cet6	v. 戳，刺；伸（头等）
+polar	cet6	adj. 极地的
+polarity	cet6	n. （人、意见或观念的）截然相反，截然对立；极性
+pole	cet6	n. 杆； 极， 磁极， 电极
+police	cet4	n. 警察；警察当局
+policeman	cet4	n. 警察
+policy	cet4	n. 政策，方针
+polish	cet6	vt. 磨光；修改，润色，使优美 n. 擦光剂
+polite	cet4	adj. 有礼貌的；有教养的
+political	cet4	adj. 政治的，政治上的
+politician	cet4	n. 政治家；政客
+politics	cet6	n. 政纲，政见，策略
+poll	cet6	n. 民意测验
+pollutant	cet6	n. 污染物质
+pollute	cet4	v. 弄脏，污染，沾污
+pollution	cet4	n. 污染
+polymer	cet6	n. 聚合物，多聚物
+pond	cet4	n. 池塘
+ponder	cet6	v. 仔细考虑
+pool	cet4	n. 游泳池；水塘，水池
+poor	cet4	adj. 贫穷的；贫乏的
+pop	cet6	v. （意外地）出现
+pope	cet6	n. （罗马天主教的）教皇
+popular	cet4	adj. 流行的；民众的
+popularity	cet6	n. 通俗性；普及，流行
+popularize	cet4	vt. 普及
+population	cet4	n. 人口；全体居民
+porcelain	cet6	n. 瓷 adj. 瓷的，瓷制的
+porch	cet6	n. 门廊
+pore	cet6	n. 毛孔，气孔，细孔
+pork	cet4	n. 猪肉
+port	cet4	n. 港，港口
+portable	cet6	adj. 可移动的
+porter	cet4	n. 搬运工
+portion	cet6	n. 部分
+portrait	cet4	n. 肖像，画像
+portray	cet6	v. 描述
+pose	cet6	v. 形成
+position	cet6	v. 安放 n. 位置；职位
+positive	cet6	adj. 正的，阳性的；正的，正极的，阳性的；正的，正数的
+positively	cet6	adv. 确定的，断然
+possess	cet6	vt. 占用， 拥有
+possession	cet6	n. 拥有
+possibility	cet6	n. 可能的事
+possible	cet4	adj. 可能的；可能存在的
+possibly	cet4	adv. 可能地；也许
+post	cet4	n. 柱，桩，杆 v. 贴出
+postage	cet4	n. 邮费，邮资
+postal	cet6	adj. 邮政的，邮局的
+postdoctoral	cet6	adj. 博士后的
+postgraduate	cet4	n. 研究生
+postman	cet4	n. 邮递员
+postpone	cet4	v. 延迟，推迟，延缓
+postulate	cet6	v. 假定，假设
+posture	cet6	vi. 摆出姿势， 装模作样 n. 姿势，姿态；看法，态度
+pot	cet4	n. 锅；壶，罐，盆
+potato	cet4	n. 马铃薯，土豆
+potential	cet6	adj. 潜在的 n. 潜力
+potentially	cet6	adv. 潜在地
+poultry	cet6	n. 家禽
+pound	cet4	n. 磅；英磅
+pour	cet4	v. 灌，倒；倾泻
+poverty	cet6	n. 贫穷， 贫困
+powder	cet4	n. 粉末；药粉；火药
+power	cet4	n. 能力；力；权；幂
+powerful	cet4	adj. 有权威的；强有力的
+practicable	cet6	adj. 能实行的；适用的
+practical	cet6	adj. 实践的；实用的
+practically	cet4	adv. 实际上；几乎
+practice	cet6	n. 做法
+practise	cet4	v. 练习，实习，训练
+pragmatic	cet6	adj. 务实的，讲求实际的
+prairie	cet6	n. 大草原，牧场
+praise	cet4	v. 赞扬，赞美
+pray	cet4	v. 祈祷；请求
+prayer	cet4	n. 祷告， 祈祷； 祷文； 祈求， 祈望
+preach	cet6	v. 说教，布道；鼓吹
+precaution	cet4	n. 预防；警惕
+precede	cet6	v. 先于…，领先
+precedent	cet6	n. 先例
+preceding	cet4	adj. 在前的；在先的
+precious	cet6	adj. 珍贵的， 宝贵的
+precipitate	cet6	v. 使突然发生； 猛然抛下； 使沉淀
+precise	cet6	adj. 精确的， 准确的； 严谨的
+precision	cet6	n. 精确性
+preclude	cet6	vt. 排除； 阻止， 妨碍
+predecessor	cet6	n. 前辈，前任者
+predestine	cet6	vt. 预先确定； 注定
+predict	cet6	v. 预测
+predictable	cet4	adj. 可预料的
+prediction	cet6	n. 预言，预告；预报
+predominant	cet6	adj. 占优势的；主要的
+predominantly	cet6	adv. 占主导地位地
+preface	cet4	n. 序言，前言，引语
+prefer	cet4	v. 更喜欢
+preferable	cet6	adj. 更可取的， 更好的， 更合意的
+preference	cet6	n. 偏爱
+preferentially	cet4	adv. 优先地
+pregnancy	cet6	n. 怀孕
+pregnant	cet6	adj. 怀孕的；意义深长的；意义深长的
+preindustrial	cet6	adj. 工业化以前的
+prejudice	cet6	n. 偏见
+preliminary	cet6	adj. 预备的，初步的 n. 初步做法， 起始行为
+premature	cet6	adj. 比预期时间早的； 不成熟的， 仓促的
+prematurely	cet6	adv. 早熟地，过早地
+premier	cet6	adj. 首要的， 首位的， 首次的 n. 总理，首相
+premise	cet6	n. 房屋和地基， 经营场址； 前提， 假设
+premium	cet6	n. 〔尤指每年缴付的〕保险费
+preparation	cet4	n. 准备，预备；制备
+preparatory	cet6	adj. 预备的
+prepare	cet4	v. 做准备
+preposition	cet4	n. 前置词，介词
+prescient	cet6	adj. 预知的， 预见的
+prescribe	cet6	v. 开处方
+prescription	cet6	n. 药方，处方；处方药
+presence	cet4	n. 出席，到场；在
+present	cet6	v. 呈现，给予
+presentation	cet6	n. 展示；讲话
+presently	cet4	adv. 一会儿；目前
+preservation	cet6	n. 保存，储藏；保持
+preserve	cet6	v. 保存，保护
+preset	cet6	v. 预先装置
+preside	cet6	v. 主持；主奏
+presidency	cet6	n. 总统任期
+president	cet4	n. 总统；（某组织的）最高权力人
+press	cet6	n. 出版社；印刷所；印刷机
+pressure	cet6	n. 大气压力
+prestige	cet6	n. 名声，声望
+presumably	cet6	adv. 推测起来，大概
+presume	cet6	v. 假定，假设，揣测
+pretend	cet4	v. 假装
+pretext	cet6	n. 借口， 托辞
+pretty	cet4	adj. 漂亮的，标致的
+prevail	cet6	v. 流行，普遍
+prevailing	cet6	adj. 流行的
+prevalence	cet6	n. 流行，普遍
+prevalent	cet6	adj. 流行的；盛行的
+prevent	cet4	v. 预防
+preventable	cet4	adj. 可预防的
+prevention	cet6	n. 预防，阻止，妨碍
+preventive	cet4	adj. 预防性的
+preview	cet6	n. 预映， 预演； 预告
+previous	cet6	adj. 之前的
+previously	cet4	adv. 事先
+prey	cet6	n. 猎物 v. 捕获
+price	cet4	n. 价格，价钱；代价
+priceless	cet6	adj. 无价的，难以用价格衡量的
+prick	cet6	v. 刺（穿） n. 刺痛
+pride	cet4	n. 骄傲；自豪 v. 自夸
+priest	cet6	n. 神父， 牧师
+primarily	cet6	adv. 首先， 主要地
+primary	cet6	adj. 首要的， 主要的； 基本的； 最初的， 初级的
+prime	cet6	adj. 首要的；最好的 n. 青春；全盛时期 vt. 使准备好
+primitive	cet6	adj. 原始的；简单的
+prince	cet4	n. 王子；亲王
+princess	cet4	n. 公主；王妃
+principal	cet6	adj. 最重要的，主要的 n. 负责人， 校长； 资本， 本金； 主要演员， 主角
+principally	cet6	adv. 主要，大抵
+principle	cet6	n. 道德原则；原则
+print	cet4	v. 印刷 n. 印刷的文字
+printer	cet6	n. 印刷工；印花工
+prior	cet6	adj. 先前的；优先的
+prioritize	cet6	v. 优先
+priority	cet6	n. 先，前；优先，重点
+prism	cet6	n. 棱镜；棱柱（体）
+prison	cet4	n. 监狱；监禁
+prisoner	cet4	n. 囚犯
+privacy	cet6	n. 个人自由； 隐私， 私生活， 私事
+private	cet6	adj. 私人的
+privilege	cet6	n. 特权
+privileged	cet6	adj. 有特权的
+prize	cet4	n. 奖赏，奖金 v. 珍视
+probability	cet6	n. 可能性， 可能发生的事； 概率
+probable	cet4	adj. 很可能的；大概的
+probably	cet4	adv. 或许，大概
+probe	cet6	n. 探针 v. 用探针探查
+problem	cet4	n. 问题；习题，问题
+procedure	cet6	n. 程序
+proceed	cet4	v. 进行；继续进行
+proceeding	cet6	n. 程序，行动，事项
+process	cet6	n. 过程；制作方法；程序 vt. 加工， 办理
+processing	cet6	n. 处理
+procession	cet4	n. 队伍，行列
+proclaim	cet6	vt. 宣告， 宣布， 声明； 显示
+produce	cet4	v. 产生；生产；展现
+producer	cet6	n. 生产者；舞台监督
+product	cet4	n. 产品；产物；（乘）积
+production	cet4	n. 生产；总产量
+productive	cet6	adj. 生产的；出产…的
+productivity	cet6	n. 生产力
+profess	cet6	vt. 表示， 承认； 宣称信仰
+profession	cet6	n. 职业； 公开表示
+professional	cet6	adj. 职业的，专业的，专门的 n. 自由职业者， 专业人员
+professor	cet4	n. 教授
+proficiency	cet6	n. 熟练，精通
+proficient	cet6	adj. 熟练的，精通的
+profile	cet4	n. 侧面；人物简介；轮廓，形象；姿态，引人注目的状态 vt. 为…描绘； 写…的传略
+profit	cet4	n. 利润；益处 v. 得益
+profitable	cet6	adj. 有利可图的，有利益的
+profound	cet6	adj. 深刻的；博学的
+program	cet6	v. 计划，安排
+programmer	cet4	n. 程序设计员
+programming	cet4	n. 〔计算机的〕程序编写，程序设计；程序；；〔电视或广播〕节目；电视[广播]节目策划，编排
+progress	cet4	n. 前进；进展；进步
+progressive	cet6	adj. 前进的； 渐进的； 进行式的
+prohibit	cet6	vt. 禁止， 不准
+prohibition	cet6	n. 禁止；禁令，禁律
+prohibitively	cet4	adv. 过分地，非常地
+project	cet6	v. 伸出； 投射； 放映 n. 方案， 计划； 课题， 项目； 工程
+projector	cet6	n. 投影仪；探照灯
+prolong	cet6	v. 延长
+prolonged	cet6	adj. 长时间的
+prominent	cet6	adj. 卓越的；突出的
+promise	cet4	n. 诺言 v. 允诺
+promising	cet6	adj. 有希望的， 有前途的
+promote	cet6	v. 促进
+promotion	cet6	n. 促销
+promotional	cet4	adj. 促销的
+prompt	cet6	v. 促使
+promptly	cet6	adv. 敏捷地，迅速地
+prone	cet6	adj. 易于…的， 很有可能…的； 俯卧的
+pronoun	cet6	n. 代词
+pronounce	cet4	v. 发…的音；宣布
+pronunciation	cet4	n. 发音，发音法
+proof	cet6	adj. 耐…的， 能防…的 n. 证据，证明；校样，样张
+propaganda	cet6	n. 宣传
+propagate	cet6	v. 传播，普及；繁殖
+propagation	cet6	n. 繁殖；传播；蔓延
+propel	cet6	v. 推进，推动
+propeller	cet6	n. 螺旋桨，推进器
+proper	cet6	adj. 合乎体统的，正派的
+property	cet6	n. 财产
+prophecy	cet6	n. 预言；预言能力
+prophet	cet6	n. 预言家，先知
+proportion	cet4	n. 比例，部分
+proportional	cet4	adj. 比例的；相称的
+proposal	cet4	n. 提议
+propose	cet6	v. 提出
+proposition	cet6	n. 提议，主题
+propulsion	cet6	n. 推进，推进力
+prose	cet6	n. 散文
+prosecute	cet6	vi. 起诉， 告发 vt. 对…提起公诉，告发，检举；继续从事
+prospect	cet6	n. 前景
+prospective	cet6	adj. 预期的；未来的
+prosper	cet4	v. 繁荣
+prosperity	cet6	n. 繁荣
+prosperous	cet6	adj. 繁荣的， 兴旺的
+protect	cet4	v. 保护，保卫，警戒
+protection	cet4	n. 保护
+protective	cet4	adj. 保护的，防护的
+protein	cet6	n. 蛋白质
+protest	cet6	v. ['prəutest] n. 抗议， 反对
+protocol	cet4	n. 礼仪， 礼节； 草案， 议定书
+proton	cet6	n. 质子，氕核
+prototype	cet6	n. 原型；典型，范例
+proud	cet4	adj. 骄傲的；自负的〔含贬义〕；自豪的
+prove	cet4	v. 证明；结果是
+proverb	cet6	n. 谚语，格言，箴言
+provide	cet4	v. 提供；装备，供给
+provided	cet6	conj. 假如， 若是
+providing	cet4	conj. 倘若
+province	cet6	n. 领域，范围，职权
+provision	cet6	n. 规定，条款，条项
+provocation	cet4	n. 激怒， 刺激； 挑衅， 挑拨
+provocative	cet6	adj. 挑衅的， 煽动的， 刺激的； 挑逗的
+provoke	cet6	v. 激怒
+proximately	cet6	adv. 近似，接近
+proximity	cet6	n. 接近， 邻近
+prudent	cet6	adj. 谨慎的；精明的
+prune	cet6	vt. 修剪， 修整； 删除， 削减
+psychiatrist	cet6	n. 精神科医生， 精神病专家
+psychological	cet6	adj. 心理的
+psychologist	cet4	n. 心理学家
+psychology	cet6	n. 心理学；心理
+public	cet4	adj. 公众的 n. 公众
+publication	cet4	n. 出版；出版物；公布
+publicity	cet6	n. 宣传
+publicize	cet6	v. 宣传
+publish	cet4	v. 出版；发表；公布
+pudding	cet6	n. 布丁
+puff	cet6	v. 喘气；喷（烟等）
+pull	cet4	v. 拉，拖 n. 拉，拉力
+pulley	cet6	n. 滑轮，滑车，皮带轮
+pulse	cet4	n. 脉搏；脉动；脉冲
+pump	cet4	n. 泵 v. 用抽机抽
+pumpkin	cet6	n. 南瓜
+punch	cet6	v. 打孔 n. 冲压机
+punctual	cet4	adj. 准时的
+punish	cet4	v. 罚，惩罚，处罚
+pupil	cet4	n. 学生，小学生
+puppy	cet6	n. 小狗；幼小的动物
+purchase	cet6	n. 购买
+pure	cet4	adj. 纯粹的；纯洁的
+purify	cet6	v. 提纯，精炼（金属）
+purity	cet6	n. 纯净， 纯洁， 纯正
+purple	cet4	n. 紫色 adj. 紫的
+purpose	cet4	n. 目的；意图
+purse	cet4	n. 钱包，小钱袋；手袋
+pursue	cet6	v. 追求
+pursuit	cet6	n. 追求
+push	cet4	v. 推；鼓励；敦促；逼迫
+put	cet4	v. 放，摆；使处于
+puzzle	cet6	v. 迷惑
+puzzling	cet6	adj. 迷惑的，困扰的
+pyjamas	cet6	n. （宽大的）睡衣裤
+qualification	cet6	n. 资格
+qualify	cet6	v. 使有资格
+qualitative	cet6	adj. 质的；定性的
+quality	cet4	n. 品质
+quantifiable	cet6	adj. 可量化的
+quantify	cet6	v. 确定…的数量
+quantitative	cet6	adj. 量的；定量的
+quantity	cet6	n. 数量
+quarrel	cet4	n. 争吵，吵架，口角
+quart	cet6	n. 夸脱
+quarter	cet4	n. 四分之一；一刻钟
+quarterly	cet6	adj&adv. 季度的（地）
+quartz	cet6	n. 石英
+queen	cet4	n. 女王；王后；王后
+queer	cet6	adj. 奇怪的， 异常的； 不舒服的， 眩晕的
+quench	cet6	v. 熄灭，扑灭；压制
+quest	cet6	v. 寻找，追求
+question	cet6	v. 问，询问，讯问
+questionable	cet6	adj. 可疑的，不可靠的
+questionnaire	cet6	n. 调查表，征求意见表
+queue	cet4	n. 行列 v. 排队等候
+quick	cet4	adj. 快的；敏捷的
+quicken	cet6	v. 加快
+quiet	cet4	adj. 安静的；寂静的
+quit	cet4	v. 放弃
+quite	cet4	adv. 完全；相当；的确
+quiver	cet6	v. （轻微地）颤动
+quiz	cet4	n. 智力竞赛，问答比赛；小测验 vt. 考查， 盘问
+quota	cet6	n. 配额
+quotation	cet4	n. 引文
+quote	cet6	v. 引用
+rabbit	cet4	n. 兔子
+race	cet4	n. 比赛，竞赛，竞争
+racial	cet6	adj. 种族的， 人种的
+racially	cet4	adv. 种族上地
+rack	cet4	n. 搁物架；行李架
+racket	cet6	n. 喧嚷， 吵闹； 敲诈， 勒索， 诈骗； 球拍
+radar	cet4	n. 雷达，无线电探测器
+radial	cet6	adj. 放射状的
+radiant	cet6	adj. 容光焕发的；灿烂的
+radiate	cet6	v. 发出， 辐射； 流露， 显示
+radiation	cet4	n. 辐射；辐射能
+radiator	cet6	n. 暖气片；散热器
+radical	cet6	adj. 基本的；激进的
+radically	cet4	adv. 完全地，彻底地
+radio	cet4	n. 无线电；收音机
+radioactive	cet6	adj. 放射性的， 有辐射能的
+radius	cet6	n. 半径距离，半径范围
+rag	cet4	n. 破布，碎布，抹布
+rage	cet4	vi. 狂吹； 汹涌； 激烈进行； 发怒， 发火 n. 狂怒，盛怒；风靡一时的事物，时尚
+raid	cet4	n&vt. 袭击； 突入查抄， 突入搜捕； 劫掠
+rail	cet4	n. 横条，横杆；铁轨
+railroad	cet4	n. 铁路
+railway	cet4	n. 铁路，铁道
+rain	cet4	n. 雨，雨水 v. 下雨
+rainbow	cet4	n. 虹，彩虹
+rainy	cet4	adj. 下雨的，多雨的
+raise	cet6	v. 提出，发起，发出
+raisin	cet6	n. 葡萄干
+rally	cet6	n. 集会
+ramble	cet6	v. 闲逛，漫步；漫谈，闲聊
+ranch	cet6	n. （北美洲的）大牧场
+random	cet6	n. 随机 adj. 随机的
+randomly	cet6	adv. 随机地
+range	cet6	v. 排列
+rank	cet6	v. 排列；分级
+rap	cet6	n. 轻敲击声 v. 敲击
+rape	cet6	n. 强奸
+rapid	cet4	adj. 快的
+rapidity	cet6	n. 快，迅速；陡，险峻
+rapture	cet6	n. 狂喜，欢天喜地
+rare	cet6	adj. 罕见的，稀少的
+rarely	cet6	adv. 不常， 难得
+rascal	cet6	n. 流氓，恶棍，无赖
+rash	cet6	adj. 轻率的；鲁莽的
+rat	cet4	n. 老鼠，耗子
+rate	cet6	n. 费用
+rather	cet4	adv. 相当；宁可，宁愿
+rating	cet6	n. 等级， 品级， 评定结果； 收视率， 收听率
+ratio	cet4	n. 比，比率
+rational	cet6	adj. 合理的；适度的
+rattle	cet6	v. 发出格格声
+raw	cet4	adj. 未煮过的；未加工的
+ray	cet4	n. 光线；射线，辐射线
+reach	cet4	v. 抵达；伸出；达到
+react	cet4	v. 对……作出反应
+reaction	cet6	n. 反应， 反作用
+reactor	cet6	n. 反应堆
+read	cet4	v. 读，看懂
+reader	cet4	n. 读者；读物，读本
+readily	cet6	adv. 乐意地， 欣然地； 容易地； 很快地， 立即
+reading	cet4	n. 读书；读，阅读
+readjust	cet6	v. 重新调整，再调整
+ready	cet6	adj. 乐意的，愿意的
+reaffirm	cet6	vt. 重申； 再确认
+real	cet4	adj. 真的；现实的
+realistic	cet6	adj. 现实的；现实主义的
+reality	cet4	n. 现实；真实
+realization	cet6	n. （理想等的）实现
+realize	cet4	v. 认识到；实现
+really	cet4	adv. 真正地；实在
+realm	cet6	n. 领域，方面
+reap	cet6	v. 收割，收获
+rear	cet6	v. 饲养，培植；抚养
+rearrange	cet4	v. 重新安排
+reason	cet6	v. 论证，推断
+reasonable	cet4	adj. 合情合理的；公道的
+reassess	cet6	vt. 再评价
+reassure	cet6	vt. 使放心
+rebel	cet6	vi. 反叛， 造反； 反对， 不服从 n. 反叛分子，反对者
+rebellion	cet6	n. 叛逆
+rebuild	cet4	v. 重建， 改造； 复原
+rebuke	cet6	v. 指责，非难，斥责
+recall	cet6	v. 回忆起，想起
+recede	cet6	vi. 退， 退去， 渐渐远去； 向后倾斜， 缩进
+receipt	cet6	n. 发票
+receive	cet4	v. 得到；收到；接待
+receiver	cet6	n. 接待者；收受者
+recent	cet4	adj. 新近的，最近的
+recently	cet4	adv. 最近，新近
+reception	cet6	n. 接待
+receptionist	cet6	n. 接待员
+recession	cet6	n. 衰退， 衰退期
+recharge	cet4	v. 再充电
+recipe	cet6	n. 食谱；秘诀
+recipient	cet6	n. 接受者， 接收者
+reciprocal	cet6	adj. 相互的；互利的
+recite	cet6	v. 背诵， 朗诵； 列举， 一一说出
+reckless	cet6	adj. 鲁莽的
+reckon	cet6	v. 认为，评价
+reclaim	cet6	v. 开垦，开拓；回收
+recognition	cet6	n. 认出，识别
+recognize	cet6	vt. 认出， 识别； 承认， 确认， 认可； 赏识， 表彰， 报偿
+recommend	cet6	v. 推荐
+recommendation	cet6	n. 推荐，介绍；建议
+reconcile	cet6	v. 使一致；使和解，调解
+reconciliation	cet6	n. 和解， 调和
+record	cet4	n. 记录；履历 v. 记录
+recorder	cet4	n. 录音机；记录者
+recover	cet6	v. 重新获得， 挽回； 恢复
+recovery	cet6	n. 恢复， 痊愈； 追回， 寻回， 收复
+recreation	cet6	n. 消遣，娱乐活动
+recreational	cet4	adj. 休养的； 娱乐的
+recruit	cet6	v. 招聘
+recruiter	cet6	n. 招聘者
+rectangle	cet6	n. 矩形，长方形
+rectangular	cet6	adj. 长方形的， 矩形的
+rectify	cet6	v. 纠正；调整
+recur	cet6	vi. 再发生， 重现
+recurrence	cet6	n. 再次发生
+recyclable	cet6	adj. 可回收利用的
+recycle	cet6	vt. 回收利用
+red	cet4	adj. 红色的 n. 红色
+redefine	cet6	v. 重新定义
+reduce	cet4	v. 减少
+reduction	cet4	n. 减少，减小，缩减
+redundant	cet6	adj. 失业的，被解雇的；过剩的
+reed	cet6	n. 芦笛，牧笛
+reef	cet6	n. 礁，礁石，暗礁
+reel	cet6	v. 卷，绕
+refer	cet4	v. 谈到
+referee	cet6	n. （足球等）裁判员
+reference	cet6	n. 参考文献；参照物
+refine	cet6	v. 提炼；改进，完善
+refinery	cet6	n. 精炼厂，提炼厂
+reflect	cet6	v. 反映；反射；思考
+reflection	cet4	n. 映象；反射；反映
+reflective	cet6	adj. 反映的，反射的；深思熟虑的
+reflexion	cet4	n. 映象；反映；反射
+reform	cet6	n&v. 改革， 改良， 改造； 改正， 改过自新
+refrain	cet6	v. 抑制，避免
+reframe	cet4	v. 再构造(图画、照片等)
+refresh	cet6	v. 振作精神， 恢复活力
+refreshing	cet6	adj. 新鲜的
+refreshment	cet6	n. （精力的）恢复，爽快
+refrigerator	cet4	n. 冰箱，冷藏库
+refuel	cet4	v. （给）加油，加燃料
+refuge	cet6	n. 庇护所， 避难处； 庇护
+refugee	cet6	n. 难民，流亡者
+refund	cet6	n. 退款 vt. 退还
+refusal	cet6	n. 拒绝
+refuse	cet4	v. 拒绝
+refute	cet6	vt. 驳斥， 驳倒
+regain	cet6	v. 重新获得
+regard	cet4	v. 把…看作
+regarding	cet6	prep. 关于
+regardless	cet6	adv. 不管，不顾
+regenerate	cet6	vi. 新生， 再生， 起革新作用 vt. 使新生，重建，改革，革新
+regenerative	cet6	adj. 回授的；再生的
+regime	cet6	n. 制度，管理体制
+regiment	cet6	n. 团，军团；一大群
+region	cet6	n. 地区， 地带， 区域； 范围， 幅度
+register	cet6	v. 登记， 注册； 指示， 自动记下； 表示， 表达； 注意到， 记住； 把挂号 n. 登记，注册；登记表，注册簿
+registration	cet6	n. 注册，登记
+regret	cet4	v. 懊悔；抱歉 n. 懊悔
+regular	cet4	adj. 有规律的，经常的
+regularity	cet6	n. 规则性；整齐，端正
+regularly	cet4	adv. 定期地，有规律地
+regulate	cet6	v. 调整，调节，校准
+regulation	cet6	n. 规则；管理
+rehearsal	cet6	n. 排练， 排演
+reign	cet6	n. （某君主的）统治时期
+reimbursement	cet6	n. 返还费用
+rein	cet6	n. 缰绳 vt. 勒缰使停步； 控制， 约束
+reinforce	cet6	v. 增强，强化
+reject	cet6	v. 舍弃，抛弃；排斥
+rejection	cet6	n. 拒绝
+rejoice	cet6	vi. 感到高兴， 充满喜悦
+relate	cet4	v. 使联系；叙述
+relation	cet4	n. 关系，联系；家属
+relationship	cet4	n. 关系；联系
+relative	cet6	adj. 有关系的，相对的 n. 亲属， 亲戚
+relativity	cet4	n. 相对性；相对论
+relax	cet4	v. 使松弛
+relay	cet6	v. 接替，转播
+release	cet6	v. 释放；发布
+relegate	cet6	vt. 使降位， 使降级； 把…委托给
+relevant	cet6	adj. 相关的
+reliability	cet4	n. 可靠性
+reliable	cet6	adj. 可靠的
+reliance	cet6	n. 依靠， 依赖
+relief	cet6	n. 轻松， 宽慰； 缓解， 减轻， 解除； 使得到调剂； 接替， 替下
+relieve	cet6	v. 减轻，缓解
+relieved	cet6	adj. 轻松的，缓解的
+religion	cet6	n. 宗教
+religious	cet6	adj. 宗教的； 笃信宗教的， 虔诚的
+relish	cet6	vt. 享受，从…中获得乐趣 n. 享受， 滋味， 乐趣； 调味品
+reluctance	cet6	n. 勉强，不情愿
+reluctant	cet6	adj. 不情愿的， 勉强的
+rely	cet6	vi. 依靠， 依赖； 信赖， 指望
+remain	cet6	vi. 剩下，余留，保持；仍然是 n. 残余； 残骸； 遗迹
+remainder	cet6	n. 剩余（物）；余数
+remark	cet4	n. 评论，谈论 v. 评论，谈论
+remarkable	cet6	adj. 显著的，杰出的
+remedy	cet6	n. 补救办法，纠正办法；药品，治疗法 vt. 补救， 纠正； 医治， 治疗
+remember	cet4	v. 记得；想起；记住
+remind	cet4	v. 提醒，使想起
+remnant	cet6	n. 残留部分
+remonstrate	cet4	v. 抗议
+remote	cet6	adj. 遥远的， 偏僻的； 关系疏远的； 脱离的； 绝少的； 微乎其微的； 孤高的， 冷淡的
+removal	cet4	n. 移动；移走；除掉；搬迁
+remove	cet6	v. 消除，移除；更新
+renaissance	cet6	n. 文艺复兴， 文艺复兴时期； 复兴， 再生
+render	cet6	v. 给予
+renew	cet4	v. 〔中止后〕重新开始，继续
+renewable	cet6	adj. 可再生的
+rent	cet4	n. 租金 v. 出租
+rental	cet4	n. 租金
+repair	cet4	v. 修理，修补 n. 修理，修补
+repave	cet4	v. 再铺，重新铺砌
+repay	cet6	v. 偿还；报答
+repeal	cet6	v. 撤销
+repeat	cet4	v. 重说，重做 n. 重演，重现
+repeatedly	cet4	adv. 重复地；一再
+repel	cet6	v. 使厌恶；拒绝
+repertoire	cet6	n. 全部节目
+repetition	cet4	n. 重复，反复
+repetitive	cet6	adj. 重复的， 反复性的
+replace	cet6	v. 把...放回原处
+replacement	cet6	n. 代替
+reply	cet4	v. 回答，答复 n. 回答，答复
+report	cet6	n. 传说，议论
+reporter	cet4	n. 记者，通讯员
+represent	cet6	vt. 作为…的代表， 表示， 象征； 描绘， 表现
+representation	cet6	n. 描写；陈述；代表
+representative	cet6	n. 代表
+repression	cet6	n. 压抑， 压制， 镇压
+reproach	cet6	n&vt. 责备， 批评
+reproduce	cet6	v. 仿造
+reproduction	cet6	n. 繁殖
+reproductive	cet4	adj. 生殖的，再生的
+reptile	cet6	n. 爬行动物
+republic	cet4	n. 共和国，共和政体
+republican	cet4	adj. 共和政体的；共和党的 n. 共和党人
+reputation	cet6	n. 名誉， 名气， 名声
+request	cet4	n. 要求
+require	cet4	v. 要求，命令
+requirement	cet4	n. 需要；要求
+requisite	cet6	adj. 需要的，必要的 n. 必需品
+rescue	cet4	v. 营救，援救
+resemblance	cet6	n. 相似，相似性
+resemble	cet4	v. 像，相似
+resent	cet6	v. 对…不满，怨恨
+reservation	cet6	n. 预定
+reserve	cet6	n. 缄默，自我克制
+reserved	cet6	adj. 保留意见的；矜持的
+reservoir	cet4	n. 水库；蓄水池
+reside	cet6	v. 居住，驻扎；属于
+residence	cet4	n. 居住；驻扎；住处
+resident	cet6	n. 居民
+residential	cet6	adj. 居住的， 住宅的； 寄宿的， 住在住所的
+residual	cet6	adj. 剩余的；残余的
+resign	cet6	v. 辞职
+resignation	cet6	n. 听从，屈从，顺从
+resist	cet6	v. 抵制
+resistance	cet4	n. 抵御，抵抗；抵抗力
+resistant	cet6	adj. 抵抗的； 抗…的， 耐…的
+resolute	cet6	adj. 坚定的
+resolution	cet4	n. 坚决，坚定；决定
+resolve	cet6	v. 决定；解决；分解 n. 决心
+resort	cet6	n. 度假胜地
+resource	cet4	n. 资源； 财力； 应付办法， 谋略
+resourceful	cet4	adj. 机智的
+respect	cet4	n. 尊敬；尊重；问候；方面 vt. 尊敬； 尊重
+respectable	cet6	adj. 可敬的；人格高尚的
+respectful	cet4	adj. 有礼貌的，尊重的
+respective	cet6	adj. 各自的
+respectively	cet4	adv. 各自地
+respond	cet6	vi. 回答， 答复； 作出反应， 响应
+respondent	cet4	n. 回答者； 响应者； 被告
+response	cet6	n. 回应
+responsibility	cet6	n. 责任
+responsible	cet6	adj. 可靠的；责任重大的
+responsive	cet6	adj. 灵敏的，反应的
+restless	cet4	adj. 不安定的，焦虑的
+restock	cet4	v. 重新进货，再储存
+restore	cet6	vt. 恢复， 使恢复； 修复， 整修； 归还， 交还
+restrain	cet6	v. 制止；抑制
+restraint	cet6	n. 抑制， 限制， 克制； 约束措施， 约束条件
+restrict	cet6	v. 限制
+restriction	cet4	n. 限制，限定
+restructure	cet6	v. 调整，重建
+result	cet4	vi. 发生； 结果 n. 结果；成果；比分
+resultant	cet6	adj. 作为结果而发生的
+resume	cet6	n. 简历
+retail	cet6	n. 零售
+retailer	cet6	n. 零售商
+retain	cet6	vt. 保留， 保持
+retard	cet6	v. 阻碍；减缓；放慢
+retention	cet6	n. 保留， 保持
+retire	cet4	v. 退休；退职；就寝
+retirement	cet6	n. 退休，引退；退隐
+retort	cet6	v. 反击；反驳
+retrain	cet4	v. 再教育；再训练
+retreat	cet4	v. 退避，后退；撤退
+retrieve	cet6	vi. 重新得到， 取回， 收回； 挽回， 补救； 检索
+retrospect	cet6	n. 回顾
+reunion	cet6	n. 团聚
+reveal	cet6	v. 揭露
+revelation	cet6	n. 被提示的真相， 新发现； 揭示， 透露， 显示
+revenge	cet6	n. 报复，报仇 vt. 为…报仇， 报…之仇
+revenue	cet6	n. 收入
+reverse	cet6	adj. 相反的
+review	cet4	n. 回顾 v. 复习
+revise	cet4	v. 修订
+revive	cet6	v. 复兴；复苏
+revolt	cet4	n. 反抗；造反 v. 反抗；造反
+revolution	cet4	n. 革命
+revolutionary	cet6	adj. 革命的；革新的 n. 革命者
+revolutionize	cet6	v. 革命化
+revolve	cet6	v. （使）旋转
+reward	cet6	n. 报答，奖赏；报酬，酬金 vt. 报答， 酬谢， 奖励
+rewarding	cet6	adj. 有意义的
+rhetorical	cet6	adj. 修辞的
+rhythm	cet6	n. 节奏
+rib	cet4	n. 肋，肋骨
+ribbon	cet4	n. 缎带，丝带；带
+rid	cet4	v. 使摆脱，使去掉
+ridge	cet4	n. 岭，山脉；脊；垄
+ridicule	cet6	v. 嘲弄，挖苦 n. 嘲弄，挖苦
+ridiculous	cet6	adj. 滑稽的，可笑的
+rifle	cet4	n. 步枪，来复枪
+rig	cet6	vt. 操纵，垄断；给装配帆及索具；用临时替代材料迅速搭起 n. 船桅的装置， 成套器械
+rigid	cet6	adj. 严格的
+rigor	cet6	n. 严格，严谨
+rigorous	cet6	adj. 严格的
+rim	cet6	n. 边；边缘，（眼镜）框
+ring	cet4	n. 拳击台
+rinse	cet6	v. 冲洗；嗽（口）
+riot	cet6	n. 骚乱，暴乱 v. 发动骚乱
+riotous	cet4	adj. 狂暴的
+rip	cet6	v. 撕，扯破，划破
+ripe	cet4	adj. 熟的；时机成熟的
+ripple	cet6	n. 涟漪，细浪，波纹
+risk	cet4	n. 风险，危险；冒险
+ritual	cet6	n. 仪式
+rival	cet6	n. 对手
+rivalry	cet6	n. 竞争， 竞赛； 对抗
+roam	cet6	v. 在…漫步，漫游
+roar	cet4	v. 吼叫；呼喊 n. 吼
+roast	cet4	v. 烤，炙；烘
+rob	cet4	vt. 抢劫， 盗窃
+robbery	cet6	n. 抢劫
+robot	cet4	n. 机器人；自动机
+robust	cet6	adj. 强健的
+rocket	cet4	n. 火箭 v. 猛增
+rod	cet4	n. 杆，竿，棒
+roll	cet4	v. 滚动；转动
+roller	cet6	n. 滚筒；滚柱
+Roman	cet6	n. 古罗马人；罗马人
+romance	cet6	n. 传奇；浪漫文学
+romantic	cet6	adj. 爱情的
+rooster	cet6	n. 公鸡
+rope	cet4	n. 绳，索 vt. 用绳捆
+rot	cet6	v. 腐烂，腐朽 n. 腐烂， 腐朽
+rotary	cet6	adj. 旋转的， 转动的
+rotate	cet6	v. （使）旋转
+rotation	cet4	n. 旋转，转动
+rotten	cet4	adj. 腐烂的，发臭的
+rough	cet4	adj. 表面不平的；粗略的
+roundabout	cet6	adj. 转弯抹角的；迂回的
+rouse	cet4	v. 唤醒，唤起；惊起
+route	cet4	n. 路，路线
+routine	cet6	adj. 日常的 n. 常规
+routinely	cet4	adv. 例行公事地
+row	cet6	v. 划船
+royal	cet4	adj. 王的；皇家的
+royalty	cet6	n. 皇家，王族，皇族
+rub	cet4	vt. 擦， 摩擦
+ruby	cet6	n. 红宝石
+rude	cet4	adj. 粗鲁的
+rug	cet4	n. 小地毯；毛毯
+ruin	cet6	v. 毁坏
+rule	cet6	v. 裁决，裁定
+ruling	cet6	n. 裁定
+rumour	cet4	n. 谣传， 谣言
+rupture	cet6	v. 破裂 n. 破裂，裂开；决裂，断绝
+rural	cet4	adj. 农村的，田园的
+rush	cet4	v. 冲，奔；催促
+rust	cet4	n. 锈 v. 生锈，氧化
+rustle	cet6	v. 发出沙沙声
+ruthless	cet6	adj. 无情的，冷酷的
+sack	cet4	n. 袋，麻袋；开除
+sacred	cet6	adj. 神圣的； 宗教的； 神圣不可侵犯的
+sacrifice	cet6	n&v. 牺牲， 舍身； 献祭， 供奉； 祭品
+saddle	cet4	n. 鞍子，马鞍
+safeguard	cet6	n. 保护措施
+sail	cet4	n. 帆；船 v. 航行
+sailor	cet4	n. 水手， 海员
+saint	cet4	n. 圣人
+sake	cet6	n. 缘故， 理由
+salad	cet4	n. 色拉， 凉拌菜
+salary	cet4	n. 薪金， 薪水
+saleable	cet6	adj. 适合销售的
+salesman	cet4	n. 售货员， 推销员
+salmon	cet6	n. 鲑，大马哈鱼
+salute	cet6	v. （向…）行军礼，（向…）致敬
+salvation	cet6	n. 拯救， 解救； 解救措施
+sample	cet6	n. 样本，样品
+sanction	cet6	vt. 批准，认可 n. 批准， 认可； 约束因素， 约束力； 国际制裁
+sandwich	cet6	v. 夹入，挤进
+sanitation	cet6	n. 卫生环境，卫生设备
+sardine	cet6	n. 沙丁鱼
+satellite	cet6	n. 附属国
+satisfaction	cet6	n. 满足，愉快
+satisfactorily	cet6	adv. 圆满地
+satisfactory	cet4	adj. 令人满意的，良好的
+saturate	cet6	vt. 使湿透， 浸透； 使充满， 使饱和
+saturation	cet6	n. 饱和（状态）；浸透
+Saturn	cet6	n. 土星
+sauce	cet4	n. 调味汁， 作料
+saucer	cet4	n. 茶托，浅碟
+sausage	cet4	n. 香肠，腊肠
+savage	cet6	adj. 残暴的，凶猛的，粗鲁的；未开化的，野蛮的 n. 野蛮人，粗鲁的人 vt. 乱咬； 激烈抨击
+save	cet4	v. 节省
+saving	cet4	n. 节省， 节约； 储蓄金， 存款
+saw	cet4	n. 锯子 v. 锯，锯开
+say	cet4	v. 比如说[用于举例]
+scaffolding	cet6	n. 脚手架
+scale	cet6	n. 大小，规模；等级，级别；天平，磅秤；比例；刻度，标度；鳞 vt. 攀登， 爬越
+scan	cet6	n. 扫描
+scandal	cet6	n. 丑闻
+scar	cet6	n. 瘢痕
+scarce	cet4	adj. 缺乏的， 不足的； 稀少的， 罕见的
+scarcely	cet4	adv. 几乎不；仅仅
+scarcity	cet6	n. 缺乏
+scare	cet6	n. 恐吓，惊恐
+scarlet	cet6	n. 猩红色 adj. 猩红的
+scary	cet6	adj. 可怕的， 骇人的； 惊慌的， 害怕的； 胆小的， 易受惊的
+scatter	cet6	vt. 撒， 散播； 使散开， 驱散
+scenery	cet4	n. 风景；舞台布景
+scent	cet6	n. 香味
+schedule	cet6	n. 计划表
+scheme	cet6	v. 计划，搞阴谋
+scholar	cet4	n. 学者（尤指文学方面）
+scholarship	cet6	n. 奖学金；学问，学识
+scientific	cet4	adj. 科学（上）的
+scissors	cet4	n. 剪刀，剪子
+scoff	cet6	v. 嘲笑，嘲弄
+scold	cet4	v. 责骂， 训斥
+scoop	cet6	v. 舀出； 抢在之前报道新闻 n. 勺子；抢先报道的新闻
+scope	cet6	n. （学科、活动、书籍等的）范围；（发挥能力的）机会，施展余地；眼界
+scorch	cet6	v. 烧焦；枯萎
+score	cet6	n. 得分，比数，成绩；二十 vt. 分， 给…打分； 画线于； 获胜
+scorn	cet6	n. 轻蔑，鄙视 vt. 轻蔑， 鄙视； 拒绝， 不屑
+scout	cet6	v. 搜索，侦察
+scramble	cet6	v. 爬行，攀登 n. 爬行，攀登
+scrap	cet6	n. 碎片；废料 v. 废弃
+scrape	cet6	v. 刮，擦；勉强过日子 n. 刮， 擦； 刮擦声
+scratch	cet6	n. （某人皮肤上的）划痕，划伤
+scream	cet4	vi. 尖叫，呼啸 n. 尖叫声
+screen	cet4	v. 筛查
+screw	cet6	n. 螺丝 vt. 用螺钉固定， 拧， 拧紧
+script	cet6	n. 脚本，剧本
+scripture	cet6	n. 《圣经》；圣书
+scrub	cet6	v. 擦洗，擦净 n. 擦洗
+scrutiny	cet6	n. 详细检查， 仔细观察
+sculpture	cet6	n. 雕塑
+seal	cet4	n. 印记；封蜡 v. 封
+seam	cet6	n. 缝口；接缝；骨缝
+seaport	cet6	n. 海港，港口，港市
+seasick	cet6	adj. 晕船的
+seaside	cet6	n. 海滨（胜地）；海边
+second	cet6	v. 支持
+secondary	cet4	adj. 第二的；次要的
+secretary	cet4	n. 秘书；书记；大臣
+section	cet6	n. 部分
+sector	cet6	n. 部门
+secure	cet4	v. 确保……安全
+security	cet6	n. 安全， 保障； 抵押品； 证券
+seed	cet4	n. 种（子），籽；起因，萌芽
+seek	cet4	v. 寻找，探索；试图
+seemingly	cet6	adv. 表面上，外表上
+segment	cet6	n. 切片，部分；段，节
+segregate	cet6	vt. 使隔离， 使分开
+segregation	cet6	n. 隔离
+seize	cet4	v. 抓住
+seldom	cet4	adv. 很少，罕见
+select	cet4	adj. 精选的， 挑选出来的； 优等的， 第一流的 vt. 选择，挑选
+selection	cet6	n. 选择；精选的东西
+selective	cet4	adj. 选择的,精选的
+selfish	cet4	adj. 自私的
+semester	cet6	n. 学期
+semiconductor	cet4	n. 半导体
+seminar	cet6	n. 研究班， 研讨会
+senate	cet4	n. 参议院，上院
+senator	cet6	n. 参议员
+senior	cet4	n. 老年人
+sensation	cet6	n. 感觉，知觉；轰动
+sensational	cet6	adj. 轰动的， 耸人听闻的； 使人感动的， 非常好的
+senseless	cet6	adj. 愚蠢的，无意义的
+sensible	cet6	adj. 理智的
+sensitive	cet6	adj. 敏感的， 灵敏的； 神经过敏的， 容易生气的； 易受伤害的
+sensitivity	cet6	n. 敏感（性）；灵敏性
+sensor	cet6	n. 传感器，灵敏元件
+sentence	cet4	n. 判决 v. 判决
+sentiment	cet6	n. 感情；情绪
+separate	cet4	adj. 分离的；个别的
+separately	cet4	adv. 分别地，另行
+sequence	cet6	n. 序列，顺序
+sergeant	cet6	n. 中士， 警官
+serial	cet6	adj. 连续的， 顺序排列的 n. 连续剧，连载故事
+series	cet6	n. 一系列， 连续； 丛书， 连续剧
+sermon	cet6	n. 布道，讲道；说教
+serpent	cet6	n. 蛇（尤指大蛇或毒蛇）
+serve	cet4	v. 为…服务；招待
+server	cet6	n. 服务器
+session	cet6	n. 会议；学年
+set	cet6	n. 集（合）
+setback	cet6	n. 挫折， 倒退， 失败
+setting	cet4	n. 背景，环境
+settle	cet6	v. 安排， 安放； 调停； 支付， 核算； 安家； 飞落， 停留； 安定
+settlement	cet6	n. 调停；（尤指拓荒者居住的）定居点，村落
+severe	cet6	adj. 艰难的；简朴的
+severity	cet6	n. 严重性
+sew	cet6	v. 缝上，缝纫
+sexism	cet6	n. 性别歧视
+sexual	cet4	adj. 性的， 两性的； 性别的
+shabby	cet6	adj. 破旧的；褴褛的
+shade	cet6	v. 为…遮阳[挡光]，遮蔽〔光线〕
+shadowy	cet6	adj. 有影的；幽暗的
+shady	cet6	adj. 阴凉的
+shaft	cet6	n. （工具的）柄，杆状物
+shallow	cet4	adj. 浅的；浅薄的 n. 浅滩， 浅水处
+sham	cet6	n. 假冒；膺品 v. 假装
+shame	cet6	v. 使羞愧；玷辱
+shameful	cet6	adj. 可耻的；不道德的
+shareholder	cet6	n. 股东
+shark	cet6	n. 鲨鱼；诈骗钱财者
+sharply	cet6	adv. 严厉地，苛刻地
+shatter	cet6	v. 粉碎，破碎；毁坏
+shave	cet4	v. 剃，刮
+shear	cet4	v. 剪；剥夺
+shed	cet6	v. 洒 (热血)
+sheer	cet6	adj. 纯粹的
+sheet	cet4	n. 被单；纸张；薄板
+shelf	cet4	n. 搁板，架子
+shell	cet6	n. 炮弹，猎枪子弹
+shelter	cet6	v. 掩蔽， 躲避， 庇护 n. 掩蔽处，躲避处；掩蔽，保护
+shepherd	cet6	v. 引导，带领
+sheriff	cet6	n. 郡长
+shield	cet6	n. 防护物，护罩；盾 vt. 保护， 防护
+shift	cet6	v. 转移注意力；转变
+shipbuilding	cet6	n. 造船（业），造船学
+shipment	cet6	n. 装载的货物；装货
+shipwreck	cet6	n. 船舶失事
+shiver	cet4	v. 颤抖，哆嗦 n. 冷颤
+shock	cet4	v. 感到震惊
+shoot	cet4	v. 发射；射中 n. 芽
+shore	cet4	n. 滨，岸
+shortage	cet6	n. 短缺，不足额
+shortcoming	cet4	n. 短处， 缺点
+shortcut	cet6	n. 近路；捷径
+shorten	cet6	v. 弄短，缩小，减少
+shorthand	cet6	n. 速记，速记法
+shortly	cet4	adv. 立刻；简短地
+shot	cet6	n. 照相，照片
+should	cet6	v. 应该；竟然会
+shoulder	cet6	v. 承担；挑起
+shove	cet6	v. 推，（使劲）推
+shovel	cet6	n. 铲，铁铲 v. 铲
+shower	cet6	v. 下阵雨，使湿透
+showmanship	cet4	n. 主持演出的技巧
+shrank	cet6	v. 收缩(shrink过去式)
+shrewd	cet6	adj. 精明的
+shriek	cet4	v. 尖声喊叫 n. 尖叫声
+shrill	cet6	adj. 尖声的 v. 尖声地叫
+shrimp	cet6	n. （小）虾，河虾，褐虾
+shrine	cet6	n. 神殿，神龛，圣祠
+shrink	cet6	v. 缩减，缩小
+shrub	cet6	n. 灌木，灌木丛
+shrug	cet6	v. 耸肩
+shutter	cet6	n. 百叶窗；（相机）快门
+shuttle	cet6	n. 航天飞机
+sideways	cet6	adv. 斜向一边地
+siege	cet6	n. 包围，围攻，围困
+sieve	cet6	n. 筛子，漏勺 vt. 筛， 滤
+sift	cet6	v. 筛，过滤
+sigh	cet4	vi. 叹气， 叹息 n. 叹息
+sight	cet6	n. 景象；名胜，风景
+sightseeing	cet6	n. 观光， 游览
+sign	cet6	n. 征兆，迹象，病症
+signal	cet6	v. 标志
+signature	cet4	n. 签名
+significance	cet4	n. 意义，意味；重要性
+significant	cet6	adj. 重要的
+signify	cet6	v. 表明，象征
+silence	cet4	n. 沉默 v. 使沉默
+silent	cet4	adj. 寂静无声的；沉默的
+silicon	cet6	n. 硅（旧名矽）
+silk	cet4	n. 蚕丝，丝，丝织品
+silly	cet4	adj. 傻的，愚蠢的
+silver	cet4	n. 银；银币；银器
+similar	cet6	adj. 相似的， 类似的
+similarity	cet6	n. 类似，相似；类似点
+similarly	cet4	adv. 类似地，相似地
+simple	cet6	adj. 单纯的；迟钝的
+simplicity	cet6	n. 单纯，质朴
+simplify	cet4	v. 简化
+simply	cet4	adv. 简单地；朴素地
+simulate	cet6	v. 模拟，模仿
+simultaneous	cet6	adj. 同步的
+simultaneously	cet6	adv. 同步地，同时地
+sin	cet4	vi. 犯戒律， 犯过失 n. 罪，罪孽
+sincere	cet4	adj. 真诚的；真挚的
+sincerity	cet6	n. 真诚，诚意；真实
+single	cet4	adj. 单一的；独身的；单程的 n. 单程票；
+singular	cet6	adj. 异常的，奇异的
+sink	cet6	n. （厨房内的）洗涤槽
+sip	cet6	v. 小口地喝，抿，呷 n. 小口喝， 一小口的量
+siren	cet6	n. 汽笛，警报器
+site	cet4	n. 场所，地址
+situated	cet6	adj. 位于…的
+situation	cet6	n. （建筑物等的）位置
+skeleton	cet6	n. 骨骼，骷髅；骨架
+skeptical	cet6	adj. 怀疑的
+sketch	cet4	n. 略图；速写；概略
+skilled	cet4	adj. 有技能的，熟练的
+skillful	cet4	adj. 灵巧的，娴熟的
+skim	cet4	v. 掠过，擦过；略读
+skip	cet6	v. 跳过
+skull	cet6	n. 颅骨， 脑壳
+skyrocket	cet6	v. 猛增
+skyscraper	cet6	n. 摩天大楼
+slack	cet6	adj. 疲软的，萧条的
+slam	cet4	v. 使劲关；砰地放下
+slander	cet6	n. 诽谤，诋毁 v. 诽谤，诋毁
+slang	cet6	n. 俚语；行话，黑话
+slap	cet6	v. 掴 n. 巴掌
+slash	cet6	v. 猛削，劈，砍；削减
+slaughter	cet6	v. 屠杀；屠宰 n. 屠杀；屠宰
+slave	cet6	v. 作苦工；奴役
+slavery	cet6	n. 奴隶制度
+sleeve	cet4	n. 袖子，袖套
+slender	cet4	adj. 细长的；微薄的
+slice	cet6	n. 薄片，切片，部分 vt. 切， 削， 剁
+slick	cet6	adj. 圆滑的， 口齿伶俐的； 精巧的， 巧妙的， 灵巧的； 光滑的， 滑溜的
+slide	cet6	n. 滑动，滑行
+slight	cet6	adj. 轻微的
+slightly	cet6	adv. 轻微地
+slim	cet6	adj. 苗条的
+slip	cet6	v. 滑跤，滑落，溜；下降，跌落；悄悄放进 n. 疏漏， 差错
+slippery	cet6	adj. 滑的； 狡猾的
+slit	cet6	v. 切开 n. 狭长的切口
+slogan	cet6	n. 标语， 口号； 广告语
+slope	cet6	v. 倾斜 n. 倾斜，斜面
+slot	cet6	n. 狭缝，狭槽；位置，空位 vt. 把…放入狭长开口中； 把…纳入其中， 使有位置
+slum	cet6	n. 贫民窟
+slumber	cet6	n. 睡眠；沉睡状态
+slump	cet6	vi. 大幅度下降，暴跌；突然倒下 n. 萧条期， 低潮
+smart	cet6	v. 刺疼，扎疼，剧痛
+smash	cet6	v. 打碎，打破，粉碎
+smooth	cet4	adj. 光滑的
+smuggle	cet6	v. 走私
+snack	cet6	n. 快餐，小吃
+snail	cet6	n. 蜗牛；行动缓慢的人
+snap	cet6	v. 猛咬；突然折断
+snatch	cet6	vi. 一把抓住 vt. 夺，夺走，抢走；一下子拉，一把抓住；抓住机会做，抽空做 n. 片断
+sneak	cet6	v. 溜走
+sneer	cet6	v. 冷笑；嘲笑 n. 冷笑；嘲笑
+sneeze	cet6	v. 打喷嚏
+sniff	cet6	v. 用鼻子吸，嗅
+snob	cet6	n. 势利小人
+snobbish	cet6	adj. 势利的，谄上欺下的
+snore	cet6	v. 打鼾，打呼噜
+so-called	cet4	adj. 所谓的， 号称的
+soak	cet4	v. 浸，泡
+soar	cet6	v. 高飞
+sober	cet6	adj. 未醉的，有节制的；严肃的，持重的；素淡的，暗淡的 v. 醒酒， 清醒
+social	cet4	adj. 社会的； 交际的， 社交的
+socialism	cet4	n. 社会主义
+socialist	cet4	n. 社会主义者
+socialize	cet4	v. 交往，联谊
+sociology	cet6	n. 社会学
+soda	cet4	n. 碳酸钠， 纯碱； 汽水， 苏打水
+sodium	cet6	n. 钠
+sofa	cet6	n. 长沙发，沙发
+soften	cet6	v. 使软化，变温和
+softness	cet6	n. 温和，柔和；软弱
+software	cet6	n. （计算机的）软件
+soil	cet4	v. 弄脏
+solar	cet6	adj. 利用太阳光的
+sole	cet4	n. 脚底；鞋底，袜底
+solely	cet4	adv. 单独地，唯一地
+solemn	cet6	adj. 庄严的， 隆重的； 严肃的
+solicitor	cet6	n. 初级律师， 事务律师
+solid	cet6	adj. 坚实的；稳固的
+solidarity	cet6	n. 团结；休戚相关
+solidify	cet6	v. 凝固
+solitary	cet6	adj. 单独的， 独自的； 单个的， 唯一的； 孤独的， 隐居的
+solo	cet6	n. 独唱，独奏；独唱曲
+soluble	cet6	adj. 可溶的； 可解决的
+solution	cet6	n. 解决，解决方法；溶液
+solve	cet4	v. 解决
+somebody	cet4	pron. 某人，有人
+somehow	cet4	adv. 由于某种原因
+sometime	cet4	adv. 在某一时候；从前
+somewhat	cet4	adv. 有点
+soothe	cet6	v. 安慰，减轻
+sophisticated	cet6	adj. 复杂的，精密的；老于世故的
+sore	cet4	adj. 痛的；恼火的 n. 疮
+sorrow	cet4	n. 悲痛，悲哀，悲伤
+sorrowful	cet6	adj. 使人伤心的；悲伤的
+sort	cet4	n. 种类；类别 v. 整理
+sound	cet4	adj. 健康的；完好的
+sour	cet6	adj. 酸的；馊的，酸味的；脾气坏的 v. 变酸， 变馊； 变得乖戾
+source	cet4	n. 来源
+southwards	cet6	adv. 向南方
+souvenir	cet6	n. 纪念品
+sovereign	cet6	n. 君主 adj. 统治的
+sow	cet4	v. 播（种）
+soy	cet6	n. 大豆，黄豆；酱油
+spacecraft	cet4	n. 航天器，宇宙飞船
+spacious	cet6	adj. 宽敞的
+spade	cet4	n. 铲，铁锹
+span	cet6	n. （桥墩间的）墩距
+spare	cet4	adj. 空闲的
+spark	cet6	n. 火花
+sparkle	cet6	vi. 发光，闪耀，闪烁；活跃，焕发 n. 闪光， 闪耀， 闪烁； 活力， 生气
+spatial	cet6	adj. 空间的，占据空间的
+specialist	cet6	n. 专家
+specialize	cet6	v. 专业从事
+specialty	cet6	n. 特产， 名产， 特色菜； 专业， 专长
+species	cet6	n. 物种
+specific	cet6	adj. 具体的
+specifically	cet4	adv. 特别地， 特定地； 明确地， 具体地
+specification	cet6	n. 说明
+specify	cet4	v. 指定，具体说明
+specimen	cet6	n. 抽样，样品
+spectacle	cet6	n. 景象
+spectacular	cet4	adj. 壮观的，引人注目的 n. 壮观的演出； 惊人之举
+spectator	cet6	n. 参观者，观众
+spectrum	cet6	n. 系列，范围；波谱
+speculate	cet6	v. 猜测，推测；投机
+spelling	cet4	n. 拼字， 拼法， 拼写法
+sphere	cet4	n. 球体；范围
+spherical	cet6	adj. 球形的，球面的
+spice	cet6	n. 香料，调味品
+spider	cet4	n. 蜘蛛
+spill	cet6	n. （人）摔下，跌下
+spin	cet4	v. 使旋转；纺 n. 旋转
+spine	cet6	n. 脊柱， 脊椎； 刺， 刺毛； 书脊
+spiral	cet6	adj. 螺旋（形）的，盘旋的
+spiritual	cet4	adj. 精神的， 心灵的； 宗教的
+spit	cet4	v. 吐唾沫，吐出 n. 唾沫， 唾液
+spite	cet6	n. 恶意，怨恨
+splash	cet6	v. 溅泼；泼水 n. 溅泼声
+splendid	cet4	adj. 壮丽的； 极好的
+split	cet6	n. 分裂，分化，派系
+spoil	cet6	v. 溺爱
+spokesman	cet6	n. 发言人，代言人
+sponge	cet6	v. 用湿海绵擦， 揩； 过寄生生活 n. 海绵
+sponsor	cet6	v. 赞助 n. 赞助商
+spontaneous	cet6	adj. 自发的， 无意识的； 自然的， 天真率直的
+sportsman	cet4	n. 运动员
+spot	cet6	n. 点；地点，处所 v. 发现
+spouse	cet6	n. 配偶
+spray	cet4	n. 浪花；喷雾 v. 喷
+spread	cet6	v. 传播，扩散
+spring	cet4	v. 跳，跃 n. 泉；跳跃
+sprinkle	cet6	v. 撒，洒 n. 少量， 少数
+spur	cet4	n. 刺激物 v. 刺激
+spy	cet6	vi. 当间谍；暗中监视 n. 间谍 vt. 看见， 发现
+squad	cet6	n. 班， 小队， 小组
+squalor	cet6	n. 肮脏
+square	cet4	n. 正方形；广场
+squash	cet6	v. 压碎 n. 果汁饮料
+squat	cet6	v. （使）蹲下
+squeeze	cet6	v. 压榨；榨取
+stab	cet6	n&v. 刺， 戳
+stability	cet6	n. 稳定
+stabilize	cet6	v. 使稳固，使安定
+stable	cet6	adj. 稳定的，不变的；沉稳的，持重的 n. 厩， 马厩， 牛棚
+stack	cet6	n. 堆，垛 vt. 堆积， 堆放于
+stadium	cet4	n. 运动场， 体育场
+staff	cet4	n. 全体职员，员工；工作人员；参谋
+stage	cet4	n. 阶段；舞台
+stagger	cet6	v. 蹒跚，使摇晃
+stain	cet6	n. 污渍，污点
+stainless	cet6	adj. 不锈的；纯洁的
+stair	cet4	n. 楼梯
+staircase	cet6	n. 楼梯
+stairway	cet6	n. 楼梯
+stake	cet4	n. 风险
+stale	cet4	adj. 乏味的，没有新意的
+stalk	cet6	n. 主茎，叶柄
+stall	cet6	n. 货摊，书摊；马厩
+stammer	cet6	v. 口吃地说 n. 口吃
+standardize	cet6	v. 标准化
+standpoint	cet6	n. 立场， 观点
+staple	cet6	adj. 主要的； 经常需要的 n. 订书钉，U形钉；主食；主要产品 vt. 用订书钉订
+stare	cet4	n&vi. 盯， 凝视
+start	cet6	v. 开动，着手；开设
+startle	cet6	v. 使惊讶
+startup	cet4	n. 启动，开办
+starve	cet4	v. 挨饿， 饿死
+statement	cet6	n. 陈述， 声明； 结算单， 报表
+statesman	cet6	n. 国务活动家， 政治家
+static	cet4	adj. 静的；静态的
+stationary	cet6	adj. 固定的， 静止不动的
+stationery	cet6	n. 信笺，信纸；文具
+statistic	cet4	n. 统计数值， 统计资料； 统计学
+statistical	cet4	adj. 统计的，统计学的
+statistics	cet6	n. 统计，统计数字
+statue	cet4	n. 塑像，雕像，铸像
+status	cet6	n. 地位， 身份； 情形， 状况
+steady	cet6	adj. 稳定的
+steak	cet6	n. 大块牛肉；牛排
+steal	cet6	v. 偷偷地做，窃取
+steam	cet4	n. 蒸汽 v. 蒸发；蒸
+steamer	cet4	n. 轮船，汽船
+steel	cet4	n. 钢，钢铁
+steep	cet4	adj. 陡峭的；急剧升/降的
+steer	cet4	v. 驾驶
+stem	cet6	n. 词干
+stereo	cet6	n. 立体声 adj. 立体声的
+stereotype	cet6	n. 刻板印象，固有印象
+stern	cet6	n. 艉，船尾；臀部
+stew	cet6	v. 炖 n. 炖菜
+sticky	cet6	adj. 黏性的， 胶粘的； 湿热的
+stiff	cet6	adj. 生硬的
+stiffness	cet6	n. 硬度
+stillness	cet6	n. 寂静，无声
+stimulate	cet6	v. 刺激；激励
+stimulus	cet6	n. 刺激
+sting	cet6	n. 剧痛；刺痛 v. 刺
+stir	cet4	v. 搅动；煽动，激起
+stitch	cet6	n. 一针，缝线 v. 缝
+stock	cet6	v. 储备 adj. 常用的， 常备的 n. 原料，库存品；股本，公债；世系，血统；汤汁；家畜，牲畜
+stockbroker	cet6	n. 股票经理人
+stocking	cet4	n. 长（筒）袜
+stone	cet6	n. 果核，（水果的）硬核
+stoop	cet4	v. 俯身；弯身 n. 曲背；驼背
+storage	cet6	n. 贮藏；保管
+store	cet4	n. 商店；贮藏；贮存品
+storey	cet4	n. （层）楼
+storm	cet6	n. 爆发 v. 猛攻
+stout	cet6	adj. 肥胖的；厚实牢固的
+stove	cet6	n. 炉子
+straighten	cet6	v. 把…弄直；挺起来
+straightforward	cet6	adj. 直接的
+strain	cet6	n. 压力
+strait	cet6	n. 海峡
+strand	cet6	n. 股，缕；一个组成部分 vt. 使搁浅
+strange	cet6	adj. 陌生的，不熟悉的
+stranger	cet4	n. 陌生人；新来者
+strap	cet6	v. 用带绑住
+strategic	cet4	adj. 对全局有重要意义的， 关键的； 战略的
+strategy	cet6	n. 策略
+straw	cet4	n. 稻草；麦杆；吸管
+stray	cet6	n. 走失[流浪]的动物
+streak	cet6	vi. 飞跑，疾驶 n. 条纹，条痕；个性特征；一阵子，一连串 vt. 在…上加条纹
+stream	cet6	v. 流出， 涌出 n. 河，溪流；一股，一串
+streamline	cet6	n. 流线；流线型
+strength	cet6	n. 兵力；强度
+strengthen	cet4	v. 加强，巩固
+stress	cet6	v. 强调
+stressful	cet4	adj. 充满著压力的，充满著紧张的
+stretch	cet4	v. 伸展；伸 n. 伸展
+strict	cet4	adj. 严格的
+stride	cet6	v. 大踏步走 n. 大步
+strife	cet6	n. 冲突，竞争
+strike	cet6	n. 罢工
+striking	cet6	adj. 显著的，惊人的
+string	cet6	n. 线， 细绳； 一串， 一行
+strip	cet6	n. 狭长的一块
+stripe	cet4	n. 条纹，条子
+strive	cet6	v. 努力，奋斗，力求
+stroke	cet6	n. 中风；一举，一次努力；划桨，划水；击，敲；报时的钟声；笔画，一笔；抚摸 vt. 抚摸
+stroll	cet6	n. 散步，溜达，闲逛
+structural	cet4	adj. 结构的，构造的
+structure	cet4	n. 结构
+struggle	cet4	v. 搏斗
+stubborn	cet6	adj. 顽固的；顽强的
+studio	cet6	n. 播音室；工作室
+stuff	cet6	n. 材料，东西
+stuffy	cet6	adj. 不透气的，闷热的
+stumble	cet6	vi. 绊脚， 绊倒； 跌跌撞撞地走； 结结巴巴
+stump	cet6	vi. 脚步沉重地走 n. 树桩；残根，残余部分 vt. 把…难住，使为难；在…做巡回演说
+stun	cet6	vt. 使震惊， 使目瞪口呆； 把…打昏， 使昏迷
+sturdy	cet6	adj. 牢固的；坚定的
+subconscious	cet6	adj. 下意识的，潜意识的
+subculture	cet6	n. 亚文化
+subdivide	cet6	v. 把…再分
+subdivision	cet4	n. 分支; 分部
+subdue	cet6	v. 使屈服，征服
+subject	cet6	v. 使隶属
+subjective	cet6	adj. 主观的， 个人的
+submarine	cet6	adj. 水底的， 海底的 n. 潜水艇
+submerge	cet6	v. 淹没
+submit	cet6	v. 提交
+subordinate	cet6	adj. 从属的；次要的
+subscribe	cet6	v. 订购；认购；预订
+subscript	cet6	adj. 写在下方的 n. 下标
+subscription	cet6	n. 订阅（费）；用户费（的缴纳）
+subsequent	cet6	adj. 尔后的
+subsequently	cet6	adv. 随后
+subsidiary	cet6	adj. 辅助的，补充的
+subsidize	cet4	v. 提供补贴
+subsidy	cet6	n. 补助
+substance	cet6	n. 物质
+substantial	cet6	adj. 大而坚固的
+substitute	cet6	n. 代替人，代用品 vt. 用…代替
+subtle	cet6	adj. 微妙的
+subtract	cet6	vt. 减， 减去； 去掉
+suburb	cet6	n. 郊区， 郊外， 近郊
+suburban	cet6	adj. 郊区的
+subway	cet4	n. 地道；地下铁路
+succeeding	cet4	adj. 以后的， 随后的
+succession	cet6	n. 继承（权）
+successive	cet6	adj. 连续的， 接连的
+successively	cet6	adv. 接连着地，继续地
+successor	cet6	n. 继承人，继任者
+suck	cet4	v. 吸，吮，啜
+sue	cet6	v. 控告， 起诉； 要求， 请求
+suffer	cet4	v. 受苦；遭受（痛苦）
+suffice	cet6	v. 足够
+sufficient	cet6	adj. 足够的， 充分的
+suggestion	cet4	n. 建议， 意见； 细微的迹象； 暗示
+suicide	cet6	n. 自杀
+suit	cet6	v. 使配合，彼此协调
+suitcase	cet6	n. 手提箱，衣箱
+suite	cet6	n. 套间； 一套家具； 套， 组， 系列
+sulfur	cet6	n. 硫
+sullen	cet6	adj. 绷着脸不高兴的
+sulphur	cet4	n. 硫（磺），硫黄
+sum	cet4	n. 金额；总数
+summarize	cet4	v. 概括，概述，总结
+summary	cet6	adj. 概括的；速决的
+summit	cet6	n. 顶点，最高点；极度
+summon	cet6	v. 召唤；鼓起（勇气）
+sunlight	cet4	n. 日光， 阳光
+sunrise	cet4	n. 日出； 朝霞
+sunset	cet4	n. 日落； 晚霞
+sunshine	cet4	n. 日光， 阳光
+superb	cet6	adj. 壮丽的；超等的
+superficial	cet6	adj. 表面的
+superintendent	cet6	n. 主管人， 监管人， 负责人； 警长
+superior	cet6	adj. 上级的，较高的；优越的；有优越感的，高傲的 n. 上级， 长官
+superiority	cet6	n. 优越（性），优势
+supersonic	cet6	adj. 超声的，超声速的
+superstition	cet6	n. 迷信，迷信行为
+supervise	cet6	v. 监督，监视
+supervision	cet4	n. 监督
+supervisor	cet6	n. 督导
+supplement	cet6	n. 补角
+supplementary	cet6	adj. 增补的， 补充的
+supply	cet4	n&vt. 供给， 供应
+support	cet6	v. 经受，承受
+suppose	cet4	v. 料想，以为；假定；期望
+suppress	cet6	v. 镇压，压制
+supreme	cet6	adj. 最高的， 最大的； 极度的， 最重要的
+surf	cet4	v. 冲浪
+surge	cet6	vi. 蜂拥而出；洋溢，奔放；汹涌，奔腾 n. 洋溢， 奔放； 急剧上升， 猛增； 浪涛般汹涌奔腾
+surgeon	cet6	n. 外科医生
+surgery	cet6	n. 外科， 外科手术； 手术室
+surgical	cet6	adj. 手术的
+surpass	cet6	v. 超过
+surplus	cet6	n. 过剩，剩余（物资）
+surrender	cet4	v. 交出；投降
+surround	cet4	vt. 围， 围绕； 圈住
+surrounding	cet4	adj. 附近的；四周的
+surroundings	cet4	n. 周围的事物，环境
+survey	cet6	v. 俯瞰， 眺望； 全面审视， 调查； 测量， 勘定 n. [sə'veɪ]
+survival	cet6	n. 幸存；残存；幸存者
+survive	cet6	vi. 活下来，继续存在；幸免于 vt. 从中挺过来； 从…逃出； 比…活得长
+survivor	cet4	n. 生还者； 残存物
+susceptible	cet6	adj. 易受影响的； 过敏的； 能经受的， 容许的
+suspect	cet6	v. 怀疑 n. 嫌疑犯
+suspend	cet6	v. 暂停
+suspension	cet6	n. 暂停， 中止； 暂令停止参加， 暂时剥夺； 悬架， 悬置机构； 悬浮液； 悬， 挂， 吊
+suspicion	cet6	n. 怀疑， 疑心， 猜疑； 一点儿， 少量
+suspicious	cet6	adj. 怀疑的
+sustain	cet6	vt. 保持， 使持续下去； 供养， 维持； 支持， 支撑； 经受， 遭受
+sustainable	cet4	adj. 可持续的
+swallow	cet4	v. 咽下，吞下
+swamp	cet6	n. 沼泽 vt. 淹没， 浸没； 难倒， 压倒
+swap	cet6	n&v. 交换
+sway	cet6	v. 影响
+swear	cet4	v. 宣（誓）；诅咒
+sweater	cet4	n. 厚运动衫，毛线衫
+sweep	cet6	v. 扫除，清除
+sweeten	cet6	v. 使变甜，变甜
+sweetness	cet6	n. 甜蜜，芬芳；愉悦，美好
+swell	cet6	v. 使膨胀；隆起
+swift	cet4	adj. 迅速的
+swing	cet4	v. 摇摆；回转 n. 摇摆
+switch	cet6	v. 转换
+sword	cet4	n. 剑，刀
+symbol	cet6	n. 象征； 符号， 标志
+symbolic	cet6	adj. 符号的； 象征性的
+symbolize	cet4	v. 象征
+symmetrical	cet6	adj. 对称的，匀称的
+symmetry	cet6	n. 对称（性），匀称
+sympathetic	cet6	adj. 同情的
+sympathize	cet4	v. 同情；同感，共鸣
+sympathy	cet6	n. 同情； 一致； 支持， 赞同
+symphony	cet6	n. 交响乐；交响乐团
+symposium	cet6	n. 座谈会
+symptom	cet6	n. 症状
+syndrome	cet6	n. 综合病症， 综合症状； 一系列表现
+synthesis	cet6	n. 综合，综合物；（化学或生物学物质的）合成；（用电子方式对声音、语音或音乐的）合成
+synthetic	cet4	adj. 合成的，人造的
+system	cet4	n. 系统； 制度， 体制； 方法， 做法； 身体
+systematic	cet6	adj. 成体系的
+systematical	cet4	adj. 有系统的， 有计划的
+systematically	cet6	adv. 系统地，有规则地
+tabulate	cet6	v. 把…制成表
+tack	cet6	n. 平头钉 v. 钉住
+tackle	cet6	v. 解决，处理
+tact	cet6	n. 机敏，圆滑，得体
+tactics	cet6	n. 战术，兵法
+tag	cet4	n. 标签；附加语
+tailor	cet4	v. 调整使适应
+takeoff	cet4	n. 起飞
+tale	cet4	n. 故事；传说
+talent	cet4	n. 才能；天才；人才
+talk	cet4	v. 讲话；谈论
+tame	cet6	adj. 驯服的，顺从的；沉闷的，乏味的 vt. 制服， 控制并利用； 驯化， 驯服
+tan	cet6	vi. 晒成棕褐色 vt. 使晒成棕褐色；硝制 n. 棕褐色， 棕黄色； 晒成棕褐色， 晒黑
+tangle	cet6	v. 使缠结，使纠缠
+tangled	cet6	adj. 纠缠的；复杂的
+tank	cet6	n. 水箱
+tanker	cet6	n. 油船；空中加油飞机
+tap	cet6	v. 轻敲
+tape	cet6	v. 系，捆
+taper	cet6	n. 细小的蜡烛；微光
+tar	cet6	n. 柏油；焦油
+target	cet6	n. 目标 v. 把…作为目标
+tariff	cet6	n. 关税， 税率； 价目表， 收费表
+task	cet4	n. 任务，工作
+taste	cet4	n. 味觉；品味
+tasteless	cet6	adj. 没有味道的
+tax	cet4	n. 税，税款；负担 vt. 对…征税； 使负担重， 使费尽力气
+team	cet6	v. 协作，合作
+tease	cet6	v. 逗乐，戏弄
+technical	cet4	adj. 技术的
+technician	cet4	n. 技术员，技师
+technique	cet4	n. 技巧，手艺；技术，技能
+technology	cet4	n. 工艺学； 工艺， 技术
+tedious	cet6	adj. 冗长的
+teenager	cet4	n. 青少年
+telecommunications	cet6	n. 通信， 电信
+telegram	cet4	n. 电报
+telescope	cet4	n. 望远镜
+telex	cet6	n. 电传，用户电报
+temper	cet6	n. 韧度；心情，情绪 vt. 调和， 使缓和； 回火
+temperament	cet6	n. 气质， 性格
+temple	cet4	n. 圣堂，神殿，庙宇
+tempo	cet6	n. 速度； 节奏， 行进速度
+temporary	cet4	adj. 暂时的，临时的
+tempt	cet6	v. 引诱，诱惑，劝诱
+temptation	cet6	n. 诱惑
+tempting	cet6	adj. 吸引人的
+tenant	cet6	n. 房客， 佃户
+tend	cet4	v. 照管，照料，护理
+tendency	cet6	n. 趋向， 趋势， 倾向
+tender	cet4	adj. 嫩的；脆弱的
+tense	cet4	n. 时态，时
+tensile	cet6	adj. 张力的；能伸长的
+tension	cet6	n. 紧张
+tent	cet4	n. 帐篷
+tentative	cet6	adj. 试探的， 试验的
+terminal	cet6	n. 计算机终端；线接头
+terminate	cet6	v. 停止，终止
+terminology	cet6	n. 术语学，术语
+terrace	cet6	n. 平台，阳台，露台
+terrain	cet6	n. 地形， 地势
+terrible	cet4	adj. 可怕的；极度的
+terribly	cet4	adv. 可怕地，非常
+terrific	cet6	adj. 极妙的； 极大的； 令人恐惧的
+terrify	cet6	v. 使恐怖，使惊吓
+territory	cet6	n. 领域，领土
+terror	cet4	n. 恐怖，惊骇
+terrorist	cet6	n. 恐怖分子
+testify	cet6	v. 作证；证明，检验
+testimony	cet6	n. 证词
+textile	cet4	n. 纺织品
+texture	cet6	n. 质地
+Thanksgiving	cet6	n. 感恩节
+theatre	cet6	n. 剧场，戏院
+theft	cet6	n. 盗窃，偷窃（行为）
+theme	cet6	n. 题目；主题；主旋律；（句子的）主位；词干
+theorem	cet6	n. 定理；原理，原则
+theoretical	cet4	adj. 理论（上）的
+theory	cet6	n. （未证明的）见解，看法，推测
+therapy	cet6	n. 疗法
+thereafter	cet6	adv. 此后，以后
+thereby	cet4	adv. 因此，从而，由此
+therefore	cet6	adv. 因此， 所以
+therein	cet6	adv. 在那里
+thereof	cet6	adv. 它的，其；由此
+thermal	cet6	adj. 热的；温热的
+thermometer	cet4	n. 温度计，寒暑表
+thesis	cet6	n. 论文；论题，论点
+thick	cet4	adv. 厚厚地 adj. 厚的，密的，浓的；不清楚的，口音重的
+thicken	cet6	v. 使变厚（或粗、密）
+thickness	cet4	n. 厚（度）；密（度）
+thigh	cet6	n. 股，大腿
+thinking	cet4	adj. 深思的， 有理性的 n. 想法，意见，见解
+thirsty	cet4	adj. 渴的； 渴望的
+thorn	cet6	n. 刺， 荆棘； 带刺小灌木
+thorough	cet6	adj. 精心的；详尽的
+thoughtful	cet4	adj. 体贴的；沉思的
+thoughtless	cet6	adj. 欠考虑的；自私的
+thrash	cet6	v. 痛打，鞭打，打
+thread	cet4	n. 线；丝；螺纹；头绪
+threat	cet6	n. 威胁
+threaten	cet6	v. 威胁
+thresh	cet6	v. 打谷，脱粒
+threshold	cet6	n. 门槛
+thrifty	cet6	adj. 节俭的
+thrill	cet6	v. （使）激动
+thrilling	cet6	adj. 令人兴奋的
+thrive	cet6	v. 繁荣，兴旺
+throat	cet4	n. 咽喉，喉咙；嗓音
+throne	cet6	n. 王位
+through	cet6	prep. 因为，由于
+throughout	cet4	prep. 遍及 adv. 到处
+thrust	cet4	v. 插，刺 n. 猛冲，猛刺；推进
+thumb	cet4	v. 示意要求搭车 n. 拇指
+thunder	cet4	n. 雷 v. 打雷；吼出
+thus	cet4	adv. 如此，这样；因而
+tick	cet6	vi. 发出滴答声 n. 记号，勾号；滴答声 vt. 给…标记号
+ticket	cet6	n. （交通违章）罚款传票
+tickle	cet6	v. 挠，胳肢；逗乐
+tide	cet4	n. 潮水
+tidy	cet4	adj. 整洁的；整齐的
+tighten	cet6	v. （使）变紧
+tightly	cet6	adv. 紧地，牢固地
+tile	cet6	n. 瓷砖；贴砖；瓦片
+tilt	cet6	v. （使）倾斜
+timber	cet4	n. 木材， 原木； 大木料， 栋木
+timely	cet6	adj. 及时的；适时的
+timid	cet6	adj. 羞怯的， 胆小的
+tin	cet4	n. 锡；罐头
+tiny	cet4	adj. 微小的
+tip	cet4	v. 轻击；给小费
+tire	cet4	v. 疲劳，累；厌倦
+tiresome	cet6	adj. 使人厌倦的，讨厌的
+tissue	cet6	n. 组织； 薄绢， 薄纸， 手巾纸
+title	cet4	n. 标题， 题目； 称号， 头衔； 权利， 权益
+toad	cet6	n. 蟾蜍，癞蛤蟆
+toast	cet4	n. 烤面包 v. 烘，烤
+toe	cet4	n. 脚趾；足尖
+toilet	cet4	n. 厕所，盥洗室，浴室
+token	cet6	n. 辅币；象征
+tolerance	cet4	n. 宽容，容忍
+tolerant	cet6	adj. 容忍的；有耐力的
+tolerate	cet4	v. 忍受，容忍，宽恕
+toll	cet6	v. 敲 n. 过路费，过桥费；伤亡人数，损失
+tone	cet6	n. 色调，光度
+toothache	cet4	n. 牙痛，牙疼
+topic	cet4	n. 题目， 论题， 话题
+torch	cet4	n. 手电筒；火炬，火把
+torment	cet6	n. 痛苦 v. 折磨
+torpedo	cet6	n. 鱼雷，水雷
+torque	cet6	n. 转（力）矩，扭（力）矩
+torture	cet4	n. 拷问；折磨 v. 拷打
+toss	cet6	v. 翻来覆去
+total	cet4	adj. 总的 v. 合计，总共
+touch	cet4	v. 触摸；触动；感动 n. 触
+tough	cet6	adj. 困难的，粗暴的
+tour	cet4	n. 旅行，旅游 v. 旅游，游历
+tourist	cet4	n. 旅游者，观光者
+tow	cet6	v. 拖引，牵引 n. 拖引，牵引
+towards	cet6	prep. 用于，有助于
+towel	cet4	n. 毛巾，手巾
+tower	cet6	v. 高耸，屹立；翱翔
+toxic	cet6	adj. 有毒的
+trace	cet6	v. 追踪
+track	cet6	v. 追踪 n. 轨迹，踪迹
+tract	cet6	n. 传单， 小册子； 大片
+tractor	cet4	n. 拖拉机；牵引车
+trade	cet6	v. 做买卖；交换
+trade-off	cet6	n. 权衡，交易
+trademark	cet6	n. 商标， 牌号； 特征， 标记
+trader	cet6	n. 商人
+tradesman	cet6	n. 商人，店主；手艺人
+tradition	cet4	n. 传统， 惯例
+traffic	cet4	n. 交通，通行；交通量
+tragedy	cet6	n. 悲剧
+tragic	cet6	adj. 悲惨的；悲剧的
+trail	cet4	n. 小径；痕迹 v. 跟踪
+trait	cet6	n. 特点
+tramp	cet6	v. 以沉重的脚步走（过） n. 跋涉
+trample	cet6	v. 践踏，蹂躏 n. 践踏，蹂躏
+tranquil	cet6	adj. 平静的；稳定的
+transaction	cet6	n. 交易；处理
+transcend	cet6	v. 超越
+transfer	cet6	v. 搬， 转移； 调动， 转学； 转让， 过户； 乘车， 转乘
+transform	cet6	v. 转变
+transformation	cet4	n. 变化；改造；转变
+transformer	cet4	n. 变压器
+transient	cet6	adj. 短暂的， 转瞬即逝的； 临时的， 暂住的
+transistor	cet6	n. 晶体管， 晶体管收音机
+transit	cet6	n. 运输， 载运
+transition	cet6	n. 过渡
+translation	cet4	n. 翻译； 译文， 译本
+transmission	cet6	n. 传播，传染
+transmit	cet6	v. 传播，传导
+transparent	cet4	adj. 透明的；易识破的
+transplant	cet6	v. 移植（器官、皮肤等）；移植，移种（植物）
+transport	cet6	vt. 运输 n. 运输， 运输工具
+transportation	cet4	n. 运输
+transverse	cet6	adj. 横的
+trap	cet6	v. 捕捉
+trash	cet4	n. 垃圾，废物；拙劣的文学作品；没用的人，社会渣滓，败类 vt. 捣毁， 破坏
+traverse	cet6	v. 横越
+tray	cet4	n. 托盘，碟；（浅）盘
+tread	cet6	v. 踩，踏，践踏
+treasure	cet4	v. 珍爱
+treasurer	cet6	n. 司库，财务主管
+treat	cet4	v. 对待；处理 n. 款待
+treatment	cet4	n. 治疗；对待
+treaty	cet6	n. 条约， 协议， 协定
+tremble	cet4	v. 颤抖
+tremendous	cet6	adj. 巨大的
+trench	cet6	n. 深沟；壕沟，战壕
+trend	cet6	n. 趋势
+trial	cet6	n. 试， 试验； 审判； 讨厌的人
+triangle	cet4	n. 三角（形）
+triangular	cet6	adj. 三角的；三者间的
+tribe	cet6	n. 部落； 族
+tribute	cet6	n. 献礼；贡物
+trick	cet6	n. 骗局，诡计
+trifle	cet6	v. 玩忽；闲混；嬉耍
+trigger	cet6	v. 引发，引起
+trim	cet6	v. 修剪
+triple	cet6	adj. 三部分的，三方的；三倍的，三重的 v. 增至三倍
+triumph	cet6	vi. 成功 n. 凯旋，胜利
+triumphant	cet6	adj. 得胜的；得意洋洋的
+trivial	cet6	adj. 琐碎的；平常的
+trolley	cet6	n. 手推车；有轨电车
+troop	cet6	n. 一群，一队，大量
+tropic	cet6	n. 回归线；热带地区
+tropical	cet6	adj. 热带的
+trot	cet6	v. （马）小跑 n. （马）小跑；慢跑
+troublesome	cet6	adj. 困难的
+truly	cet4	adv. 真正地； 忠实地
+trumpet	cet4	n. 喇叭，小号
+trunk	cet4	n. 树干；大衣箱，皮箱
+trust	cet4	n. 信任 v. 相信；委托
+truth	cet4	n. 事实；真理；真实性
+tub	cet6	n. 桶， 塑料杯， 纸杯； 盆， 洗澡盆， 浴缸
+tube	cet4	n. 管；电子管，显像管
+tuberculosis	cet6	n. 结核病，肺结核
+tuck	cet6	vt. 把边塞到下面；把…夹入，把…藏入 n. 褶， 裥
+tug	cet6	v. 用力拖 n. 猛拉，拖
+tuition	cet6	n. 学费
+tulip	cet6	n. 郁金香
+tumble	cet6	vi. 跌倒，摔下，滚下；翻滚；暴跌；不由自主地卷入 n. 跌倒， 摔倒
+tumor	cet4	n. 瘤
+tuna	cet6	n. 金枪鱼
+tune	cet4	n. 调子 v. 调音
+tunnel	cet6	v. 挖， 开 n. 隧道，坑道，地道
+turbine	cet4	n. 叶轮机，汽轮机
+turbulence	cet6	n. 气流；骚乱
+turbulent	cet6	adj. 动荡的，骚乱的
+turnover	cet6	n. 营业额， 成交量； 人员调整， 人员更替率
+turtle	cet6	n. 海龟
+tutor	cet6	v. 辅导
+twilight	cet6	n. 黄昏
+twin	cet4	adj. 孪生的 n. 孪生儿
+twist	cet6	v. 扭曲
+type	cet4	n. 型，类型 v. 打字
+typewriter	cet4	n. 打字机
+typical	cet6	adj. 典型的
+typist	cet4	n. 打字员
+tyranny	cet6	n. 暴政，专制；残暴
+tyrant	cet6	n. 暴君；专制君主
+tyre	cet4	n. 轮胎，车胎
+ugly	cet4	adj. 丑陋的； 可怕的
+ultimate	cet6	adj. 最终的
+ultimately	cet4	adv. 最后，最终
+ultrasonic	cet6	adj. 超声的 n. 超声波
+ultraviolet	cet6	adj. 紫外（线）的
+umbrella	cet4	n. 伞， 雨伞
+unaffordable	cet4	adj. 买不起的，负担不起的
+unanimous	cet6	adj. （全体）一致的
+unbearable	cet4	adj. 无法忍受的
+unbiased	cet6	adj. 公正的
+uncertain	cet6	adj. 不确定的
+unconscious	cet4	adj. 不省人事的
+uncover	cet4	v. 揭开…的盖子
+undecided	cet6	adj. 不确定的
+underestimate	cet6	v. 低估
+underfunded	cet6	adj. 资金不足的
+undergo	cet6	vt. 经历； 经受， 忍受
+undergraduate	cet4	n. 大学在校生
+underground	cet4	adv. 在地下，往地下；秘密地，不公开地 adj. 地下的；秘密的，不公开的 n. 地铁； 地下组织
+underline	cet6	v. 着重；强调 n. 预告
+underlying	cet6	adj. 潜在的，基础的
+undermine	cet6	v. 削弱
+underneath	cet4	prep,adv. 在下面，在底下
+underrepresented	cet6	adj. 未被充分代表的
+underscore	cet6	v. 强调
+understanding	cet4	adj. 体谅的， 宽容的， 通情达理的 n. 理解，理解力；谅解；协议；相互理解，融洽
+undertake	cet6	v. 承担；着手，开始
+undertaking	cet6	n. 任务，事情
+undervalue	cet4	v. 低估
+underwear	cet6	n. 衫衣，内衣，贴身衣
+undesirable	cet6	adj. 不合需要的；讨厌的
+undo	cet4	v. 解开，打开；取消
+undocumented	cet6	adj. 无证明的
+undoubtedly	cet4	adv. 无疑
+uneasy	cet6	adj. 不安的；拘束的
+unemployment	cet6	n. 失业；失业人数
+unethical	cet6	adj. 不道德的
+uneven	cet6	adj. 不均衡的
+unexpected	cet6	adj. 意想不到的
+unfit	cet6	adj. 不合适的；无能力的
+unfold	cet6	v. 展开
+unfortunately	cet4	adv. 不幸地
+unified	cet6	adj. 统一的
+uniform	cet4	adj. 一样的 n. 制服
+uniformly	cet6	adv. 相同地；一贯
+unify	cet6	vt. 使联合， 统一； 使相同， 使一致
+uninformed	cet6	adj. 无知的，未受过教育的
+unintended	cet4	adj. 意想不到的
+unintentionally	cet6	adv. 无意地
+union	cet4	n. 协会；联合
+unique	cet6	adj. 无可匹敌的；极好的
+unit	cet4	n. 单位；单元；部件
+unite	cet4	v. 联合
+unity	cet6	n. 单一， 统一， 团结； 和睦， 协调
+universal	cet4	adj. 宇宙的，全世界的；普遍的
+universally	cet6	adv. 普遍地，一般地
+universe	cet6	n. 宇宙， 世界； 领域， 范围
+unknown	cet4	adj. 不知道的；未知的
+unless	cet4	conj. 除非，如果不
+unlike	cet4	adj. 不同的 prep. 不象…
+unlikely	cet4	adj. 未必的，未必可能的
+unlimited	cet6	adj. 无限的；不定的
+unload	cet4	v. 卸（货）
+unlock	cet6	v. 开…的锁；开启
+unpaid	cet6	adj. 未付的；无偿的
+unprecedented	cet6	adj. 史无前例的
+unqualified	cet6	adj. 不合格的，不胜任的
+unrealistic	cet6	adj. 不现实的
+unreasonable	cet6	adj. 不讲道理的；过高的
+unrest	cet4	n. 不安定，动荡
+unstable	cet6	adj. 不稳定的
+untie	cet6	v. 解开，松开；解放
+untiring	cet6	adj. 不知疲倦的
+untreated	cet6	adj. 未经处理的
+untrustworthy	cet6	adj. 不值得信任的，怀疑的
+unusual	cet4	adj. 不平常的， 少有的； 独特的， 与众不同的
+unwilling	cet4	adj. 不愿意的
+up-to-date	cet4	adj. 直到最近的， 现代的； 跟上时代的
+upbringing	cet4	n. 养育，培养，教养
+update	cet6	vt. 更新；使现代化 n. 最新信息
+upgrade	cet6	v. 升级
+uphold	cet6	v. 维护
+upper	cet4	adj. 上面的；地位较高的
+upright	cet6	adv. 挺直着， 竖立着 adj. 垂直的；正直的，诚实的
+uproar	cet6	n. 骚动，扰乱；喧嚣
+upset	cet4	v. 弄翻，打翻，倾覆
+upward	cet4	adj. 上升的；向上的
+uranium	cet6	n. 铀
+urban	cet6	adj. 城市的，都市的
+urbanization	cet6	n. 城市化
+urge	cet6	v. 催促
+urgent	cet6	adj. 急迫的
+usage	cet6	n. 习惯用法
+utensil	cet6	n. 器皿，用具
+utility	cet6	n. 效用， 有用
+utilization	cet6	n. 利用
+utilize	cet6	vt. 利用
+utmost	cet6	adj. 最远的 n. 极限
+utopian	cet6	adj. 乌托邦的； 理想的
+utter	cet4	adj. 完全的，彻底的
+utterly	cet6	adv. 完全地，彻底地
+vacant	cet6	adj. 空的， 未被占用的； 空缺的； 茫然的， 空虚的
+vacation	cet4	n. 假期， 休假
+vaccinate	cet6	v. 给…接种疫苗
+vacuum	cet6	v. 收集； 用真空吸尘器打扫 n. 真空；真空吸尘器
+vague	cet6	adj. 不明确的； 含糊的； 暧昧的
+vain	cet6	adj. 徒劳的； 自负的
+valid	cet6	adj. 有效的， 正当的； 有根据的， 有理的
+validation	cet6	n. 证实
+validity	cet6	n. 有效性；真实性
+valuable	cet6	n. 贵重物品，财宝
+value	cet6	v. 尊重，重视；估价
+valve	cet6	n. 阀，阀门；电子管
+van	cet6	n. 大篷车， 运货车
+vanish	cet4	v. 消失
+vapour	cet4	n. 汽，蒸气
+variable	cet4	adj. 易变的 n. 变量
+variance	cet6	n. 不同
+variation	cet6	n. 变化
+variety	cet4	n. 多样
+various	cet6	adj. 各种各样的， 不同的
+vary	cet6	v. 变化
+vast	cet6	adj. 巨大的， 大量的； 浩瀚的
+vault	cet6	n. 拱顶；（教堂的）地下墓室
+vector	cet6	n. 矢量；飞机航线
+vegetarian	cet6	n. 素食主义者
+vegetation	cet6	n. 植物， 草木
+vehicle	cet6	n. 车辆
+veil	cet6	v. 以面纱遮掩；遮盖
+vein	cet6	n. 静脉，血管；矿脉
+velocity	cet6	n. 迅速，快速
+velvet	cet6	adj. 丝绒制的；柔软光滑的
+vengeance	cet6	n. 报复，报仇，复仇
+vent	cet6	n. 通风口，排放口；开衩 vt. 表达， 发泄
+ventilate	cet6	v. 使通风
+venture	cet6	vi. 冒险； 大胆行事 n. 风险投资，风险项目 vt. 拿…冒险；敢于
+Venus	cet6	n. 维纳斯；美人
+verbal	cet6	adj. 口头的； 用言辞的， 用文字的； 动词的
+verdict	cet6	n. 裁定； 定论， 判断性意见
+verge	cet6	n. 边缘，边界
+verify	cet6	vt. 证实， 查证， 证明
+versatile	cet6	adj. 多方面的；通用的
+verse	cet6	n. 诗，韵文；诗节
+version	cet6	n. 解释
+versus	cet6	prep. （比赛等中）对
+vertical	cet6	adj. 垂直的， 竖式的
+vessel	cet6	n. 血管
+veteran	cet6	adj. 经验丰富的 n. 老手；老兵
+veto	cet6	n. 否决，否决权；禁止
+via	cet4	prep. 通过
+vibrate	cet4	v. 使颤动
+vice	cet6	n. 恶习
+vicinity	cet6	n. 邻近；附近地区
+vicious	cet6	adj. 邪恶的；恶性的
+victim	cet6	n. 受害者
+victimize	cet4	vt. 使受害， 使牺牲
+video	cet6	adj. 录像的
+view	cet6	v. 看待
+viewpoint	cet6	n. 观点
+vigorous	cet6	adj. 积极的；精力充沛的
+vigour	cet6	n. 活力，精力；元气
+villa	cet6	n. 别墅
+vine	cet6	n. 蔓，藤，藤本植物
+vinegar	cet4	n. 醋
+violate	cet6	v. 违犯，违背；侵犯
+violation	cet6	n. 违反
+violence	cet4	n. 猛烈， 激烈； 暴力
+violent	cet6	adj. 暴力的
+violet	cet4	n. 紫罗兰
+violin	cet4	n. 小提琴
+virgin	cet6	n. 处女 adj. 处女的
+virtual	cet6	adj. 虚拟的；事实上的
+virtually	cet6	adv. 几乎
+virtue	cet6	n. 善， 美德； 优点， 长处
+virus	cet6	n. 病毒
+visa	cet6	n. 签证
+visceral	cet6	adj. 内脏的， 腑脏的； 出自内心的， 发自肺腑的
+viscous	cet6	adj. 粘滞的，粘性的
+visibility	cet4	n. 能见度
+visible	cet4	adj. 看得见的
+vision	cet6	n. 视力；眼力，想象力
+visit	cet6	v. 拜访
+visual	cet6	adj. 看的， 视觉的
+visualize	cet6	v. 想象
+vital	cet6	adj. 重要的
+vitality	cet6	n. 活力； 生机， 元气
+vitally	cet4	adv. 极其重要地
+vitamin	cet6	n. 维他命
+vivid	cet6	adj. 生动的
+vocabulary	cet6	n. 词汇表，词汇汇编
+vocal	cet6	adj. 喜欢畅所欲言的，直言不讳的；嗓音的，发声的 n. 声乐节目
+vocation	cet6	n. 职业，行业
+vocational	cet6	adj. 职业的
+void	cet6	adj. 无效的；空的
+volcano	cet4	n. 火山
+volt	cet4	n. 伏特，伏
+voltage	cet4	n. 电压
+volume	cet6	n. 卷， 册， 书卷； 容积， 体积； 音量， 响度
+voluntary	cet6	adj. 自愿的， 志愿的
+volunteer	cet6	n. 志愿者 v. 志愿
+vote	cet4	v. 投票，选举
+vow	cet6	n. 誓言，誓约，许愿
+vowel	cet6	n. 元音；元音字母
+voyage	cet4	n. 航海，航空 v. 航海，航行
+vulgar	cet6	adj. 粗俗的，庸俗的
+vulnerable	cet6	adj. 脆弱的, 易受影响的
+wade	cet6	v. 趟（河），跋涉
+wag	cet6	v. （狗） 摇摆 （尾巴）；摇晃 （手指）
+wage	cet4	v. 开展（运动）
+waggon	cet6	n. 敞蓬车厢
+wagon	cet4	n. 四轮马车， 大篷车； 铁路货车， 客货两用车
+waist	cet4	n. 腰， 腰部
+waitress	cet6	n. 女侍者，女服务员
+waken	cet4	v. 醒来；弄醒
+wallet	cet6	n. 皮夹子
+walnut	cet6	n. 核桃；胡桃树
+wander	cet4	v. 漫游；迷路；离题
+want	cet4	n. 需要；缺乏
+ward	cet6	n. 病房，病室；监房
+wardrobe	cet6	n. 衣柜，衣橱，藏衣室
+ware	cet6	n. 物品；商品，货物
+warehouse	cet6	n. 仓库，货栈
+warfare	cet6	n. 战争，战争状态
+warmth	cet4	n. 暖和，温暖；热烈
+warning	cet6	n. 警告，告诫，鉴诫
+warrant	cet6	n. （法院授权警方采取行动的）令状；许可证
+wasp	cet6	n. 黄蜂
+wasteful	cet6	adj. 浪费的
+watchful	cet6	adj. 注意的，警惕的
+water	cet4	n. 水 v. 使湿，灌溉
+waterproof	cet4	adj. 不透水的，防水的
+watertight	cet6	adj. 不漏水的，防水的
+watery	cet6	adj. 充满水的；与水有关的；湿的；（食物、饮料等）味淡的
+watt	cet6	n. 瓦（特）
+wave	cet4	n. 波；波涛 v. 波动，挥动，摆动
+waver	cet6	v. 犹豫不决；摇摆
+wax	cet6	n. 蜡，蜂蜡 vt. 给…上蜡
+way	cet6	n. （特定的）状态，状况
+weaken	cet4	v. 减少，减弱
+weakness	cet4	n. 弱点；虚弱；软弱
+wealth	cet6	n. 财富； 财产； 丰富
+wealthy	cet6	adj. 富的， 富裕的
+weapon	cet4	n. 武器， 兵器
+wear	cet4	v. 磨损
+weary	cet6	vi. 厌烦， 不耐烦 adj. 疲劳的，疲倦的；使人疲劳的，令人厌倦的
+weave	cet6	v. 织布，编织
+weaver	cet6	n. 织布工，编织者
+web	cet6	n. 网，网状物
+wedding	cet4	n. 婚礼
+wedge	cet6	n. 楔 v. 楔入；挤入
+weed	cet4	n. 杂草，野草 v. 除草
+weekly	cet4	adv. 每周 adj. 每周的
+weep	cet4	v. 哭泣，流泪
+weird	cet6	adj. 古怪的， 离奇的； 怪诞的， 神秘而可怕的
+weld	cet4	v. 焊接，熔接 n. 焊接点
+welfare	cet6	n. 幸福；福利
+well-known	cet4	adj. 众所周知的， 著名的
+whale	cet6	n. 鲸
+wharf	cet6	n. 码头，停泊所
+what	cet6	adj. 所…的
+whatever	cet4	adv. [用于否定句中以加强语气]任何； 无论什么
+wheat	cet4	n. 小麦
+wheel	cet4	n. 轮，车轮
+whereas	cet6	conj. 而，却，反之
+whereby	cet6	adv. 靠什么；靠那个
+whichever	cet4	pron&adj. 无论哪个， 无论哪些
+whilst	cet6	conj. 同时；然而
+whip	cet4	v. 鞭笞；搅打 n. 鞭子
+whirl	cet6	vi. 旋转，急转；发晕，变混乱 n. 旋转， 回旋； 混乱； 一连串的事
+whisker	cet6	n. 髯，连鬓胡子
+whisper	cet6	v. 低声地讲；私下说
+whistle	cet4	n. 口哨 v. 吹口哨
+white	cet6	adj. 白种（人）的
+whitewash	cet6	n. 石灰水 v. 粉饰
+whoever	cet6	pron. 究竟是谁
+wholesome	cet6	adj. 对健康有益的
+wholly	cet4	adv. 完全地，全部
+wicked	cet4	adj. 坏的；令人厌恶的
+widely	cet6	adv. 大大地
+widen	cet6	v. 拓宽，变宽
+widespread	cet6	adj. 广泛传播的
+widow	cet4	n. 寡妇
+width	cet4	n. 宽度
+wield	cet6	v. 挥（剑）；行使
+wildfire	cet6	n. 野火
+wildlife	cet6	n. 野生动物
+willful	cet6	adj. 故意的， 特意的
+willing	cet4	adj. 愿意的，心甘情愿的
+willow	cet6	n. 柳树，柳木
+wind	cet6	n. 风
+winding	cet6	n. 蜿蜒曲折的路径 adj. 蜿蜒曲折的
+windmill	cet6	n. 风车
+windy	cet6	adj. 多风的，刮风的
+wing	cet4	n. 翼，翅膀，翅
+wink	cet6	v. 眨眼；使眼色
+wire	cet4	n. 金属线；电缆
+wisdom	cet6	n. 智慧
+wise	cet4	adj. 聪明的，有智慧的
+wishful	cet6	adj. 一厢情愿的
+wit	cet4	n. 智力，才智，智能
+withdraw	cet6	v. 撤销，撤退
+wither	cet6	v. 枯萎；使衰弱
+withhold	cet6	vt. 拒绝， 不给； 抑制， 制止
+withstand	cet4	v. 抵挡，反抗
+witness	cet6	n. 证据；目击者，证人 vt. 目击； 为…作证， 证明
+witty	cet6	adj. 机智的；风趣的
+woe	cet6	n. 悲哀，悲痛，苦恼
+wolf	cet4	n. 狼
+wonder	cet6	v. 想知道，好奇
+wooden	cet4	adj. 木制的；呆板的
+woodpecker	cet6	n. 啄木鸟
+wool	cet4	n. 羊毛；毛线，绒线
+workload	cet6	n. 工作量
+workman	cet4	n. 工人，劳动者，工匠
+workpiece	cet6	n. 工（作）件
+workshop	cet6	n. 专题讨论会
+world-wide	cet4	adj. 遍及全球的
+worldly	cet6	adj. 世间的，尘世的
+worldwide	cet6	adv. 世界范围地，全世界
+worm	cet4	n. 虫，蠕虫
+worsen	cet4	v. （使）变得更坏
+worship	cet6	v. 崇拜，喜爱
+worst	cet4	adj. 最坏的 adv. 最坏地
+worth	cet4	adj. 值…的 n. 价值
+worthless	cet4	adj. 无价值的，无用的
+worthwhile	cet6	adj. 值得花时间做的
+worthy	cet6	adj. 有价值的， 值得的
+wound	cet4	n. 创伤，伤 v. 使受伤
+wrap	cet4	v. 裹，包，捆 n. 披肩
+wrath	cet6	n. 暴怒，狂怒，愤慨
+wreck	cet6	n. 失事，残骸；精神或身体已垮的人 vt. 破坏
+wrench	cet6	v. 拧，扭伤 n. 拧
+wrestle	cet6	n. 摔交；斗争，搏斗
+wretched	cet6	adj. 不幸的
+wring	cet6	v. 拧，挤，扭，榨
+wrinkle	cet6	n. 皱纹 vt. 使起皱纹
+wrist	cet4	n. 腕，腕关节
+writer	cet4	n. 作者， 作家
+writing	cet4	n. 书写， 写； 著作
+X-ray	cet4	n. X射线， X光
+xerox	cet6	v. 用静电复印
+yacht	cet6	n. 游艇，快艇
+yard	cet4	n. 院子，庭院；场地
+yawn	cet4	v. 打呵欠 n. 呵欠
+yearly	cet4	adj&adv. 每年的
+yearn	cet6	v. 渴望，向往
+yeast	cet6	n. 酵母
+yell	cet6	n&vi. 号叫， 叫喊
+yield	cet6	v. 产生
+yoke	cet6	n. 轭，牛轭；枷锁
+yolk	cet6	n. 蛋黄，卵黄
+youngster	cet6	n. 儿童，少年，年轻人
+youth	cet4	n. 青春；青年们；青年
+zinc	cet6	n. 锌 v. 在…上镀锌
+zone	cet4	n. 地区，区域，范围

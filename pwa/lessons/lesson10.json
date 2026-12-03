@@ -1,0 +1,1214 @@
+{
+  "lesson": 10,
+  "title": "Lesson 10",
+  "audio": "lesson10.mp3",
+  "duration": 135.09,
+  "words": [
+    {
+      "id": "10-001",
+      "word": "corrode",
+      "start": 0.0,
+      "end": 1.27,
+      "ipa": {
+        "uk": "kəˈrəʊd",
+        "us": "kəˈroʊd"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "If metal corrodes, or if something corrodes it, it is slowly damaged by something such as rain or water.",
+      "zh": "（使）腐蚀；侵蚀"
+    },
+    {
+      "id": "10-002",
+      "word": "corrupt",
+      "start": 1.77,
+      "end": 2.77,
+      "ipa": {
+        "uk": "kəˈrʌpt",
+        "us": "kəˈrʌpt"
+      },
+      "pos": [
+        "adjective",
+        "verb"
+      ],
+      "en": "dishonestly using your position or power to get an advantage, especially for money; morally bad; When information on a computer becomes corrupt, it cannot be used because it has changed and become wrong.",
+      "zh": "贪赃舞弊的；以权谋私的；腐败的；堕落的；道德败坏的；（计算机上的信息）被破坏的"
+    },
+    {
+      "id": "10-003",
+      "word": "costume",
+      "start": 3.27,
+      "end": 4.42,
+      "ipa": {
+        "uk": "ˈkɒstʃuːm",
+        "us": "ˈkɑːstuːm"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the set of clothes typical of a particular country or period of history, or suitable for a particular activity; a set of clothes worn in order to look like someone or something else, especially for a party or as part of an entertainment",
+      "zh": "（某国或某一历史时期或适合某种活动的）服装；（尤指聚会或娱乐活动中穿的）化装服"
+    },
+    {
+      "id": "10-004",
+      "word": "council",
+      "start": 4.92,
+      "end": 6.05,
+      "ipa": {
+        "uk": "ˈkaʊnsəl",
+        "us": "ˈkaʊnsəl"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a group of people elected or chosen to make decisions or give advice on a particular subject, to represent a particular group of people, or to run a particular organization; the group of people elected to govern a particular area, town, or city, and organize services for it",
+      "zh": "委员会；理事会；（地区、镇、市的）政务委员会；地方议会"
+    },
+    {
+      "id": "10-005",
+      "word": "counsel",
+      "start": 6.55,
+      "end": 7.84,
+      "ipa": {
+        "uk": "ˈkaʊnsəl",
+        "us": "ˈkaʊnsəl"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to give advice, especially on social or personal problems; advice; one or more of the lawyers taking part in a legal case",
+      "zh": "（尤指对社会或个人问题）建议；劝告；忠告；建议；（参与案件的）律师"
+    },
+    {
+      "id": "10-006",
+      "word": "counter",
+      "start": 8.34,
+      "end": 9.49,
+      "ipa": {
+        "uk": "ˈkaʊntər",
+        "us": "ˈkaʊnt̬ɚ"
+      },
+      "pos": [
+        "noun",
+        "verb",
+        "adverb",
+        "prefix"
+      ],
+      "en": "a long, flat, narrow surface or table in a shop, bank, restaurant, etc. at which people are served; a kitchen counter; a small object used to mark someone's place in some games played on boards",
+      "zh": "柜台；（厨房）操作台；（游戏）筹码；反驳；反对；对抗"
+    },
+    {
+      "id": "10-007",
+      "word": "counterpart",
+      "start": 9.99,
+      "end": 11.55,
+      "ipa": {
+        "uk": "ˈkaʊntəpɑːt",
+        "us": "ˈkaʊnt̬ɚpɑːrt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a person or thing that has the same purpose as another one in a different place or organization",
+      "zh": "（与不同地方或组织的人或物）作用相同者；相对应者"
+    },
+    {
+      "id": "10-008",
+      "word": "coupon",
+      "start": 12.05,
+      "end": 13.29,
+      "ipa": {
+        "uk": "ˈkuːpɒn",
+        "us": "ˈkuːpɑːn"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a piece of paper that can be used to get something without paying for it, or at a reduced price; a piece of paper, especially a part of an advertisement in a newspaper or magazine, that a reader can send to an organization in order to get information about its products or services",
+      "zh": "礼券；赠券；优惠券；（尤指报纸杂志上作为广告一部分的）资料索取券；索取样品单；查询单"
+    },
+    {
+      "id": "10-009",
+      "word": "court",
+      "start": 13.79,
+      "end": 15.01,
+      "ipa": {
+        "uk": "kɔːt",
+        "us": "kɔːt"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a place where trials and other legal cases happen, or the people present in such a place, especially the officials and those deciding if someone is guilty; to take legal action against someone; to solve a legal disagreement without taking legal action",
+      "zh": "法院；法庭；全体出庭人员；（尤指）全体审判人员；奉承；讨好"
+    },
+    {
+      "id": "10-010",
+      "word": "courtesy",
+      "start": 15.51,
+      "end": 16.67,
+      "ipa": {
+        "uk": "ˈkɜːtəsi",
+        "us": "ˈkɝːt̬əsi"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "polite behaviour, or a polite action or remark; by permission of; because of",
+      "zh": "谦恭有礼的举止；礼貌；礼节；客气话"
+    },
+    {
+      "id": "10-011",
+      "word": "coverage",
+      "start": 17.17,
+      "end": 18.55,
+      "ipa": {
+        "uk": "ˈkʌvərɪdʒ",
+        "us": "ˈkʌvɚɪdʒ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the reporting of a particular important event or subject; the fact of dealing with or directing attention to something; financial protection so that you get money if something bad happens",
+      "zh": "新闻报道；处理；涉及；包括；针对；保险（范围）"
+    },
+    {
+      "id": "10-012",
+      "word": "coward",
+      "start": 19.05,
+      "end": 20.38,
+      "ipa": {
+        "uk": "ˈkaʊəd",
+        "us": "ˈkaʊɚd"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a person who is not brave and is too eager to avoid danger, difficulty, or pain",
+      "zh": "胆小鬼；懦夫"
+    },
+    {
+      "id": "10-013",
+      "word": "cozy",
+      "start": 20.88,
+      "end": 21.82,
+      "ipa": {
+        "uk": "ˈkəʊzi",
+        "us": "ˈkoʊzi"
+      },
+      "pos": [
+        "adjective",
+        "noun",
+        "verb"
+      ],
+      "en": "comfortable and pleasant, especially (of a building) because of being small and warm; used to describe a situation that is convenient for those involved but may not be honest or legal; a cover that you put on a teapot or a boiled egg to keep it warm",
+      "zh": "（尤指建筑物因为小及温暖而）温馨的；温暖舒适的；惬意的；安逸的；（与…）相互勾结的；保暖罩"
+    },
+    {
+      "id": "10-014",
+      "word": "cradle",
+      "start": 22.32,
+      "end": 23.8,
+      "ipa": {
+        "uk": "ˈkreɪdəl",
+        "us": "ˈkreɪdəl"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a small bed for a baby, especially one that moves from side to side; the object that you put a phone, camera, etc. into in order to recharge (= put power into) its batteries; a frame that hangs on the side of a building, ship, etc. for people to work from",
+      "zh": "摇床；摇篮；（移动电话；相机；掌上电脑等的）传输座（用来充电或连接电脑）；（悬挂在建筑物、船等侧面供工作用的）脚手架"
+    },
+    {
+      "id": "10-015",
+      "word": "crash",
+      "start": 24.3,
+      "end": 25.69,
+      "ipa": {
+        "uk": "kræʃ",
+        "us": "kræʃ"
+      },
+      "pos": [
+        "verb",
+        "noun",
+        "adjective"
+      ],
+      "en": "If a vehicle crashes or someone crashes it, it is involved in an accident, usually a serious one in which the vehicle is damaged and someone is hurt.; to hit something, often making a loud noise or causing damage; If something such as a business crashes, it suddenly fails or becomes unsuccessful.",
+      "zh": "撞（车）；撞毁；撞坏；坠毁；（使）猛撞（常发出巨大声响或造成破坏）；（公司等）垮台"
+    },
+    {
+      "id": "10-016",
+      "word": "crawl",
+      "start": 26.19,
+      "end": 27.17,
+      "ipa": {
+        "uk": "krɔːl",
+        "us": "krɑːl"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to move along on hands and knees or with your body stretched out along a surface; to try hard to please in order to get an advantage; to be completely covered with or full of a particular type of thing",
+      "zh": "缓慢移动；艰难前行；爬行；匍匐前进；巴结；讨好"
+    },
+    {
+      "id": "10-017",
+      "word": "creation",
+      "start": 27.67,
+      "end": 29.06,
+      "ipa": {
+        "uk": "kriˈeɪʃən",
+        "us": "kriˈeɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the act of creating something, or the thing that is created; in the Bible, the making of the world by God",
+      "zh": "创造；创立；产生；创造物；作品；《圣经》中上帝的创世"
+    },
+    {
+      "id": "10-018",
+      "word": "credible",
+      "start": 29.56,
+      "end": 30.55,
+      "ipa": {
+        "uk": "ˈkredəbəl",
+        "us": "ˈkredəbəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "able to be believed or trusted",
+      "zh": "可信的；可靠的"
+    },
+    {
+      "id": "10-019",
+      "word": "credit",
+      "start": 31.05,
+      "end": 31.86,
+      "ipa": {
+        "uk": "ˈkredɪt",
+        "us": "ˈkredɪt"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "praise, approval, or honour; to do something that makes a person, group, or organization feel proud or receive praise; to cause someone who has been or is responsible for you to receive praise by your good behaviour or successful actions",
+      "zh": "赞扬；赞许；荣誉；给银行账户上存钱；信任；相信（不大可能的事）"
+    },
+    {
+      "id": "10-020",
+      "word": "crew",
+      "start": 32.36,
+      "end": 33.47,
+      "ipa": {
+        "uk": "kruː",
+        "us": "kruː"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a group of people who work together, especially all those who work on and operate a ship, aircraft, etc.; the people who work on a ship, aircraft, etc. who are not officers; If you crew a boat, or crew for someone on their boat, you help to sail it.",
+      "zh": "全体工作人员；（尤指）全体船员；全体机组人员；全体乘务人员；（除官员之外的）全体船员；乘务员"
+    },
+    {
+      "id": "10-021",
+      "word": "crime",
+      "start": 33.97,
+      "end": 35.15,
+      "ipa": {
+        "uk": "kraɪm",
+        "us": "kraɪm"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "illegal activities; an illegal act; an unacceptable or very unreasonable act or situation",
+      "zh": "违法行为；犯罪活动；罪；罪行；不能接受的行为；愚蠢的做法"
+    },
+    {
+      "id": "10-022",
+      "word": "criminal",
+      "start": 35.65,
+      "end": 36.9,
+      "ipa": {
+        "uk": "ˈkrɪmɪnəl",
+        "us": "ˈkrɪmənəl"
+      },
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "en": "someone who commits a crime; relating to crime; very bad or morally wrong",
+      "zh": "罪犯；犯罪的；涉及犯罪的；糟糕的；不道德的"
+    },
+    {
+      "id": "10-023",
+      "word": "cripple",
+      "start": 37.4,
+      "end": 38.69,
+      "ipa": {
+        "uk": "ˈkrɪpəl",
+        "us": "ˈkrɪpəl"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "an extremely offensive word for a person whose legs or arms do not work in the usual way; an offensive phrase for someone who finds it difficult to have or express feelings; to injure or harm someone so that they are unable to walk or move in the usual way",
+      "zh": "手臂残废者；瘸子；跛子；感情残废者；感情有缺陷的人；使受伤致残"
+    },
+    {
+      "id": "10-024",
+      "word": "crisis",
+      "start": 39.19,
+      "end": 40.79,
+      "ipa": {
+        "uk": "ˈkraɪsɪs",
+        "us": "ˈkraɪsɪs"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a time of great disagreement, confusion, or suffering; an extremely difficult or dangerous point in a situation; a moment during a serious illness when there is the possibility of suddenly getting either better or worse",
+      "zh": "危机；极其困难的时期；紧要关头；危急时刻；（疾病的）危险期；关键期"
+    },
+    {
+      "id": "10-025",
+      "word": "crisp",
+      "start": 41.29,
+      "end": 42.16,
+      "ipa": {
+        "uk": "krɪsp",
+        "us": "krɪsp"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "hard enough to be broken easily; used to describe cooked foods, such as pastry and biscuits, that are well cooked so that they are just dry and hard enough; Crisp fruit or vegetables are fresh and firm.",
+      "zh": "脆的；易碎的；（糕点、饼干等食物）酥脆的；（蔬果）新鲜爽脆的；脆生生的；油炸薯片"
+    },
+    {
+      "id": "10-026",
+      "word": "criterion",
+      "start": 42.66,
+      "end": 44.22,
+      "ipa": {
+        "uk": "kraɪˈtɪəriən",
+        "us": "kraɪˈtɪriən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a standard by which you judge, decide about, or deal with something",
+      "zh": "（作出评判、决定或处理的）标准；准则"
+    },
+    {
+      "id": "10-027",
+      "word": "critic",
+      "start": 44.72,
+      "end": 45.89,
+      "ipa": {
+        "uk": "ˈkrɪtɪk",
+        "us": "ˈkrɪt̬ɪk"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "someone who says that they do not approve of someone or something; someone whose job is to give their opinion about something, especially films, books, music, etc.",
+      "zh": "批评者；反对者；（尤指电影、书籍、音乐等的）批评家；评论家"
+    },
+    {
+      "id": "10-028",
+      "word": "critical",
+      "start": 46.39,
+      "end": 47.91,
+      "ipa": {
+        "uk": "ˈkrɪtɪkəl",
+        "us": "ˈkrɪt̬ɪkəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "saying that someone or something is bad or wrong; of the greatest importance to the way things might happen; giving opinions or judgments on books, plays, films, etc.",
+      "zh": "批评的；批判的；挑剔的；谨严的；关键性的；决定性的"
+    },
+    {
+      "id": "10-029",
+      "word": "criticism",
+      "start": 48.41,
+      "end": 49.95,
+      "ipa": {
+        "uk": "ˈkrɪtɪsɪzəm",
+        "us": "ˈkrɪt̬ɪsɪzəm"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the act of saying that something or someone is bad; the act of giving your opinion or judgment about the good or bad qualities of something or someone, especially books, films, etc.",
+      "zh": "批评；批判；指责；反对；（尤指对书、电影等的）评论；评价"
+    },
+    {
+      "id": "10-030",
+      "word": "criticize",
+      "start": 50.45,
+      "end": 51.96,
+      "ipa": {
+        "uk": "ˈkrɪtɪsaɪz",
+        "us": "ˈkrɪt̬ɪsaɪz"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to express disapproval of someone or something; to give an opinion or judgment about a book, film, etc.",
+      "zh": "批评；批判；指责；评论；评判（书、影片等）"
+    },
+    {
+      "id": "10-031",
+      "word": "crowd",
+      "start": 52.46,
+      "end": 53.75,
+      "ipa": {
+        "uk": "kraʊd",
+        "us": "kraʊd"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a large group of people who have come together; a group of friends or a group of people with similar interests; to make someone feel uncomfortable by standing too close to them or by watching them all the time",
+      "zh": "人群；群众；（有共同爱好的）一帮朋友；一伙人；一群人；挤"
+    },
+    {
+      "id": "10-032",
+      "word": "crucial",
+      "start": 54.25,
+      "end": 55.58,
+      "ipa": {
+        "uk": "ˈkruːʃəl",
+        "us": "ˈkruːʃəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "extremely important or necessary",
+      "zh": "至关重要的；关键的；决定性的"
+    },
+    {
+      "id": "10-033",
+      "word": "crumble",
+      "start": 56.08,
+      "end": 57.45,
+      "ipa": {
+        "uk": "ˈkrʌmbəl",
+        "us": "ˈkrʌmbəl"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to break, or cause something to break, into small pieces; to become weaker in strength or influence; a sweet dish made from fruit covered in a mixture of flour, butter, and sugar rubbed together into small pieces, baked, and eaten hot",
+      "zh": "（使）粉碎；（使）成碎屑；（力量和影响力）减弱；崩溃；瓦解；败落"
+    },
+    {
+      "id": "10-034",
+      "word": "crush",
+      "start": 57.95,
+      "end": 59.28,
+      "ipa": {
+        "uk": "krʌʃ",
+        "us": "krʌʃ"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to press something very hard so that it is broken or its shape is destroyed; to press paper or cloth so that it becomes full of folds and is no longer flat; If people are crushed against other people or things, they are pressed against them.",
+      "zh": "压扁；压坏；压碎；弄皱（纸或布）；挤压；拥挤"
+    },
+    {
+      "id": "10-035",
+      "word": "crystallize",
+      "start": 59.78,
+      "end": 61.38,
+      "ipa": {
+        "uk": "ˈkrɪstəlaɪz",
+        "us": "ˈkrɪstəlaɪz"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "If a liquid crystallizes, it turns into crystals.; If something crystallizes your thoughts or opinions, it makes them clear and fixed.",
+      "zh": "结晶；形成晶体；使（想法或观点）成形；使变得明朗具体"
+    },
+    {
+      "id": "10-036",
+      "word": "cucumber",
+      "start": 61.88,
+      "end": 63.22,
+      "ipa": {
+        "uk": "ˈkjuːkʌmbər",
+        "us": "ˈkjuːkʌmbɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a long, thin, pale green vegetable with dark green skin, usually eaten uncooked in salads",
+      "zh": "黄瓜"
+    },
+    {
+      "id": "10-037",
+      "word": "culminate",
+      "start": 63.72,
+      "end": 65.11,
+      "ipa": {
+        "uk": "ˈkʌlmɪneɪt",
+        "us": "ˈkʌlməneɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "If an event or series of events culminates in something, it ends with it, having developed until it reaches this point.",
+      "zh": "以…告终；达到…的顶点"
+    },
+    {
+      "id": "10-038",
+      "word": "culture",
+      "start": 65.61,
+      "end": 66.4,
+      "ipa": {
+        "uk": "ˈkʌltʃər",
+        "us": "ˈkʌltʃɚ"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "the way of life, especially the general customs and beliefs, of a particular group of people at a particular time; music, art, theatre, literature, etc.; cells, tissues, organs, or organisms grown for scientific purposes, or the activity of breeding and keeping particular living things in order to get the substances they produce",
+      "zh": "文化（尤指某一群体在某一时期普遍的风俗习惯和信仰）；文化；文艺；培养出的细胞（或组织、器官、生物体）；培养；养殖"
+    },
+    {
+      "id": "10-039",
+      "word": "cumulative",
+      "start": 66.9,
+      "end": 68.44,
+      "ipa": {
+        "uk": "ˈkjuːmjələtɪv",
+        "us": "ˈkjuːmjələt̬ɪv"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "increasing by one addition after another",
+      "zh": "累积的；渐增的"
+    },
+    {
+      "id": "10-040",
+      "word": "curb",
+      "start": 68.94,
+      "end": 69.72,
+      "ipa": {
+        "uk": "kɜːb",
+        "us": "kɝːb"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to control or limit something that is not wanted; a limit on something that is not wanted; US spelling of kerb UK",
+      "zh": "控制；限制；约束；抑制；（kerb 的美式拼法）"
+    },
+    {
+      "id": "10-041",
+      "word": "current",
+      "start": 70.22,
+      "end": 71.23,
+      "ipa": {
+        "uk": "ˈkʌrənt",
+        "us": "ˈkɝːənt"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "of the present time; a movement of water, air, or electricity in a particular direction; a particular opinion or feeling that a group of people have",
+      "zh": "现时的；当前的；现行的；水流；气流；电流"
+    },
+    {
+      "id": "10-042",
+      "word": "curse",
+      "start": 71.73,
+      "end": 72.93,
+      "ipa": {
+        "uk": "kɜːs",
+        "us": "kɝːs"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to use a word or an expression that is not polite and shows that you are very angry; to say magic words that are intended to bring bad luck to someone; magic words that are intended to bring bad luck to someone",
+      "zh": "诅咒；咒骂；骂人；说咒语；施魔咒；咒语"
+    },
+    {
+      "id": "10-043",
+      "word": "customary",
+      "start": 73.43,
+      "end": 74.52,
+      "ipa": {
+        "uk": "ˈkʌstəməri",
+        "us": "ˈkʌstəmeri"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "usual; traditional",
+      "zh": "惯常的；传统的"
+    },
+    {
+      "id": "10-044",
+      "word": "cute",
+      "start": 75.02,
+      "end": 76.23,
+      "ipa": {
+        "uk": "kjuːt",
+        "us": "kjuːt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "(especially of something or someone small or young) pleasant and attractive; trying to be clever, sometimes in a rude or unpleasant way",
+      "zh": "（尤指小东西或小孩）可爱的；娇小可爱的；逗人喜爱的；装乖巧的；滑头的；精明的"
+    },
+    {
+      "id": "10-045",
+      "word": "cycle",
+      "start": 76.73,
+      "end": 77.97,
+      "ipa": {
+        "uk": "ˈsaɪkəl",
+        "us": "ˈsaɪkəl"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a bicycle; a group of events that happen in a particular order, one following the other, and are often repeated; one in a series of movements that a machine performs",
+      "zh": "自行车；脚踏车；循环；周期；（机器的）工作周期；工作程序"
+    },
+    {
+      "id": "10-046",
+      "word": "cylinder",
+      "start": 78.47,
+      "end": 79.93,
+      "ipa": {
+        "uk": "ˈsɪlɪndər",
+        "us": "ˈsɪlɪndɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a solid or hollow tube with long straight sides and two circular ends the same size, or an object shaped like this, often used as a container; the tube-shaped device, found especially in an engine, inside which the part of the engine that causes the fuel to produce power moves up and down",
+      "zh": "圆柱体；圆柱状物；圆筒（常用作容器）；（发动机的）汽缸"
+    },
+    {
+      "id": "10-047",
+      "word": "cynical",
+      "start": 80.43,
+      "end": 81.76,
+      "ipa": {
+        "uk": "ˈsɪnɪkəl",
+        "us": "ˈsɪnɪkəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "believing that people are only interested in themselves and are not sincere; used to say that someone's feelings or emotions are used to your own advantage",
+      "zh": "愤世嫉俗的；怀疑人之真诚的；认为人皆自私的；利用他人感情的；损人利己的"
+    },
+    {
+      "id": "10-048",
+      "word": "dart",
+      "start": 82.26,
+      "end": 83.33,
+      "ipa": {
+        "uk": "dɑːt",
+        "us": "dɑːrt"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a small, thin object with a sharp point that is thrown by hand in a game, shot from a gun, or blown from a tube when used as a weapon; a game in which darts are thrown at a circular board. The number of points won depends on where the darts land on the board; a small fold, becoming narrower towards one end, that is sewn into a piece of clothing to make it fit better",
+      "zh": "镖；飞镖；（为使衣料更合身缝出的）褶；皱褶；飞奔；猛冲"
+    },
+    {
+      "id": "10-049",
+      "word": "database",
+      "start": 83.83,
+      "end": 85.28,
+      "ipa": {
+        "uk": "ˈdeɪtəbeɪs",
+        "us": "ˈdeɪt̬əbeɪs"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a large amount of information stored in a computer system in such a way that it can be easily looked at or changed",
+      "zh": "（计算机）资料库；数据库"
+    },
+    {
+      "id": "10-050",
+      "word": "dazzle",
+      "start": 85.78,
+      "end": 86.82,
+      "ipa": {
+        "uk": "ˈdæzəl",
+        "us": "ˈdæzəl"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "If light dazzles you, it makes you unable to see for a short time.; If you are dazzled by someone or something, you think they are extremely good and exciting.",
+      "zh": "使感到刺眼；使感到目眩；使倾倒；使赞叹"
+    },
+    {
+      "id": "10-051",
+      "word": "deadline",
+      "start": 87.32,
+      "end": 88.49,
+      "ipa": {
+        "uk": "ˈdedlaɪn",
+        "us": "ˈdedlaɪn"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a time or day by which something must be done",
+      "zh": "最后期限；截止日期"
+    },
+    {
+      "id": "10-052",
+      "word": "deadly",
+      "start": 88.99,
+      "end": 90.11,
+      "ipa": {
+        "uk": "ˈdedli",
+        "us": "ˈdedli"
+      },
+      "pos": [
+        "adjective",
+        "adverb"
+      ],
+      "en": "likely to cause death; complete or extreme; extremely boring",
+      "zh": "致命的；致死的；完全的；极端的；极其乏味的；非常无聊的"
+    },
+    {
+      "id": "10-053",
+      "word": "dean",
+      "start": 90.61,
+      "end": 91.66,
+      "ipa": {
+        "uk": "diːn",
+        "us": "diːn"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an official of high rank in a college or university who is responsible for the organization of a department or departments; someone among a group of people who has worked the longest in the particular job or activity they share, and who is their unofficial leader; a priest of high rank in the Church of England or the Roman Catholic Church, who is in charge of managing a large church or cathedral",
+      "zh": "系主任；学院院长；（某行业或活动中的）元老；前辈；资深人物；（英格兰圣公会的）主任牧师"
+    },
+    {
+      "id": "10-054",
+      "word": "debate",
+      "start": 92.16,
+      "end": 93.39,
+      "ipa": {
+        "uk": "dɪˈbeɪt",
+        "us": "dɪˈbeɪt"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "(a) serious discussion of a subject in which many people take part; to discuss a subject in a formal way; to try to make a decision about something",
+      "zh": "谈论；讨论；争论；辩论；斟酌；考虑"
+    },
+    {
+      "id": "10-055",
+      "word": "decade",
+      "start": 93.89,
+      "end": 95.02,
+      "ipa": {
+        "uk": "ˈdekeɪd",
+        "us": "ˈdekeɪd"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a period of ten years, especially a period such as 2010 to 2019",
+      "zh": "十年；年代"
+    },
+    {
+      "id": "10-056",
+      "word": "decay",
+      "start": 95.52,
+      "end": 96.54,
+      "ipa": {
+        "uk": "dɪˈkeɪ",
+        "us": "dɪˈkeɪ"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to become gradually damaged, worse, or less; to cause something to do this; If a radioactive substance decays, it changes to a different form, producing radiation.; the process of decaying",
+      "zh": "腐蚀；（使）衰败；（使）衰弱；（放射性物质）衰变；衰败；衰弱"
+    },
+    {
+      "id": "10-057",
+      "word": "deceive",
+      "start": 97.04,
+      "end": 98.41,
+      "ipa": {
+        "uk": "dɪˈsiːv",
+        "us": "dɪˈsiːv"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to persuade someone that something false is the truth, or to keep the truth hidden from someone for your own advantage; to refuse to accept the truth",
+      "zh": "欺骗；蒙骗；隐瞒；自欺欺人；欺骗自己"
+    },
+    {
+      "id": "10-058",
+      "word": "decency",
+      "start": 98.91,
+      "end": 100.26,
+      "ipa": {
+        "uk": "ˈdiːsənsi",
+        "us": "ˈdiːsənsi"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "behaviour that is good, moral, and acceptable in society; the acceptable or expected ways of doing something",
+      "zh": "正直；正派；正经"
+    },
+    {
+      "id": "10-059",
+      "word": "decent",
+      "start": 100.76,
+      "end": 102.34,
+      "ipa": {
+        "uk": "ˈdiːsənt",
+        "us": "ˈdiːsənt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "socially acceptable or good; dressed or wearing clothes",
+      "zh": "正派的；体面的；正经的；像样的；相当不错的；穿好衣服的"
+    },
+    {
+      "id": "10-060",
+      "word": "decimal",
+      "start": 102.84,
+      "end": 104.05,
+      "ipa": {
+        "uk": "ˈdesɪməl",
+        "us": "ˈdesəməl"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "relating to or expressed in a system of counting based on the number ten; a number expressed using a system of counting based on the number ten",
+      "zh": "十进位的；小数；十进小数"
+    },
+    {
+      "id": "10-061",
+      "word": "decisive",
+      "start": 104.55,
+      "end": 105.8,
+      "ipa": {
+        "uk": "dɪˈsaɪsɪv",
+        "us": "dɪˈsaɪsɪv"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "able to make decisions quickly and confidently, or showing this quality; strongly affecting how a situation will progress or end",
+      "zh": "果断的；干脆的；有决断力的；决定性的；具有决定意义的"
+    },
+    {
+      "id": "10-062",
+      "word": "decorate",
+      "start": 106.3,
+      "end": 107.56,
+      "ipa": {
+        "uk": "ˈdekəreɪt",
+        "us": "ˈdekəreɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to add something to an object or place, especially in order to make it more attractive; to paint the inside or outside of a house or put paper on the inside walls; to reward or honour a person by giving them something, especially a medal",
+      "zh": "装饰；装点；打扮；粉刷；（给…）贴壁纸；（尤指授予奖章以）嘉奖"
+    },
+    {
+      "id": "10-063",
+      "word": "decrease",
+      "start": 108.06,
+      "end": 109.26,
+      "ipa": {
+        "uk": "dɪˈkriːs",
+        "us": "dɪˈkriːs"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to become less, or to make something become less; a reduction",
+      "zh": "（使）减少；（使）下降；（使）降低；减少；下降；降低"
+    },
+    {
+      "id": "10-064",
+      "word": "decree",
+      "start": 109.76,
+      "end": 110.91,
+      "ipa": {
+        "uk": "dɪˈkriː",
+        "us": "dɪˈkriː"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "an official statement that something must happen; to officially decide or order that something must happen",
+      "zh": "法令；政令；命令；颁布法令；下达政令；发出命令"
+    },
+    {
+      "id": "10-065",
+      "word": "dedicate",
+      "start": 111.41,
+      "end": 112.43,
+      "ipa": {
+        "uk": "ˈdedɪkeɪt",
+        "us": "ˈdedəkeɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to give all of your energy, time, etc.; If you dedicate a book, play, performance, etc. to someone, you publicly say that it is in that person's honour.; When a building, especially a religious building, is dedicated, there is a ceremony at which it is formally opened for use and its particular purpose is stated.",
+      "zh": "奉献；献出（全部精力、时间等）；（把书籍、戏剧、演出等）献给；为（尤指宗教建筑）举行奉献典礼；为…举行落成仪式"
+    },
+    {
+      "id": "10-066",
+      "word": "deduce",
+      "start": 112.93,
+      "end": 114.13,
+      "ipa": {
+        "uk": "dɪˈdʒuːs",
+        "us": "dɪˈduːs"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to reach an answer or a decision by thinking carefully about the known facts",
+      "zh": "推断；推论"
+    },
+    {
+      "id": "10-067",
+      "word": "deduct",
+      "start": 114.63,
+      "end": 115.79,
+      "ipa": {
+        "uk": "dɪˈdʌkt",
+        "us": "dɪˈdʌkt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to take away an amount or part from a total",
+      "zh": "减；减去；扣除"
+    },
+    {
+      "id": "10-068",
+      "word": "deem",
+      "start": 116.29,
+      "end": 117.26,
+      "ipa": {
+        "uk": "diːm",
+        "us": "diːm"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to consider or judge something in a particular way",
+      "zh": "认为；视为；觉得"
+    },
+    {
+      "id": "10-069",
+      "word": "default",
+      "start": 117.76,
+      "end": 119.14,
+      "ipa": {
+        "uk": "dɪˈfɒlt",
+        "us": "dɪˈfɑːlt"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to fail to do something, such as pay a debt, that you legally have to do; the thing that exists or happens if you do not change it intentionally by performing an action; a failure to do something, such as pay a debt, that you legally have to do",
+      "zh": "拖欠；不履行债务；违约；默认结果；既定结果；预置值"
+    },
+    {
+      "id": "10-070",
+      "word": "defeat",
+      "start": 119.64,
+      "end": 120.53,
+      "ipa": {
+        "uk": "dɪˈfiːt",
+        "us": "dɪˈfiːt"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to win against someone in a fight, war, or competition; to cause someone or something to fail; the fact of losing against someone in a fight or competition, or when someone or something is made to fail",
+      "zh": "击败；打败；战胜；使失败；使落空；失败"
+    },
+    {
+      "id": "10-071",
+      "word": "defect",
+      "start": 121.03,
+      "end": 122.2,
+      "ipa": {
+        "uk": "ˈdiːfekt",
+        "us": "ˈdiːfekt"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a fault or problem in something or someone that spoils that thing or person or causes it, him, or her not to work correctly; a physical condition in which something is wrong with a part of someone's body; to leave a country, political party, etc., especially in order to join an opposing one",
+      "zh": "缺点；缺陷；瑕疵；生理缺陷；生理障碍；（尤指为加入敌对国家、政党等）脱离"
+    },
+    {
+      "id": "10-072",
+      "word": "defendant",
+      "start": 122.7,
+      "end": 124.21,
+      "ipa": {
+        "uk": "dɪˈfendənt",
+        "us": "dɪˈfendənt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a person in a law case who is accused of having done something illegal",
+      "zh": "被告；被告人"
+    },
+    {
+      "id": "10-073",
+      "word": "deferential",
+      "start": 124.71,
+      "end": 126.08,
+      "ipa": {
+        "uk": "ˌdefəˈrenʃəl",
+        "us": "ˌdefəˈrenʃəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "polite and showing respect",
+      "zh": "尊重的；尊敬的；恭敬的"
+    },
+    {
+      "id": "10-074",
+      "word": "defiance",
+      "start": 126.58,
+      "end": 127.9,
+      "ipa": {
+        "uk": "dɪˈfaɪəns",
+        "us": "dɪˈfaɪəns"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "behaviour in which you refuse to obey someone or something",
+      "zh": "对抗；对立；违抗"
+    },
+    {
+      "id": "10-075",
+      "word": "deficiency",
+      "start": 128.4,
+      "end": 129.58,
+      "ipa": {
+        "uk": "dɪˈfɪʃənsi",
+        "us": "dɪˈfɪʃənsi"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a state of not having, or not having enough, of something that is needed",
+      "zh": "不足；缺乏；缺少"
+    },
+    {
+      "id": "10-076",
+      "word": "deficit",
+      "start": 130.08,
+      "end": 131.46,
+      "ipa": {
+        "uk": "ˈdefɪsɪt",
+        "us": "ˈdefəsɪt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the total amount by which money spent is more than money received",
+      "zh": "赤字；逆差；亏损"
+    },
+    {
+      "id": "10-077",
+      "word": "definitely",
+      "start": 131.96,
+      "end": 133.29,
+      "ipa": {
+        "uk": "ˈdefɪnətli",
+        "us": "ˈdefənətli"
+      },
+      "pos": [
+        "adverb"
+      ],
+      "en": "without any doubt",
+      "zh": "肯定；当然；毫无疑问"
+    },
+    {
+      "id": "10-078",
+      "word": "definition",
+      "start": 133.79,
+      "end": 135.09,
+      "ipa": {
+        "uk": "ˌdefɪˈnɪʃən",
+        "us": "ˌdefɪˈnɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a statement that explains the meaning of a word or phrase; a description of the features and limits of something; because of its own features",
+      "zh": "定义；解释；说明"
+    }
+  ],
+  "retired": []
+}

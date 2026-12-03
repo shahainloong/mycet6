@@ -1,0 +1,1045 @@
+{
+  "lesson": 17,
+  "title": "Lesson 17",
+  "audio": "lesson17.mp3",
+  "duration": 125.65,
+  "words": [
+    {
+      "id": "17-001",
+      "word": "idiom",
+      "start": 0.0,
+      "end": 1.11,
+      "ipa": {
+        "uk": "ˈɪdiəm",
+        "us": "ˈɪdiəm"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a group of words in a fixed order that has a particular meaning that is different from the meanings of each word on its own; the style of expression in writing, speech, or music that is typical of a particular period, person, or group",
+      "zh": "习语；成语；惯用语；（某一时期、个人或群体在写作、言语、音乐方面的）典型表达风格"
+    },
+    {
+      "id": "17-002",
+      "word": "idiot",
+      "start": 1.61,
+      "end": 2.6,
+      "ipa": {
+        "uk": "ˈɪdiət",
+        "us": "ˈɪdiət"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a stupid person or someone who is behaving in a stupid way",
+      "zh": "白痴；笨蛋"
+    },
+    {
+      "id": "17-003",
+      "word": "ignite",
+      "start": 3.1,
+      "end": 4.47,
+      "ipa": {
+        "uk": "ɪɡˈnaɪt",
+        "us": "ɪɡˈnaɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to (cause to) start burning or explode; to cause a dangerous, excited, or angry situation to begin",
+      "zh": "点燃；（使）燃烧；（使）爆炸；激起"
+    },
+    {
+      "id": "17-004",
+      "word": "ignore",
+      "start": 4.97,
+      "end": 6.2,
+      "ipa": {
+        "uk": "ɪɡˈnɔːr",
+        "us": "ɪɡˈnɔːr"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to intentionally not listen or give attention to",
+      "zh": "不理睬；忽视"
+    },
+    {
+      "id": "17-005",
+      "word": "illegal",
+      "start": 6.7,
+      "end": 8.03,
+      "ipa": {
+        "uk": "ɪˈliːɡəl",
+        "us": "ɪˈliːɡəl"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "not allowed by law; an offensive word for someone who lives or works in another country when they do not have the legal right to do this",
+      "zh": "非法的；违法的；非法（在其他国家生活或工作）居民"
+    },
+    {
+      "id": "17-006",
+      "word": "illuminate",
+      "start": 8.53,
+      "end": 10.25,
+      "ipa": {
+        "uk": "ɪˈluːmɪneɪt",
+        "us": "ɪˈluːməneɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to light something and make it brighter; to explain and show more clearly something that is difficult to understand",
+      "zh": "为…照明；照亮；阐明；解释"
+    },
+    {
+      "id": "17-007",
+      "word": "illusion",
+      "start": 10.75,
+      "end": 11.95,
+      "ipa": {
+        "uk": "ɪˈluːʒən",
+        "us": "ɪˈluːʒən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an idea or belief that is not true; something that is not really what it seems to be",
+      "zh": "幻觉；幻想；假象；错觉"
+    },
+    {
+      "id": "17-008",
+      "word": "illustrate",
+      "start": 12.45,
+      "end": 13.99,
+      "ipa": {
+        "uk": "ˈɪləstreɪt",
+        "us": "ˈɪləstreɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to draw pictures for a book, magazine, etc.; to show the meaning or truth of something more clearly, especially by giving examples",
+      "zh": "给（书籍、杂志等）画插图；（尤指用例子）说明；阐明"
+    },
+    {
+      "id": "17-009",
+      "word": "imaginary",
+      "start": 14.49,
+      "end": 16.05,
+      "ipa": {
+        "uk": "ɪˈmædʒɪnəri",
+        "us": "ɪˈmædʒəneri"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "Something that is imaginary is created by and exists only in the mind.",
+      "zh": "想象中的；虚构的"
+    },
+    {
+      "id": "17-010",
+      "word": "imaginative",
+      "start": 16.55,
+      "end": 18.06,
+      "ipa": {
+        "uk": "ɪˈmædʒɪnətɪv",
+        "us": "ɪˈmædʒənət̬ɪv"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "new, original, and clever; good at thinking of new, original, and clever ideas",
+      "zh": "新颖的；独创的；富于想象力的；有创意的"
+    },
+    {
+      "id": "17-011",
+      "word": "imitate",
+      "start": 18.56,
+      "end": 19.99,
+      "ipa": {
+        "uk": "ˈɪmɪteɪt",
+        "us": "ˈɪməteɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to behave in a similar way to someone or something else, or to copy the speech or behaviour, etc. of someone or something",
+      "zh": "模仿；仿效"
+    },
+    {
+      "id": "17-012",
+      "word": "imitation",
+      "start": 20.49,
+      "end": 21.59,
+      "ipa": {
+        "uk": "ˌɪmɪˈteɪʃən",
+        "us": "ˌɪməˈteɪʃən"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "made to look like something else; an occasion when someone or something imitates another person or thing; a copy",
+      "zh": "仿造的；模仿；仿效；仿制品"
+    },
+    {
+      "id": "17-013",
+      "word": "immense",
+      "start": 22.09,
+      "end": 23.15,
+      "ipa": {
+        "uk": "ɪˈmens",
+        "us": "ɪˈmens"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "extremely large in size or degree; extremely good",
+      "zh": "巨大的；无限的；非常好；极其好"
+    },
+    {
+      "id": "17-014",
+      "word": "immerse",
+      "start": 23.65,
+      "end": 24.8,
+      "ipa": {
+        "uk": "ɪˈmɜːs",
+        "us": "ɪˈmɝːs"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to become completely involved in something",
+      "zh": "v. 沉浸；给…施洗礼"
+    },
+    {
+      "id": "17-015",
+      "word": "immigrant",
+      "start": 25.3,
+      "end": 26.52,
+      "ipa": {
+        "uk": "ˈɪmɪɡrənt",
+        "us": "ˈɪməɡrənt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a person who has come to a different country in order to live there permanently",
+      "zh": "（外来的）移民"
+    },
+    {
+      "id": "17-016",
+      "word": "immune",
+      "start": 27.02,
+      "end": 28.16,
+      "ipa": {
+        "uk": "ɪˈmjuːn",
+        "us": "ɪˈmjuːn"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "protected against a particular disease by particular substances in the blood; not affected or upset by a particular type of behaviour or emotion; not able to be punished or damaged by something",
+      "zh": "免疫的；不受影响的；免除的；豁免的"
+    },
+    {
+      "id": "17-017",
+      "word": "impact",
+      "start": 28.66,
+      "end": 29.95,
+      "ipa": {
+        "uk": "ˈɪmpækt",
+        "us": "ˈɪmpækt"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "the force or action of one object hitting another; a powerful effect that something, especially something new, has on a situation or person; to have an influence on something",
+      "zh": "冲击（力）；撞击（力）；（尤指新事物的）巨大影响；强大作用；（对…）产生影响"
+    },
+    {
+      "id": "17-018",
+      "word": "impact",
+      "start": 30.45,
+      "end": 31.66,
+      "ipa": {
+        "uk": "ɪmˈpækt",
+        "us": "ɪmˈpækt"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "the force or action of one object hitting another; a powerful effect that something, especially something new, has on a situation or person; to have an influence on something",
+      "zh": "冲击（力）；撞击（力）；（尤指新事物的）巨大影响；强大作用；（对…）产生影响"
+    },
+    {
+      "id": "17-019",
+      "word": "impair",
+      "start": 32.16,
+      "end": 33.24,
+      "ipa": {
+        "uk": "ɪmˈpeər",
+        "us": "ɪmˈper"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to spoil something or make it weaker so that it is less effective",
+      "zh": "损害；削弱"
+    },
+    {
+      "id": "17-020",
+      "word": "impart",
+      "start": 33.74,
+      "end": 35.01,
+      "ipa": {
+        "uk": "ɪmˈpɑːt",
+        "us": "ɪmˈpɑːrt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to communicate information to someone; to give something a particular feeling, quality, or taste",
+      "zh": "传授；告知；赋予；给予"
+    },
+    {
+      "id": "17-021",
+      "word": "impatient",
+      "start": 35.51,
+      "end": 36.88,
+      "ipa": {
+        "uk": "ɪmˈpeɪʃənt",
+        "us": "ɪmˈpeɪʃənt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "easily annoyed by someone's mistakes or because you have to wait; wanting something to happen as soon as possible",
+      "zh": "不耐烦的；无耐心的；切望的；焦急的"
+    },
+    {
+      "id": "17-022",
+      "word": "imperative",
+      "start": 37.38,
+      "end": 38.65,
+      "ipa": {
+        "uk": "ɪmˈperətɪv",
+        "us": "ɪmˈperət̬ɪv"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "extremely important or urgent; used to describe the form of a verb that is usually used for giving orders; the form of a verb that is usually used for giving orders",
+      "zh": "极重要的；紧急的；迫切的；祈使语气；祈使语气动词；极重要"
+    },
+    {
+      "id": "17-023",
+      "word": "imperial",
+      "start": 39.15,
+      "end": 40.69,
+      "ipa": {
+        "uk": "ɪmˈpɪəriəl",
+        "us": "ɪmˈpɪriəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "belonging or relating to an empire or the person or country that rules it; The imperial system of measurement uses units such as inches, miles, and pints.",
+      "zh": "帝国的；皇帝的；英制的"
+    },
+    {
+      "id": "17-024",
+      "word": "impetus",
+      "start": 41.19,
+      "end": 42.59,
+      "ipa": {
+        "uk": "ˈɪmpɪtəs",
+        "us": "ˈɪmpət̬əs"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "something that encourages a particular activity or makes that activity more energetic or effective",
+      "zh": "推动；促进；刺激"
+    },
+    {
+      "id": "17-025",
+      "word": "implement",
+      "start": 43.09,
+      "end": 44.3,
+      "ipa": {
+        "uk": "ˈɪmplɪment",
+        "us": "ˈɪmpləment"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to start using a plan or system; a tool that works by being moved by hand or by being pulled across a surface",
+      "zh": "实施；贯彻；工具；器具"
+    },
+    {
+      "id": "17-026",
+      "word": "implication",
+      "start": 44.8,
+      "end": 46.46,
+      "ipa": {
+        "uk": "ˌɪmplɪˈkeɪʃən",
+        "us": "ˌɪmpləˈkeɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an occasion when you seem to suggest something without saying it directly; the effect that an action or decision will have on something else in the future; an occasion when you suggest or show that someone is involved in a crime",
+      "zh": "含意；暗指；暗示；可能的影响；可能的后果；牵连"
+    },
+    {
+      "id": "17-027",
+      "word": "implicit",
+      "start": 46.96,
+      "end": 48.44,
+      "ipa": {
+        "uk": "ɪmˈplɪsɪt",
+        "us": "ɪmˈplɪsɪt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "suggested but not communicated directly; complete and without any doubts",
+      "zh": "不明言的；含蓄的；无疑问的；无保留的"
+    },
+    {
+      "id": "17-028",
+      "word": "imply",
+      "start": 48.94,
+      "end": 50.08,
+      "ipa": {
+        "uk": "ɪmˈplaɪ",
+        "us": "ɪmˈplaɪ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to communicate an idea or feeling without saying it directly; used to show that the name, explanation, etc. of something tells you something else about it; to involve something or make it necessary",
+      "zh": "暗指；暗示；必然包含；使成为必需"
+    },
+    {
+      "id": "17-029",
+      "word": "impose",
+      "start": 50.58,
+      "end": 51.76,
+      "ipa": {
+        "uk": "ɪmˈpəʊz",
+        "us": "ɪmˈpoʊz"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to officially force a rule, tax, punishment, etc. to be obeyed or received; to force someone to accept something, especially a belief or way of living; to expect someone to do something for you or spend time with you when they do not want to or when it is not convenient for them",
+      "zh": "推行；强制实行；把（尤指信仰或生活方式）强加于；勉强；打扰；麻烦"
+    },
+    {
+      "id": "17-030",
+      "word": "impulse",
+      "start": 52.26,
+      "end": 53.65,
+      "ipa": {
+        "uk": "ˈɪmpʌls",
+        "us": "ˈɪmpʌls"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a sudden strong wish to do something; because you suddenly want to, although you haven't planned to; a short electrical, radio, or light signal that carries information or instructions between the parts of a system",
+      "zh": "冲动；突然的强烈欲望；脉冲"
+    },
+    {
+      "id": "17-031",
+      "word": "impulsive",
+      "start": 54.15,
+      "end": 55.54,
+      "ipa": {
+        "uk": "ɪmˈpʌlsɪv",
+        "us": "ɪmˈpʌlsɪv"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "showing behaviour in which you do things suddenly without any planning and without considering the effects they may have",
+      "zh": "冲动的"
+    },
+    {
+      "id": "17-032",
+      "word": "inaugurate",
+      "start": 56.04,
+      "end": 57.48,
+      "ipa": {
+        "uk": "ɪˈnɔːɡjəreɪt",
+        "us": "ɪˈnɑːɡjəreɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to put someone into an official position with a ceremony; to put something into use or action officially; to mark the beginning of a new period, style, or activity",
+      "zh": "使正式就职；为…举行就职典礼；（正式）启用；启动；开创（新时代）；开始（新风尚或新活动）"
+    },
+    {
+      "id": "17-033",
+      "word": "incentive",
+      "start": 57.98,
+      "end": 59.47,
+      "ipa": {
+        "uk": "ɪnˈsentɪv",
+        "us": "ɪnˈsent̬ɪv"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "something that encourages a person to do something",
+      "zh": "激励；刺激；鼓励"
+    },
+    {
+      "id": "17-034",
+      "word": "incident",
+      "start": 59.97,
+      "end": 61.38,
+      "ipa": {
+        "uk": "ˈɪnsɪdənt",
+        "us": "ˈɪnsɪdənt"
+      },
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "en": "an event that is either unpleasant or unusual; with nothing unpleasant or unusual happening; touching or hitting the surface of something",
+      "zh": "（不愉快或不寻常的）事件；入射的"
+    },
+    {
+      "id": "17-035",
+      "word": "incident",
+      "start": 61.88,
+      "end": 63.35,
+      "ipa": {
+        "uk": "ˈɪnsɪdənt",
+        "us": "ˈɪnsɪdənt"
+      },
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "en": "an event that is either unpleasant or unusual; with nothing unpleasant or unusual happening; touching or hitting the surface of something",
+      "zh": "（不愉快或不寻常的）事件；入射的"
+    },
+    {
+      "id": "17-036",
+      "word": "incidentally",
+      "start": 63.85,
+      "end": 65.28,
+      "ipa": {
+        "uk": "ˌɪnsɪˈdentəli",
+        "us": "ˌɪnsɪˈdent̬əli"
+      },
+      "pos": [
+        "adverb"
+      ],
+      "en": "used before saying something that is not as important as the main subject of conversation, but is connected to it in some way; used when mentioning a subject that has not been discussed before, often making it seem less important than it really is",
+      "zh": "附带地；伴随地；顺便说一句"
+    },
+    {
+      "id": "17-037",
+      "word": "incline",
+      "start": 65.78,
+      "end": 67.25,
+      "ipa": {
+        "uk": "ɪnˈklaɪn",
+        "us": "ɪnˈklaɪn"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to (make someone) feel something or want to do something; to (cause to) slope at a particular angle; to bend your head slightly forward and down",
+      "zh": "（使）倾向于；（使）倾斜；斜坡；斜面"
+    },
+    {
+      "id": "17-038",
+      "word": "incline",
+      "start": 67.75,
+      "end": 68.96,
+      "ipa": {
+        "uk": "ˈɪnklaɪn",
+        "us": "ˈɪnklaɪn"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to (make someone) feel something or want to do something; to (cause to) slope at a particular angle; to bend your head slightly forward and down",
+      "zh": "（使）倾向于；（使）倾斜；斜坡；斜面"
+    },
+    {
+      "id": "17-039",
+      "word": "inclusive",
+      "start": 69.46,
+      "end": 70.98,
+      "ipa": {
+        "uk": "ɪnˈkluːsɪv",
+        "us": "ɪnˈkluːsɪv"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "An inclusive price or amount includes everything.; including the first and last date or number stated; An inclusive group or organization tries to include many different types of people and treat them all fairly and equally.",
+      "zh": "（价格或数量）包括一切的；包括首尾两天（或两个数字）的；（团体或组织）可以包容各种人的"
+    },
+    {
+      "id": "17-040",
+      "word": "incorporate",
+      "start": 71.48,
+      "end": 73.03,
+      "ipa": {
+        "uk": "ɪnˈkɔːpəreɪt",
+        "us": "ɪnˈkɔːrpɚeɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to include something as part of something larger",
+      "zh": "包含；将…包括在内"
+    },
+    {
+      "id": "17-041",
+      "word": "incredible",
+      "start": 73.53,
+      "end": 74.8,
+      "ipa": {
+        "uk": "ɪnˈkredəbəl",
+        "us": "ɪnˈkredəbəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "impossible, or very difficult, to believe; extremely good",
+      "zh": "难以置信的；极好的"
+    },
+    {
+      "id": "17-042",
+      "word": "incur",
+      "start": 75.3,
+      "end": 76.47,
+      "ipa": {
+        "uk": "ɪnˈkɜːr",
+        "us": "ɪnˈkɝː"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to experience something, usually something unpleasant, as a result of actions you have taken",
+      "zh": "招致；遭受"
+    },
+    {
+      "id": "17-043",
+      "word": "indefinite",
+      "start": 76.97,
+      "end": 78.4,
+      "ipa": {
+        "uk": "ɪnˈdefɪnət",
+        "us": "ɪnˈdefənət"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "not exact, not clear, or without clear limits",
+      "zh": "不确定的；不清楚的；无限期的"
+    },
+    {
+      "id": "17-044",
+      "word": "independence",
+      "start": 78.9,
+      "end": 80.67,
+      "ipa": {
+        "uk": "ˌɪndɪˈpendəns",
+        "us": "ˌɪndɪˈpendəns"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "freedom from being governed or ruled by another country; the ability to live your life without being helped or influenced by other people",
+      "zh": "（国家的）独立；自主；自立；独立"
+    },
+    {
+      "id": "17-045",
+      "word": "indication",
+      "start": 81.17,
+      "end": 82.52,
+      "ipa": {
+        "uk": "ˌɪndɪˈkeɪʃən",
+        "us": "ˌɪndəˈkeɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a sign that something exists, is true, or is likely to happen; a suitable action that is suggested by something",
+      "zh": "标示；表明；显示；暗示；建议；必要行为"
+    },
+    {
+      "id": "17-046",
+      "word": "indicative",
+      "start": 83.02,
+      "end": 84.5,
+      "ipa": {
+        "uk": "ɪnˈdɪkətɪv",
+        "us": "ɪnˈdɪkət̬ɪv"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "being or relating to a sign that something exists, is true, or is likely to happen; the mood (= form) of the verb used in ordinary statements and questions",
+      "zh": "标示的；表明的；陈述语气"
+    },
+    {
+      "id": "17-047",
+      "word": "indifferent",
+      "start": 85.0,
+      "end": 86.38,
+      "ipa": {
+        "uk": "ɪnˈdɪfərənt",
+        "us": "ɪnˈdɪfɚənt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "not thinking about or interested in someone or something; not good, but not very bad",
+      "zh": "不感兴趣；不关心；冷淡；中等的；一般的"
+    },
+    {
+      "id": "17-048",
+      "word": "indignant",
+      "start": 86.88,
+      "end": 88.08,
+      "ipa": {
+        "uk": "ɪnˈdɪɡnənt",
+        "us": "ɪnˈdɪɡnənt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "angry because of something that is wrong or not fair",
+      "zh": "愤怒的；愤慨的"
+    },
+    {
+      "id": "17-049",
+      "word": "indignation",
+      "start": 88.58,
+      "end": 90.14,
+      "ipa": {
+        "uk": "ˌɪndɪɡˈneɪʃən",
+        "us": "ˌɪndɪɡˈneɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "anger about a situation that you think is wrong or not fair",
+      "zh": "（由错误或不公正的事激起的）愤怒；愤慨"
+    },
+    {
+      "id": "17-050",
+      "word": "indispensable",
+      "start": 90.64,
+      "end": 92.27,
+      "ipa": {
+        "uk": "ˌɪndɪˈspensəbəl",
+        "us": "ˌɪndɪˈspensəbəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "Something or someone that is indispensable is so good or important that you could not manage without it, him, or her.",
+      "zh": "必不可少的；必需的"
+    },
+    {
+      "id": "17-051",
+      "word": "individual",
+      "start": 92.77,
+      "end": 94.05,
+      "ipa": {
+        "uk": "ˌɪndɪˈvɪdʒuəl",
+        "us": "ˌɪndəˈvɪdʒuəl"
+      },
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "en": "a single person or thing, especially when compared to the group or set to which they belong; a person who thinks or behaves in their own original way; existing and considered separately from the other things or people in a group",
+      "zh": "个人；个体；（思想或行为）与众不同的人；有个性的人；个体的；个人的"
+    },
+    {
+      "id": "17-052",
+      "word": "induce",
+      "start": 94.55,
+      "end": 95.82,
+      "ipa": {
+        "uk": "ɪnˈdjuːs",
+        "us": "ɪnˈduːs"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to persuade someone to do something; to cause something to happen; to use a drug to make a pregnant woman start giving birth",
+      "zh": "诱使；劝说；导致；催生；引产"
+    },
+    {
+      "id": "17-053",
+      "word": "indulge",
+      "start": 96.32,
+      "end": 97.6,
+      "ipa": {
+        "uk": "ɪnˈdʌldʒ",
+        "us": "ɪnˈdʌldʒ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to allow yourself or another person to have something enjoyable, especially more than is good for you; to give someone anything they want and not to mind if they behave badly",
+      "zh": "（使）沉溺于；（尤指）放纵；纵容"
+    },
+    {
+      "id": "17-054",
+      "word": "industrial",
+      "start": 98.1,
+      "end": 99.41,
+      "ipa": {
+        "uk": "ɪnˈdʌstriəl",
+        "us": "ɪnˈdʌstriəl"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "in or related to industry, or having a lot of industry and factories, etc.; a company whose main business is producing goods; shares in industrial companies",
+      "zh": "工业的；产业的；工业公司"
+    },
+    {
+      "id": "17-055",
+      "word": "inertia",
+      "start": 99.91,
+      "end": 101.28,
+      "ipa": {
+        "uk": "ɪˈnɜːʃə",
+        "us": "ˌɪnˈɝːʃə"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "lack of activity or interest, or unwillingness to make an effort to do anything; the physical force that keeps something in the same position or moving in the same direction",
+      "zh": "缺乏活力；惰性；惯性"
+    },
+    {
+      "id": "17-056",
+      "word": "inevitable",
+      "start": 101.78,
+      "end": 103.24,
+      "ipa": {
+        "uk": "ɪˈnevɪtəbəl",
+        "us": "ˌɪnˈevət̬əbəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "certain to happen and unable to be avoided or prevented; something that is certain to happen and cannot be prevented",
+      "zh": "不可避免的；必然发生的；不可避免的情况；逃避不了的事实"
+    },
+    {
+      "id": "17-057",
+      "word": "infant",
+      "start": 103.74,
+      "end": 104.92,
+      "ipa": {
+        "uk": "ˈɪnfənt",
+        "us": "ˈɪnfənt"
+      },
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "en": "a baby or a very young child; a student at an infant school; → infant school",
+      "zh": "婴儿；幼儿学校的学生；学前班的；幼儿的"
+    },
+    {
+      "id": "17-058",
+      "word": "infectious",
+      "start": 105.42,
+      "end": 106.99,
+      "ipa": {
+        "uk": "ɪnˈfekʃəs",
+        "us": "ɪnˈfekʃəs"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "(of a disease) able to be passed from one person, animal, or plant to another; able to pass a disease from one person, animal, or plant to another; Something that is infectious has an effect on everyone who is present and makes them want to join in.",
+      "zh": "（疾病）传染性的；（人或动植物）传染的；具传染性的；有感染力的；有影响力的"
+    },
+    {
+      "id": "17-059",
+      "word": "inferior",
+      "start": 107.49,
+      "end": 108.72,
+      "ipa": {
+        "uk": "ɪnˈfɪəriər",
+        "us": "ɪnˈfɪriɚ"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "not good, or not as good as someone or something else; lower, or of lower rank; of the lower surface of a body part",
+      "zh": "差的；比…不如的；低级别的；下级的；（在身体）下面的；下位的"
+    },
+    {
+      "id": "17-060",
+      "word": "inferiority",
+      "start": 109.22,
+      "end": 111.08,
+      "ipa": {
+        "uk": "ɪnˌfɪəriˈɒrəti",
+        "us": "ɪnˌfɪriˈɔːrət̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the state of not being good, or not as good as someone or something else",
+      "zh": "下等；劣等；劣势"
+    },
+    {
+      "id": "17-061",
+      "word": "infinite",
+      "start": 111.58,
+      "end": 112.83,
+      "ipa": {
+        "uk": "ˈɪnfɪnət",
+        "us": "ˈɪnfənət"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "without limits; extremely large or great; God",
+      "zh": "无限的；无边的；极大的；上帝（同 God）"
+    },
+    {
+      "id": "17-062",
+      "word": "inflict",
+      "start": 113.33,
+      "end": 114.5,
+      "ipa": {
+        "uk": "ɪnˈflɪkt",
+        "us": "ɪnˈflɪkt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to force someone to experience something very unpleasant",
+      "zh": "使遭受；使承受"
+    },
+    {
+      "id": "17-063",
+      "word": "ingenious",
+      "start": 115.0,
+      "end": 116.47,
+      "ipa": {
+        "uk": "ɪnˈdʒiːniəs",
+        "us": "ɪnˈdʒiːniəs"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "(of a person) very intelligent and skilful, or (of a thing) skilfully made or planned and involving new ideas and methods",
+      "zh": "（人）灵巧的；（物品等）制作精巧的；（方法等）巧妙的"
+    },
+    {
+      "id": "17-064",
+      "word": "ingredient",
+      "start": 116.97,
+      "end": 118.37,
+      "ipa": {
+        "uk": "ɪnˈɡriːdiənt",
+        "us": "ɪnˈɡriːdiənt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a food that is used with other foods in the preparation of a particular dish; one of the parts of something successful",
+      "zh": "（食品的）成分；原料；（成功的）要素；因素"
+    },
+    {
+      "id": "17-065",
+      "word": "inhabit",
+      "start": 118.87,
+      "end": 119.97,
+      "ipa": {
+        "uk": "ɪnˈhæbɪt",
+        "us": "ɪnˈhæbɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to live in a place",
+      "zh": "居住于"
+    },
+    {
+      "id": "17-066",
+      "word": "inhabitant",
+      "start": 120.47,
+      "end": 121.98,
+      "ipa": {
+        "uk": "ɪnˈhæbɪtənt",
+        "us": "ɪnˈhæbɪtənt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a person or animal that lives in a particular place",
+      "zh": "（某地的）居民；栖居动物"
+    },
+    {
+      "id": "17-067",
+      "word": "inherent",
+      "start": 122.48,
+      "end": 123.78,
+      "ipa": {
+        "uk": "ɪnˈherənt",
+        "us": "ɪnˈhɪrənt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "existing as a natural or basic part of something",
+      "zh": "内在的；固有的；生来就有的"
+    },
+    {
+      "id": "17-068",
+      "word": "inherit",
+      "start": 124.28,
+      "end": 125.65,
+      "ipa": {
+        "uk": "ɪnˈherɪt",
+        "us": "ɪnˈherɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to receive money, a house, etc. from someone after they have died; to be born with the same physical or mental characteristics as one of your parents or grandparents; to begin to have responsibility for a problem or situation that previously existed or belonged to another person",
+      "zh": "继承；经遗传而得；接手；承担（遗留的问题等）"
+    }
+  ],
+  "retired": []
+}

@@ -1,0 +1,742 @@
+{
+  "lesson": 3,
+  "title": "Lesson 03",
+  "audio": "lesson03.mp3",
+  "duration": 88.14,
+  "words": [
+    {
+      "id": "03-001",
+      "word": "apt",
+      "start": 0.0,
+      "end": 1.12,
+      "ipa": {
+        "uk": "æpt",
+        "us": "æpt"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "suitable or right for a particular situation; to be likely to do something or to often do something; having a natural ability or skill",
+      "zh": "适当的；恰当的；合适的；天资聪明的；有天赋的；聪明的"
+    },
+    {
+      "id": "03-002",
+      "word": "arbitrary",
+      "start": 1.62,
+      "end": 3.15,
+      "ipa": {
+        "uk": "ˈɑːbɪtrəri",
+        "us": "ˈɑːrbətreri"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "based on chance rather than being planned or based on reason; using unlimited personal power without considering other people's rights or wishes",
+      "zh": "任意的；随机的；随心所欲的；专断的；武断的；霸道的"
+    },
+    {
+      "id": "03-003",
+      "word": "arc",
+      "start": 3.65,
+      "end": 4.8,
+      "ipa": {
+        "uk": "ɑːk",
+        "us": "ɑːrk"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "the shape of part of a circle, or other curved line; a powerful flow of electricity that goes across a space between two points; a complete story or the story of one character, especially one that is part of a larger story in a film, book, or television series",
+      "zh": "弧；弧状；弧线；弧形；电弧；弧光"
+    },
+    {
+      "id": "03-004",
+      "word": "arena",
+      "start": 5.3,
+      "end": 6.55,
+      "ipa": {
+        "uk": "əˈriːnə",
+        "us": "əˈriːnə"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a large, flat area surrounded by seats used for sports or entertainment; an activity that involves argument and discussion",
+      "zh": "（体育比赛或表演用的）场地；竞技场；剧场；活动场所；斗争场所；竞争舞台"
+    },
+    {
+      "id": "03-005",
+      "word": "argue",
+      "start": 7.05,
+      "end": 8.2,
+      "ipa": {
+        "uk": "ˈɑːɡjuː",
+        "us": "ˈɑːrɡjuː"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to speak angrily to someone, telling that person that you disagree with them; to give the reasons for your opinion, idea, belief, etc.; to show that something is true or exists",
+      "zh": "争论；争吵；争辩；论证；说理；辩论"
+    },
+    {
+      "id": "03-006",
+      "word": "armor",
+      "start": 8.7,
+      "end": 9.93,
+      "ipa": {
+        "uk": "ˈɑːmər",
+        "us": "ˈɑːrmɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "strong covering that protects something, especially the body; military vehicles that are covered in strong metal to protect them from attack",
+      "zh": "盔甲；（尤指护身的）铠甲；装甲车辆；装甲部队"
+    },
+    {
+      "id": "03-007",
+      "word": "arouse",
+      "start": 10.43,
+      "end": 12.03,
+      "ipa": {
+        "uk": "əˈraʊz",
+        "us": "əˈraʊz"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to cause someone to have a particular feeling; to cause someone to feel sexual excitement",
+      "zh": "引起；唤起；激起；激起…的性欲"
+    },
+    {
+      "id": "03-008",
+      "word": "arrange",
+      "start": 12.53,
+      "end": 13.82,
+      "ipa": {
+        "uk": "əˈreɪndʒ",
+        "us": "əˈreɪndʒ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to plan, prepare for, or organize something; to put a group of objects in a particular order; to make changes to a piece of music so that it can be played in a different way, for example by a particular instrument",
+      "zh": "安排；准备；筹划；整理；使有条理；排列"
+    },
+    {
+      "id": "03-009",
+      "word": "arrangement",
+      "start": 14.32,
+      "end": 16.04,
+      "ipa": {
+        "uk": "əˈreɪndʒmənt",
+        "us": "əˈreɪndʒmənt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a plan for how something will happen; an agreement between two people or groups about how something happens or will happen; a group of objects that have been put in a particular order or position",
+      "zh": "安排；筹划；准备（工作）；商定；约定；排列"
+    },
+    {
+      "id": "03-010",
+      "word": "array",
+      "start": 16.54,
+      "end": 17.79,
+      "ipa": {
+        "uk": "əˈreɪ",
+        "us": "əˈreɪ"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a large group of things or people, especially one that is attractive or causes admiration or has been positioned in a particular way; to arrange a group of things in a particular way; to arrange a group of soldiers in a position for fighting",
+      "zh": "（尤指非常有吸引力、令人赞赏并常以特定的方式排列的）一系列；一批；大量；大群；布置；排列"
+    },
+    {
+      "id": "03-011",
+      "word": "arrest",
+      "start": 18.29,
+      "end": 19.57,
+      "ipa": {
+        "uk": "əˈrest",
+        "us": "əˈrest"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "If the police arrest someone, they take them away to ask them about a crime that they might have committed.; to stop or interrupt the development of something; to attract or catch someone's attention",
+      "zh": "逮捕；拘捕；阻止；抑制；引起（某人的注意）"
+    },
+    {
+      "id": "03-012",
+      "word": "arrogant",
+      "start": 20.07,
+      "end": 21.31,
+      "ipa": {
+        "uk": "ˈærəɡənt",
+        "us": "ˈerəɡənt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "unpleasantly proud and behaving as if you are more important than, or know more than, other people",
+      "zh": "傲慢的；狂妄自大的；趾高气扬的"
+    },
+    {
+      "id": "03-013",
+      "word": "artery",
+      "start": 21.81,
+      "end": 22.88,
+      "ipa": {
+        "uk": "ˈɑːtəri",
+        "us": "ˈɑːrt̬ɚi"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "one of the thick tubes that carry blood from the heart to other parts of the body; an important road or railway line",
+      "zh": "动脉；要道；干道；干线"
+    },
+    {
+      "id": "03-014",
+      "word": "articulate",
+      "start": 23.38,
+      "end": 24.76,
+      "ipa": {
+        "uk": "ɑːˈtɪkjələt",
+        "us": "ɑːrˈtɪkjələt"
+      },
+      "pos": [
+        "adjective",
+        "verb"
+      ],
+      "en": "able to express thoughts and feelings easily and clearly, or showing this quality; to express in words; to pronounce",
+      "zh": "能表达清楚的；善于表达的；口齿伶俐的；有口才的；清楚地表达；清晰地吐字"
+    },
+    {
+      "id": "03-015",
+      "word": "articulate",
+      "start": 25.26,
+      "end": 26.75,
+      "ipa": {
+        "uk": "ɑːˈtɪkjəleɪt",
+        "us": "ɑːrˈtɪkjəleɪt"
+      },
+      "pos": [
+        "adjective",
+        "verb"
+      ],
+      "en": "able to express thoughts and feelings easily and clearly, or showing this quality; to express in words; to pronounce",
+      "zh": "能表达清楚的；善于表达的；口齿伶俐的；有口才的；清楚地表达；清晰地吐字"
+    },
+    {
+      "id": "03-016",
+      "word": "artificial",
+      "start": 27.25,
+      "end": 28.55,
+      "ipa": {
+        "uk": "ˌɑːtɪˈfɪʃəl",
+        "us": "ˌɑːrt̬əˈfɪʃəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "made by people, often as a copy of something natural; not sincere",
+      "zh": "人造的；人工的；仿造的；虚假的；不真诚的；矫揉造作的"
+    },
+    {
+      "id": "03-017",
+      "word": "artillery",
+      "start": 29.05,
+      "end": 30.21,
+      "ipa": {
+        "uk": "ɑːˈtɪləri",
+        "us": "ɑːrˈtɪlɚi"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "very large guns that are moved on wheels or metal tracks, or the part of the army that uses these",
+      "zh": "炮；大炮；炮兵（部队）"
+    },
+    {
+      "id": "03-018",
+      "word": "ascend",
+      "start": 30.71,
+      "end": 32.16,
+      "ipa": {
+        "uk": "əˈsend",
+        "us": "əˈsend"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to move up or climb something; to rise to a position of higher rank",
+      "zh": "上升；攀登；登上；登上高的职位；升级；晋级"
+    },
+    {
+      "id": "03-019",
+      "word": "ascertain",
+      "start": 32.66,
+      "end": 34.02,
+      "ipa": {
+        "uk": "ˌæsəˈteɪn",
+        "us": "ˌæsɚˈteɪn"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to discover something; to make certain of something",
+      "zh": "弄清；确定；查明；确信"
+    },
+    {
+      "id": "03-020",
+      "word": "ascribe",
+      "start": 34.52,
+      "end": 35.46,
+      "ipa": {
+        "uk": "əˈskraɪb",
+        "us": "əˈskraɪb"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to believe or say that something is caused by something else; to believe or claim that something was said, written, or created by a particular person; to believe that a particular quality or feature belongs to or is typical of someone or something",
+      "zh": "把…归因于；认为…是由于；把…归属于；认为是…所说（或写、创作等）；认为…具有（某种特点）"
+    },
+    {
+      "id": "03-021",
+      "word": "aspect",
+      "start": 35.96,
+      "end": 37.1,
+      "ipa": {
+        "uk": "ˈæspekt",
+        "us": "ˈæspekt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "one part of a situation, problem, subject, etc.; the direction in which a building, window, room, or sloping field faces, or the view that can be seen because of this direction; the appearance of a place, or the expression on a person's face",
+      "zh": "方面；层面；朝向；方位；朝着某个方向的一面；外表"
+    },
+    {
+      "id": "03-022",
+      "word": "aspiration",
+      "start": 37.6,
+      "end": 39.1,
+      "ipa": {
+        "uk": "ˌæspɪˈreɪʃən",
+        "us": "ˌæspəˈreɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "something that you hope to achieve; the noise that is made when air escapes after a plosive consonant sound",
+      "zh": "志向；抱负；渴望达到的目标；送气；送气音"
+    },
+    {
+      "id": "03-023",
+      "word": "assassination",
+      "start": 39.6,
+      "end": 41.29,
+      "ipa": {
+        "uk": "əˌsæsɪˈneɪʃən",
+        "us": "əˌsæsəˈneɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the murder of someone famous or important",
+      "zh": "暗杀（名人或重要人物）"
+    },
+    {
+      "id": "03-024",
+      "word": "assault",
+      "start": 41.79,
+      "end": 43.04,
+      "ipa": {
+        "uk": "əˈsɒlt",
+        "us": "əˈsɑːlt"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a violent attack; a determined or serious attempt to do something difficult; a threat to injure someone followed by a violent attack on them",
+      "zh": "殴打；袭击；攻击；攻关；攻坚；硬仗"
+    },
+    {
+      "id": "03-025",
+      "word": "assemble",
+      "start": 43.54,
+      "end": 45.27,
+      "ipa": {
+        "uk": "əˈsembəl",
+        "us": "əˈsembəl"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to come together in a single place or bring parts together in a single group; to make something by joining separate parts",
+      "zh": "集合；聚集；收集；组装；装配"
+    },
+    {
+      "id": "03-026",
+      "word": "assert",
+      "start": 45.77,
+      "end": 47.03,
+      "ipa": {
+        "uk": "əˈsɜːt",
+        "us": "əˈsɝːt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to behave in a way that expresses your confidence, importance, or power and earns you respect from others; to say that something is certainly true; to do something to show that you have power",
+      "zh": "坚持自己的主张；表现坚定；断言；肯定地说；主张；维护"
+    },
+    {
+      "id": "03-027",
+      "word": "assertive",
+      "start": 47.53,
+      "end": 49.02,
+      "ipa": {
+        "uk": "əˈsɜːtɪv",
+        "us": "əˈsɝːt̬ɪv"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "Someone who is assertive behaves confidently and is not frightened to say what they want or believe.",
+      "zh": "坚定自信的；果敢的"
+    },
+    {
+      "id": "03-028",
+      "word": "assess",
+      "start": 49.52,
+      "end": 50.74,
+      "ipa": {
+        "uk": "əˈses",
+        "us": "əˈses"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to judge or decide the amount, value, quality, or importance of something",
+      "zh": "评价；评定；对…估价"
+    },
+    {
+      "id": "03-029",
+      "word": "asset",
+      "start": 51.24,
+      "end": 52.26,
+      "ipa": {
+        "uk": "ˈæset",
+        "us": "ˈæset"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a useful or valuable quality, skill, or person; something valuable belonging to a person or organization that can be used for the payment of debts",
+      "zh": "优点；长处；有用的人；资产；财产"
+    },
+    {
+      "id": "03-030",
+      "word": "assign",
+      "start": 52.76,
+      "end": 53.98,
+      "ipa": {
+        "uk": "əˈsaɪn",
+        "us": "əˈsaɪn"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to give a particular job or piece of work to someone; If you assign a time for a job or activity, you decide it will be done during that time.; If you assign a characteristic or value to something, you say that it has it.",
+      "zh": "分配；分派；指派；定出；确定（时间或期限）；把…归属（于）"
+    },
+    {
+      "id": "03-031",
+      "word": "assignment",
+      "start": 54.48,
+      "end": 56.0,
+      "ipa": {
+        "uk": "əˈsaɪnmənt",
+        "us": "əˈsaɪnmənt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a piece of work given to someone, typically as part of their studies or job; a job that someone is sent somewhere to do; Someone who is on assignment is doing a particular job or piece of work, usually in a particular place where they have been sent for a period of time",
+      "zh": "（尤指学习或工作方面的）任务；作业；（被派遣出去做的）工作"
+    },
+    {
+      "id": "03-032",
+      "word": "assimilate",
+      "start": 56.5,
+      "end": 57.78,
+      "ipa": {
+        "uk": "əˈsɪmɪleɪt",
+        "us": "əˈsɪməleɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to become part of a group, country, society, etc., or to make someone or something become part of a group, country, society, etc.; to understand and remember new information and make it part of your basic knowledge so that you can use it as your own; to absorb food or a substance into the tissue of a living organism",
+      "zh": "加入；融入；（使）同化；吸收（信息等）；学习(知识等）；吸收（营养等）"
+    },
+    {
+      "id": "03-033",
+      "word": "assimilation",
+      "start": 58.28,
+      "end": 59.94,
+      "ipa": {
+        "uk": "əˌsɪmɪˈleɪʃən",
+        "us": "əˌsɪməˈleɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the process of becoming a part, or making someone become a part, of a group, country, society, etc.; the process of absorbing food into the tissue of a living organism; the fact of a speech sound being influenced by the sound that comes before or after it",
+      "zh": "加入；融入；同化；吸收；语音同化（指某音因为其前或其后的另一个音而发生变化）"
+    },
+    {
+      "id": "03-034",
+      "word": "assistance",
+      "start": 60.44,
+      "end": 61.92,
+      "ipa": {
+        "uk": "əˈsɪstəns",
+        "us": "əˈsɪstəns"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "help; to help someone",
+      "zh": "帮助；协助；援助"
+    },
+    {
+      "id": "03-035",
+      "word": "associate",
+      "start": 62.42,
+      "end": 63.9,
+      "ipa": {
+        "uk": "əˈsəʊsieɪt",
+        "us": "əˈsoʊʃieɪt"
+      },
+      "pos": [
+        "verb",
+        "noun",
+        "adjective"
+      ],
+      "en": "to connect someone or something in your mind with someone or something else; someone who is closely connected to another person as a companion, friend, or business partner; someone who holds an associate's degree",
+      "zh": "将…（与…）联系起来；把…联系在一起；朋友；同事；（生意）伙伴；副学士"
+    },
+    {
+      "id": "03-036",
+      "word": "associate",
+      "start": 64.4,
+      "end": 66.14,
+      "ipa": {
+        "uk": "əˈsəʊʃiət",
+        "us": "əˈsoʊʃiət"
+      },
+      "pos": [
+        "verb",
+        "noun",
+        "adjective"
+      ],
+      "en": "to connect someone or something in your mind with someone or something else; someone who is closely connected to another person as a companion, friend, or business partner; someone who holds an associate's degree",
+      "zh": "将…（与…）联系起来；把…联系在一起；朋友；同事；（生意）伙伴；副学士"
+    },
+    {
+      "id": "03-037",
+      "word": "association",
+      "start": 66.64,
+      "end": 68.34,
+      "ipa": {
+        "uk": "əˌsəʊsiˈeɪʃən",
+        "us": "əˌsoʊsiˈeɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a group of people who work together in a single organization for a particular purpose; the fact of being involved with or connected to someone or something; a feeling or thought that relates to someone or something",
+      "zh": "协会；社团；联盟；联系；关系；关联"
+    },
+    {
+      "id": "03-038",
+      "word": "assume",
+      "start": 68.84,
+      "end": 70.32,
+      "ipa": {
+        "uk": "əˈsjuːm",
+        "us": "əˈsuːm"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to accept something to be true without question or proof; to pretend to have a different name or be someone you are not, or to express a feeling falsely; to take or begin to have responsibility or control, sometimes without the right to do so, or to begin to have a characteristic",
+      "zh": "假定；假设；臆断；想当然地认为；冒充；冒称"
+    },
+    {
+      "id": "03-039",
+      "word": "assumption",
+      "start": 70.82,
+      "end": 72.39,
+      "ipa": {
+        "uk": "əˈsʌmpʃən",
+        "us": "əˈsʌmpʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "something that you accept as true without question or proof; the act of taking a position of power, responsibility, etc.",
+      "zh": "假定；假设；臆断"
+    },
+    {
+      "id": "03-040",
+      "word": "assurance",
+      "start": 72.89,
+      "end": 74.15,
+      "ipa": {
+        "uk": "əˈʃɔːrəns",
+        "us": "əˈʃʊrəns"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a promise; confidence; a type of insurance against events that will certainly happen, such as death, not those that may happen, such as illness, fire, or having your property stolen",
+      "zh": "保证；自信；把握；（人寿）保险"
+    },
+    {
+      "id": "03-041",
+      "word": "assure",
+      "start": 74.65,
+      "end": 75.76,
+      "ipa": {
+        "uk": "əˈʃɔːr",
+        "us": "əˈʃʊr"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to tell someone confidently that something is true, especially so that they do not worry; to cause something to be certain; (of an organization) to promise to pay an amount of money to a person or their family if that person becomes ill, gets injured, or dies, in return for small regular payments",
+      "zh": "（尤指为消除其忧虑而）确定地对…说；向…保证；使确信；让…放心；确保；保障"
+    },
+    {
+      "id": "03-042",
+      "word": "athlete",
+      "start": 76.26,
+      "end": 77.53,
+      "ipa": {
+        "uk": "ˈæθliːt",
+        "us": "ˈæθliːt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a person who is very good at sports or physical exercise, especially one who competes in organized events",
+      "zh": "（尤指参加有组织的赛事的）运动员；健儿；擅长运动的人"
+    },
+    {
+      "id": "03-043",
+      "word": "atlas",
+      "start": 78.03,
+      "end": 79.3,
+      "ipa": {
+        "uk": "ˈætləs",
+        "us": "ˈætləs"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a book containing maps; a book containing maps showing where particular things are made, found, etc.; the first vertebra (= bone) of the spine, that supports the skull",
+      "zh": "地图集；地图册；图表册；寰椎；第一颈椎"
+    },
+    {
+      "id": "03-044",
+      "word": "atmosphere",
+      "start": 79.8,
+      "end": 81.09,
+      "ipa": {
+        "uk": "ˈætməsfɪər",
+        "us": "ˈætməsfɪr"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the mixture of gases around the earth; a mixture of gases that surrounds any planet; the air that you breathe in a place",
+      "zh": "（包围地球的）大气；大气层；大气圈；（包围天体的）气体；（特定场所的）空气"
+    },
+    {
+      "id": "03-045",
+      "word": "attach",
+      "start": 81.59,
+      "end": 82.75,
+      "ipa": {
+        "uk": "əˈtætʃ",
+        "us": "əˈtætʃ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to fasten, join, or connect something; to join a file such as a document, picture, or computer program, to an email; to officially take someone's money or the things that they own, or to arrest someone, usually because that person has failed to pay money that is owed",
+      "zh": "系；绑；连接；使附着；附上；固定"
+    },
+    {
+      "id": "03-046",
+      "word": "attack",
+      "start": 83.25,
+      "end": 84.52,
+      "ipa": {
+        "uk": "əˈtæk",
+        "us": "əˈtæk"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to try to hurt or defeat using violence; to criticize someone strongly; If something, such as a disease or a chemical, attacks something, it damages it.",
+      "zh": "袭击；殴打；攻击；进攻；抨击；责难"
+    },
+    {
+      "id": "03-047",
+      "word": "attain",
+      "start": 85.02,
+      "end": 86.4,
+      "ipa": {
+        "uk": "əˈteɪn",
+        "us": "əˈteɪn"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to reach or succeed in getting something",
+      "zh": "实现；获得；赢得"
+    },
+    {
+      "id": "03-048",
+      "word": "attempt",
+      "start": 86.9,
+      "end": 88.14,
+      "ipa": {
+        "uk": "əˈtempt",
+        "us": "əˈtempt"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to try to do something, especially something difficult; the act of trying to do something, especially something difficult; an act of trying to kill someone",
+      "zh": "（尤指为完成难事而进行）努力；尝试；（尤指为完成难事而进行的）努力；（足球比赛中的）射门"
+    }
+  ],
+  "retired": []
+}

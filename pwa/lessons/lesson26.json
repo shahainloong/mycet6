@@ -1,0 +1,1456 @@
+{
+  "lesson": 26,
+  "title": "Lesson 26",
+  "audio": "lesson26.mp3",
+  "duration": 179.72,
+  "words": [
+    {
+      "id": "26-001",
+      "word": "rig",
+      "start": 0.0,
+      "end": 0.82,
+      "ipa": {
+        "uk": "rɪɡ",
+        "us": "rɪɡ"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to arrange dishonestly for the result of something, for example an election, to be changed; to fix a piece of equipment in place; a large structure that is used for removing oil or gas from the ground or the bottom of the sea",
+      "zh": "（采取不正当的手段）操纵；对…做手脚；安装；装配；（开采石油或天然气的）钻井架；钻塔"
+    },
+    {
+      "id": "26-002",
+      "word": "rim",
+      "start": 1.32,
+      "end": 5.29,
+      "ipa": {
+        "uk": "rɪm",
+        "us": "rɪm"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "the outer, often curved or circular, edge of something; to be round or along the edge of something",
+      "zh": "（圆形物的）外缘；边缘；环绕（某物的边缘）；形成…的边沿；给…镶边"
+    },
+    {
+      "id": "26-003",
+      "word": "rip",
+      "start": 5.79,
+      "end": 6.72,
+      "ipa": {
+        "uk": "rɪp",
+        "us": "rɪp"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to pull apart; to tear or be torn violently and quickly; to remove something quickly, without being careful; to copy pictures or sounds from a CD or DVD onto a computer",
+      "zh": "撕裂；撕破；划破；迅速扯开；猛力去除；（从光盘把图片或声音）撷取／复制（至电脑）"
+    },
+    {
+      "id": "26-004",
+      "word": "ritual",
+      "start": 7.22,
+      "end": 8.81,
+      "ipa": {
+        "uk": "ˈrɪtʃuəl",
+        "us": "ˈrɪtʃuəl"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a way of doing something in which the same actions are done in the same way every time",
+      "zh": "例行公事；老规矩；（尤指）仪式"
+    },
+    {
+      "id": "26-005",
+      "word": "rival",
+      "start": 9.31,
+      "end": 10.4,
+      "ipa": {
+        "uk": "ˈraɪvəl",
+        "us": "ˈraɪvəl"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a person, group, etc. competing with others for the same thing or in the same area; to be as good, clever, beautiful, etc. as someone or something else",
+      "zh": "竞争对手；敌手；可与…相媲美；比得上"
+    },
+    {
+      "id": "26-006",
+      "word": "rivalry",
+      "start": 10.9,
+      "end": 12.04,
+      "ipa": {
+        "uk": "ˈraɪvəlri",
+        "us": "ˈraɪvəlri"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a situation in which people, businesses, etc. compete with each other for the same thing",
+      "zh": "相互较劲"
+    },
+    {
+      "id": "26-007",
+      "word": "robust",
+      "start": 12.54,
+      "end": 14.19,
+      "ipa": {
+        "uk": "rəʊˈbʌst",
+        "us": "roʊˈbʌst"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "(of a person or animal) strong and healthy, or (of an object or system) strong and unlikely to break or fail",
+      "zh": "（人或动物）强壮的；茁壮的；（东西或系统）坚固的；耐用的；结实的"
+    },
+    {
+      "id": "26-008",
+      "word": "romance",
+      "start": 14.69,
+      "end": 16.5,
+      "ipa": {
+        "uk": "rəʊˈmæns",
+        "us": "roʊˈmæns"
+      },
+      "pos": [
+        "noun",
+        "verb",
+        "adjective"
+      ],
+      "en": "a close, usually short relationship of love between two people; the feelings and behaviour of two people who are in a loving and sexual relationship with each other; the feeling of excitement or mystery that you have from a particular experience or event",
+      "zh": "（通常短暂的）恋爱关系；罗曼史；风流韵事；爱意；爱情；浪漫"
+    },
+    {
+      "id": "26-009",
+      "word": "rot",
+      "start": 17.0,
+      "end": 18.7,
+      "ipa": {
+        "uk": "rɒt",
+        "us": "rɑːt"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to (cause something to) decay; decay; nonsense",
+      "zh": "（使）腐败；（使）腐烂；（使）腐朽；腐败；腐烂；腐朽"
+    },
+    {
+      "id": "26-010",
+      "word": "rotary",
+      "start": 19.2,
+      "end": 20.62,
+      "ipa": {
+        "uk": "ˈrəʊtəri",
+        "us": "ˈroʊt̬ɚi"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "(of a machine) having a part that moves around in a circle; a place where three or more roads join and traffic must go around a circular area in the middle, rather than straight across",
+      "zh": "（机器）有旋转部件的；旋转式的；（同 traffic circle）"
+    },
+    {
+      "id": "26-011",
+      "word": "routine",
+      "start": 21.12,
+      "end": 22.7,
+      "ipa": {
+        "uk": "ruːˈtiːn",
+        "us": "ruːˈtiːn"
+      },
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "en": "a usual or fixed way of doing things; a regular series of movements, jokes, or similar things used in a performance; a part of a computer program that does a particular operation",
+      "zh": "惯例；常规；例行公事；（表演中）一套固定的动作；固定的一套噱头；固定的表演节目"
+    },
+    {
+      "id": "26-012",
+      "word": "royalty",
+      "start": 23.2,
+      "end": 24.75,
+      "ipa": {
+        "uk": "ˈrɔɪəlti",
+        "us": "ˈrɔɪəlt̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the people who belong to the family of a king and queen; a payment made to writers, people who have invented things, owners of property, etc. every time their books, devices, land, etc. are bought or used by others",
+      "zh": "王室成员；皇族成员；（专利）使用费；（著作的）版税；（土地等的）开采使用费；租用费"
+    },
+    {
+      "id": "26-013",
+      "word": "ruin",
+      "start": 25.25,
+      "end": 26.03,
+      "ipa": {
+        "uk": "ˈruːɪn",
+        "us": "ˈruːɪn"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to spoil or destroy something completely; to cause a person or company to lose all their money or their good reputation; the process or state of being spoiled or destroyed",
+      "zh": "（完全）毁掉；毁坏；破坏；糟踏；使破产；使身败名裂"
+    },
+    {
+      "id": "26-014",
+      "word": "rupture",
+      "start": 26.53,
+      "end": 27.39,
+      "ipa": {
+        "uk": "ˈrʌptʃər",
+        "us": "ˈrʌptʃɚ"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to (cause something to) explode, break, or tear; If you rupture yourself, you break apart the wall of muscle that keeps your stomach and your bowels in place, usually by lifting something too heavy.; an occasion when something explodes, breaks, or tears",
+      "zh": "（使）破裂；（使）裂开；（使）断裂；（通常因为举过重的东西而）引发疝气；破裂；裂开"
+    },
+    {
+      "id": "26-015",
+      "word": "sacred",
+      "start": 27.89,
+      "end": 29.17,
+      "ipa": {
+        "uk": "ˈseɪkrɪd",
+        "us": "ˈseɪkrɪd"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "considered to be holy and deserving respect, especially because of a connection with a god; connected with religion; considered too important to be changed",
+      "zh": "（尤指因与神有关而）神圣的；值得崇敬的；与宗教有关的；宗教性的；不容改变的；不可侵犯的"
+    },
+    {
+      "id": "26-016",
+      "word": "sacrifice",
+      "start": 29.67,
+      "end": 31.89,
+      "ipa": {
+        "uk": "ˈsækrɪfaɪs",
+        "us": "ˈsækrəfaɪs"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to give up something that is valuable to you in order to help another person; to kill an animal or a person and offer them to a god or gods; the act of giving up something that is valuable to you in order to help someone else",
+      "zh": "牺牲；献出；献祭；以（人或动物）为祭品；供奉；祭品"
+    },
+    {
+      "id": "26-092",
+      "word": "safeguard",
+      "start": 32.39,
+      "end": 34.71,
+      "ipa": {
+        "uk": "ˈseɪfɡɑːd",
+        "us": "ˈseɪfɡɑːrd"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to protect something from harm",
+      "zh": "保护；保卫；捍卫；维护"
+    },
+    {
+      "id": "26-017",
+      "word": "sake",
+      "start": 35.21,
+      "end": 36.88,
+      "ipa": {
+        "uk": "seɪk",
+        "us": "seɪk"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "in order to help or bring advantage to someone; because of, or for the purpose of something; used to emphasize requests or orders when you are angry or have lost patience",
+      "zh": "为了（某人）的利益；为了帮助（某人）；因为；为了；做做好事吧；看在上帝份上"
+    },
+    {
+      "id": "26-018",
+      "word": "saleable",
+      "start": 37.38,
+      "end": 38.7,
+      "ipa": {
+        "uk": "ˈseɪləbəl",
+        "us": "ˈseɪləbəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "easy to sell or suitable for selling",
+      "zh": "易销的；有销路的；适销的"
+    },
+    {
+      "id": "26-019",
+      "word": "salute",
+      "start": 39.2,
+      "end": 40.75,
+      "ipa": {
+        "uk": "səˈluːt",
+        "us": "səˈluːt"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "(especially of people in the armed forces) to make a formal sign of respect to someone, especially by raising the right hand to the side of the head; to honour or express admiration publicly for a person or an achievement; a sign of respect made to someone by raising the right hand to the side of the head",
+      "zh": "（尤指军人）敬礼；公开赞扬；赞颂；敬礼；致敬（如鸣礼炮等；以示对某人的尊敬）"
+    },
+    {
+      "id": "26-020",
+      "word": "salvation",
+      "start": 41.25,
+      "end": 42.68,
+      "ipa": {
+        "uk": "sælˈveɪʃən",
+        "us": "sælˈveɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "(a way of) being saved from danger, loss, or harm; In the Christian religion, salvation of a person or their spirit is the state of being saved from evil and its effects by the death of Jesus on a cross",
+      "zh": "救助（途径）；解救（办法）；（基督教中的）救度；灵魂得救"
+    },
+    {
+      "id": "26-021",
+      "word": "sample",
+      "start": 43.18,
+      "end": 44.94,
+      "ipa": {
+        "uk": "ˈsɑːmpəl",
+        "us": "ˈsæmpəl"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a small amount of something that shows you what the rest is or should be like; a small amount of a substance that a doctor or scientist collects in order to examine it; a group of people or things that is chosen out of a larger number and is asked questions or tested in order to get information about the larger group",
+      "zh": "样品；（医生或科学家检测用的）样本；试样；（调查用的）样本；尝；品尝"
+    },
+    {
+      "id": "26-022",
+      "word": "sanction",
+      "start": 45.44,
+      "end": 46.68,
+      "ipa": {
+        "uk": "ˈsæŋkʃən",
+        "us": "ˈsæŋkʃən"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "an official order, such as the stopping of trade, that is taken against a country in order to make it obey international law; a strong action taken in order to make people obey a law or rule, or a punishment given when they do not obey; approval or permission, especially formal or legal",
+      "zh": "制裁；（为维护法律或规定而采取的）强硬措施；（对违反法律或规定者进行的）惩罚；处罚；（尤指正式或法律认可的）批准；许可"
+    },
+    {
+      "id": "26-023",
+      "word": "saturate",
+      "start": 47.18,
+      "end": 49.08,
+      "ipa": {
+        "uk": "ˈsætʃəreɪt",
+        "us": "ˈsætʃəreɪt"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to make something or someone completely wet; to fill a thing or place completely so that no more can be added; to provide too much of a product so that there is more of this product available than there are people who want to buy it",
+      "zh": "使湿透；浸透；渗透；使充满；使饱和；饱和脂肪（同 saturated fat）"
+    },
+    {
+      "id": "26-024",
+      "word": "savage",
+      "start": 49.58,
+      "end": 51.08,
+      "ipa": {
+        "uk": "ˈsævɪdʒ",
+        "us": "ˈsævɪdʒ"
+      },
+      "pos": [
+        "adjective",
+        "verb",
+        "noun"
+      ],
+      "en": "extremely violent, wild, or frightening; very serious or cruel; very large and severe",
+      "zh": "凶残的；凶猛的；野性的；无情的；冷酷的；巨大的"
+    },
+    {
+      "id": "26-025",
+      "word": "scale",
+      "start": 51.58,
+      "end": 52.99,
+      "ipa": {
+        "uk": "skeɪl",
+        "us": "skeɪl"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a set of numbers, amounts, etc., used to measure or compare the level of something; the relation between the real size of something and its size on a map, model, or diagram; the size or level of something, especially when this is large",
+      "zh": "标度；刻度；等级；比例；比例尺；大小"
+    },
+    {
+      "id": "26-026",
+      "word": "scan",
+      "start": 53.49,
+      "end": 54.7,
+      "ipa": {
+        "uk": "skæn",
+        "us": "skæn"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to look at something carefully, with the eyes or with a machine, in order to get information; to look through a text quickly in order to find a piece of information that you want or to get a general idea of what the text contains; to use a machine to put a picture of a document into a computer, or to take a picture of the inside of something",
+      "zh": "（用肉眼或用机器）细看；审视；粗略地看；快读；浏览；扫描（使用机器"
+    },
+    {
+      "id": "26-027",
+      "word": "scandal",
+      "start": 55.2,
+      "end": 57.18,
+      "ipa": {
+        "uk": "ˈskændəl",
+        "us": "ˈskændəl"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "(an action or event that causes) a public feeling of shock and strong moral disapproval; reports about actions or events that cause shock and disapproval; a situation that is extremely bad",
+      "zh": "丑行；丑闻；震惊；反感；丑闻报道；丢脸"
+    },
+    {
+      "id": "26-028",
+      "word": "scar",
+      "start": 57.68,
+      "end": 58.82,
+      "ipa": {
+        "uk": "skɑːr",
+        "us": "skɑːr"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a mark left on part of the body after an injury, such as a cut, has healed; a sign of damage to a person's mental state; a sign of physical destruction in a place",
+      "zh": "疤；伤疤；伤痕；精神创伤；外观的破坏；结疤"
+    },
+    {
+      "id": "26-029",
+      "word": "scary",
+      "start": 59.32,
+      "end": 60.88,
+      "ipa": {
+        "uk": "ˈskeəri",
+        "us": "ˈskeri"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "frightening",
+      "zh": "吓人的；恐怖的"
+    },
+    {
+      "id": "26-030",
+      "word": "scatter",
+      "start": 61.38,
+      "end": 62.38,
+      "ipa": {
+        "uk": "ˈskætər",
+        "us": "ˈskæt̬ɚ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to (cause to) move far apart in different directions; to cover a surface with things that are far apart and in no particular arrangement",
+      "zh": "散开；分散；使分散；驱散；撒；撒播"
+    },
+    {
+      "id": "26-031",
+      "word": "scent",
+      "start": 62.88,
+      "end": 64.01,
+      "ipa": {
+        "uk": "sent",
+        "us": "sent"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a pleasant natural smell; a smell produced by an animal that acts as a signal to other animals; a pleasant-smelling liquid that people put on their skin",
+      "zh": "香味；（动物的）臭迹；香水；（动物）嗅出；闻到；觉察出"
+    },
+    {
+      "id": "26-093",
+      "word": "schedule",
+      "start": 64.51,
+      "end": 65.75,
+      "ipa": {
+        "uk": "ˈʃedʒuːl",
+        "us": "ˈskedʒuːl"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a list of planned activities or things to be done showing the times or dates when they are intended to happen or be done; a list of the times when events are planned to happen, for example the times when classes happen or when buses, etc. leave and arrive; an official list of things",
+      "zh": "计划表；日程安排表；进度表；时刻表；清单；报表"
+    },
+    {
+      "id": "26-032",
+      "word": "scheme",
+      "start": 66.25,
+      "end": 67.7,
+      "ipa": {
+        "uk": "skiːm",
+        "us": "skiːm"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "an organized plan for doing something, especially something dishonest or illegal that will bring a good result for you; an officially organized plan or system; to make clever, secret plans that often deceive others",
+      "zh": "阴谋；诡计；方案；计划；密谋；策划"
+    },
+    {
+      "id": "26-033",
+      "word": "scoop",
+      "start": 68.2,
+      "end": 69.6,
+      "ipa": {
+        "uk": "skuːp",
+        "us": "skuːp"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a tool with a deep bowl-shaped end that is used to dig out and move a soft substance or powder; the amount held by a scoop; a story or piece of news discovered and published by one newspaper before all the others",
+      "zh": "勺子；戽斗；一勺（或铲）的量；抢先报道的新闻；独家新闻；（用勺）舀"
+    },
+    {
+      "id": "26-034",
+      "word": "scope",
+      "start": 70.1,
+      "end": 71.52,
+      "ipa": {
+        "uk": "skəʊp",
+        "us": "skoʊp"
+      },
+      "pos": [
+        "noun",
+        "suffix"
+      ],
+      "en": "the range of a subject covered by a book, programme, discussion, class, etc.; the opportunity for doing something; used to form nouns that refer to devices for looking at or discovering and measuring things",
+      "zh": "范围；（做某件事的）余地；机会；（构成名词；表示“观看”、“观察”、“测量”等用的仪器）"
+    },
+    {
+      "id": "26-035",
+      "word": "score",
+      "start": 72.02,
+      "end": 73.86,
+      "ipa": {
+        "uk": "skɔːr",
+        "us": "skɔːr"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to win or get a point, goal, etc. in a competition, sport, or game; to record the number of points won by competitors; to succeed in an activity or to achieve something",
+      "zh": "（体育比赛、考试等中）得（分）；记分；赢；成功；达到；（比赛中的）得分"
+    },
+    {
+      "id": "26-036",
+      "word": "scorn",
+      "start": 74.36,
+      "end": 76.15,
+      "ipa": {
+        "uk": "skɔːn",
+        "us": "skɔːrn"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a very strong feeling of no respect for someone or something that you think is stupid or has no value; to show scorn for someone or something; to refuse advice or an offer because you are too proud",
+      "zh": "轻视；鄙视；轻蔑地拒绝；不屑接受"
+    },
+    {
+      "id": "26-037",
+      "word": "scramble",
+      "start": 76.65,
+      "end": 78.35,
+      "ipa": {
+        "uk": "ˈskræmbəl",
+        "us": "ˈskræmbəl"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to move or climb quickly but with difficulty, often using your hands to help you; to compete with other people for something there is very little of; to put things such as words or letters in the wrong order so that they do not make sense",
+      "zh": "（急速而艰难地）移动；爬；攀登；争抢；打乱（单词或字母使之不再有任何含义）；（艰难的）爬"
+    },
+    {
+      "id": "26-038",
+      "word": "scrap",
+      "start": 78.85,
+      "end": 80.31,
+      "ipa": {
+        "uk": "skræp",
+        "us": "skræp"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to not continue with a system or plan; to get rid of something that is no longer useful or wanted, often using its parts in new ways; to have a fight or an argument",
+      "zh": "放弃；取消；销毁；毁掉；打架；吵架"
+    },
+    {
+      "id": "26-039",
+      "word": "scrape",
+      "start": 80.81,
+      "end": 82.27,
+      "ipa": {
+        "uk": "skreɪp",
+        "us": "skreɪp"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to remove an unwanted covering or a top layer from something, especially using a sharp edge or something rough; to (cause to) rub against a surface so that slight damage or an unpleasant noise is produced; to succeed in getting or achieving something, but with difficulty or by a very small amount",
+      "zh": "去除；刮；擦；刮坏；擦伤；蹭破"
+    },
+    {
+      "id": "26-040",
+      "word": "scratch",
+      "start": 82.77,
+      "end": 83.95,
+      "ipa": {
+        "uk": "skrætʃ",
+        "us": "skrætʃ"
+      },
+      "pos": [
+        "verb",
+        "noun",
+        "adjective"
+      ],
+      "en": "to cut or damage a surface or your skin slightly with or on something sharp or rough; If you scratch something on or off a surface, you add it or remove it by scratching.; If an animal scratches, it rubs something with its claws (= sharp nails).",
+      "zh": "抓；搔；擦；划；刻；刮"
+    },
+    {
+      "id": "26-041",
+      "word": "screw",
+      "start": 84.45,
+      "end": 85.29,
+      "ipa": {
+        "uk": "skruː",
+        "us": "skruː"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a thin, pointed piece of metal with a raised edge twisting round along its length and a flat top with a cut in it, used to join things together, especially pieces of wood; an act of twisting or turning done to fasten or tighten something; (a word used especially by prisoners) a prison guard",
+      "zh": "螺丝（钉）；扭转；旋转；监狱看守（尤为犯人用语）；用螺丝固定（或拧紧）；（用类似螺丝的东西）固定"
+    },
+    {
+      "id": "26-042",
+      "word": "scrub",
+      "start": 85.79,
+      "end": 87.54,
+      "ipa": {
+        "uk": "skrʌb",
+        "us": "skrʌb"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to rub something hard in order to clean it, especially using a stiff brush, soap, and water; to decide not to do something you had planned to do; (an area of land covered with) short trees and bushes, growing on dry ground of low quality",
+      "zh": "（尤指用硬刷、肥皂和水）擦洗；刷洗；取消（原计划）；灌木丛（地带）；（用来清洁皮肤的）磨砂"
+    },
+    {
+      "id": "26-043",
+      "word": "scrutiny",
+      "start": 88.04,
+      "end": 89.51,
+      "ipa": {
+        "uk": "ˈskruːtɪni",
+        "us": "ˈskruːt̬əni"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the careful and detailed examination of something in order to get information about it",
+      "zh": "细看；仔细审查"
+    },
+    {
+      "id": "26-044",
+      "word": "sculpture",
+      "start": 90.01,
+      "end": 91.48,
+      "ipa": {
+        "uk": "ˈskʌlptʃər",
+        "us": "ˈskʌlptʃɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the art of forming solid objects that represent a thing, person, idea, etc. out of a material such as wood, clay, metal, or stone, or an object made in this way",
+      "zh": "雕塑；雕刻；塑像；雕塑品；雕刻品"
+    },
+    {
+      "id": "26-045",
+      "word": "seam",
+      "start": 91.98,
+      "end": 92.88,
+      "ipa": {
+        "uk": "siːm",
+        "us": "siːm"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a line where two things join, especially a line of sewing joining two pieces of cloth or leather; a long, thin layer of a substance such as coal that has formed between layers of other rocks",
+      "zh": "（尤指缝合两块布或皮革的）线缝；接缝；煤层；矿层"
+    },
+    {
+      "id": "26-046",
+      "word": "security",
+      "start": 93.38,
+      "end": 94.82,
+      "ipa": {
+        "uk": "sɪˈkjʊərəti",
+        "us": "səˈkjʊrət̬i"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "protection of a person, building, organization, or country against threats such as crime or attacks by foreign countries; the group of people responsible for protecting a building; the fact that something is not likely to fail or be lost",
+      "zh": "保护（措施）；安全（保障）；保安人员；保障；牢靠"
+    },
+    {
+      "id": "26-047",
+      "word": "seemingly",
+      "start": 95.32,
+      "end": 96.51,
+      "ipa": {
+        "uk": "ˈsiːmɪŋli",
+        "us": "ˈsiːmɪŋli"
+      },
+      "pos": [
+        "adverb"
+      ],
+      "en": "appearing to be something, especially when this is not true; according to the facts that you know",
+      "zh": "貌似；看似；（尤指）表面上地；看来；根据已知事实来看"
+    },
+    {
+      "id": "26-048",
+      "word": "segment",
+      "start": 97.01,
+      "end": 98.18,
+      "ipa": {
+        "uk": "ˈseɡmənt",
+        "us": "ˈseɡmənt"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "one of the smaller groups or amounts that a larger group or amount can be divided into; part of a circle that is divided from the rest by a line, or part of a sphere that is divided from the rest by two planes; one of the small parts that a fruit such as an orange is naturally divided into",
+      "zh": "（群体或事物的）部分；弓形；圆缺；球缺；（水果）瓣；分离"
+    },
+    {
+      "id": "26-049",
+      "word": "segregate",
+      "start": 98.68,
+      "end": 100.38,
+      "ipa": {
+        "uk": "ˈseɡrɪɡeɪt",
+        "us": "ˈseɡrəɡeɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to keep one group of people apart from another and treat them differently, especially because of race, sex, or religion",
+      "zh": "（尤指基于种族或性别原因）隔离并区别对待"
+    },
+    {
+      "id": "26-050",
+      "word": "semester",
+      "start": 100.88,
+      "end": 102.29,
+      "ipa": {
+        "uk": "sɪˈmestər",
+        "us": "səˈmestɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "one of the periods into which a year is divided at a college or university, especially in the US and Australia",
+      "zh": "（尤指美国和澳大利亚大学的）学期"
+    },
+    {
+      "id": "26-051",
+      "word": "seminar",
+      "start": 102.79,
+      "end": 104.49,
+      "ipa": {
+        "uk": "ˈsemɪnɑːr",
+        "us": "ˈsemənɑːr"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an occasion when a teacher or expert and a group of people meet to study and discuss something",
+      "zh": "专题讨论会；研讨会"
+    },
+    {
+      "id": "26-052",
+      "word": "senator",
+      "start": 104.99,
+      "end": 106.05,
+      "ipa": {
+        "uk": "ˈsenətər",
+        "us": "ˈsenət̬ɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a politician who has been elected to a Senate",
+      "zh": "参议员"
+    },
+    {
+      "id": "26-053",
+      "word": "sensation",
+      "start": 106.55,
+      "end": 107.88,
+      "ipa": {
+        "uk": "senˈseɪʃən",
+        "us": "senˈseɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the ability to feel something physically, especially by touching, or a physical feeling that results from this ability; a general feeling caused by something that happens to you, especially a feeling that you cannot describe exactly; something very exciting or interesting, or something that causes great excitement or interest",
+      "zh": "感觉；知觉；（尤指）触觉；（尤指难以形容的）总体感觉；轰动性事件；极有趣之物"
+    },
+    {
+      "id": "26-054",
+      "word": "sensational",
+      "start": 108.38,
+      "end": 109.7,
+      "ipa": {
+        "uk": "senˈseɪʃənəl",
+        "us": "senˈseɪʃənəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "very good, exciting, or unusual; Sensational news reports and articles are intended to be shocking and exciting rather than serious.",
+      "zh": "极好的；绝妙的；出众的；（新闻报道或文章）意在引起轰动的；耸人听闻的"
+    },
+    {
+      "id": "26-055",
+      "word": "sensible",
+      "start": 110.2,
+      "end": 111.55,
+      "ipa": {
+        "uk": "ˈsensəbəl",
+        "us": "ˈsensəbəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "based on or acting on good judgment and practical ideas or understanding; Sensible clothes or shoes are practical and suitable for the purpose they are needed for, rather than being attractive or fashionable; having an understanding of a situation",
+      "zh": "理智的；明智的；（衣服或鞋）合适的；实用的；意识到的；知道的"
+    },
+    {
+      "id": "26-056",
+      "word": "sensitive",
+      "start": 112.05,
+      "end": 113.01,
+      "ipa": {
+        "uk": "ˈsensɪtɪv",
+        "us": "ˈsensət̬ɪv"
+      },
+      "pos": [
+        "adjective",
+        "suffix"
+      ],
+      "en": "easily upset by the things people say or do, or causing people to be upset, embarrassed, or angry; A sensitive subject, situation, etc. needs to be dealt with carefully in order to avoid upsetting people; understanding what other people need, and being helpful and kind to them",
+      "zh": "神经过敏的；易被冒犯的；敏感的；（话题、形势等）敏感的；须谨慎对待的；善解人意的"
+    },
+    {
+      "id": "26-057",
+      "word": "sequence",
+      "start": 113.51,
+      "end": 115.21,
+      "ipa": {
+        "uk": "ˈsiːkwəns",
+        "us": "ˈsiːkwəns"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a series of related things or events, or the order in which they follow each other; a part of a film that shows a particular event or a related series of events; to combine things in a particular order, or discover the order in which they are combined",
+      "zh": "一连串；一系列；顺序；次序；（影片中的）一组镜头；安排…的顺序"
+    },
+    {
+      "id": "26-058",
+      "word": "sergeant",
+      "start": 115.71,
+      "end": 117.11,
+      "ipa": {
+        "uk": "ˈsɑːdʒənt",
+        "us": "ˈsɑːrdʒənt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a soldier of middle rank; in the UK and some other countries, a police officer whose rank is above constable and below inspector, or, in the US, a police officer whose rank is below a captain",
+      "zh": "军士；（英国或其他国家的）巡佐；（美国的）警佐"
+    },
+    {
+      "id": "26-059",
+      "word": "serial",
+      "start": 117.61,
+      "end": 119.07,
+      "ipa": {
+        "uk": "ˈsɪəriəl",
+        "us": "ˈsɪriəl"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "used to describe a person who repeatedly commits a similar crime or carries out a similar bad act, or the crime or act itself; broadcast or published in several separate parts, one after another; sending information one bit (= unit of information) at a time",
+      "zh": "（重罪案犯或重案）连环的；连续的；分期（播出或刊登）的；（信息传送）串行的；（电视或广播）连续剧；（报纸上的）连载故事"
+    },
+    {
+      "id": "26-060",
+      "word": "series",
+      "start": 119.57,
+      "end": 120.91,
+      "ipa": {
+        "uk": "ˈsɪəriːz",
+        "us": "ˈsɪriːz"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a number of similar or related events or things, one following another; a number of games played one after another by two teams against each other; Parts of an electrical system that are in series are arranged in a single line so that the current flows through each part, one after another",
+      "zh": "一连串；一系列；（两队间的）系列比赛"
+    },
+    {
+      "id": "26-061",
+      "word": "setback",
+      "start": 121.41,
+      "end": 122.91,
+      "ipa": {
+        "uk": "ˈsetbæk",
+        "us": "ˈsetbæk"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "something that happens that delays or prevents a process from developing",
+      "zh": "挫折；障碍"
+    },
+    {
+      "id": "26-062",
+      "word": "settle",
+      "start": 123.41,
+      "end": 124.59,
+      "ipa": {
+        "uk": "ˈsetəl",
+        "us": "ˈset̬əl"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to reach a decision or an agreement about something, or to end a disagreement; to arrange something; to relax into a comfortable position",
+      "zh": "确定；决定；解决；结束（争端等）；安排；（使）（舒舒服服地）坐下"
+    },
+    {
+      "id": "26-063",
+      "word": "settlement",
+      "start": 125.09,
+      "end": 126.9,
+      "ipa": {
+        "uk": "ˈsetəlmənt",
+        "us": "ˈset̬əlmənt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an official agreement that finishes an argument; an arrangement to end a disagreement involving a law having been broken, without taking it to a law court, or an amount of money paid as part of such an arrangement; a place where people come to live or the process of settling in such a place",
+      "zh": "（结束争端的）协议；庭外和解；庭外和解费；定居；定居地"
+    },
+    {
+      "id": "26-064",
+      "word": "severe",
+      "start": 127.4,
+      "end": 128.58,
+      "ipa": {
+        "uk": "sɪˈvɪər",
+        "us": "səˈvɪr"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "causing very great pain, difficulty, worry, damage, etc.; very serious; extreme or very difficult; not kind or showing sympathy; not willing to accept other people's mistakes or failures",
+      "zh": "非常严重的；剧烈的；惨重的；极度的；非常困难的；不和善的"
+    },
+    {
+      "id": "26-065",
+      "word": "shabby",
+      "start": 129.08,
+      "end": 130.1,
+      "ipa": {
+        "uk": "ˈʃæbi",
+        "us": "ˈʃæbi"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "looking old and in bad condition because of being used for a long time or not being cared for; not honourable or fair; unacceptable",
+      "zh": "破烂的；破旧的；不光彩的；不公正的；不能接受的"
+    },
+    {
+      "id": "26-066",
+      "word": "shaft",
+      "start": 130.6,
+      "end": 131.83,
+      "ipa": {
+        "uk": "ʃɑːft",
+        "us": "ʃæft"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a pole or rod that forms the handle of a tool or weapon; a rod forming part of a machine such as an engine, that turns in order to pass power on to the machine; the part of the hair above the scalp",
+      "zh": "（工具或武器的）杆；柄；（机器的）轴；（头发的）毛干；蒙骗；欺骗"
+    },
+    {
+      "id": "26-067",
+      "word": "shark",
+      "start": 132.33,
+      "end": 132.94,
+      "ipa": {
+        "uk": "ʃɑːk",
+        "us": "ʃɑːrk"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a large fish that has sharp teeth and a pointed fin on its back; a dishonest person, especially one who persuades other people to pay too much money for something",
+      "zh": "鲨鱼；骗子；（尤指）奸商"
+    },
+    {
+      "id": "26-068",
+      "word": "shatter",
+      "start": 133.44,
+      "end": 134.48,
+      "ipa": {
+        "uk": "ˈʃætər",
+        "us": "ˈʃæt̬ɚ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to (cause something to) break suddenly into very small pieces; to end or severely damage something",
+      "zh": "（使）破碎；粉碎；终结；严重破坏"
+    },
+    {
+      "id": "26-069",
+      "word": "shed",
+      "start": 134.98,
+      "end": 136.49,
+      "ipa": {
+        "uk": "ʃed",
+        "us": "ʃed"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a small building, usually made of wood, used for storing things; a large, simple building used for a particular purpose; (often used in newspapers) to get rid of something you do not need or want",
+      "zh": "（通常为木质、存放物品用的）棚子；小屋；（用于特定活动的）大简易棚；（常为报刊用语）去除；摆脱；使脱落"
+    },
+    {
+      "id": "26-070",
+      "word": "sheer",
+      "start": 136.99,
+      "end": 138.17,
+      "ipa": {
+        "uk": "ʃɪər",
+        "us": "ʃɪr"
+      },
+      "pos": [
+        "adjective",
+        "verb"
+      ],
+      "en": "used to emphasize how very great, important, or powerful a quality or feeling is; nothing except; extremely steep; almost vertical; Sheer clothing or material is so thin, light, and delicate that you can see through it.",
+      "zh": "完全的；彻底的；陡峭的；近乎垂直的；（织物等）极薄的；透明的"
+    },
+    {
+      "id": "26-071",
+      "word": "shelter",
+      "start": 138.67,
+      "end": 139.88,
+      "ipa": {
+        "uk": "ˈʃeltər",
+        "us": "ˈʃelt̬ɚ"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "(a building designed to give) protection from bad weather, danger, or attack; to protect yourself from bad weather, danger, or attack; to protect yourself, or another person or thing, from bad weather, danger, or attack",
+      "zh": "掩蔽（处）；遮蔽（处）；躲避；保护；遮蔽；为…提供避难的地方"
+    },
+    {
+      "id": "26-072",
+      "word": "shepherd",
+      "start": 140.38,
+      "end": 141.74,
+      "ipa": {
+        "uk": "ˈʃepəd",
+        "us": "ˈʃepɚd"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a person whose job is to take care of sheep and move them from one place to another; to make a group of people move to where you want them to go, especially in a kind, helpful, and careful way; to move sheep from one place to another",
+      "zh": "牧羊人；羊倌；带领；引导；牧羊"
+    },
+    {
+      "id": "26-073",
+      "word": "shield",
+      "start": 142.24,
+      "end": 143.86,
+      "ipa": {
+        "uk": "ʃiːld",
+        "us": "ʃiːld"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "in the past, a large, flat object made of metal or leather that soldiers held in front of their bodies to protect themselves; a large, flat object made of strong plastic that police officers hold in front of their bodies to protect themselves; something or someone used as protection or providing protection",
+      "zh": "（旧时的）盾（牌）；（警用的）防暴盾牌；保护物；屏障；保护者；保护"
+    },
+    {
+      "id": "26-074",
+      "word": "shipment",
+      "start": 144.36,
+      "end": 145.45,
+      "ipa": {
+        "uk": "ˈʃɪpmənt",
+        "us": "ˈʃɪpmənt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a large amount of goods sent together to a place, or the act of sending them",
+      "zh": "运输的货物；运输；装运"
+    },
+    {
+      "id": "26-075",
+      "word": "shove",
+      "start": 145.95,
+      "end": 147.8,
+      "ipa": {
+        "uk": "ʃʌv",
+        "us": "ʃʌv"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to push someone or something forcefully; to put something somewhere in a hurried or careless way; to move your body to make space for someone else",
+      "zh": "推；推挤；推撞；乱放；随便放；乱丢"
+    },
+    {
+      "id": "26-076",
+      "word": "shrewd",
+      "start": 148.3,
+      "end": 149.83,
+      "ipa": {
+        "uk": "ʃruːd",
+        "us": "ʃruːd"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "having or based on a clear understanding and good judgment of a situation, resulting in an advantage",
+      "zh": "明智的；精明的"
+    },
+    {
+      "id": "26-077",
+      "word": "shrink",
+      "start": 150.33,
+      "end": 151.99,
+      "ipa": {
+        "uk": "ʃrɪŋk",
+        "us": "ʃrɪŋk"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to become smaller, or to make something smaller; to move away from someone or something because you are frightened; a psychiatrist",
+      "zh": "（使）缩小；（使）变小；畏缩；退缩；精神病医生"
+    },
+    {
+      "id": "26-078",
+      "word": "shrub",
+      "start": 152.49,
+      "end": 154.05,
+      "ipa": {
+        "uk": "ʃrʌb",
+        "us": "ʃrʌb"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a large plant with a rounded shape formed from many small branches growing either directly from the ground or from a hard stem, grown in gardens; a drink made from fruit juice mixed with sugar and rum or brandy; a slightly sour drink made from vinegar, sugar, and water, often mixed with fruit juice and herbs, and used in cocktails",
+      "zh": "灌木；果汁冰酒（由果汁与糖和朗姆酒或白兰地调成）；“灌木丛”鸡尾酒（由果汁与醋、糖、水和香草调成）"
+    },
+    {
+      "id": "26-079",
+      "word": "shrug",
+      "start": 154.55,
+      "end": 156.05,
+      "ipa": {
+        "uk": "ʃrʌɡ",
+        "us": "ʃrʌɡ"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to raise your shoulders and then lower them in order to say you do not know or are not interested; the action of raising and lowering your shoulders to express something; a short cardigan for women",
+      "zh": "（表示不知道或不感兴趣）耸（肩）；耸肩；（女式）短套领衫（一种女式短羊毛衫）"
+    },
+    {
+      "id": "26-080",
+      "word": "shutter",
+      "start": 156.55,
+      "end": 157.75,
+      "ipa": {
+        "uk": "ˈʃʌtər",
+        "us": "ˈʃʌt̬ɚ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the part of a camera that opens temporarily to allow light to reach the film when a photograph is being taken; a wooden cover on the outside of a window that prevents light or heat from going into a room or heat from leaving it; a metal covering that protects the windows and entrance of a shop from thieves when it is closed",
+      "zh": "（照相机的）快门；（窗户的）活动遮板；护窗板；（窗户的）防护栏；卷帘铁门"
+    },
+    {
+      "id": "26-081",
+      "word": "shuttle",
+      "start": 158.25,
+      "end": 159.66,
+      "ipa": {
+        "uk": "ˈʃʌtəl",
+        "us": "ˈʃʌt̬əl"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a vehicle or aircraft that travels regularly between two places; in weaving, a device that is used to carry the thread that goes across the cloth between the threads that go down the cloth; to travel or take people regularly between the same two places",
+      "zh": "穿梭运行的车辆；接驳车；穿梭航班；梭子；往返穿梭；往返运送（人）"
+    },
+    {
+      "id": "26-082",
+      "word": "siege",
+      "start": 160.16,
+      "end": 161.42,
+      "ipa": {
+        "uk": "siːdʒ",
+        "us": "siːdʒ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the surrounding of a place by an armed force in order to defeat those defending it",
+      "zh": "围攻；包围"
+    },
+    {
+      "id": "26-083",
+      "word": "sieve",
+      "start": 161.92,
+      "end": 163.1,
+      "ipa": {
+        "uk": "sɪv",
+        "us": "sɪv"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a tool consisting of a wood, plastic, or metal frame with a wire or plastic net attached to it. You use it either to separate solids from a liquid, or you rub larger solids through it to make them smaller; to put a liquid or powder through a sieve",
+      "zh": "筛；过滤器；过滤"
+    },
+    {
+      "id": "26-084",
+      "word": "sightseeing",
+      "start": 163.6,
+      "end": 165.56,
+      "ipa": {
+        "uk": "ˈsaɪtˌsiːɪŋ",
+        "us": "ˈsaɪtˌsiːɪŋ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the activity of visiting interesting places, especially by people on holiday",
+      "zh": "观光；游览"
+    },
+    {
+      "id": "26-085",
+      "word": "signal",
+      "start": 166.06,
+      "end": 167.4,
+      "ipa": {
+        "uk": "ˈsɪɡnəl",
+        "us": "ˈsɪɡnəl"
+      },
+      "pos": [
+        "noun",
+        "verb",
+        "adjective"
+      ],
+      "en": "an action, movement, or sound that gives information, a message, a warning, or an order; a turn signal; a series of electrical or radio waves that are sent to a radio or television in order to produce a sound, picture, or message",
+      "zh": "信号；（车辆）转向灯（同 turn signal）；（用于传输声音、图像或其他信息的）电波信号；发信号；示意；表达"
+    },
+    {
+      "id": "26-086",
+      "word": "significant",
+      "start": 167.9,
+      "end": 169.14,
+      "ipa": {
+        "uk": "sɪɡˈnɪfɪkənt",
+        "us": "sɪɡˈnɪfəkənt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "important or noticeable; having a special meaning",
+      "zh": "重要的；显著的；有特殊意义的"
+    },
+    {
+      "id": "26-087",
+      "word": "signify",
+      "start": 169.64,
+      "end": 171.4,
+      "ipa": {
+        "uk": "ˈsɪɡnɪfaɪ",
+        "us": "ˈsɪɡnəfaɪ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to be a sign of something; to mean; to make something known; to show; to have importance or to matter",
+      "zh": "表示；意味着；使知道；表明；很重要；要紧"
+    },
+    {
+      "id": "26-088",
+      "word": "silicon",
+      "start": 171.9,
+      "end": 173.08,
+      "ipa": {
+        "uk": "ˈsɪlɪkən",
+        "us": "ˈsɪləkən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a grey chemical element that is found in rocks and sand and is used in making computers and other electronic machines",
+      "zh": "（化学元素）硅"
+    },
+    {
+      "id": "26-089",
+      "word": "similar",
+      "start": 173.58,
+      "end": 175.14,
+      "ipa": {
+        "uk": "ˈsɪmɪlər",
+        "us": "ˈsɪməlɚ"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "looking or being almost, but not exactly, the same",
+      "zh": "相似的；近似的"
+    },
+    {
+      "id": "26-090",
+      "word": "simulate",
+      "start": 175.64,
+      "end": 177.45,
+      "ipa": {
+        "uk": "ˈsɪmjəleɪt",
+        "us": "ˈsɪmjəleɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to do or make something that looks real but is not real",
+      "zh": "模拟；模仿；假装；伪装"
+    },
+    {
+      "id": "26-091",
+      "word": "simultaneous",
+      "start": 177.95,
+      "end": 179.72,
+      "ipa": {
+        "uk": "ˌsɪməlˈteɪniəs",
+        "us": "ˌsaɪməlˈteɪniəs"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "happening or being done at exactly the same time",
+      "zh": "同时的"
+    }
+  ],
+  "retired": []
+}

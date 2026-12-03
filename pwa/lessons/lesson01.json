@@ -1,0 +1,1076 @@
+{
+  "lesson": 1,
+  "title": "Lesson 01",
+  "audio": "lesson01.mp3",
+  "duration": 122.42,
+  "words": [
+    {
+      "id": "01-001",
+      "word": "abandon",
+      "start": 0.0,
+      "end": 1.28,
+      "ipa": {
+        "uk": "əˈbændən",
+        "us": "əˈbændən"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to leave a place, thing, or person, usually for ever; to stop doing an activity before you have finished it; to allow yourself to be controlled completely by a feeling or way of living",
+      "zh": "离弃；放弃；抛弃；遗弃；中止"
+    },
+    {
+      "id": "01-002",
+      "word": "abnormal",
+      "start": 1.78,
+      "end": 3.08,
+      "ipa": {
+        "uk": "æbˈnɔːməl",
+        "us": "æbˈnɔːrməl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "different from what is usual or average, especially in a way that is bad",
+      "zh": "反常的；异常的；变态的（尤指不好的）"
+    },
+    {
+      "id": "01-003",
+      "word": "abolish",
+      "start": 3.58,
+      "end": 4.71,
+      "ipa": {
+        "uk": "əˈbɒlɪʃ",
+        "us": "əˈbɑːlɪʃ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to end an activity or custom officially",
+      "zh": "废除；废止"
+    },
+    {
+      "id": "01-004",
+      "word": "abortion",
+      "start": 5.21,
+      "end": 6.28,
+      "ipa": {
+        "uk": "əˈbɔːʃən",
+        "us": "əˈbɔːrʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the intentional ending of a pregnancy; a failure",
+      "zh": "（通常指通过手术进行的）堕胎；人工流产；失败"
+    },
+    {
+      "id": "01-005",
+      "word": "abrupt",
+      "start": 6.78,
+      "end": 7.76,
+      "ipa": {
+        "uk": "əˈbrʌpt",
+        "us": "əˈbrʌpt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "sudden and unexpected, and often unpleasant; using too few words when talking, in a way that seems rude and unfriendly",
+      "zh": "突然的；意外的；（言语）生硬的；鲁莽的；唐突的"
+    },
+    {
+      "id": "01-006",
+      "word": "absence",
+      "start": 8.26,
+      "end": 9.54,
+      "ipa": {
+        "uk": "ˈæbsəns",
+        "us": "ˈæbsəns"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the fact of not being where you are usually expected to be; the fact of not existing",
+      "zh": "缺席；缺勤；不在场；不存在；缺乏"
+    },
+    {
+      "id": "01-007",
+      "word": "absorb",
+      "start": 10.04,
+      "end": 11.32,
+      "ipa": {
+        "uk": "əbˈzɔːb",
+        "us": "əbˈzɔːrb"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to take something in, especially gradually; to reduce the effect of a physical force, shock, or change; to understand facts or ideas completely and remember them",
+      "zh": "（尤指逐渐）吸收；消减；缓解（冲力、震动、改变等）；理解；掌握（事实、想法等）"
+    },
+    {
+      "id": "01-008",
+      "word": "abstract",
+      "start": 11.82,
+      "end": 13.04,
+      "ipa": {
+        "uk": "ˈæbstrækt",
+        "us": "ˈæbstrækt"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "existing as an idea, feeling, or quality, not as a material object; An abstract argument or discussion is general and not based on particular examples.; general ideas",
+      "zh": "抽象的；纯理论的；纯概念的；（辩论或讨论）抽象的；空泛的；空洞的"
+    },
+    {
+      "id": "01-009",
+      "word": "abstract",
+      "start": 13.54,
+      "end": 15.03,
+      "ipa": {
+        "uk": "ˈæbstrækt",
+        "us": "ˈæbstrækt"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "existing as an idea, feeling, or quality, not as a material object; An abstract argument or discussion is general and not based on particular examples.; general ideas",
+      "zh": "抽象的；纯理论的；纯概念的；（辩论或讨论）抽象的；空泛的；空洞的"
+    },
+    {
+      "id": "01-010",
+      "word": "absurd",
+      "start": 15.53,
+      "end": 16.58,
+      "ipa": {
+        "uk": "əbˈsɜːd",
+        "us": "əbˈsɝːd"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "stupid and unreasonable, or silly in a humorous way; things that happen that are stupid or unreasonable",
+      "zh": "荒谬的；荒唐的；愚蠢的；可笑的；荒诞（的事物）；悖理"
+    },
+    {
+      "id": "01-011",
+      "word": "abundance",
+      "start": 17.08,
+      "end": 18.87,
+      "ipa": {
+        "uk": "əˈbʌndəns",
+        "us": "əˈbʌndəns"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the situation in which there is more than enough of something",
+      "zh": "大量；充足；丰富"
+    },
+    {
+      "id": "01-012",
+      "word": "abundant",
+      "start": 19.37,
+      "end": 20.96,
+      "ipa": {
+        "uk": "əˈbʌndənt",
+        "us": "əˈbʌndənt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "more than enough",
+      "zh": "大量的；充足的；丰富的"
+    },
+    {
+      "id": "01-013",
+      "word": "abuse",
+      "start": 21.46,
+      "end": 22.51,
+      "ipa": {
+        "uk": "əˈbjuːz",
+        "us": "əˈbjuːz"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to use something for the wrong purpose in a way that is harmful or morally wrong; to treat someone cruelly or violently; to speak to someone rudely or cruelly",
+      "zh": "（尤指为个人私利而）滥用；妄用；虐待；伤害；辱骂；毁谤"
+    },
+    {
+      "id": "01-014",
+      "word": "abuse",
+      "start": 23.01,
+      "end": 24.05,
+      "ipa": {
+        "uk": "əˈbjuːs",
+        "us": "əˈbjuːs"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to use something for the wrong purpose in a way that is harmful or morally wrong; to treat someone cruelly or violently; to speak to someone rudely or cruelly",
+      "zh": "（尤指为个人私利而）滥用；妄用；虐待；伤害；辱骂；毁谤"
+    },
+    {
+      "id": "01-015",
+      "word": "academic",
+      "start": 24.55,
+      "end": 25.86,
+      "ipa": {
+        "uk": "ˌækəˈdemɪk",
+        "us": "ˌækəˈdemɪk"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "relating to schools, colleges, and universities, or connected with studying and thinking, not with practical skills; used to describe someone who is clever and enjoys studying; based on ideas and theories and not related to practical effects in real life",
+      "zh": "学校的；学院的；学术的；聪明好学的；学习好的；纯理论的"
+    },
+    {
+      "id": "01-016",
+      "word": "accelerate",
+      "start": 26.36,
+      "end": 27.61,
+      "ipa": {
+        "uk": "əkˈseləreɪt",
+        "us": "ekˈselɚeɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "When a vehicle or its driver accelerates, the speed of the vehicle increases.; If a person or object accelerates, he, she, or it goes faster.; to happen or make something happen sooner or faster",
+      "zh": "（车辆或驾驶者）加速；（人或物的行动）加快；（使）加快；（使）增速；促进；提前"
+    },
+    {
+      "id": "01-017",
+      "word": "acceptance",
+      "start": 28.11,
+      "end": 29.51,
+      "ipa": {
+        "uk": "əkˈseptəns",
+        "us": "əkˈseptəns"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "general agreement that something is satisfactory or right, or that someone should be included in a group; the act of agreeing to an offer, plan, or invitation; the fact of accepting a difficult or unpleasant situation",
+      "zh": "认可；接纳；接受（提议、计划或邀请）；容忍"
+    },
+    {
+      "id": "01-018",
+      "word": "access",
+      "start": 30.01,
+      "end": 31.37,
+      "ipa": {
+        "uk": "ˈækses",
+        "us": "ˈækses"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "the method or possibility of getting near to a place or person; the right or opportunity to use or look at something; to open a computer file, a website, etc. in order to look at or change information in it",
+      "zh": "通道；途径；（接近某地或某人的）机会（或方法）；（使用某物的）权利；使用或看见某物的权利或机会；读取（电脑文档）"
+    },
+    {
+      "id": "01-019",
+      "word": "accessory",
+      "start": 31.87,
+      "end": 33.09,
+      "ipa": {
+        "uk": "əkˈsesəri",
+        "us": "əkˈsesəri"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "something added to a machine or to clothing that has a useful or decorative purpose; someone who helps another person to commit a crime but does not take part in it; someone who helps someone after that person has committed a crime, for example by hiding them from the police",
+      "zh": "附件；配件；附属品；装饰品；配饰；同谋"
+    },
+    {
+      "id": "01-020",
+      "word": "accident",
+      "start": 33.59,
+      "end": 34.65,
+      "ipa": {
+        "uk": "ˈæksɪdənt",
+        "us": "ˈæksədənt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "something bad that happens that is not expected or intended and that often damages something or injures someone",
+      "zh": "意外；不测；事故"
+    },
+    {
+      "id": "01-021",
+      "word": "accommodate",
+      "start": 35.15,
+      "end": 36.33,
+      "ipa": {
+        "uk": "əˈkɒmədeɪt",
+        "us": "əˈkɑːmədeɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to provide with a place to live or to be stored in; to give what is needed to someone; to change yourself or your behaviour to suit another person or new conditions",
+      "zh": "为…提供住宿；容纳；为…提供空间；为…提供方便；对…予以照顾性考虑；使适应"
+    },
+    {
+      "id": "01-022",
+      "word": "accommodation",
+      "start": 36.83,
+      "end": 38.61,
+      "ipa": {
+        "uk": "əˌkɒməˈdeɪʃən",
+        "us": "əˌkɑːməˈdeɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a place to stay or live; an agreement between two groups who have different opinions on a subject, or the process of reaching an agreement like this; a special arrangement that is made for a person or group that has different needs to others",
+      "zh": "住处；工作场所；停留处；协议；特殊安排|特殊措施|特殊调整"
+    },
+    {
+      "id": "01-023",
+      "word": "accompany",
+      "start": 39.11,
+      "end": 40.33,
+      "ipa": {
+        "uk": "əˈkʌmpəni",
+        "us": "əˈkʌmpəni"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to go with someone or to be provided or exist at the same time as something; to show someone how to get to somewhere; to go with someone to a social event or to an entertainment",
+      "zh": "陪同；陪伴；伴随；和…一起发生（或存在）；陪送；陪同前往"
+    },
+    {
+      "id": "01-024",
+      "word": "accomplish",
+      "start": 40.83,
+      "end": 42.02,
+      "ipa": {
+        "uk": "əˈkʌmplɪʃ",
+        "us": "əˈkɑːmplɪʃ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to finish something successfully or to achieve something",
+      "zh": "完成；实现；达到；做到"
+    },
+    {
+      "id": "01-025",
+      "word": "accord",
+      "start": 42.52,
+      "end": 43.55,
+      "ipa": {
+        "uk": "əˈkɔːd",
+        "us": "əˈkɔːrd"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "(a formal) agreement; If you do something of your own accord, you do it without being asked to do it; If people do something with one accord, they do it together and in complete agreement",
+      "zh": "（正式的）协议；条约；一致；符合；（通常指恭敬地）给予（特殊待遇）；授予"
+    },
+    {
+      "id": "01-026",
+      "word": "accordance",
+      "start": 44.05,
+      "end": 45.3,
+      "ipa": {
+        "uk": "əˈkɔːdəns",
+        "us": "əˈkɔːrdəns"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "following or obeying a rule, law, wish, etc.",
+      "zh": "依照规则（法律；意愿等）"
+    },
+    {
+      "id": "01-027",
+      "word": "account",
+      "start": 45.8,
+      "end": 46.97,
+      "ipa": {
+        "uk": "əˈkaʊnt",
+        "us": "əˈkaʊnt"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "an arrangement with a bank to keep your money there and to allow you to take it out when you need to; a written or spoken description or record of an event; as said by most people",
+      "zh": "账户；户头；报道；报告；记述；描述"
+    },
+    {
+      "id": "01-028",
+      "word": "accumulate",
+      "start": 47.47,
+      "end": 48.96,
+      "ipa": {
+        "uk": "əˈkjuːmjəleɪt",
+        "us": "əˈkjuːmjəleɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to collect a large number of things over a long period of time; to gradually increase in number or amount",
+      "zh": "积累；积聚；积攒；逐渐增加；逐渐升高"
+    },
+    {
+      "id": "01-029",
+      "word": "accurate",
+      "start": 49.46,
+      "end": 50.5,
+      "ipa": {
+        "uk": "ˈækjərət",
+        "us": "ˈækjɚət"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "correct, exact, and without any mistakes",
+      "zh": "准确的；精确的；正确的"
+    },
+    {
+      "id": "01-030",
+      "word": "accuse",
+      "start": 51.0,
+      "end": 52.11,
+      "ipa": {
+        "uk": "əˈkjuːz",
+        "us": "əˈkjuːz"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to say that someone has done something morally wrong, illegal, or unkind; If you stand accused of doing something wrong, people say that you have done it",
+      "zh": "指控；控告；指责；谴责"
+    },
+    {
+      "id": "01-031",
+      "word": "accustomed",
+      "start": 52.61,
+      "end": 53.98,
+      "ipa": {
+        "uk": "əˈkʌstəmd",
+        "us": "əˈkʌstəmd"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "familiar with something; usual",
+      "zh": "习惯的；适应了的；一贯的；惯常的"
+    },
+    {
+      "id": "01-032",
+      "word": "achievement",
+      "start": 54.48,
+      "end": 55.76,
+      "ipa": {
+        "uk": "əˈtʃiːvmənt",
+        "us": "əˈtʃiːvmənt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "something very good and difficult that you have succeeded in doing",
+      "zh": "成就；成绩；功绩"
+    },
+    {
+      "id": "01-033",
+      "word": "acid",
+      "start": 56.26,
+      "end": 57.57,
+      "ipa": {
+        "uk": "ˈæsɪd",
+        "us": "ˈæsɪd"
+      },
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "en": "any of various usually liquid substances that can react with and sometimes dissolve other materials; slang for LSD (= an illegal drug that makes people see things that do not exist); containing acid, or having similar qualities to an acid",
+      "zh": "酸；迷幻药；致幻剂；酸的；酸性的；酸味的"
+    },
+    {
+      "id": "01-034",
+      "word": "acknowledge",
+      "start": 58.07,
+      "end": 59.32,
+      "ipa": {
+        "uk": "əkˈnɒlɪdʒ",
+        "us": "əkˈnɑːlɪdʒ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to accept, admit, or recognize something, or the truth or existence of something; to tell someone, usually in a letter or email, that you have received something they sent you",
+      "zh": "承认；认可…属实或存在；（通过信函或邮件等）确认收悉"
+    },
+    {
+      "id": "01-035",
+      "word": "acquaint",
+      "start": 59.82,
+      "end": 61.02,
+      "ipa": {
+        "uk": "əˈkweɪnt",
+        "us": "əˈkweɪnt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to make someone or yourself familiar with something",
+      "zh": "使认识；使了解；使熟悉；使知悉"
+    },
+    {
+      "id": "01-036",
+      "word": "acquaintance",
+      "start": 61.52,
+      "end": 63.31,
+      "ipa": {
+        "uk": "əˈkweɪntəns",
+        "us": "əˈkweɪntəns"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a person that you have met but do not know well; used in some expressions about knowing or meeting people; knowledge of a subject",
+      "zh": "相识的人；熟人；泛泛之交；（用在某些表达方式中表示）认识；结识；（对某一学科的）所知"
+    },
+    {
+      "id": "01-037",
+      "word": "acquire",
+      "start": 63.81,
+      "end": 65.11,
+      "ipa": {
+        "uk": "əˈkwaɪər",
+        "us": "əˈkwaɪɚ"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to get or obtain something",
+      "zh": "取得；获得；购得；学到"
+    },
+    {
+      "id": "01-038",
+      "word": "activate",
+      "start": 65.61,
+      "end": 66.89,
+      "ipa": {
+        "uk": "ˈæktɪveɪt",
+        "us": "ˈæktəveɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to cause something to start; to make a chemical reaction happen more quickly, especially by heating",
+      "zh": "启动；开动；激活；（尤指通过加热）加速…的化学反应"
+    },
+    {
+      "id": "01-039",
+      "word": "acute",
+      "start": 67.39,
+      "end": 68.38,
+      "ipa": {
+        "uk": "əˈkjuːt",
+        "us": "əˈkjuːt"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "If a bad situation is acute, it causes severe problems or damage.; An acute pain or illness is one that quickly becomes very severe.; used to describe intelligence, senses, etc. that are very good, accurate, and able to notice very small differences",
+      "zh": "十分严重的；（病痛）急性的；剧烈的；（感官等）敏锐的；灵敏的；机敏的"
+    },
+    {
+      "id": "01-040",
+      "word": "adapt",
+      "start": 68.88,
+      "end": 69.76,
+      "ipa": {
+        "uk": "əˈdæpt",
+        "us": "əˈdæpt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to change, or to change something, to suit different conditions or uses; to change your ideas or behaviour to make them suitable for a new situation",
+      "zh": "使适应不同情况（或用途）；改动；改造；改装；改编；适应"
+    },
+    {
+      "id": "01-041",
+      "word": "addict",
+      "start": 70.26,
+      "end": 71.34,
+      "ipa": {
+        "uk": "ˈædɪkt",
+        "us": "ˈædɪkt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a person who cannot stop doing or using something, especially something harmful",
+      "zh": "（尤指对有害之物）有瘾的人；入迷的人"
+    },
+    {
+      "id": "01-042",
+      "word": "addict",
+      "start": 71.84,
+      "end": 72.6,
+      "ipa": {
+        "uk": "ˈædɪkt",
+        "us": "ˈædɪkt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a person who cannot stop doing or using something, especially something harmful",
+      "zh": "（尤指对有害之物）有瘾的人；入迷的人"
+    },
+    {
+      "id": "01-043",
+      "word": "addition",
+      "start": 73.1,
+      "end": 74.26,
+      "ipa": {
+        "uk": "əˈdɪʃən",
+        "us": "əˈdɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the process of adding numbers or amounts together; as well (as); someone new who has joined or been added to a group",
+      "zh": "加法；增加的人或物"
+    },
+    {
+      "id": "01-044",
+      "word": "additional",
+      "start": 74.76,
+      "end": 75.97,
+      "ipa": {
+        "uk": "əˈdɪʃənəl",
+        "us": "əˈdɪʃənəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "extra",
+      "zh": "外加的；附加的；额外的；另外的"
+    },
+    {
+      "id": "01-045",
+      "word": "adequate",
+      "start": 76.47,
+      "end": 77.52,
+      "ipa": {
+        "uk": "ˈædəkwət",
+        "us": "ˈædəkwət"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "enough or satisfactory for a particular purpose",
+      "zh": "足够的；合格的；合乎需要的"
+    },
+    {
+      "id": "01-046",
+      "word": "adhere",
+      "start": 78.02,
+      "end": 79.17,
+      "ipa": {
+        "uk": "ədˈhɪər",
+        "us": "ədˈhɪr"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to stick firmly",
+      "zh": "黏附；附着"
+    },
+    {
+      "id": "01-047",
+      "word": "adjacent",
+      "start": 79.67,
+      "end": 81.25,
+      "ipa": {
+        "uk": "əˈdʒeɪsənt",
+        "us": "əˈdʒeɪsənt"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "very near, next to, or touching",
+      "zh": "邻近的；毗连的"
+    },
+    {
+      "id": "01-048",
+      "word": "adjoin",
+      "start": 81.75,
+      "end": 82.63,
+      "ipa": {
+        "uk": "əˈdʒɔɪn",
+        "us": "əˈdʒɔɪn"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to be very near, next to, or touching",
+      "zh": "紧挨；邻接；贴近；毗连"
+    },
+    {
+      "id": "01-049",
+      "word": "adjust",
+      "start": 83.13,
+      "end": 84.32,
+      "ipa": {
+        "uk": "əˈdʒʌst",
+        "us": "əˈdʒʌst"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to change something slightly, especially to make it more correct, effective, or suitable; to arrange your clothing to make yourself look tidy; to become more familiar with a new situation",
+      "zh": "（尤指为了使某物更正确、有效或合适而）调整；调节；整理（衣着）；适应；习惯"
+    },
+    {
+      "id": "01-050",
+      "word": "administration",
+      "start": 84.82,
+      "end": 86.55,
+      "ipa": {
+        "uk": "ədˌmɪnɪˈstreɪʃən",
+        "us": "ədˌmɪnəˈstreɪʃən"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "the arrangements and tasks needed to control the operation of a plan or organization; the people in an organization who manage its business and operations; a period of government, or the people who are in government",
+      "zh": "管理；经营；行政；（企业、机关等的）管理人员；行政人员；管理部门"
+    },
+    {
+      "id": "01-051",
+      "word": "admit",
+      "start": 87.05,
+      "end": 88.24,
+      "ipa": {
+        "uk": "ədˈmɪt",
+        "us": "ədˈmɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to agree that something is true, especially unwillingly; to accept that you have failed and give up; to allow someone to enter a place",
+      "zh": "（尤指不情愿地）承认；供认；招认；允许…进入"
+    },
+    {
+      "id": "01-052",
+      "word": "adolescent",
+      "start": 88.74,
+      "end": 89.99,
+      "ipa": {
+        "uk": "ˌædəˈlesənt",
+        "us": "ˌædəˈlesənt"
+      },
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "en": "a young person who is developing into an adult; being or relating to an adolescent; used to describe an adult or an adult's behaviour that is silly and like a child's",
+      "zh": "青少年；青春期的；青少年的；（成年人或其行为）孩子气的；幼稚的"
+    },
+    {
+      "id": "01-053",
+      "word": "adopt",
+      "start": 90.49,
+      "end": 91.7,
+      "ipa": {
+        "uk": "əˈdɒpt",
+        "us": "əˈdɑːpt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to legally take another person's child into your own family and take care of him or her as your own child; to accept or start to use something new; to choose someone or something or take something as your own",
+      "zh": "收养；领养；接受；采用；采纳；选定"
+    },
+    {
+      "id": "01-054",
+      "word": "adore",
+      "start": 92.2,
+      "end": 93.32,
+      "ipa": {
+        "uk": "əˈdɔːr",
+        "us": "əˈdɔːr"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to love someone very much, especially in a way that shows a lot of admiration or respect, or to like something very much; to worship",
+      "zh": "（尤指崇敬地）爱慕；热爱；非常喜欢；崇拜；敬仰"
+    },
+    {
+      "id": "01-055",
+      "word": "advantage",
+      "start": 93.82,
+      "end": 95.09,
+      "ipa": {
+        "uk": "ədˈvɑːntɪdʒ",
+        "us": "ədˈvænt̬ɪdʒ"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a condition giving a greater chance of success; to use the good things in a situation; to treat someone badly in order to get something good from them",
+      "zh": "有利条件；有利因素；优势；好处"
+    },
+    {
+      "id": "01-056",
+      "word": "adverse",
+      "start": 95.59,
+      "end": 96.89,
+      "ipa": {
+        "uk": "ˈædvɜːs",
+        "us": "ædˈvɝːs"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "having a negative or harmful effect on something",
+      "zh": "不利的；负面的；有害的"
+    },
+    {
+      "id": "01-057",
+      "word": "advisable",
+      "start": 97.39,
+      "end": 98.72,
+      "ipa": {
+        "uk": "ədˈvaɪzəbəl",
+        "us": "ədˈvaɪzəbəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "If something is advisable, it will avoid problems if you do it.",
+      "zh": "明智的；可取的；适当的"
+    },
+    {
+      "id": "01-058",
+      "word": "advocate",
+      "start": 99.22,
+      "end": 100.66,
+      "ipa": {
+        "uk": "ˈædvəkeɪt",
+        "us": "ˈædvəkeɪt"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to publicly support or suggest an idea, development, or way of doing something; a lawyer who speaks for or defends someone in a court of law",
+      "zh": "主张；拥护；支持；提倡；辩护律师"
+    },
+    {
+      "id": "01-059",
+      "word": "advocate",
+      "start": 101.16,
+      "end": 102.53,
+      "ipa": {
+        "uk": "ˈædvəkət",
+        "us": "ˈædvəkət"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to publicly support or suggest an idea, development, or way of doing something; a lawyer who speaks for or defends someone in a court of law",
+      "zh": "主张；拥护；支持；提倡；辩护律师"
+    },
+    {
+      "id": "01-060",
+      "word": "aerial",
+      "start": 103.03,
+      "end": 104.14,
+      "ipa": {
+        "uk": "ˈeəriəl",
+        "us": "ˈeriəl"
+      },
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "en": "a structure made of metal rods or wires that receives or sends out radio or television signals; in or from the air, especially from an aircraft",
+      "zh": "（无线电或电视的）天线；（尤指从飞机上的）空中的；空气中的"
+    },
+    {
+      "id": "01-061",
+      "word": "aesthetic",
+      "start": 104.64,
+      "end": 105.96,
+      "ipa": {
+        "uk": "esˈθetɪk",
+        "us": "esˈθet̬ɪk"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "relating to the enjoyment or study of beauty; An aesthetic object or a work of art is one that shows great beauty.",
+      "zh": "美感的；审美的；美学的；美的；艺术的"
+    },
+    {
+      "id": "01-062",
+      "word": "affectionate",
+      "start": 106.46,
+      "end": 107.98,
+      "ipa": {
+        "uk": "əˈfekʃənət",
+        "us": "əˈfekʃənət"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "showing feelings of liking or love",
+      "zh": "表示爱的；充满深情的；有感情的"
+    },
+    {
+      "id": "01-063",
+      "word": "affiliate",
+      "start": 108.48,
+      "end": 109.69,
+      "ipa": {
+        "uk": "əˈfɪlieɪt",
+        "us": "əˈfɪlieɪt"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to cause a group to become part of or form a close relationship with another, usually larger, group, or organization; an organization that is connected with or controlled by another, usually larger, organization",
+      "zh": "使并入；使隶属（较大的团体或组织）；使紧密联系；隶属机构；分支机构"
+    },
+    {
+      "id": "01-064",
+      "word": "affiliate",
+      "start": 110.19,
+      "end": 111.5,
+      "ipa": {
+        "uk": "əˈfɪliət",
+        "us": "əˈfɪliət"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to cause a group to become part of or form a close relationship with another, usually larger, group, or organization; an organization that is connected with or controlled by another, usually larger, organization",
+      "zh": "使并入；使隶属（较大的团体或组织）；使紧密联系；隶属机构；分支机构"
+    },
+    {
+      "id": "01-065",
+      "word": "affirm",
+      "start": 112.0,
+      "end": 113.27,
+      "ipa": {
+        "uk": "əˈfɜːm",
+        "us": "əˈfɝːm"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to state something as true; to publicly show your support for an opinion or idea",
+      "zh": "证实；确认；断言；（公开）声明"
+    },
+    {
+      "id": "01-066",
+      "word": "afflict",
+      "start": 113.77,
+      "end": 115.11,
+      "ipa": {
+        "uk": "əˈflɪkt",
+        "us": "əˈflɪkt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "If a problem or illness afflicts a person or thing, they suffer from it.",
+      "zh": "使痛苦；使苦恼；折磨"
+    },
+    {
+      "id": "01-067",
+      "word": "afford",
+      "start": 115.61,
+      "end": 117.1,
+      "ipa": {
+        "uk": "əˈfɔːd",
+        "us": "əˈfɔːrd"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to be able to buy or do something because you have enough money or time; to allow someone to have something pleasant or necessary",
+      "zh": "提供；给予"
+    },
+    {
+      "id": "01-068",
+      "word": "agenda",
+      "start": 117.6,
+      "end": 118.9,
+      "ipa": {
+        "uk": "əˈdʒendə",
+        "us": "əˈdʒendə"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a list of matters to be discussed at a meeting; a list of aims or possible future achievements; a secret aim or reason for doing something",
+      "zh": "议事日程；（会议的）议程；（待办的）事项；隐秘目的|不为人所知的意图"
+    },
+    {
+      "id": "01-069",
+      "word": "agent",
+      "start": 119.4,
+      "end": 120.7,
+      "ipa": {
+        "uk": "ˈeɪdʒənt",
+        "us": "ˈeɪdʒənt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a person who acts for or represents another; a person who represents an actor, artist, or writer; someone who works secretly for the government or other organization",
+      "zh": "代理人；代理商；（演员、艺术家、作家等的）经纪人；特工人员；间谍"
+    },
+    {
+      "id": "01-070",
+      "word": "aggravate",
+      "start": 121.2,
+      "end": 122.42,
+      "ipa": {
+        "uk": "ˈæɡrəveɪt",
+        "us": "ˈæɡrəveɪt"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to make a bad situation worse; to make a disease worse; to annoy someone",
+      "zh": "使（局势等）更严重；加剧；使（病情）恶化；加重；激怒；使恼火"
+    }
+  ],
+  "retired": []
+}
