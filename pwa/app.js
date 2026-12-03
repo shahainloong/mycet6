@@ -322,7 +322,20 @@ function applySettingsUI() {
   $("#repeat").value = String(S.repeat); $("#rate").value = String(S.rate); $("#gap").value = String(S.gap);
   $("#hideZh").checked = S.hideZh; $("#starOnly").checked = S.starOnly;
   document.body.classList.toggle("hide-zh", S.hideZh);
+  // one-line summary shown while the settings are folded
+  const opt = (id) => $(id).selectedOptions[0].textContent;
+  const mode = $(`#mode button[data-v="${S.mode}"]`).textContent;
+  const parts = [mode];
+  if (S.mode !== "one") parts.push("每词 " + opt("#repeat"));
+  parts.push(opt("#rate"), "间隔 " + opt("#gap"));
+  if (S.hideZh) parts.push("隐藏中文");
+  if (S.starOnly) parts.push("只练星标");
+  $("#setSum").textContent = parts.join(" · ");
 }
+// remember whether the settings are open (folded by default)
+$("#setBox").open = !!store.setOpen;
+$("#setBox").addEventListener("toggle", () => { store.setOpen = $("#setBox").open; save(); });
+$("#setBox").addEventListener("change", () => applySettingsUI());
 document.querySelectorAll("#mode button").forEach((b) => { b.onclick = () => { S.mode = b.dataset.v; reps = 0; save(); applySettingsUI(); render(); }; });
 $("#repeat").onchange = (e) => { S.repeat = +e.target.value; reps = 0; save(); render(); };
 $("#rate").onchange = (e) => { S.rate = +e.target.value; audio.playbackRate = S.rate; if (segActive) scheduleEnd(); save(); };

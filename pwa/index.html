@@ -13,7 +13,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="单词跟读">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<link rel="stylesheet" href="styles.css?v=v8">
+<link rel="stylesheet" href="styles.css?v=v9">
 </head>
 <body>
 <header class="top">
@@ -77,7 +77,8 @@
       <p class="rnote">录音只在本机浏览器里分析，不会上传。得分衡量的是声音形状是否接近，男女声差异会让分数偏低，建议同一个单词多比较几次。</p>
     </section>
 
-    <section class="settings" aria-label="播放设置">
+    <details class="settings" id="setBox">
+      <summary aria-label="播放设置"><span class="gear" aria-hidden="true">⚙</span><span class="sum" id="setSum"></span><span class="more">调整</span></summary>
       <div class="seg" id="mode" role="group" aria-label="播放方式">
         <button type="button" data-v="all">循环全部</button>
         <button type="button" data-v="one">重复单词</button>
@@ -104,8 +105,8 @@
         <label><input type="checkbox" id="hideZh">隐藏中文自测</label>
         <label><input type="checkbox" id="starOnly">只练星标</label>
       </div>
-    </section>
-    <p class="keys">快捷键：← → 切换单词，空格 播放/暂停，回车 重播，R 跟读本词，S 星标，H 隐藏中文。耳机和系统媒体键可切换上一个、下一个。</p>
+      <p class="keys">快捷键：← → 切换单词，空格 播放/暂停，回车 重播，R 跟读本词，S 星标，H 隐藏中文。耳机和系统媒体键可切换上一个、下一个。</p>
+    </details>
   </div>
 
   <section class="listwrap" aria-label="词表">
@@ -119,7 +120,7 @@
 
 <audio id="audio" preload="auto"></audio>
 <!-- ?v= must equal VERSION in sw.js (validate.py checks): a new version is a new URL, so no browser cache serves an old file -->
-<script src="shadow.js?v=v8" defer></script>
-<script src="app.js?v=v8" defer></script>
+<script src="shadow.js?v=v9" defer></script>
+<script src="app.js?v=v9" defer></script>
 </body>
 </html>
