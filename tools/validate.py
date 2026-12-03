@@ -133,6 +133,11 @@ def check_sw():
         if f != "./" and not os.path.exists(os.path.join(PWA, f)): err(f"sw.js 预缓存的 {f} 不存在")
     for f in SHELL:
         if f not in shell: err(f"sw.js 没有预缓存 {f}")
+    # the page loads its script and style with ?v=<VERSION>, so a browser cache never hands out an old copy
+    page = open(os.path.join(PWA, "index.html"), encoding="utf-8").read()
+    for f in ("styles.css", "app.js"):
+        if f'{f}?v={version}"' not in page:
+            err(f"index.html 引用 {f} 时要带 ?v={version}（和 sw.js 的 VERSION 一致）")
     man = json.load(open(os.path.join(PWA, "manifest.json"), encoding="utf-8"))
     for ic in man.get("icons", []):
         if not os.path.exists(os.path.join(PWA, ic["src"])): err(f"manifest 图标 {ic['src']} 不存在")

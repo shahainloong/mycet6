@@ -198,7 +198,8 @@ function step(d) {
 /* ---------- media session (lock screen, headset, media keys) ---------- */
 function setPlayState() {
   const on = playing || segActive;
-  $("#icPlay").hidden = on; $("#icPause").hidden = !on;
+  // <svg> elements have no .hidden property (HTMLElement only): set the attribute itself
+  $("#icPlay").toggleAttribute("hidden", on); $("#icPause").toggleAttribute("hidden", !on);
   $("#play").setAttribute("aria-label", on ? "暂停" : "播放");
   if ("mediaSession" in navigator) navigator.mediaSession.playbackState = on ? "playing" : "paused";
 }
