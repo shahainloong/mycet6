@@ -6,11 +6,16 @@ const audio = $("#audio");
 const KEY = "cet6pwa:v1";
 const DICT_URL = "https://dictionary.cambridge.org/dictionary/english-chinese-simplified/";
 
-const defaults = { mode: "one", repeat: 1, rate: 1, gap: 1, hideZh: false, starOnly: false };
+// Play modes as on the old lesson pages: "all" 循环全部 (every word `repeat` times, then the next, from the top again
+// at the end), "one" 重复单词 (the current word until paused), "rand" 随机顺序 (like "all", next word at random).
+const defaults = { mode: "all", repeat: 2, rate: 1, gap: 1.5, hideZh: false, starOnly: false };
 const store = (() => {
   try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; }
 })();
 store.settings = Object.assign({}, defaults, store.settings);
+// earlier versions had 单词 (one word N times, then stop) / 连播 / 循环
+store.settings.mode = { one: "one", list: "all", loop: "all" }[store.settings.mode] || store.settings.mode;
+if (!["all", "one", "rand"].includes(store.settings.mode)) store.settings.mode = "all";
 store.stars = store.stars || {};
 store.last = store.last || {};
 const S = store.settings;
@@ -132,24 +137,29 @@ function segmentDone() {
   segActive = false;
   clearTimeout(timer);
   audio.pause();
-  if (!playing) { setPlayState(); return; }
+  if (!playing) { setPlayState(); return; }      // a word clicked in the list while stopped: once only
   reps++;
   const my = token;
-  const again = S.repeat === 0 || reps < S.repeat;
+  const again = S.mode === "one" || S.repeat === 0 || reps < S.repeat;
   let nextI = cur;
   if (!again) {
     reps = 0;
-    if (S.mode === "one") { playing = false; setPlayState(); return; }
-    const p = pool();
-    const pos = p.indexOf(cur);
-    let k = pos < 0 ? p.findIndex((i) => i > cur) : pos + 1;
-    if (k < 0 || k >= p.length) {
-      if (S.mode === "loop") k = 0;
-      else { playing = false; setPlayState(); toast("本课已播完"); return; }
-    }
-    nextI = p[k];
+    nextI = nextIndex(cur);
   }
   gapTimer = setTimeout(() => { if (my === token && playing) playWord(nextI); }, S.gap * 1000);
+}
+
+// The word after i: in list order (from the top again after the last one), or at random in 随机顺序.
+function nextIndex(i) {
+  const p = pool();
+  if (S.mode === "rand" && p.length > 1) {
+    let n;
+    do { n = p[Math.floor(Math.random() * p.length)]; } while (n === i);
+    return n;
+  }
+  const k = p.indexOf(i);
+  if (k >= 0) return p[(k + 1) % p.length];
+  return p.find((x) => x > i) ?? p[0];          // the current word is not in the star list
 }
 
 function start() {
@@ -167,9 +177,9 @@ function step(d) {
   if (!words.length) return;
   const p = pool();
   const k = p.indexOf(cur);
-  if (k >= 0) cur = p[(k + d + p.length) % p.length];
-  else if (d > 0) cur = p.find((i) => i > cur) ?? p[0];          // current word is not in the star list
-  else cur = [...p].reverse().find((i) => i < cur) ?? p[p.length - 1];
+  if (d > 0) cur = nextIndex(cur);                                // 随机顺序: "next" jumps to a random word too
+  else if (k >= 0) cur = p[(k - 1 + p.length) % p.length];
+  else cur = [...p].reverse().find((i) => i < cur) ?? p[p.length - 1];   // current word is not in the star list
   reps = 0;
   revealed.clear();
   if (playing || segActive) { playing = true; playWord(cur); }
@@ -229,7 +239,7 @@ function render() {
   zh.classList.toggle("show", revealed.has("card"));
   $("#cEn").textContent = w.en || "";
   const p = pool();
-  $("#cMeta").textContent = `第 ${cur + 1} / ${words.length} 个` + (S.starOnly ? `（星标 ${p.length} 个）` : "") + (playing && S.repeat !== 1 ? `，第 ${reps + 1}${S.repeat ? " / " + S.repeat : ""} 遍` : "");
+  $("#cMeta").textContent = `第 ${cur + 1} / ${words.length} 个` + (S.starOnly ? `（星标 ${p.length} 个）` : "") + (playing && S.mode !== "one" && S.repeat !== 1 ? `，第 ${reps + 1}${S.repeat ? " / " + S.repeat : ""} 遍` : "");
   document.querySelectorAll("#list li").forEach((li, i) => {
     const on = i === cur;
     if (li.classList.contains("cur") !== on) li.classList.toggle("cur", on);
@@ -299,7 +309,7 @@ function applySettingsUI() {
   $("#hideZh").checked = S.hideZh; $("#starOnly").checked = S.starOnly;
   document.body.classList.toggle("hide-zh", S.hideZh);
 }
-document.querySelectorAll("#mode button").forEach((b) => { b.onclick = () => { S.mode = b.dataset.v; save(); applySettingsUI(); }; });
+document.querySelectorAll("#mode button").forEach((b) => { b.onclick = () => { S.mode = b.dataset.v; reps = 0; save(); applySettingsUI(); render(); }; });
 $("#repeat").onchange = (e) => { S.repeat = +e.target.value; reps = 0; save(); render(); };
 $("#rate").onchange = (e) => { S.rate = +e.target.value; audio.playbackRate = S.rate; if (segActive) scheduleEnd(); save(); };
 $("#gap").onchange = (e) => { S.gap = +e.target.value; save(); };
