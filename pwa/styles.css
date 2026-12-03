@@ -58,6 +58,7 @@ body.hide-zh .czh:not(.show){color:transparent;background:var(--soft);border-rad
 .round svg{width:24px;height:24px;fill:currentColor;stroke:currentColor;stroke-width:1.5;stroke-linejoin:round}
 .round.primary{width:76px;height:76px;background:var(--acc);border:0;color:var(--on)}
 .round.primary svg{width:30px;height:30px}
+.card .transport{margin:14px 0 0}       /* in the card, under the word: same place for every word */
 
 /* 跟读本词 (shadowing): record button in the card, result panel below the transport */
 .rec{margin-top:12px}

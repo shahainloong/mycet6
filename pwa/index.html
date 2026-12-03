@@ -13,7 +13,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="单词跟读">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<link rel="stylesheet" href="styles.css?v=v7">
+<link rel="stylesheet" href="styles.css?v=v8">
 </head>
 <body>
 <header class="top">
@@ -40,27 +40,27 @@
       <div class="cpos" id="cPos"></div>
       <div class="cword" id="cWord">加载中…</div>
       <div class="cipa" id="cIpa"></div>
-      <button class="czh" id="cZh" type="button" aria-label="中文释义，点击显示或隐藏"></button>
-      <div class="cen" id="cEn"></div>
-      <div class="cmeta" id="cMeta"></div>
+      <section class="transport" aria-label="播放控制">
+        <button id="prev" class="round" type="button" aria-label="上一个">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 6v12M18 6l-9 6 9 6z"/></svg>
+        </button>
+        <button id="play" class="round primary" type="button" aria-label="播放">
+          <svg id="icPlay" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z"/></svg>
+          <svg id="icPause" viewBox="0 0 24 24" aria-hidden="true" hidden><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+        </button>
+        <button id="next" class="round" type="button" aria-label="下一个">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 6v12M6 6l9 6-9 6z"/></svg>
+        </button>
+      </section>
       <div class="rec">
         <button class="rbtn" id="rec" type="button">🎤 跟读本词</button>
         <div class="rmsg" id="rmsg" role="status" aria-live="polite"></div>
       </div>
+      <button class="czh" id="cZh" type="button" aria-label="中文释义，点击显示或隐藏"></button>
+      <div class="cen" id="cEn"></div>
+      <div class="cmeta" id="cMeta"></div>
     </section>
 
-    <section class="transport" aria-label="播放控制">
-      <button id="prev" class="round" type="button" aria-label="上一个">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 6v12M18 6l-9 6 9 6z"/></svg>
-      </button>
-      <button id="play" class="round primary" type="button" aria-label="播放">
-        <svg id="icPlay" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l12 7-12 7z"/></svg>
-        <svg id="icPause" viewBox="0 0 24 24" aria-hidden="true" hidden><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
-      </button>
-      <button id="next" class="round" type="button" aria-label="下一个">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 6v12M6 6l9 6-9 6z"/></svg>
-      </button>
-    </section>
 
     <section class="res" id="res" aria-label="跟读结果" hidden>
       <div class="rword" id="rWord"></div>
@@ -119,7 +119,7 @@
 
 <audio id="audio" preload="auto"></audio>
 <!-- ?v= must equal VERSION in sw.js (validate.py checks): a new version is a new URL, so no browser cache serves an old file -->
-<script src="shadow.js?v=v7" defer></script>
-<script src="app.js?v=v7" defer></script>
+<script src="shadow.js?v=v8" defer></script>
+<script src="app.js?v=v8" defer></script>
 </body>
 </html>
