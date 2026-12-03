@@ -2,7 +2,7 @@
   "lesson": 29,
   "title": "Lesson 29",
   "audio": "lesson29.mp3",
-  "duration": 134.68,
+  "duration": 144.97,
   "words": [
     {
       "id": "29-001",
@@ -416,10 +416,26 @@
       "zh": "（动物或植物的细胞）组织；（尤指擦鼻子用的）纸巾；手巾纸；（尤用于包裹易碎物品的）薄纸"
     },
     {
+      "id": "29-075",
+      "word": "token",
+      "start": 48.64,
+      "end": 49.52,
+      "ipa": {
+        "uk": "ˈtəʊkən",
+        "us": "ˈtoʊkən"
+      },
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "en": "something that you do, or a thing that you give someone, that expresses your feelings or intentions, although it might have little practical effect; a piece of paper, a card, or an electronic document with a particular amount of money shown on it that can be exchanged in a shop or online for goods of that value; a round metal or plastic disc that can be used instead of money",
+      "zh": "标志；表示；象征；礼券；代金券；（某些机器中用以代替纸币的）代币"
+    },
+    {
       "id": "29-028",
       "word": "tolerant",
-      "start": 48.64,
-      "end": 49.69,
+      "start": 50.02,
+      "end": 51.07,
       "ipa": {
         "uk": "ˈtɒlərənt",
         "us": "ˈtɑːlɚənt"
@@ -433,8 +449,8 @@
     {
       "id": "29-029",
       "word": "toll",
-      "start": 50.19,
-      "end": 51.32,
+      "start": 51.57,
+      "end": 52.7,
       "ipa": {
         "uk": "təʊl",
         "us": "toʊl"
@@ -449,8 +465,8 @@
     {
       "id": "29-030",
       "word": "toss",
-      "start": 51.82,
-      "end": 52.81,
+      "start": 53.2,
+      "end": 54.19,
       "ipa": {
         "uk": "tɒs",
         "us": "tɑːs"
@@ -463,10 +479,25 @@
       "zh": "（随意地）扔；掷；抛；摇匀；搅拌（食物）；把煎饼颠起翻面"
     },
     {
+      "id": "29-076",
+      "word": "toxic",
+      "start": 54.69,
+      "end": 56.67,
+      "ipa": {
+        "uk": "ˈtɒksɪk",
+        "us": "ˈtɑːksɪk"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "poisonous; very unpleasant or unacceptable; causing you a lot of harm and unhappiness over a long period of time",
+      "zh": "有毒的；引起中毒的；令人极不愉快的；不可接受的；恶毒的；造成阴影的"
+    },
+    {
       "id": "29-031",
       "word": "tract",
-      "start": 53.31,
-      "end": 54.37,
+      "start": 57.17,
+      "end": 58.23,
       "ipa": {
         "uk": "trækt",
         "us": "trækt"
@@ -480,8 +511,8 @@
     {
       "id": "29-032",
       "word": "trademark",
-      "start": 54.87,
-      "end": 56.92,
+      "start": 58.73,
+      "end": 60.78,
       "ipa": {
         "uk": "ˈtreɪdmɑːk",
         "us": "ˈtreɪdmɑːrk"
@@ -495,8 +526,8 @@
     {
       "id": "29-033",
       "word": "tragic",
-      "start": 57.42,
-      "end": 58.48,
+      "start": 61.28,
+      "end": 62.34,
       "ipa": {
         "uk": "ˈtrædʒɪk",
         "us": "ˈtrædʒɪk"
@@ -510,8 +541,8 @@
     {
       "id": "29-034",
       "word": "trait",
-      "start": 58.98,
-      "end": 59.96,
+      "start": 62.84,
+      "end": 63.82,
       "ipa": {
         "uk": "treɪt",
         "us": "treɪt"
@@ -525,8 +556,8 @@
     {
       "id": "29-035",
       "word": "transaction",
-      "start": 60.46,
-      "end": 61.8,
+      "start": 64.32,
+      "end": 65.66,
       "ipa": {
         "uk": "trænˈzækʃən",
         "us": "trænˈzækʃən"
@@ -540,8 +571,8 @@
     {
       "id": "29-036",
       "word": "transcend",
-      "start": 62.3,
-      "end": 63.71,
+      "start": 66.16,
+      "end": 67.57,
       "ipa": {
         "uk": "trænˈsend",
         "us": "trænˈsend"
@@ -555,8 +586,8 @@
     {
       "id": "29-037",
       "word": "transfer",
-      "start": 64.21,
-      "end": 65.92,
+      "start": 68.07,
+      "end": 69.78,
       "ipa": {
         "uk": "trænsˈfɜːr",
         "us": "ˈtrænsfɝː"
@@ -569,10 +600,41 @@
       "zh": "搬；转移；转（电话）；（使）调动；（使）跳槽；（使）转会"
     },
     {
+      "id": "29-077",
+      "word": "transform",
+      "start": 70.28,
+      "end": 71.73,
+      "ipa": {
+        "uk": "trænsˈfɔːm",
+        "us": "trænsˈfɔːrm"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to change completely the appearance or character of something or someone, especially so that that thing or person is improved",
+      "zh": "使彻底改观；使大变样"
+    },
+    {
+      "id": "29-078",
+      "word": "transient",
+      "start": 72.23,
+      "end": 74.09,
+      "ipa": {
+        "uk": "ˈtrænziənt",
+        "us": "ˈtrænziənt"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "lasting for only a short time; temporary; someone who lives only temporarily in a place",
+      "zh": "短暂的；转瞬即逝的；暂时的；暂住者；流动人口"
+    },
+    {
       "id": "29-038",
       "word": "transistor",
-      "start": 66.42,
-      "end": 68.16,
+      "start": 74.59,
+      "end": 76.33,
       "ipa": {
         "uk": "trænˈzɪstər",
         "us": "trænˈzɪstɚ"
@@ -586,8 +648,8 @@
     {
       "id": "29-039",
       "word": "transit",
-      "start": 68.66,
-      "end": 70.46,
+      "start": 76.83,
+      "end": 78.63,
       "ipa": {
         "uk": "ˈtrænzɪt",
         "us": "ˈtrænzɪt"
@@ -601,8 +663,8 @@
     {
       "id": "29-040",
       "word": "transition",
-      "start": 70.96,
-      "end": 72.92,
+      "start": 79.13,
+      "end": 81.09,
       "ipa": {
         "uk": "trænˈzɪʃən",
         "us": "trænˈzɪʃən"
@@ -617,8 +679,8 @@
     {
       "id": "29-041",
       "word": "transmission",
-      "start": 73.42,
-      "end": 74.9,
+      "start": 81.59,
+      "end": 83.07,
       "ipa": {
         "uk": "trænzˈmɪʃən",
         "us": "trænˈsmɪʃən"
@@ -632,8 +694,8 @@
     {
       "id": "29-042",
       "word": "transmit",
-      "start": 75.4,
-      "end": 76.66,
+      "start": 83.57,
+      "end": 84.83,
       "ipa": {
         "uk": "trænzˈmɪt",
         "us": "trænsˈmɪt"
@@ -647,8 +709,8 @@
     {
       "id": "29-043",
       "word": "transplant",
-      "start": 77.16,
-      "end": 78.99,
+      "start": 85.33,
+      "end": 87.16,
       "ipa": {
         "uk": "trænˈsplɑːnt",
         "us": "trænˈsplænt"
@@ -663,8 +725,8 @@
     {
       "id": "29-044",
       "word": "transport",
-      "start": 79.49,
-      "end": 81.41,
+      "start": 87.66,
+      "end": 89.58,
       "ipa": {
         "uk": "ˈtrænspɔːt",
         "us": "ˈtrænspɔːrt"
@@ -679,8 +741,8 @@
     {
       "id": "29-045",
       "word": "traverse",
-      "start": 81.91,
-      "end": 82.95,
+      "start": 90.08,
+      "end": 91.12,
       "ipa": {
         "uk": "trəˈvɜːs",
         "us": "trəˈvɝːs"
@@ -694,8 +756,8 @@
     {
       "id": "29-046",
       "word": "treaty",
-      "start": 83.45,
-      "end": 84.3,
+      "start": 91.62,
+      "end": 92.47,
       "ipa": {
         "uk": "ˈtriːti",
         "us": "ˈtriːt̬i"
@@ -709,8 +771,8 @@
     {
       "id": "29-047",
       "word": "tremendous",
-      "start": 84.8,
-      "end": 86.32,
+      "start": 92.97,
+      "end": 94.49,
       "ipa": {
         "uk": "trɪˈmendəs",
         "us": "trɪˈmendəs"
@@ -724,8 +786,8 @@
     {
       "id": "29-048",
       "word": "trench",
-      "start": 86.82,
-      "end": 87.74,
+      "start": 94.99,
+      "end": 95.91,
       "ipa": {
         "uk": "trentʃ",
         "us": "trentʃ"
@@ -739,8 +801,8 @@
     {
       "id": "29-049",
       "word": "trend",
-      "start": 88.24,
-      "end": 89.27,
+      "start": 96.41,
+      "end": 97.44,
       "ipa": {
         "uk": "trend",
         "us": "trend"
@@ -755,8 +817,8 @@
     {
       "id": "29-050",
       "word": "trial",
-      "start": 89.77,
-      "end": 90.65,
+      "start": 97.94,
+      "end": 98.82,
       "ipa": {
         "uk": "traɪəl",
         "us": "traɪəl"
@@ -771,8 +833,8 @@
     {
       "id": "29-051",
       "word": "tribe",
-      "start": 91.15,
-      "end": 92.4,
+      "start": 99.32,
+      "end": 100.57,
       "ipa": {
         "uk": "traɪb",
         "us": "traɪb"
@@ -786,8 +848,8 @@
     {
       "id": "29-052",
       "word": "tribute",
-      "start": 92.9,
-      "end": 94.04,
+      "start": 101.07,
+      "end": 102.21,
       "ipa": {
         "uk": "ˈtrɪbjuːt",
         "us": "ˈtrɪbjuːt"
@@ -801,8 +863,8 @@
     {
       "id": "29-053",
       "word": "trifle",
-      "start": 94.54,
-      "end": 95.6,
+      "start": 102.71,
+      "end": 103.77,
       "ipa": {
         "uk": "ˈtraɪfəl",
         "us": "ˈtraɪfəl"
@@ -816,8 +878,8 @@
     {
       "id": "29-054",
       "word": "trigger",
-      "start": 96.1,
-      "end": 96.95,
+      "start": 104.27,
+      "end": 105.12,
       "ipa": {
         "uk": "ˈtrɪɡər",
         "us": "ˈtrɪɡɚ"
@@ -832,8 +894,8 @@
     {
       "id": "29-055",
       "word": "triple",
-      "start": 97.45,
-      "end": 98.49,
+      "start": 105.62,
+      "end": 106.66,
       "ipa": {
         "uk": "ˈtrɪpəl",
         "us": "ˈtrɪpəl"
@@ -848,8 +910,8 @@
     {
       "id": "29-056",
       "word": "triumph",
-      "start": 98.99,
-      "end": 100.42,
+      "start": 107.16,
+      "end": 108.59,
       "ipa": {
         "uk": "ˈtraɪəmf",
         "us": "ˈtraɪəmf"
@@ -864,8 +926,8 @@
     {
       "id": "29-057",
       "word": "trivial",
-      "start": 100.92,
-      "end": 101.89,
+      "start": 109.09,
+      "end": 110.06,
       "ipa": {
         "uk": "ˈtrɪviəl",
         "us": "ˈtrɪviəl"
@@ -879,8 +941,8 @@
     {
       "id": "29-058",
       "word": "tub",
-      "start": 102.39,
-      "end": 103.73,
+      "start": 110.56,
+      "end": 111.9,
       "ipa": {
         "uk": "tʌb",
         "us": "tʌb"
@@ -894,8 +956,8 @@
     {
       "id": "29-059",
       "word": "tuck",
-      "start": 104.23,
-      "end": 105.22,
+      "start": 112.4,
+      "end": 113.39,
       "ipa": {
         "uk": "tʌk",
         "us": "tʌk"
@@ -910,8 +972,8 @@
     {
       "id": "29-060",
       "word": "tug",
-      "start": 105.72,
-      "end": 106.58,
+      "start": 113.89,
+      "end": 114.75,
       "ipa": {
         "uk": "tʌɡ",
         "us": "tʌɡ"
@@ -926,8 +988,8 @@
     {
       "id": "29-061",
       "word": "tuition",
-      "start": 107.08,
-      "end": 108.17,
+      "start": 115.25,
+      "end": 116.34,
       "ipa": {
         "uk": "tʃuːˈɪʃən",
         "us": "tuːˈɪʃən"
@@ -941,8 +1003,8 @@
     {
       "id": "29-062",
       "word": "tumble",
-      "start": 108.67,
-      "end": 111.58,
+      "start": 116.84,
+      "end": 119.75,
       "ipa": {
         "uk": "ˈtʌmbəl",
         "us": "ˈtʌmbəl"
@@ -957,8 +1019,8 @@
     {
       "id": "29-063",
       "word": "tunnel",
-      "start": 112.08,
-      "end": 114.53,
+      "start": 120.25,
+      "end": 122.7,
       "ipa": {
         "uk": "ˈtʌnəl",
         "us": "ˈtʌnəl"
@@ -973,8 +1035,8 @@
     {
       "id": "29-064",
       "word": "turbulent",
-      "start": 115.03,
-      "end": 116.16,
+      "start": 123.2,
+      "end": 124.33,
       "ipa": {
         "uk": "ˈtɜːbjələnt",
         "us": "ˈtɝːbjələnt"
@@ -988,8 +1050,8 @@
     {
       "id": "29-065",
       "word": "turnover",
-      "start": 116.66,
-      "end": 117.74,
+      "start": 124.83,
+      "end": 125.91,
       "ipa": {
         "uk": "ˈtɜːnˌəʊvər",
         "us": "ˈtɝːnˌoʊvɚ"
@@ -1003,8 +1065,8 @@
     {
       "id": "29-066",
       "word": "tutor",
-      "start": 118.24,
-      "end": 118.97,
+      "start": 126.41,
+      "end": 127.14,
       "ipa": {
         "uk": "ˈtʃuːtər",
         "us": "ˈtuːt̬ɚ"
@@ -1018,8 +1080,8 @@
     {
       "id": "29-067",
       "word": "twist",
-      "start": 119.47,
-      "end": 120.52,
+      "start": 127.64,
+      "end": 128.69,
       "ipa": {
         "uk": "twɪst",
         "us": "twɪst"
@@ -1032,10 +1094,25 @@
       "zh": "转动；旋转；缠绕；盘绕；扭伤（脚踝等）；曲解"
     },
     {
+      "id": "29-079",
+      "word": "typical",
+      "start": 129.19,
+      "end": 130.81,
+      "ipa": {
+        "uk": "ˈtɪpɪkəl",
+        "us": "ˈtɪpɪkəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "showing all the characteristics that you would usually expect from a particular group of things; showing all the bad characteristics that you expect from someone or something, often in a way that is annoying",
+      "zh": "典型的；有代表性的；（不良品质等）特有的；一向如此的；不出所料的"
+    },
+    {
       "id": "29-068",
       "word": "ultraviolet",
-      "start": 121.02,
-      "end": 122.38,
+      "start": 131.31,
+      "end": 132.67,
       "ipa": {
         "uk": "ˌʌltrəˈvaɪələt",
         "us": "ˌʌltrəˈvaɪələt"
@@ -1049,8 +1126,8 @@
     {
       "id": "29-069",
       "word": "unanimous",
-      "start": 122.88,
-      "end": 124.14,
+      "start": 133.17,
+      "end": 134.43,
       "ipa": {
         "uk": "juːˈnænɪməs",
         "us": "juːˈnænəməs"
@@ -1064,8 +1141,8 @@
     {
       "id": "29-070",
       "word": "underestimate",
-      "start": 124.64,
-      "end": 126.09,
+      "start": 134.93,
+      "end": 136.38,
       "ipa": {
         "uk": "ˌʌndəˈrestɪmeɪt",
         "us": "ˌʌndɚˈestəmeɪt"
@@ -1079,8 +1156,8 @@
     {
       "id": "29-071",
       "word": "undergo",
-      "start": 126.59,
-      "end": 127.92,
+      "start": 136.88,
+      "end": 138.21,
       "ipa": {
         "uk": "ˌʌndəˈɡəʊ",
         "us": "ˌʌndɚˈɡoʊ"
@@ -1094,8 +1171,8 @@
     {
       "id": "29-072",
       "word": "underlying",
-      "start": 128.42,
-      "end": 130.05,
+      "start": 138.71,
+      "end": 140.34,
       "ipa": {
         "uk": "ˌʌndəˈlaɪɪŋ",
         "us": "ˌʌndɚˈlaɪɪŋ"
@@ -1109,8 +1186,8 @@
     {
       "id": "29-073",
       "word": "undermine",
-      "start": 130.55,
-      "end": 131.86,
+      "start": 140.84,
+      "end": 142.15,
       "ipa": {
         "uk": "ˌʌndəˈmaɪn",
         "us": "ˌʌndɚˈmaɪn"
@@ -1124,8 +1201,8 @@
     {
       "id": "29-074",
       "word": "unemployment",
-      "start": 132.36,
-      "end": 134.68,
+      "start": 142.65,
+      "end": 144.97,
       "ipa": {
         "uk": "ˌʌnɪmˈplɔɪmənt",
         "us": "ˌʌnɪmˈplɔɪmənt"

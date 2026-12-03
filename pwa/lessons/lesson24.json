@@ -2,7 +2,7 @@
   "lesson": 24,
   "title": "Lesson 24",
   "audio": "lesson24.mp3",
-  "duration": 174.66,
+  "duration": 178.07,
   "words": [
     {
       "id": "24-001",
@@ -846,10 +846,42 @@
       "zh": "定量的"
     },
     {
+      "id": "24-097",
+      "word": "quart",
+      "start": 102.38,
+      "end": 103.55,
+      "ipa": {
+        "uk": "kwɔːt",
+        "us": "kwɔːrt"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "a unit of measurement for liquids, equal to approximately 1.14 litres in the UK, or 0.95 litres in the US",
+      "zh": "夸脱（液体单位；英制中约合1.14升；美制中约合0.95升）"
+    },
+    {
+      "id": "24-098",
+      "word": "quarterly",
+      "start": 104.05,
+      "end": 105.29,
+      "ipa": {
+        "uk": "ˈkwɔːtəli",
+        "us": "ˈkwɔːrt̬ɚli"
+      },
+      "pos": [
+        "adjective",
+        "adverb",
+        "noun"
+      ],
+      "en": "done or produced four times a year; a magazine that is published four times a year",
+      "zh": "一年四次的；每季度（进行或制作）的；季刊杂志"
+    },
+    {
       "id": "24-056",
       "word": "quartz",
-      "start": 102.38,
-      "end": 103.46,
+      "start": 105.79,
+      "end": 106.87,
       "ipa": {
         "uk": "ˈkwɔːts",
         "us": "ˈkwɔːrts"
@@ -863,8 +895,8 @@
     {
       "id": "24-057",
       "word": "queer",
-      "start": 103.96,
-      "end": 105.21,
+      "start": 107.37,
+      "end": 108.62,
       "ipa": {
         "uk": "kwɪər",
         "us": "kwɪr"
@@ -880,8 +912,8 @@
     {
       "id": "24-058",
       "word": "quench",
-      "start": 105.71,
-      "end": 106.78,
+      "start": 109.12,
+      "end": 110.19,
       "ipa": {
         "uk": "kwentʃ",
         "us": "kwentʃ"
@@ -895,8 +927,8 @@
     {
       "id": "24-059",
       "word": "questionnaire",
-      "start": 107.28,
-      "end": 108.89,
+      "start": 110.69,
+      "end": 112.3,
       "ipa": {
         "uk": "ˌkwestʃəˈneər",
         "us": "ˌkwestʃəˈner"
@@ -910,8 +942,8 @@
     {
       "id": "24-060",
       "word": "quiver",
-      "start": 109.39,
-      "end": 110.59,
+      "start": 112.8,
+      "end": 114.0,
       "ipa": {
         "uk": "ˈkwɪvər",
         "us": "ˈkwɪvɚ"
@@ -926,8 +958,8 @@
     {
       "id": "24-061",
       "word": "quota",
-      "start": 111.09,
-      "end": 112.17,
+      "start": 114.5,
+      "end": 115.58,
       "ipa": {
         "uk": "ˈkwəʊtə",
         "us": "ˈkwoʊt̬ə"
@@ -941,8 +973,8 @@
     {
       "id": "24-062",
       "word": "racial",
-      "start": 112.67,
-      "end": 113.93,
+      "start": 116.08,
+      "end": 117.34,
       "ipa": {
         "uk": "ˈreɪʃəl",
         "us": "ˈreɪʃəl"
@@ -956,8 +988,8 @@
     {
       "id": "24-063",
       "word": "racket",
-      "start": 114.43,
-      "end": 115.73,
+      "start": 117.84,
+      "end": 119.14,
       "ipa": {
         "uk": "ˈrækɪt",
         "us": "ˈrækɪt"
@@ -971,8 +1003,8 @@
     {
       "id": "24-064",
       "word": "radiant",
-      "start": 116.23,
-      "end": 117.65,
+      "start": 119.64,
+      "end": 121.06,
       "ipa": {
         "uk": "ˈreɪdiənt",
         "us": "ˈreɪdiənt"
@@ -986,8 +1018,8 @@
     {
       "id": "24-065",
       "word": "radiate",
-      "start": 118.15,
-      "end": 119.57,
+      "start": 121.56,
+      "end": 122.98,
       "ipa": {
         "uk": "ˈreɪdieɪt",
         "us": "ˈreɪdieɪt"
@@ -1001,8 +1033,8 @@
     {
       "id": "24-066",
       "word": "radical",
-      "start": 120.07,
-      "end": 121.28,
+      "start": 123.48,
+      "end": 124.69,
       "ipa": {
         "uk": "ˈrædɪkəl",
         "us": "ˈrædɪkəl"
@@ -1017,8 +1049,8 @@
     {
       "id": "24-067",
       "word": "radioactive",
-      "start": 121.78,
-      "end": 123.45,
+      "start": 125.19,
+      "end": 126.86,
       "ipa": {
         "uk": "ˌreɪdiəʊˈæktɪv",
         "us": "ˌreɪdioʊˈæktɪv"
@@ -1032,8 +1064,8 @@
     {
       "id": "24-068",
       "word": "radius",
-      "start": 123.95,
-      "end": 125.28,
+      "start": 127.36,
+      "end": 128.69,
       "ipa": {
         "uk": "ˈreɪdiəs",
         "us": "ˈreɪdiəs"
@@ -1047,8 +1079,8 @@
     {
       "id": "24-069",
       "word": "random",
-      "start": 125.78,
-      "end": 127.01,
+      "start": 129.19,
+      "end": 130.42,
       "ipa": {
         "uk": "ˈrændəm",
         "us": "ˈrændəm"
@@ -1063,8 +1095,8 @@
     {
       "id": "24-070",
       "word": "rank",
-      "start": 127.51,
-      "end": 128.69,
+      "start": 130.92,
+      "end": 132.1,
       "ipa": {
         "uk": "ræŋk",
         "us": "ræŋk"
@@ -1080,8 +1112,8 @@
     {
       "id": "24-071",
       "word": "rap",
-      "start": 129.19,
-      "end": 129.87,
+      "start": 132.6,
+      "end": 133.28,
       "ipa": {
         "uk": "ræp",
         "us": "ræp"
@@ -1096,8 +1128,8 @@
     {
       "id": "24-072",
       "word": "rape",
-      "start": 130.37,
-      "end": 131.6,
+      "start": 133.78,
+      "end": 135.01,
       "ipa": {
         "uk": "reɪp",
         "us": "reɪp"
@@ -1112,8 +1144,8 @@
     {
       "id": "24-073",
       "word": "rarely",
-      "start": 132.1,
-      "end": 133.42,
+      "start": 135.51,
+      "end": 136.83,
       "ipa": {
         "uk": "ˈreəli",
         "us": "ˈrerli"
@@ -1127,8 +1159,8 @@
     {
       "id": "24-074",
       "word": "rash",
-      "start": 133.92,
-      "end": 135.07,
+      "start": 137.33,
+      "end": 138.48,
       "ipa": {
         "uk": "ræʃ",
         "us": "ræʃ"
@@ -1143,8 +1175,8 @@
     {
       "id": "24-075",
       "word": "rating",
-      "start": 135.57,
-      "end": 136.69,
+      "start": 138.98,
+      "end": 140.1,
       "ipa": {
         "uk": "ˈreɪtɪŋ",
         "us": "ˈreɪt̬ɪŋ"
@@ -1158,8 +1190,8 @@
     {
       "id": "24-076",
       "word": "rational",
-      "start": 137.19,
-      "end": 138.39,
+      "start": 140.6,
+      "end": 141.8,
       "ipa": {
         "uk": "ˈræʃənəl",
         "us": "ˈræʃənəl"
@@ -1173,8 +1205,8 @@
     {
       "id": "24-077",
       "word": "reaction",
-      "start": 138.89,
-      "end": 140.16,
+      "start": 142.3,
+      "end": 143.57,
       "ipa": {
         "uk": "riˈækʃən",
         "us": "riˈækʃən"
@@ -1188,8 +1220,8 @@
     {
       "id": "24-078",
       "word": "readily",
-      "start": 140.66,
-      "end": 141.89,
+      "start": 144.07,
+      "end": 145.3,
       "ipa": {
         "uk": "ˈredəli",
         "us": "ˈredəli"
@@ -1203,8 +1235,8 @@
     {
       "id": "24-079",
       "word": "reaffirm",
-      "start": 142.39,
-      "end": 143.73,
+      "start": 145.8,
+      "end": 147.14,
       "ipa": {
         "uk": "ˌriːəˈfɜːm",
         "us": "ˌriːəˈfɝːm"
@@ -1218,8 +1250,8 @@
     {
       "id": "24-080",
       "word": "realistic",
-      "start": 144.23,
-      "end": 145.66,
+      "start": 147.64,
+      "end": 149.07,
       "ipa": {
         "uk": "ˌrɪəˈlɪstɪk",
         "us": "ˌriːəˈlɪstɪk"
@@ -1233,8 +1265,8 @@
     {
       "id": "24-081",
       "word": "reap",
-      "start": 146.16,
-      "end": 147.44,
+      "start": 149.57,
+      "end": 150.85,
       "ipa": {
         "uk": "riːp",
         "us": "riːp"
@@ -1248,8 +1280,8 @@
     {
       "id": "24-082",
       "word": "reassess",
-      "start": 147.94,
-      "end": 149.63,
+      "start": 151.35,
+      "end": 153.04,
       "ipa": {
         "uk": "ˌriːəˈses",
         "us": "ˌriːəˈses"
@@ -1263,8 +1295,8 @@
     {
       "id": "24-083",
       "word": "reassure",
-      "start": 150.13,
-      "end": 151.73,
+      "start": 153.54,
+      "end": 155.14,
       "ipa": {
         "uk": "ˌriːəˈʃɔːr",
         "us": "ˌriːəˈʃʊr"
@@ -1278,8 +1310,8 @@
     {
       "id": "24-084",
       "word": "rebel",
-      "start": 152.23,
-      "end": 153.37,
+      "start": 155.64,
+      "end": 156.78,
       "ipa": {
         "uk": "ˈrebəl",
         "us": "ˈrebəl"
@@ -1294,8 +1326,8 @@
     {
       "id": "24-085",
       "word": "rebellion",
-      "start": 153.87,
-      "end": 155.22,
+      "start": 157.28,
+      "end": 158.63,
       "ipa": {
         "uk": "rɪˈbeliən",
         "us": "rɪˈbeliən"
@@ -1309,8 +1341,8 @@
     {
       "id": "24-086",
       "word": "recall",
-      "start": 155.72,
-      "end": 156.93,
+      "start": 159.13,
+      "end": 160.34,
       "ipa": {
         "uk": "rɪˈkɔːl",
         "us": "ˈriːkɑːl"
@@ -1325,8 +1357,8 @@
     {
       "id": "24-087",
       "word": "recede",
-      "start": 157.43,
-      "end": 158.36,
+      "start": 160.84,
+      "end": 161.77,
       "ipa": {
         "uk": "rɪˈsiːd",
         "us": "rɪˈsiːd"
@@ -1340,8 +1372,8 @@
     {
       "id": "24-088",
       "word": "receipt",
-      "start": 158.86,
-      "end": 159.91,
+      "start": 162.27,
+      "end": 163.32,
       "ipa": {
         "uk": "rɪˈsiːt",
         "us": "rɪˈsiːt"
@@ -1355,8 +1387,8 @@
     {
       "id": "24-089",
       "word": "reception",
-      "start": 160.41,
-      "end": 161.65,
+      "start": 163.82,
+      "end": 165.06,
       "ipa": {
         "uk": "rɪˈsepʃən",
         "us": "rɪˈsepʃən"
@@ -1370,8 +1402,8 @@
     {
       "id": "24-090",
       "word": "recession",
-      "start": 162.15,
-      "end": 163.28,
+      "start": 165.56,
+      "end": 166.69,
       "ipa": {
         "uk": "rɪˈseʃən",
         "us": "rɪˈseʃən"
@@ -1385,8 +1417,8 @@
     {
       "id": "24-091",
       "word": "recipe",
-      "start": 163.78,
-      "end": 164.92,
+      "start": 167.19,
+      "end": 168.33,
       "ipa": {
         "uk": "ˈresɪpi",
         "us": "ˈresəpi"
@@ -1400,8 +1432,8 @@
     {
       "id": "24-092",
       "word": "recipient",
-      "start": 165.42,
-      "end": 166.9,
+      "start": 168.83,
+      "end": 170.31,
       "ipa": {
         "uk": "rɪˈsɪpiənt",
         "us": "rɪˈsɪpiənt"
@@ -1415,8 +1447,8 @@
     {
       "id": "24-093",
       "word": "reciprocal",
-      "start": 167.4,
-      "end": 168.85,
+      "start": 170.81,
+      "end": 172.26,
       "ipa": {
         "uk": "rɪˈsɪprəkəl",
         "us": "rɪˈsɪprəkəl"
@@ -1431,8 +1463,8 @@
     {
       "id": "24-094",
       "word": "recite",
-      "start": 169.35,
-      "end": 170.84,
+      "start": 172.76,
+      "end": 174.25,
       "ipa": {
         "uk": "rɪˈsaɪt",
         "us": "rɪˈsaɪt"
@@ -1446,8 +1478,8 @@
     {
       "id": "24-095",
       "word": "reckless",
-      "start": 171.34,
-      "end": 172.92,
+      "start": 174.75,
+      "end": 176.33,
       "ipa": {
         "uk": "ˈrekləs",
         "us": "ˈrekləs"
@@ -1461,8 +1493,8 @@
     {
       "id": "24-096",
       "word": "reckon",
-      "start": 173.42,
-      "end": 174.66,
+      "start": 176.83,
+      "end": 178.07,
       "ipa": {
         "uk": "ˈrekən",
         "us": "ˈrekən"

@@ -2,7 +2,7 @@
   "lesson": 8,
   "title": "Lesson 08",
   "audio": "lesson08.mp3",
-  "duration": 103.67,
+  "duration": 105.79,
   "words": [
     {
       "id": "08-001",
@@ -237,10 +237,25 @@
       "zh": "妥协；折中；让步；和解；放弃；背离"
     },
     {
+      "id": "08-055",
+      "word": "compulsory",
+      "start": 29.84,
+      "end": 31.46,
+      "ipa": {
+        "uk": "kəmˈpʌlsəri",
+        "us": "kəmˈpʌlsɚi"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "If something is compulsory, you must do it because of a rule or law.",
+      "zh": "必须做的；强制性的；必修的"
+    },
+    {
       "id": "08-016",
       "word": "compute",
-      "start": 29.84,
-      "end": 31.43,
+      "start": 31.96,
+      "end": 33.55,
       "ipa": {
         "uk": "kəmˈpjuːt",
         "us": "kəmˈpjuːt"
@@ -254,8 +269,8 @@
     {
       "id": "08-017",
       "word": "concede",
-      "start": 31.93,
-      "end": 33.34,
+      "start": 34.05,
+      "end": 35.46,
       "ipa": {
         "uk": "kənˈsiːd",
         "us": "kənˈsiːd"
@@ -269,8 +284,8 @@
     {
       "id": "08-018",
       "word": "conceive",
-      "start": 33.84,
-      "end": 35.41,
+      "start": 35.96,
+      "end": 37.53,
       "ipa": {
         "uk": "kənˈsiːv",
         "us": "kənˈsiːv"
@@ -284,8 +299,8 @@
     {
       "id": "08-019",
       "word": "concentrate",
-      "start": 35.91,
-      "end": 37.3,
+      "start": 38.03,
+      "end": 39.42,
       "ipa": {
         "uk": "ˈkɒnsəntreɪt",
         "us": "ˈkɑːnsəntreɪt"
@@ -300,8 +315,8 @@
     {
       "id": "08-020",
       "word": "concentration",
-      "start": 37.8,
-      "end": 39.48,
+      "start": 39.92,
+      "end": 41.6,
       "ipa": {
         "uk": "ˌkɒnsənˈtreɪʃən",
         "us": "ˌkɑːnsənˈtreɪʃən"
@@ -315,8 +330,8 @@
     {
       "id": "08-021",
       "word": "concept",
-      "start": 39.98,
-      "end": 41.33,
+      "start": 42.1,
+      "end": 43.45,
       "ipa": {
         "uk": "ˈkɒnsept",
         "us": "ˈkɑːnsept"
@@ -330,8 +345,8 @@
     {
       "id": "08-022",
       "word": "conception",
-      "start": 41.83,
-      "end": 43.43,
+      "start": 43.95,
+      "end": 45.55,
       "ipa": {
         "uk": "kənˈsepʃən",
         "us": "kənˈsepʃən"
@@ -345,8 +360,8 @@
     {
       "id": "08-023",
       "word": "concern",
-      "start": 43.93,
-      "end": 45.07,
+      "start": 46.05,
+      "end": 47.19,
       "ipa": {
         "uk": "kənˈsɜːn",
         "us": "kənˈsɝːn"
@@ -361,8 +376,8 @@
     {
       "id": "08-024",
       "word": "concise",
-      "start": 45.57,
-      "end": 46.79,
+      "start": 47.69,
+      "end": 48.91,
       "ipa": {
         "uk": "kənˈsaɪs",
         "us": "kənˈsaɪs"
@@ -376,8 +391,8 @@
     {
       "id": "08-025",
       "word": "conclude",
-      "start": 47.29,
-      "end": 48.8,
+      "start": 49.41,
+      "end": 50.92,
       "ipa": {
         "uk": "kənˈkluːd",
         "us": "kənˈkluːd"
@@ -391,8 +406,8 @@
     {
       "id": "08-026",
       "word": "conclusive",
-      "start": 49.3,
-      "end": 50.49,
+      "start": 51.42,
+      "end": 52.61,
       "ipa": {
         "uk": "kənˈkluːsɪv",
         "us": "kənˈkluːsɪv"
@@ -406,8 +421,8 @@
     {
       "id": "08-027",
       "word": "condemn",
-      "start": 50.99,
-      "end": 52.25,
+      "start": 53.11,
+      "end": 54.37,
       "ipa": {
         "uk": "kənˈdem",
         "us": "kənˈdem"
@@ -421,8 +436,8 @@
     {
       "id": "08-028",
       "word": "condense",
-      "start": 52.75,
-      "end": 54.07,
+      "start": 54.87,
+      "end": 56.19,
       "ipa": {
         "uk": "kənˈdens",
         "us": "kənˈdens"
@@ -436,8 +451,8 @@
     {
       "id": "08-029",
       "word": "conduct",
-      "start": 54.57,
-      "end": 55.73,
+      "start": 56.69,
+      "end": 57.85,
       "ipa": {
         "uk": "kənˈdʌkt",
         "us": "kənˈdʌkt"
@@ -452,8 +467,8 @@
     {
       "id": "08-030",
       "word": "conduct",
-      "start": 56.23,
-      "end": 57.63,
+      "start": 58.35,
+      "end": 59.75,
       "ipa": {
         "uk": "ˈkɒndʌkt",
         "us": "ˈkɑːndʌkt"
@@ -468,8 +483,8 @@
     {
       "id": "08-031",
       "word": "confer",
-      "start": 58.13,
-      "end": 59.47,
+      "start": 60.25,
+      "end": 61.59,
       "ipa": {
         "uk": "kənˈfɜːr",
         "us": "kənˈfɝː"
@@ -483,8 +498,8 @@
     {
       "id": "08-032",
       "word": "conference",
-      "start": 59.97,
-      "end": 61.58,
+      "start": 62.09,
+      "end": 63.7,
       "ipa": {
         "uk": "ˈkɒnfərəns",
         "us": "ˈkɑːnfɚəns"
@@ -498,8 +513,8 @@
     {
       "id": "08-033",
       "word": "confidence",
-      "start": 62.08,
-      "end": 63.59,
+      "start": 64.2,
+      "end": 65.71,
       "ipa": {
         "uk": "ˈkɒnfɪdəns",
         "us": "ˈkɑːnfədəns"
@@ -513,8 +528,8 @@
     {
       "id": "08-034",
       "word": "confident",
-      "start": 64.09,
-      "end": 65.39,
+      "start": 66.21,
+      "end": 67.51,
       "ipa": {
         "uk": "ˈkɒnfɪdənt",
         "us": "ˈkɑːnfədənt"
@@ -528,8 +543,8 @@
     {
       "id": "08-035",
       "word": "confidential",
-      "start": 65.89,
-      "end": 67.53,
+      "start": 68.01,
+      "end": 69.65,
       "ipa": {
         "uk": "ˌkɒnfɪˈdenʃəl",
         "us": "ˌkɑːnfəˈdenʃəl"
@@ -543,8 +558,8 @@
     {
       "id": "08-036",
       "word": "configuration",
-      "start": 68.03,
-      "end": 69.63,
+      "start": 70.15,
+      "end": 71.75,
       "ipa": {
         "uk": "kənˌfɪɡəˈreɪʃən",
         "us": "kənˌfɪɡjəˈreɪʃən"
@@ -558,8 +573,8 @@
     {
       "id": "08-037",
       "word": "confine",
-      "start": 70.13,
-      "end": 71.47,
+      "start": 72.25,
+      "end": 73.59,
       "ipa": {
         "uk": "kənˈfaɪn",
         "us": "kənˈfaɪn"
@@ -573,8 +588,8 @@
     {
       "id": "08-038",
       "word": "confirm",
-      "start": 71.97,
-      "end": 73.27,
+      "start": 74.09,
+      "end": 75.39,
       "ipa": {
         "uk": "kənˈfɜːm",
         "us": "kənˈfɝːm"
@@ -588,8 +603,8 @@
     {
       "id": "08-039",
       "word": "conflict",
-      "start": 73.77,
-      "end": 75.11,
+      "start": 75.89,
+      "end": 77.23,
       "ipa": {
         "uk": "ˈkɒnflɪkt",
         "us": "ˈkɑːnflɪkt"
@@ -604,8 +619,8 @@
     {
       "id": "08-040",
       "word": "conform",
-      "start": 75.61,
-      "end": 76.74,
+      "start": 77.73,
+      "end": 78.86,
       "ipa": {
         "uk": "kənˈfɔːm",
         "us": "kənˈfɔːrm"
@@ -619,8 +634,8 @@
     {
       "id": "08-041",
       "word": "confront",
-      "start": 77.24,
-      "end": 78.64,
+      "start": 79.36,
+      "end": 80.76,
       "ipa": {
         "uk": "kənˈfrʌnt",
         "us": "kənˈfrʌnt"
@@ -634,8 +649,8 @@
     {
       "id": "08-042",
       "word": "confusion",
-      "start": 79.14,
-      "end": 80.68,
+      "start": 81.26,
+      "end": 82.8,
       "ipa": {
         "uk": "kənˈfjuːʒən",
         "us": "kənˈfjuːʒən"
@@ -649,8 +664,8 @@
     {
       "id": "08-043",
       "word": "congress",
-      "start": 81.18,
-      "end": 82.7,
+      "start": 83.3,
+      "end": 84.82,
       "ipa": {
         "uk": "ˈkɒŋɡres",
         "us": "ˈkɑːŋɡres"
@@ -664,8 +679,8 @@
     {
       "id": "08-044",
       "word": "connection",
-      "start": 83.2,
-      "end": 84.48,
+      "start": 85.32,
+      "end": 86.6,
       "ipa": {
         "uk": "kəˈnekʃən",
         "us": "kəˈnekʃən"
@@ -679,8 +694,8 @@
     {
       "id": "08-045",
       "word": "conscientious",
-      "start": 84.98,
-      "end": 86.71,
+      "start": 87.1,
+      "end": 88.83,
       "ipa": {
         "uk": "ˌkɒnʃiˈenʃəs",
         "us": "ˌkɑːnʃiˈenʃəs"
@@ -694,8 +709,8 @@
     {
       "id": "08-046",
       "word": "conscious",
-      "start": 87.21,
-      "end": 88.7,
+      "start": 89.33,
+      "end": 90.82,
       "ipa": {
         "uk": "ˈkɒnʃəs",
         "us": "ˈkɑːnʃəs"
@@ -710,8 +725,8 @@
     {
       "id": "08-047",
       "word": "consecutive",
-      "start": 89.2,
-      "end": 90.73,
+      "start": 91.32,
+      "end": 92.85,
       "ipa": {
         "uk": "kənˈsekjətɪv",
         "us": "kənˈsekjət̬ɪv"
@@ -725,8 +740,8 @@
     {
       "id": "08-048",
       "word": "consensus",
-      "start": 91.23,
-      "end": 92.06,
+      "start": 93.35,
+      "end": 94.18,
       "ipa": {
         "uk": "kənˈsensəs",
         "us": "kənˈsensəs"
@@ -740,8 +755,8 @@
     {
       "id": "08-049",
       "word": "consent",
-      "start": 92.56,
-      "end": 93.96,
+      "start": 94.68,
+      "end": 96.08,
       "ipa": {
         "uk": "kənˈsent",
         "us": "kənˈsent"
@@ -756,8 +771,8 @@
     {
       "id": "08-050",
       "word": "consequence",
-      "start": 94.46,
-      "end": 95.89,
+      "start": 96.58,
+      "end": 98.01,
       "ipa": {
         "uk": "ˈkɒnsɪkwəns",
         "us": "ˈkɑːnsəkwəns"
@@ -771,8 +786,8 @@
     {
       "id": "08-051",
       "word": "consequent",
-      "start": 96.39,
-      "end": 97.49,
+      "start": 98.51,
+      "end": 99.61,
       "ipa": {
         "uk": "ˈkɒnsɪkwənt",
         "us": "ˈkɑːnsəkwənt"
@@ -786,8 +801,8 @@
     {
       "id": "08-052",
       "word": "consequently",
-      "start": 97.99,
-      "end": 99.32,
+      "start": 100.11,
+      "end": 101.44,
       "ipa": {
         "uk": "ˈkɒnsɪkwəntli",
         "us": "ˈkɑːnsəkwəntli"
@@ -801,8 +816,8 @@
     {
       "id": "08-053",
       "word": "conservation",
-      "start": 99.82,
-      "end": 101.59,
+      "start": 101.94,
+      "end": 103.71,
       "ipa": {
         "uk": "ˌkɒnsəˈveɪʃən",
         "us": "ˌkɑːnsɚˈveɪʃən"
@@ -816,8 +831,8 @@
     {
       "id": "08-054",
       "word": "conservative",
-      "start": 102.09,
-      "end": 103.67,
+      "start": 104.21,
+      "end": 105.79,
       "ipa": {
         "uk": "kənˈsɜːvətɪv",
         "us": "kənˈsɝːvət̬ɪv"

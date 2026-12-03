@@ -2,7 +2,7 @@
   "lesson": 27,
   "title": "Lesson 27",
   "audio": "lesson27.mp3",
-  "duration": 169.01,
+  "duration": 171.03,
   "words": [
     {
       "id": "27-001",
@@ -772,10 +772,25 @@
       "zh": "规格；规范；标准；明细单；详细说明"
     },
     {
+      "id": "27-094",
+      "word": "spectacle",
+      "start": 88.12,
+      "end": 89.64,
+      "ipa": {
+        "uk": "ˈspektəkəl",
+        "us": "ˈspektəkəl"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an unusual or unexpected event or situation that attracts attention, interest, or disapproval; a public event or show that is exciting to watch; glasses",
+      "zh": "不寻常的事；出人意料的情况；壮观场面；壮观景象；眼镜"
+    },
+    {
       "id": "27-050",
       "word": "spectator",
-      "start": 88.12,
-      "end": 89.59,
+      "start": 90.14,
+      "end": 91.61,
       "ipa": {
         "uk": "spekˈteɪtər",
         "us": "spekˈteɪt̬ɚ"
@@ -789,8 +804,8 @@
     {
       "id": "27-051",
       "word": "spectrum",
-      "start": 90.09,
-      "end": 91.25,
+      "start": 92.11,
+      "end": 93.27,
       "ipa": {
         "uk": "ˈspektrəm",
         "us": "ˈspektrəm"
@@ -804,8 +819,8 @@
     {
       "id": "27-052",
       "word": "speculate",
-      "start": 91.75,
-      "end": 93.08,
+      "start": 93.77,
+      "end": 95.1,
       "ipa": {
         "uk": "ˈspekjəleɪt",
         "us": "ˈspekjəleɪt"
@@ -819,8 +834,8 @@
     {
       "id": "27-053",
       "word": "spice",
-      "start": 93.58,
-      "end": 94.78,
+      "start": 95.6,
+      "end": 96.8,
       "ipa": {
         "uk": "spaɪs",
         "us": "spaɪs"
@@ -835,8 +850,8 @@
     {
       "id": "27-054",
       "word": "spine",
-      "start": 95.28,
-      "end": 96.38,
+      "start": 97.3,
+      "end": 98.4,
       "ipa": {
         "uk": "spaɪn",
         "us": "spaɪn"
@@ -850,8 +865,8 @@
     {
       "id": "27-055",
       "word": "spiral",
-      "start": 96.88,
-      "end": 98.31,
+      "start": 98.9,
+      "end": 100.33,
       "ipa": {
         "uk": "ˈspaɪərəl",
         "us": "ˈspaɪrəl"
@@ -867,8 +882,8 @@
     {
       "id": "27-056",
       "word": "spite",
-      "start": 98.81,
-      "end": 100.05,
+      "start": 100.83,
+      "end": 102.07,
       "ipa": {
         "uk": "spaɪt",
         "us": "spaɪt"
@@ -883,8 +898,8 @@
     {
       "id": "27-057",
       "word": "splash",
-      "start": 100.55,
-      "end": 101.85,
+      "start": 102.57,
+      "end": 103.87,
       "ipa": {
         "uk": "splæʃ",
         "us": "splæʃ"
@@ -899,8 +914,8 @@
     {
       "id": "27-058",
       "word": "spoil",
-      "start": 102.35,
-      "end": 103.46,
+      "start": 104.37,
+      "end": 105.48,
       "ipa": {
         "uk": "spɔɪl",
         "us": "spɔɪl"
@@ -915,8 +930,8 @@
     {
       "id": "27-059",
       "word": "sponge",
-      "start": 103.96,
-      "end": 105.55,
+      "start": 105.98,
+      "end": 107.57,
       "ipa": {
         "uk": "spʌndʒ",
         "us": "spʌndʒ"
@@ -931,8 +946,8 @@
     {
       "id": "27-060",
       "word": "spontaneous",
-      "start": 106.05,
-      "end": 107.4,
+      "start": 108.07,
+      "end": 109.42,
       "ipa": {
         "uk": "spɒnˈteɪniəs",
         "us": "spɑːnˈteɪniəs"
@@ -946,8 +961,8 @@
     {
       "id": "27-061",
       "word": "spouse",
-      "start": 107.9,
-      "end": 109.21,
+      "start": 109.92,
+      "end": 111.23,
       "ipa": {
         "uk": "spaʊs",
         "us": "spaʊs"
@@ -961,8 +976,8 @@
     {
       "id": "27-062",
       "word": "sprinkle",
-      "start": 109.71,
-      "end": 111.3,
+      "start": 111.73,
+      "end": 113.32,
       "ipa": {
         "uk": "ˈsprɪŋkəl",
         "us": "ˈsprɪŋkəl"
@@ -977,8 +992,8 @@
     {
       "id": "27-063",
       "word": "spy",
-      "start": 111.8,
-      "end": 112.66,
+      "start": 113.82,
+      "end": 114.68,
       "ipa": {
         "uk": "spaɪ",
         "us": "spaɪ"
@@ -993,8 +1008,8 @@
     {
       "id": "27-064",
       "word": "squad",
-      "start": 113.16,
-      "end": 114.3,
+      "start": 115.18,
+      "end": 116.32,
       "ipa": {
         "uk": "skwɒd",
         "us": "skwɑːd"
@@ -1008,8 +1023,8 @@
     {
       "id": "27-065",
       "word": "squeeze",
-      "start": 114.8,
-      "end": 116.08,
+      "start": 116.82,
+      "end": 118.1,
       "ipa": {
         "uk": "skwiːz",
         "us": "skwiːz"
@@ -1024,8 +1039,8 @@
     {
       "id": "27-066",
       "word": "stab",
-      "start": 116.58,
-      "end": 118.16,
+      "start": 118.6,
+      "end": 120.18,
       "ipa": {
         "uk": "stæb",
         "us": "stæb"
@@ -1040,8 +1055,8 @@
     {
       "id": "27-067",
       "word": "stability",
-      "start": 118.66,
-      "end": 120.06,
+      "start": 120.68,
+      "end": 122.08,
       "ipa": {
         "uk": "stəˈbɪləti",
         "us": "stəˈbɪlət̬i"
@@ -1055,8 +1070,8 @@
     {
       "id": "27-068",
       "word": "stabilize",
-      "start": 120.56,
-      "end": 122.28,
+      "start": 122.58,
+      "end": 124.3,
       "ipa": {
         "uk": "ˈsteɪbəlaɪz",
         "us": "ˈsteɪbəlaɪz"
@@ -1070,8 +1085,8 @@
     {
       "id": "27-069",
       "word": "stable",
-      "start": 122.78,
-      "end": 123.85,
+      "start": 124.8,
+      "end": 125.87,
       "ipa": {
         "uk": "ˈsteɪbəl",
         "us": "ˈsteɪbəl"
@@ -1087,8 +1102,8 @@
     {
       "id": "27-070",
       "word": "stack",
-      "start": 124.35,
-      "end": 125.46,
+      "start": 126.37,
+      "end": 127.48,
       "ipa": {
         "uk": "stæk",
         "us": "stæk"
@@ -1103,8 +1118,8 @@
     {
       "id": "27-071",
       "word": "stagger",
-      "start": 125.96,
-      "end": 127.28,
+      "start": 127.98,
+      "end": 129.3,
       "ipa": {
         "uk": "ˈstæɡər",
         "us": "ˈstæɡɚ"
@@ -1119,8 +1134,8 @@
     {
       "id": "27-072",
       "word": "staircase",
-      "start": 127.78,
-      "end": 129.41,
+      "start": 129.8,
+      "end": 131.43,
       "ipa": {
         "uk": "ˈsteəkeɪs",
         "us": "ˈsterkeɪs"
@@ -1134,8 +1149,8 @@
     {
       "id": "27-073",
       "word": "stake",
-      "start": 129.91,
-      "end": 131.29,
+      "start": 131.93,
+      "end": 133.31,
       "ipa": {
         "uk": "steɪk",
         "us": "steɪk"
@@ -1150,8 +1165,8 @@
     {
       "id": "27-074",
       "word": "stall",
-      "start": 131.79,
-      "end": 133.13,
+      "start": 133.81,
+      "end": 135.15,
       "ipa": {
         "uk": "stɔːl",
         "us": "stɑːl"
@@ -1166,8 +1181,8 @@
     {
       "id": "27-075",
       "word": "standpoint",
-      "start": 133.63,
-      "end": 134.94,
+      "start": 135.65,
+      "end": 136.96,
       "ipa": {
         "uk": "ˈstændpɔɪnt",
         "us": "ˈstændpɔɪnt"
@@ -1181,8 +1196,8 @@
     {
       "id": "27-076",
       "word": "staple",
-      "start": 135.44,
-      "end": 136.63,
+      "start": 137.46,
+      "end": 138.65,
       "ipa": {
         "uk": "ˈsteɪpəl",
         "us": "ˈsteɪpəl"
@@ -1198,8 +1213,8 @@
     {
       "id": "27-077",
       "word": "startle",
-      "start": 137.13,
-      "end": 138.54,
+      "start": 139.15,
+      "end": 140.56,
       "ipa": {
         "uk": "ˈstɑːtəl",
         "us": "ˈstɑːrt̬əl"
@@ -1213,8 +1228,8 @@
     {
       "id": "27-078",
       "word": "statement",
-      "start": 139.04,
-      "end": 140.35,
+      "start": 141.06,
+      "end": 142.37,
       "ipa": {
         "uk": "ˈsteɪtmənt",
         "us": "ˈsteɪtmənt"
@@ -1229,8 +1244,8 @@
     {
       "id": "27-079",
       "word": "statesman",
-      "start": 140.85,
-      "end": 142.2,
+      "start": 142.87,
+      "end": 144.22,
       "ipa": {
         "uk": "ˈsteɪtsmən",
         "us": "ˈsteɪtsmən"
@@ -1244,8 +1259,8 @@
     {
       "id": "27-080",
       "word": "stationary",
-      "start": 142.7,
-      "end": 144.05,
+      "start": 144.72,
+      "end": 146.07,
       "ipa": {
         "uk": "ˈsteɪʃənəri",
         "us": "ˈsteɪʃəneri"
@@ -1259,8 +1274,8 @@
     {
       "id": "27-081",
       "word": "statistic",
-      "start": 144.55,
-      "end": 146.38,
+      "start": 146.57,
+      "end": 148.4,
       "ipa": {
         "uk": "stəˈtɪstɪk",
         "us": "stəˈtɪstɪk"
@@ -1274,8 +1289,8 @@
     {
       "id": "27-082",
       "word": "status",
-      "start": 146.88,
-      "end": 148.28,
+      "start": 148.9,
+      "end": 150.3,
       "ipa": {
         "uk": "ˈsteɪtəs",
         "us": "ˈsteɪt̬əs"
@@ -1289,8 +1304,8 @@
     {
       "id": "27-083",
       "word": "stereo",
-      "start": 148.78,
-      "end": 149.91,
+      "start": 150.8,
+      "end": 151.93,
       "ipa": {
         "uk": "ˈsteriəʊ",
         "us": "ˈsterioʊ"
@@ -1304,8 +1319,8 @@
     {
       "id": "27-084",
       "word": "stereotype",
-      "start": 150.41,
-      "end": 151.96,
+      "start": 152.43,
+      "end": 153.98,
       "ipa": {
         "uk": "ˈsteriətaɪp",
         "us": "ˈsteriətaɪp"
@@ -1320,8 +1335,8 @@
     {
       "id": "27-085",
       "word": "stern",
-      "start": 152.46,
-      "end": 153.92,
+      "start": 154.48,
+      "end": 155.94,
       "ipa": {
         "uk": "stɜːn",
         "us": "stɝːn"
@@ -1336,8 +1351,8 @@
     {
       "id": "27-086",
       "word": "sticky",
-      "start": 154.42,
-      "end": 155.53,
+      "start": 156.44,
+      "end": 157.55,
       "ipa": {
         "uk": "ˈstɪki",
         "us": "ˈstɪki"
@@ -1351,8 +1366,8 @@
     {
       "id": "27-087",
       "word": "stimulus",
-      "start": 156.03,
-      "end": 157.63,
+      "start": 158.05,
+      "end": 159.65,
       "ipa": {
         "uk": "ˈstɪmjələs",
         "us": "ˈstɪmjələs"
@@ -1366,8 +1381,8 @@
     {
       "id": "27-088",
       "word": "stitch",
-      "start": 158.13,
-      "end": 159.5,
+      "start": 160.15,
+      "end": 161.52,
       "ipa": {
         "uk": "stɪtʃ",
         "us": "stɪtʃ"
@@ -1382,8 +1397,8 @@
     {
       "id": "27-089",
       "word": "stock",
-      "start": 160.0,
-      "end": 161.29,
+      "start": 162.02,
+      "end": 163.31,
       "ipa": {
         "uk": "stɒk",
         "us": "stɑːk"
@@ -1399,8 +1414,8 @@
     {
       "id": "27-090",
       "word": "straightforward",
-      "start": 161.79,
-      "end": 163.3,
+      "start": 163.81,
+      "end": 165.32,
       "ipa": {
         "uk": "ˌstreɪtˈfɔːwəd",
         "us": "ˌstreɪtˈfɔːrwɚd"
@@ -1414,8 +1429,8 @@
     {
       "id": "27-091",
       "word": "strain",
-      "start": 163.8,
-      "end": 165.22,
+      "start": 165.82,
+      "end": 167.24,
       "ipa": {
         "uk": "streɪn",
         "us": "streɪn"
@@ -1430,8 +1445,8 @@
     {
       "id": "27-092",
       "word": "strand",
-      "start": 165.72,
-      "end": 167.1,
+      "start": 167.74,
+      "end": 169.12,
       "ipa": {
         "uk": "strænd",
         "us": "strænd"
@@ -1445,8 +1460,8 @@
     {
       "id": "27-093",
       "word": "strategy",
-      "start": 167.6,
-      "end": 169.01,
+      "start": 169.62,
+      "end": 171.03,
       "ipa": {
         "uk": "ˈstrætədʒi",
         "us": "ˈstræt̬ədʒi"

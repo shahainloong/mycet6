@@ -2,7 +2,7 @@
   "lesson": 5,
   "title": "Lesson 05",
   "audio": "lesson05.mp3",
-  "duration": 103.77,
+  "duration": 105.33,
   "words": [
     {
       "id": "05-001",
@@ -792,10 +792,26 @@
       "zh": "（女子的）胸部；胸围；半身像；逮捕；搜捕；击碎"
     },
     {
+      "id": "05-062",
+      "word": "buzz",
+      "start": 84.38,
+      "end": 85.44,
+      "ipa": {
+        "uk": "bʌz",
+        "us": "bʌz"
+      },
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "en": "to make a continuous, low sound such as the one a bee makes; to press a buzzer in order to get someone's attention; (of a place) to be full of people or activity",
+      "zh": "发嗡嗡声；发蜂鸣声；用蜂鸣器（给…）发信号；繁忙；充满活力；嗡嗡声"
+    },
+    {
       "id": "05-051",
       "word": "bypass",
-      "start": 84.38,
-      "end": 85.72,
+      "start": 85.94,
+      "end": 87.28,
       "ipa": {
         "uk": "ˈbaɪpɑːs",
         "us": "ˈbaɪpæs"
@@ -810,8 +826,8 @@
     {
       "id": "05-052",
       "word": "cabin",
-      "start": 86.22,
-      "end": 87.45,
+      "start": 87.78,
+      "end": 89.01,
       "ipa": {
         "uk": "ˈkæbɪn",
         "us": "ˈkæbɪn"
@@ -825,8 +841,8 @@
     {
       "id": "05-053",
       "word": "cabinet",
-      "start": 87.95,
-      "end": 89.13,
+      "start": 89.51,
+      "end": 90.69,
       "ipa": {
         "uk": "ˈkæbɪnət",
         "us": "ˈkæbənət"
@@ -840,8 +856,8 @@
     {
       "id": "05-054",
       "word": "cable",
-      "start": 89.63,
-      "end": 90.65,
+      "start": 91.19,
+      "end": 92.21,
       "ipa": {
         "uk": "ˈkeɪbəl",
         "us": "ˈkeɪbəl"
@@ -856,8 +872,8 @@
     {
       "id": "05-055",
       "word": "cafeteria",
-      "start": 91.15,
-      "end": 92.6,
+      "start": 92.71,
+      "end": 94.16,
       "ipa": {
         "uk": "ˌkæfəˈtɪəriə",
         "us": "ˌkæfəˈtɪriə"
@@ -871,8 +887,8 @@
     {
       "id": "05-056",
       "word": "calcium",
-      "start": 93.1,
-      "end": 94.47,
+      "start": 94.66,
+      "end": 96.03,
       "ipa": {
         "uk": "ˈkælsiəm",
         "us": "ˈkælsiəm"
@@ -886,8 +902,8 @@
     {
       "id": "05-057",
       "word": "calculate",
-      "start": 94.97,
-      "end": 96.23,
+      "start": 96.53,
+      "end": 97.79,
       "ipa": {
         "uk": "ˈkælkjəleɪt",
         "us": "ˈkælkjəleɪt"
@@ -901,8 +917,8 @@
     {
       "id": "05-058",
       "word": "calorie",
-      "start": 96.73,
-      "end": 97.94,
+      "start": 98.29,
+      "end": 99.5,
       "ipa": {
         "uk": "ˈkæləri",
         "us": "ˈkælɚi"
@@ -916,8 +932,8 @@
     {
       "id": "05-059",
       "word": "cancel",
-      "start": 98.44,
-      "end": 99.82,
+      "start": 100.0,
+      "end": 101.38,
       "ipa": {
         "uk": "ˈkænsəl",
         "us": "ˈkænsəl"
@@ -931,8 +947,8 @@
     {
       "id": "05-060",
       "word": "cancer",
-      "start": 100.32,
-      "end": 101.69,
+      "start": 101.88,
+      "end": 103.25,
       "ipa": {
         "uk": "ˈkænsər",
         "us": "ˈkænsɚ"
@@ -946,8 +962,8 @@
     {
       "id": "05-061",
       "word": "candidate",
-      "start": 102.19,
-      "end": 103.77,
+      "start": 103.75,
+      "end": 105.33,
       "ipa": {
         "uk": "ˈkændɪdət",
         "us": "ˈkændɪdət"

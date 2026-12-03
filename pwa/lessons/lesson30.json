@@ -2,7 +2,7 @@
   "lesson": 30,
   "title": "Lesson 30",
   "audio": "lesson30.mp3",
-  "duration": 177.64,
+  "duration": 182.91,
   "words": [
     {
       "id": "30-001",
@@ -387,10 +387,25 @@
       "zh": "（使）不同；（使）呈现差异；改变；更改"
     },
     {
+      "id": "30-104",
+      "word": "vast",
+      "start": 45.77,
+      "end": 47.05,
+      "ipa": {
+        "uk": "vɑːst",
+        "us": "væst"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "extremely big",
+      "zh": "巨大的；广大的"
+    },
+    {
       "id": "30-026",
       "word": "vehicle",
-      "start": 45.77,
-      "end": 47.32,
+      "start": 47.55,
+      "end": 49.1,
       "ipa": {
         "uk": "ˈvɪəkəl",
         "us": "ˈviːəkəl"
@@ -404,8 +419,8 @@
     {
       "id": "30-027",
       "word": "veil",
-      "start": 47.82,
-      "end": 48.56,
+      "start": 49.6,
+      "end": 50.34,
       "ipa": {
         "uk": "veɪl",
         "us": "veɪl"
@@ -420,8 +435,8 @@
     {
       "id": "30-028",
       "word": "vein",
-      "start": 49.06,
-      "end": 49.98,
+      "start": 50.84,
+      "end": 51.76,
       "ipa": {
         "uk": "veɪn",
         "us": "veɪn"
@@ -435,8 +450,8 @@
     {
       "id": "30-029",
       "word": "velocity",
-      "start": 50.48,
-      "end": 51.62,
+      "start": 52.26,
+      "end": 53.4,
       "ipa": {
         "uk": "vəˈlɒsəti",
         "us": "vəˈlɑːsət̬i"
@@ -450,8 +465,8 @@
     {
       "id": "30-030",
       "word": "velvet",
-      "start": 52.12,
-      "end": 53.38,
+      "start": 53.9,
+      "end": 55.16,
       "ipa": {
         "uk": "ˈvelvɪt",
         "us": "ˈvelvɪt"
@@ -466,8 +481,8 @@
     {
       "id": "30-031",
       "word": "vent",
-      "start": 53.88,
-      "end": 54.61,
+      "start": 55.66,
+      "end": 56.39,
       "ipa": {
         "uk": "vent",
         "us": "vent"
@@ -482,8 +497,8 @@
     {
       "id": "30-032",
       "word": "ventilate",
-      "start": 55.11,
-      "end": 57.02,
+      "start": 56.89,
+      "end": 58.8,
       "ipa": {
         "uk": "ˈventɪleɪt",
         "us": "ˈvent̬əleɪt"
@@ -497,8 +512,8 @@
     {
       "id": "30-033",
       "word": "venture",
-      "start": 57.52,
-      "end": 58.48,
+      "start": 59.3,
+      "end": 60.26,
       "ipa": {
         "uk": "ˈventʃər",
         "us": "ˈventʃɚ"
@@ -513,8 +528,8 @@
     {
       "id": "30-034",
       "word": "verbal",
-      "start": 58.98,
-      "end": 60.04,
+      "start": 60.76,
+      "end": 61.82,
       "ipa": {
         "uk": "ˈvɜːbəl",
         "us": "ˈvɝːbəl"
@@ -528,8 +543,8 @@
     {
       "id": "30-035",
       "word": "verdict",
-      "start": 60.54,
-      "end": 62.0,
+      "start": 62.32,
+      "end": 63.78,
       "ipa": {
         "uk": "ˈvɜːdɪkt",
         "us": "ˈvɝːdɪkt"
@@ -543,8 +558,8 @@
     {
       "id": "30-036",
       "word": "verge",
-      "start": 62.5,
-      "end": 64.1,
+      "start": 64.28,
+      "end": 65.88,
       "ipa": {
         "uk": "vɜːdʒ",
         "us": "vɝːdʒ"
@@ -558,8 +573,8 @@
     {
       "id": "30-037",
       "word": "verify",
-      "start": 64.6,
-      "end": 66.29,
+      "start": 66.38,
+      "end": 68.07,
       "ipa": {
         "uk": "ˈverɪfaɪ",
         "us": "ˈverəfaɪ"
@@ -573,8 +588,8 @@
     {
       "id": "30-038",
       "word": "versatile",
-      "start": 66.79,
-      "end": 68.19,
+      "start": 68.57,
+      "end": 69.97,
       "ipa": {
         "uk": "ˈvɜːsətaɪl",
         "us": "ˈvɝːsət̬əl"
@@ -588,8 +603,8 @@
     {
       "id": "30-039",
       "word": "version",
-      "start": 68.69,
-      "end": 69.69,
+      "start": 70.47,
+      "end": 71.47,
       "ipa": {
         "uk": "ˈvɜːʃən",
         "us": "ˈvɝːʒən"
@@ -603,8 +618,8 @@
     {
       "id": "30-040",
       "word": "versus",
-      "start": 70.19,
-      "end": 72.19,
+      "start": 71.97,
+      "end": 73.97,
       "ipa": {
         "uk": "ˈvɜːsəs",
         "us": "ˈvɝːsəs"
@@ -618,8 +633,8 @@
     {
       "id": "30-041",
       "word": "vertical",
-      "start": 72.69,
-      "end": 73.7,
+      "start": 74.47,
+      "end": 75.48,
       "ipa": {
         "uk": "ˈvɜːtɪkəl",
         "us": "ˈvɝːt̬əkəl"
@@ -634,8 +649,8 @@
     {
       "id": "30-042",
       "word": "veteran",
-      "start": 74.2,
-      "end": 74.95,
+      "start": 75.98,
+      "end": 76.73,
       "ipa": {
         "uk": "ˈvetərən",
         "us": "ˈvet̬ɚən"
@@ -650,8 +665,8 @@
     {
       "id": "30-043",
       "word": "veto",
-      "start": 75.45,
-      "end": 76.33,
+      "start": 77.23,
+      "end": 78.11,
       "ipa": {
         "uk": "ˈviːtəʊ",
         "us": "ˈviːt̬oʊ"
@@ -666,8 +681,8 @@
     {
       "id": "30-044",
       "word": "vice",
-      "start": 76.83,
-      "end": 77.74,
+      "start": 78.61,
+      "end": 79.52,
       "ipa": {
         "uk": "vaɪs",
         "us": "vaɪs"
@@ -682,8 +697,8 @@
     {
       "id": "30-045",
       "word": "vicinity",
-      "start": 78.24,
-      "end": 79.29,
+      "start": 80.02,
+      "end": 81.07,
       "ipa": {
         "uk": "vɪˈsɪnəti",
         "us": "vəˈsɪnət̬i"
@@ -697,8 +712,8 @@
     {
       "id": "30-046",
       "word": "vicious",
-      "start": 79.79,
-      "end": 81.05,
+      "start": 81.57,
+      "end": 82.83,
       "ipa": {
         "uk": "ˈvɪʃəs",
         "us": "ˈvɪʃəs"
@@ -712,8 +727,8 @@
     {
       "id": "30-047",
       "word": "victim",
-      "start": 81.55,
-      "end": 82.53,
+      "start": 83.33,
+      "end": 84.31,
       "ipa": {
         "uk": "ˈvɪktɪm",
         "us": "ˈvɪktəm"
@@ -727,8 +742,8 @@
     {
       "id": "30-048",
       "word": "vigorous",
-      "start": 83.03,
-      "end": 84.24,
+      "start": 84.81,
+      "end": 86.02,
       "ipa": {
         "uk": "ˈvɪɡərəs",
         "us": "ˈvɪɡɚəs"
@@ -742,8 +757,8 @@
     {
       "id": "30-049",
       "word": "violate",
-      "start": 84.74,
-      "end": 86.48,
+      "start": 86.52,
+      "end": 88.26,
       "ipa": {
         "uk": "ˈvaɪəleɪt",
         "us": "ˈvaɪəleɪt"
@@ -757,8 +772,8 @@
     {
       "id": "30-050",
       "word": "violent",
-      "start": 86.98,
-      "end": 88.3,
+      "start": 88.76,
+      "end": 90.08,
       "ipa": {
         "uk": "ˈvaɪələnt",
         "us": "ˈvaɪələnt"
@@ -772,8 +787,8 @@
     {
       "id": "30-051",
       "word": "virgin",
-      "start": 88.8,
-      "end": 90.38,
+      "start": 90.58,
+      "end": 92.16,
       "ipa": {
         "uk": "ˈvɜːdʒɪn",
         "us": "ˈvɝːdʒɪn"
@@ -788,8 +803,8 @@
     {
       "id": "30-052",
       "word": "virtual",
-      "start": 90.88,
-      "end": 92.72,
+      "start": 92.66,
+      "end": 94.5,
       "ipa": {
         "uk": "ˈvɜːtʃuəl",
         "us": "ˈvɝːtʃuəl"
@@ -803,8 +818,8 @@
     {
       "id": "30-053",
       "word": "virtually",
-      "start": 93.22,
-      "end": 94.61,
+      "start": 95.0,
+      "end": 96.39,
       "ipa": {
         "uk": "ˈvɜːtʃuəli",
         "us": "ˈvɝːtʃuəli"
@@ -818,8 +833,8 @@
     {
       "id": "30-054",
       "word": "virtue",
-      "start": 95.11,
-      "end": 96.41,
+      "start": 96.89,
+      "end": 98.19,
       "ipa": {
         "uk": "ˈvɜːtʃuː",
         "us": "ˈvɝːtʃuː"
@@ -833,8 +848,8 @@
     {
       "id": "30-055",
       "word": "visa",
-      "start": 96.91,
-      "end": 98.38,
+      "start": 98.69,
+      "end": 100.16,
       "ipa": {
         "uk": "ˈviːzə",
         "us": "ˈviːzə"
@@ -848,8 +863,8 @@
     {
       "id": "30-056",
       "word": "visceral",
-      "start": 98.88,
-      "end": 99.86,
+      "start": 100.66,
+      "end": 101.64,
       "ipa": {
         "uk": "ˈvɪsərəl",
         "us": "ˈvɪsərəl"
@@ -863,8 +878,8 @@
     {
       "id": "30-057",
       "word": "vision",
-      "start": 100.36,
-      "end": 101.28,
+      "start": 102.14,
+      "end": 103.06,
       "ipa": {
         "uk": "ˈvɪʒən",
         "us": "ˈvɪʒən"
@@ -878,8 +893,8 @@
     {
       "id": "30-058",
       "word": "visual",
-      "start": 101.78,
-      "end": 102.61,
+      "start": 103.56,
+      "end": 104.39,
       "ipa": {
         "uk": "ˈvɪʒuəl",
         "us": "ˈvɪʒuəl"
@@ -894,8 +909,8 @@
     {
       "id": "30-059",
       "word": "visualize",
-      "start": 103.11,
-      "end": 104.47,
+      "start": 104.89,
+      "end": 106.25,
       "ipa": {
         "uk": "ˈvɪʒuəlaɪz",
         "us": "ˈvɪʒuəlaɪz"
@@ -909,8 +924,8 @@
     {
       "id": "30-060",
       "word": "vital",
-      "start": 104.97,
-      "end": 106.24,
+      "start": 106.75,
+      "end": 108.02,
       "ipa": {
         "uk": "ˈvaɪtəl",
         "us": "ˈvaɪt̬əl"
@@ -924,8 +939,8 @@
     {
       "id": "30-061",
       "word": "vitality",
-      "start": 106.74,
-      "end": 108.49,
+      "start": 108.52,
+      "end": 110.27,
       "ipa": {
         "uk": "vaɪˈtæləti",
         "us": "vaɪˈtælət̬i"
@@ -939,8 +954,8 @@
     {
       "id": "30-062",
       "word": "vivid",
-      "start": 108.99,
-      "end": 109.75,
+      "start": 110.77,
+      "end": 111.53,
       "ipa": {
         "uk": "ˈvɪvɪd",
         "us": "ˈvɪvɪd"
@@ -954,8 +969,8 @@
     {
       "id": "30-063",
       "word": "vocal",
-      "start": 110.25,
-      "end": 111.07,
+      "start": 112.03,
+      "end": 112.85,
       "ipa": {
         "uk": "ˈvəʊkəl",
         "us": "ˈvoʊkəl"
@@ -970,8 +985,8 @@
     {
       "id": "30-064",
       "word": "vocational",
-      "start": 111.57,
-      "end": 112.65,
+      "start": 113.35,
+      "end": 114.43,
       "ipa": {
         "uk": "vəʊˈkeɪʃənəl",
         "us": "voʊˈkeɪʃənəl"
@@ -985,8 +1000,8 @@
     {
       "id": "30-065",
       "word": "void",
-      "start": 113.15,
-      "end": 113.95,
+      "start": 114.93,
+      "end": 115.73,
       "ipa": {
         "uk": "vɔɪd",
         "us": "vɔɪd"
@@ -1002,8 +1017,8 @@
     {
       "id": "30-066",
       "word": "volume",
-      "start": 114.45,
-      "end": 115.68,
+      "start": 116.23,
+      "end": 117.46,
       "ipa": {
         "uk": "ˈvɒljuːm",
         "us": "ˈvɑːljuːm"
@@ -1017,8 +1032,8 @@
     {
       "id": "30-067",
       "word": "voluntary",
-      "start": 116.18,
-      "end": 117.61,
+      "start": 117.96,
+      "end": 119.39,
       "ipa": {
         "uk": "ˈvɒləntəri",
         "us": "ˈvɑːlənteri"
@@ -1032,8 +1047,8 @@
     {
       "id": "30-068",
       "word": "volunteer",
-      "start": 118.11,
-      "end": 119.23,
+      "start": 119.89,
+      "end": 121.01,
       "ipa": {
         "uk": "ˌvɒlənˈtɪər",
         "us": "ˌvɑːlənˈtɪr"
@@ -1048,8 +1063,8 @@
     {
       "id": "30-069",
       "word": "vulgar",
-      "start": 119.73,
-      "end": 120.75,
+      "start": 121.51,
+      "end": 122.53,
       "ipa": {
         "uk": "ˈvʌlɡər",
         "us": "ˈvʌlɡɚ"
@@ -1063,8 +1078,8 @@
     {
       "id": "30-070",
       "word": "vulnerable",
-      "start": 121.25,
-      "end": 122.33,
+      "start": 123.03,
+      "end": 124.11,
       "ipa": {
         "uk": "ˈvʌlnərəbəl",
         "us": "ˈvʌlnɚəbəl"
@@ -1078,8 +1093,8 @@
     {
       "id": "30-071",
       "word": "wallet",
-      "start": 122.83,
-      "end": 124.19,
+      "start": 124.61,
+      "end": 125.97,
       "ipa": {
         "uk": "ˈwɒlɪt",
         "us": "ˈwɑːlɪt"
@@ -1093,8 +1108,8 @@
     {
       "id": "30-072",
       "word": "ward",
-      "start": 124.69,
-      "end": 125.43,
+      "start": 126.47,
+      "end": 127.21,
       "ipa": {
         "uk": "wɔːd",
         "us": "wɔːrd"
@@ -1109,8 +1124,8 @@
     {
       "id": "30-073",
       "word": "wardrobe",
-      "start": 125.93,
-      "end": 127.5,
+      "start": 127.71,
+      "end": 129.28,
       "ipa": {
         "uk": "ˈwɔːdrəʊb",
         "us": "ˈwɔːrdroʊb"
@@ -1124,8 +1139,8 @@
     {
       "id": "30-074",
       "word": "warehouse",
-      "start": 128.0,
-      "end": 129.14,
+      "start": 129.78,
+      "end": 130.92,
       "ipa": {
         "uk": "ˈweəhaʊs",
         "us": "ˈwerhaʊs"
@@ -1140,8 +1155,8 @@
     {
       "id": "30-075",
       "word": "warfare",
-      "start": 129.64,
-      "end": 130.76,
+      "start": 131.42,
+      "end": 132.54,
       "ipa": {
         "uk": "ˈwɔːfeər",
         "us": "ˈwɔːrfer"
@@ -1155,8 +1170,8 @@
     {
       "id": "30-076",
       "word": "warrant",
-      "start": 131.26,
-      "end": 132.18,
+      "start": 133.04,
+      "end": 133.96,
       "ipa": {
         "uk": "ˈwɒrənt",
         "us": "ˈwɔːrənt"
@@ -1171,8 +1186,8 @@
     {
       "id": "30-077",
       "word": "watertight",
-      "start": 132.68,
-      "end": 133.88,
+      "start": 134.46,
+      "end": 135.66,
       "ipa": {
         "uk": "ˈwɔːtətaɪt",
         "us": "ˈwɑːt̬ɚtaɪt"
@@ -1186,8 +1201,8 @@
     {
       "id": "30-078",
       "word": "watt",
-      "start": 134.38,
-      "end": 135.15,
+      "start": 136.16,
+      "end": 136.93,
       "ipa": {
         "uk": "wɒt",
         "us": "wɑːt"
@@ -1201,8 +1216,8 @@
     {
       "id": "30-079",
       "word": "wax",
-      "start": 135.65,
-      "end": 136.59,
+      "start": 137.43,
+      "end": 138.37,
       "ipa": {
         "uk": "wæks",
         "us": "wæks"
@@ -1217,8 +1232,8 @@
     {
       "id": "30-080",
       "word": "wealth",
-      "start": 137.09,
-      "end": 137.57,
+      "start": 138.87,
+      "end": 139.35,
       "ipa": {
         "uk": "welθ",
         "us": "welθ"
@@ -1232,8 +1247,8 @@
     {
       "id": "30-081",
       "word": "wealthy",
-      "start": 138.07,
-      "end": 140.72,
+      "start": 139.85,
+      "end": 142.5,
       "ipa": {
         "uk": "ˈwelθi",
         "us": "ˈwelθi"
@@ -1248,8 +1263,8 @@
     {
       "id": "30-082",
       "word": "weary",
-      "start": 141.22,
-      "end": 142.51,
+      "start": 143.0,
+      "end": 144.29,
       "ipa": {
         "uk": "ˈwɪəri",
         "us": "ˈwɪri"
@@ -1264,8 +1279,8 @@
     {
       "id": "30-083",
       "word": "web",
-      "start": 143.01,
-      "end": 143.92,
+      "start": 144.79,
+      "end": 145.7,
       "ipa": {
         "uk": "web",
         "us": "web"
@@ -1279,8 +1294,8 @@
     {
       "id": "30-084",
       "word": "wedge",
-      "start": 144.42,
-      "end": 146.22,
+      "start": 146.2,
+      "end": 148.0,
       "ipa": {
         "uk": "wedʒ",
         "us": "wedʒ"
@@ -1295,8 +1310,8 @@
     {
       "id": "30-085",
       "word": "weird",
-      "start": 146.72,
-      "end": 148.12,
+      "start": 148.5,
+      "end": 149.9,
       "ipa": {
         "uk": "wɪəd",
         "us": "wɪrd"
@@ -1310,8 +1325,8 @@
     {
       "id": "30-086",
       "word": "whereas",
-      "start": 148.62,
-      "end": 150.0,
+      "start": 150.4,
+      "end": 151.78,
       "ipa": {
         "uk": "weərˈæz",
         "us": "werˈæz"
@@ -1325,8 +1340,8 @@
     {
       "id": "30-087",
       "word": "whereby",
-      "start": 150.5,
-      "end": 151.61,
+      "start": 152.28,
+      "end": 153.39,
       "ipa": {
         "uk": "weəˈbaɪ",
         "us": "werˈbaɪ"
@@ -1341,8 +1356,8 @@
     {
       "id": "30-088",
       "word": "whirl",
-      "start": 152.11,
-      "end": 152.83,
+      "start": 153.89,
+      "end": 154.61,
       "ipa": {
         "uk": "wɜːl",
         "us": "wɝːl"
@@ -1357,8 +1372,8 @@
     {
       "id": "30-089",
       "word": "widespread",
-      "start": 153.33,
-      "end": 154.45,
+      "start": 155.11,
+      "end": 156.23,
       "ipa": {
         "uk": "ˌwaɪdˈspred",
         "us": "ˌwaɪdˈspred"
@@ -1372,8 +1387,8 @@
     {
       "id": "30-090",
       "word": "willful",
-      "start": 154.95,
-      "end": 155.97,
+      "start": 156.73,
+      "end": 157.75,
       "ipa": {
         "uk": "ˈwɪlfəl",
         "us": "ˈwɪlfəl"
@@ -1387,8 +1402,8 @@
     {
       "id": "30-091",
       "word": "withdraw",
-      "start": 156.47,
-      "end": 157.39,
+      "start": 158.25,
+      "end": 159.17,
       "ipa": {
         "uk": "wɪðˈdrɔː",
         "us": "wɪðˈdrɑː"
@@ -1402,8 +1417,8 @@
     {
       "id": "30-092",
       "word": "withhold",
-      "start": 157.89,
-      "end": 159.19,
+      "start": 159.67,
+      "end": 160.97,
       "ipa": {
         "uk": "wɪðˈhəʊld",
         "us": "wɪðˈhoʊld"
@@ -1415,10 +1430,26 @@
       "zh": "拒绝给与；扣留"
     },
     {
+      "id": "30-105",
+      "word": "witness",
+      "start": 161.47,
+      "end": 162.86,
+      "ipa": {
+        "uk": "ˈwɪtnəs",
+        "us": "ˈwɪtnəs"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a person who sees an event happening, especially a crime or an accident; to see something happen; someone who is asked to be present at a particular event and sign their name in order to prove that things have been done correctly",
+      "zh": "（尤指犯罪或事故的）目击者；看到；目睹；见证人；连署人；目击"
+    },
+    {
       "id": "30-093",
       "word": "workshop",
-      "start": 159.69,
-      "end": 161.55,
+      "start": 163.36,
+      "end": 165.22,
       "ipa": {
         "uk": "ˈwɜːkʃɒp",
         "us": "ˈwɝːkʃɑːp"
@@ -1433,8 +1464,8 @@
     {
       "id": "30-094",
       "word": "worthwhile",
-      "start": 162.05,
-      "end": 163.2,
+      "start": 165.72,
+      "end": 166.87,
       "ipa": {
         "uk": "ˌwɜːθˈwaɪl",
         "us": "ˌwɝːθˈwaɪl"
@@ -1448,8 +1479,8 @@
     {
       "id": "30-095",
       "word": "worthy",
-      "start": 163.7,
-      "end": 164.54,
+      "start": 167.37,
+      "end": 168.21,
       "ipa": {
         "uk": "ˈwɜːði",
         "us": "ˈwɝːði"
@@ -1465,8 +1496,8 @@
     {
       "id": "30-096",
       "word": "wreck",
-      "start": 165.04,
-      "end": 166.1,
+      "start": 168.71,
+      "end": 169.77,
       "ipa": {
         "uk": "rek",
         "us": "rek"
@@ -1481,8 +1512,8 @@
     {
       "id": "30-097",
       "word": "wrench",
-      "start": 166.6,
-      "end": 167.49,
+      "start": 170.27,
+      "end": 171.16,
       "ipa": {
         "uk": "rentʃ",
         "us": "rentʃ"
@@ -1497,8 +1528,8 @@
     {
       "id": "30-098",
       "word": "wrestle",
-      "start": 167.99,
-      "end": 169.09,
+      "start": 171.66,
+      "end": 172.76,
       "ipa": {
         "uk": "ˈresəl",
         "us": "ˈresəl"
@@ -1510,10 +1541,25 @@
       "zh": "（尤指作为运动）（与…）摔跤；角力；（将…）摔倒"
     },
     {
+      "id": "30-106",
+      "word": "wretched",
+      "start": 173.26,
+      "end": 174.36,
+      "ipa": {
+        "uk": "ˈretʃɪd",
+        "us": "ˈretʃɪd"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "unpleasant or of low quality; very ill or very unhappy; used to express anger when something annoying happens",
+      "zh": "苦恼的；不幸的；质量差的；病得厉害的；不愉快的；（表示憎恶）讨厌的"
+    },
+    {
       "id": "30-099",
       "word": "wrinkle",
-      "start": 169.59,
-      "end": 170.64,
+      "start": 174.86,
+      "end": 175.91,
       "ipa": {
         "uk": "ˈrɪŋkəl",
         "us": "ˈrɪŋkəl"
@@ -1528,8 +1574,8 @@
     {
       "id": "30-100",
       "word": "yacht",
-      "start": 171.14,
-      "end": 172.51,
+      "start": 176.41,
+      "end": 177.78,
       "ipa": {
         "uk": "jɒt",
         "us": "jɑːt"
@@ -1543,8 +1589,8 @@
     {
       "id": "30-101",
       "word": "yell",
-      "start": 173.01,
-      "end": 174.46,
+      "start": 178.28,
+      "end": 179.73,
       "ipa": {
         "uk": "jel",
         "us": "jel"
@@ -1558,8 +1604,8 @@
     {
       "id": "30-102",
       "word": "yield",
-      "start": 174.96,
-      "end": 176.36,
+      "start": 180.23,
+      "end": 181.63,
       "ipa": {
         "uk": "jiːld",
         "us": "jiːld"
@@ -1574,8 +1620,8 @@
     {
       "id": "30-103",
       "word": "yoke",
-      "start": 176.86,
-      "end": 177.64,
+      "start": 182.13,
+      "end": 182.91,
       "ipa": {
         "uk": "jəʊk",
         "us": "joʊk"

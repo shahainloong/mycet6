@@ -2,7 +2,7 @@
   "lesson": 26,
   "title": "Lesson 26",
   "audio": "lesson26.mp3",
-  "duration": 175.16,
+  "duration": 179.72,
   "words": [
     {
       "id": "26-001",
@@ -257,10 +257,25 @@
       "zh": "牺牲；献出；献祭；以（人或动物）为祭品；供奉；祭品"
     },
     {
+      "id": "26-092",
+      "word": "safeguard",
+      "start": 32.39,
+      "end": 34.71,
+      "ipa": {
+        "uk": "ˈseɪfɡɑːd",
+        "us": "ˈseɪfɡɑːrd"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to protect something from harm",
+      "zh": "保护；保卫；捍卫；维护"
+    },
+    {
       "id": "26-017",
       "word": "sake",
-      "start": 32.39,
-      "end": 34.06,
+      "start": 35.21,
+      "end": 36.88,
       "ipa": {
         "uk": "seɪk",
         "us": "seɪk"
@@ -274,8 +289,8 @@
     {
       "id": "26-018",
       "word": "saleable",
-      "start": 34.56,
-      "end": 35.88,
+      "start": 37.38,
+      "end": 38.7,
       "ipa": {
         "uk": "ˈseɪləbəl",
         "us": "ˈseɪləbəl"
@@ -289,8 +304,8 @@
     {
       "id": "26-019",
       "word": "salute",
-      "start": 36.38,
-      "end": 37.93,
+      "start": 39.2,
+      "end": 40.75,
       "ipa": {
         "uk": "səˈluːt",
         "us": "səˈluːt"
@@ -305,8 +320,8 @@
     {
       "id": "26-020",
       "word": "salvation",
-      "start": 38.43,
-      "end": 39.86,
+      "start": 41.25,
+      "end": 42.68,
       "ipa": {
         "uk": "sælˈveɪʃən",
         "us": "sælˈveɪʃən"
@@ -320,8 +335,8 @@
     {
       "id": "26-021",
       "word": "sample",
-      "start": 40.36,
-      "end": 42.12,
+      "start": 43.18,
+      "end": 44.94,
       "ipa": {
         "uk": "ˈsɑːmpəl",
         "us": "ˈsæmpəl"
@@ -336,8 +351,8 @@
     {
       "id": "26-022",
       "word": "sanction",
-      "start": 42.62,
-      "end": 43.86,
+      "start": 45.44,
+      "end": 46.68,
       "ipa": {
         "uk": "ˈsæŋkʃən",
         "us": "ˈsæŋkʃən"
@@ -352,8 +367,8 @@
     {
       "id": "26-023",
       "word": "saturate",
-      "start": 44.36,
-      "end": 46.26,
+      "start": 47.18,
+      "end": 49.08,
       "ipa": {
         "uk": "ˈsætʃəreɪt",
         "us": "ˈsætʃəreɪt"
@@ -368,8 +383,8 @@
     {
       "id": "26-024",
       "word": "savage",
-      "start": 46.76,
-      "end": 48.26,
+      "start": 49.58,
+      "end": 51.08,
       "ipa": {
         "uk": "ˈsævɪdʒ",
         "us": "ˈsævɪdʒ"
@@ -385,8 +400,8 @@
     {
       "id": "26-025",
       "word": "scale",
-      "start": 48.76,
-      "end": 50.17,
+      "start": 51.58,
+      "end": 52.99,
       "ipa": {
         "uk": "skeɪl",
         "us": "skeɪl"
@@ -401,8 +416,8 @@
     {
       "id": "26-026",
       "word": "scan",
-      "start": 50.67,
-      "end": 51.88,
+      "start": 53.49,
+      "end": 54.7,
       "ipa": {
         "uk": "skæn",
         "us": "skæn"
@@ -417,8 +432,8 @@
     {
       "id": "26-027",
       "word": "scandal",
-      "start": 52.38,
-      "end": 54.36,
+      "start": 55.2,
+      "end": 57.18,
       "ipa": {
         "uk": "ˈskændəl",
         "us": "ˈskændəl"
@@ -432,8 +447,8 @@
     {
       "id": "26-028",
       "word": "scar",
-      "start": 54.86,
-      "end": 56.0,
+      "start": 57.68,
+      "end": 58.82,
       "ipa": {
         "uk": "skɑːr",
         "us": "skɑːr"
@@ -448,8 +463,8 @@
     {
       "id": "26-029",
       "word": "scary",
-      "start": 56.5,
-      "end": 58.06,
+      "start": 59.32,
+      "end": 60.88,
       "ipa": {
         "uk": "ˈskeəri",
         "us": "ˈskeri"
@@ -463,8 +478,8 @@
     {
       "id": "26-030",
       "word": "scatter",
-      "start": 58.56,
-      "end": 59.56,
+      "start": 61.38,
+      "end": 62.38,
       "ipa": {
         "uk": "ˈskætər",
         "us": "ˈskæt̬ɚ"
@@ -478,8 +493,8 @@
     {
       "id": "26-031",
       "word": "scent",
-      "start": 60.06,
-      "end": 61.19,
+      "start": 62.88,
+      "end": 64.01,
       "ipa": {
         "uk": "sent",
         "us": "sent"
@@ -492,10 +507,26 @@
       "zh": "香味；（动物的）臭迹；香水；（动物）嗅出；闻到；觉察出"
     },
     {
+      "id": "26-093",
+      "word": "schedule",
+      "start": 64.51,
+      "end": 65.75,
+      "ipa": {
+        "uk": "ˈʃedʒuːl",
+        "us": "ˈskedʒuːl"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "a list of planned activities or things to be done showing the times or dates when they are intended to happen or be done; a list of the times when events are planned to happen, for example the times when classes happen or when buses, etc. leave and arrive; an official list of things",
+      "zh": "计划表；日程安排表；进度表；时刻表；清单；报表"
+    },
+    {
       "id": "26-032",
       "word": "scheme",
-      "start": 61.69,
-      "end": 63.14,
+      "start": 66.25,
+      "end": 67.7,
       "ipa": {
         "uk": "skiːm",
         "us": "skiːm"
@@ -510,8 +541,8 @@
     {
       "id": "26-033",
       "word": "scoop",
-      "start": 63.64,
-      "end": 65.04,
+      "start": 68.2,
+      "end": 69.6,
       "ipa": {
         "uk": "skuːp",
         "us": "skuːp"
@@ -526,8 +557,8 @@
     {
       "id": "26-034",
       "word": "scope",
-      "start": 65.54,
-      "end": 66.96,
+      "start": 70.1,
+      "end": 71.52,
       "ipa": {
         "uk": "skəʊp",
         "us": "skoʊp"
@@ -542,8 +573,8 @@
     {
       "id": "26-035",
       "word": "score",
-      "start": 67.46,
-      "end": 69.3,
+      "start": 72.02,
+      "end": 73.86,
       "ipa": {
         "uk": "skɔːr",
         "us": "skɔːr"
@@ -558,8 +589,8 @@
     {
       "id": "26-036",
       "word": "scorn",
-      "start": 69.8,
-      "end": 71.59,
+      "start": 74.36,
+      "end": 76.15,
       "ipa": {
         "uk": "skɔːn",
         "us": "skɔːrn"
@@ -574,8 +605,8 @@
     {
       "id": "26-037",
       "word": "scramble",
-      "start": 72.09,
-      "end": 73.79,
+      "start": 76.65,
+      "end": 78.35,
       "ipa": {
         "uk": "ˈskræmbəl",
         "us": "ˈskræmbəl"
@@ -590,8 +621,8 @@
     {
       "id": "26-038",
       "word": "scrap",
-      "start": 74.29,
-      "end": 75.75,
+      "start": 78.85,
+      "end": 80.31,
       "ipa": {
         "uk": "skræp",
         "us": "skræp"
@@ -606,8 +637,8 @@
     {
       "id": "26-039",
       "word": "scrape",
-      "start": 76.25,
-      "end": 77.71,
+      "start": 80.81,
+      "end": 82.27,
       "ipa": {
         "uk": "skreɪp",
         "us": "skreɪp"
@@ -622,8 +653,8 @@
     {
       "id": "26-040",
       "word": "scratch",
-      "start": 78.21,
-      "end": 79.39,
+      "start": 82.77,
+      "end": 83.95,
       "ipa": {
         "uk": "skrætʃ",
         "us": "skrætʃ"
@@ -639,8 +670,8 @@
     {
       "id": "26-041",
       "word": "screw",
-      "start": 79.89,
-      "end": 80.73,
+      "start": 84.45,
+      "end": 85.29,
       "ipa": {
         "uk": "skruː",
         "us": "skruː"
@@ -655,8 +686,8 @@
     {
       "id": "26-042",
       "word": "scrub",
-      "start": 81.23,
-      "end": 82.98,
+      "start": 85.79,
+      "end": 87.54,
       "ipa": {
         "uk": "skrʌb",
         "us": "skrʌb"
@@ -671,8 +702,8 @@
     {
       "id": "26-043",
       "word": "scrutiny",
-      "start": 83.48,
-      "end": 84.95,
+      "start": 88.04,
+      "end": 89.51,
       "ipa": {
         "uk": "ˈskruːtɪni",
         "us": "ˈskruːt̬əni"
@@ -686,8 +717,8 @@
     {
       "id": "26-044",
       "word": "sculpture",
-      "start": 85.45,
-      "end": 86.92,
+      "start": 90.01,
+      "end": 91.48,
       "ipa": {
         "uk": "ˈskʌlptʃər",
         "us": "ˈskʌlptʃɚ"
@@ -701,8 +732,8 @@
     {
       "id": "26-045",
       "word": "seam",
-      "start": 87.42,
-      "end": 88.32,
+      "start": 91.98,
+      "end": 92.88,
       "ipa": {
         "uk": "siːm",
         "us": "siːm"
@@ -716,8 +747,8 @@
     {
       "id": "26-046",
       "word": "security",
-      "start": 88.82,
-      "end": 90.26,
+      "start": 93.38,
+      "end": 94.82,
       "ipa": {
         "uk": "sɪˈkjʊərəti",
         "us": "səˈkjʊrət̬i"
@@ -731,8 +762,8 @@
     {
       "id": "26-047",
       "word": "seemingly",
-      "start": 90.76,
-      "end": 91.95,
+      "start": 95.32,
+      "end": 96.51,
       "ipa": {
         "uk": "ˈsiːmɪŋli",
         "us": "ˈsiːmɪŋli"
@@ -746,8 +777,8 @@
     {
       "id": "26-048",
       "word": "segment",
-      "start": 92.45,
-      "end": 93.62,
+      "start": 97.01,
+      "end": 98.18,
       "ipa": {
         "uk": "ˈseɡmənt",
         "us": "ˈseɡmənt"
@@ -762,8 +793,8 @@
     {
       "id": "26-049",
       "word": "segregate",
-      "start": 94.12,
-      "end": 95.82,
+      "start": 98.68,
+      "end": 100.38,
       "ipa": {
         "uk": "ˈseɡrɪɡeɪt",
         "us": "ˈseɡrəɡeɪt"
@@ -777,8 +808,8 @@
     {
       "id": "26-050",
       "word": "semester",
-      "start": 96.32,
-      "end": 97.73,
+      "start": 100.88,
+      "end": 102.29,
       "ipa": {
         "uk": "sɪˈmestər",
         "us": "səˈmestɚ"
@@ -792,8 +823,8 @@
     {
       "id": "26-051",
       "word": "seminar",
-      "start": 98.23,
-      "end": 99.93,
+      "start": 102.79,
+      "end": 104.49,
       "ipa": {
         "uk": "ˈsemɪnɑːr",
         "us": "ˈsemənɑːr"
@@ -807,8 +838,8 @@
     {
       "id": "26-052",
       "word": "senator",
-      "start": 100.43,
-      "end": 101.49,
+      "start": 104.99,
+      "end": 106.05,
       "ipa": {
         "uk": "ˈsenətər",
         "us": "ˈsenət̬ɚ"
@@ -822,8 +853,8 @@
     {
       "id": "26-053",
       "word": "sensation",
-      "start": 101.99,
-      "end": 103.32,
+      "start": 106.55,
+      "end": 107.88,
       "ipa": {
         "uk": "senˈseɪʃən",
         "us": "senˈseɪʃən"
@@ -837,8 +868,8 @@
     {
       "id": "26-054",
       "word": "sensational",
-      "start": 103.82,
-      "end": 105.14,
+      "start": 108.38,
+      "end": 109.7,
       "ipa": {
         "uk": "senˈseɪʃənəl",
         "us": "senˈseɪʃənəl"
@@ -852,8 +883,8 @@
     {
       "id": "26-055",
       "word": "sensible",
-      "start": 105.64,
-      "end": 106.99,
+      "start": 110.2,
+      "end": 111.55,
       "ipa": {
         "uk": "ˈsensəbəl",
         "us": "ˈsensəbəl"
@@ -867,8 +898,8 @@
     {
       "id": "26-056",
       "word": "sensitive",
-      "start": 107.49,
-      "end": 108.45,
+      "start": 112.05,
+      "end": 113.01,
       "ipa": {
         "uk": "ˈsensɪtɪv",
         "us": "ˈsensət̬ɪv"
@@ -883,8 +914,8 @@
     {
       "id": "26-057",
       "word": "sequence",
-      "start": 108.95,
-      "end": 110.65,
+      "start": 113.51,
+      "end": 115.21,
       "ipa": {
         "uk": "ˈsiːkwəns",
         "us": "ˈsiːkwəns"
@@ -899,8 +930,8 @@
     {
       "id": "26-058",
       "word": "sergeant",
-      "start": 111.15,
-      "end": 112.55,
+      "start": 115.71,
+      "end": 117.11,
       "ipa": {
         "uk": "ˈsɑːdʒənt",
         "us": "ˈsɑːrdʒənt"
@@ -914,8 +945,8 @@
     {
       "id": "26-059",
       "word": "serial",
-      "start": 113.05,
-      "end": 114.51,
+      "start": 117.61,
+      "end": 119.07,
       "ipa": {
         "uk": "ˈsɪəriəl",
         "us": "ˈsɪriəl"
@@ -930,8 +961,8 @@
     {
       "id": "26-060",
       "word": "series",
-      "start": 115.01,
-      "end": 116.35,
+      "start": 119.57,
+      "end": 120.91,
       "ipa": {
         "uk": "ˈsɪəriːz",
         "us": "ˈsɪriːz"
@@ -945,8 +976,8 @@
     {
       "id": "26-061",
       "word": "setback",
-      "start": 116.85,
-      "end": 118.35,
+      "start": 121.41,
+      "end": 122.91,
       "ipa": {
         "uk": "ˈsetbæk",
         "us": "ˈsetbæk"
@@ -960,8 +991,8 @@
     {
       "id": "26-062",
       "word": "settle",
-      "start": 118.85,
-      "end": 120.03,
+      "start": 123.41,
+      "end": 124.59,
       "ipa": {
         "uk": "ˈsetəl",
         "us": "ˈset̬əl"
@@ -975,8 +1006,8 @@
     {
       "id": "26-063",
       "word": "settlement",
-      "start": 120.53,
-      "end": 122.34,
+      "start": 125.09,
+      "end": 126.9,
       "ipa": {
         "uk": "ˈsetəlmənt",
         "us": "ˈset̬əlmənt"
@@ -990,8 +1021,8 @@
     {
       "id": "26-064",
       "word": "severe",
-      "start": 122.84,
-      "end": 124.02,
+      "start": 127.4,
+      "end": 128.58,
       "ipa": {
         "uk": "sɪˈvɪər",
         "us": "səˈvɪr"
@@ -1005,8 +1036,8 @@
     {
       "id": "26-065",
       "word": "shabby",
-      "start": 124.52,
-      "end": 125.54,
+      "start": 129.08,
+      "end": 130.1,
       "ipa": {
         "uk": "ˈʃæbi",
         "us": "ˈʃæbi"
@@ -1020,8 +1051,8 @@
     {
       "id": "26-066",
       "word": "shaft",
-      "start": 126.04,
-      "end": 127.27,
+      "start": 130.6,
+      "end": 131.83,
       "ipa": {
         "uk": "ʃɑːft",
         "us": "ʃæft"
@@ -1036,8 +1067,8 @@
     {
       "id": "26-067",
       "word": "shark",
-      "start": 127.77,
-      "end": 128.38,
+      "start": 132.33,
+      "end": 132.94,
       "ipa": {
         "uk": "ʃɑːk",
         "us": "ʃɑːrk"
@@ -1051,8 +1082,8 @@
     {
       "id": "26-068",
       "word": "shatter",
-      "start": 128.88,
-      "end": 129.92,
+      "start": 133.44,
+      "end": 134.48,
       "ipa": {
         "uk": "ˈʃætər",
         "us": "ˈʃæt̬ɚ"
@@ -1066,8 +1097,8 @@
     {
       "id": "26-069",
       "word": "shed",
-      "start": 130.42,
-      "end": 131.93,
+      "start": 134.98,
+      "end": 136.49,
       "ipa": {
         "uk": "ʃed",
         "us": "ʃed"
@@ -1082,8 +1113,8 @@
     {
       "id": "26-070",
       "word": "sheer",
-      "start": 132.43,
-      "end": 133.61,
+      "start": 136.99,
+      "end": 138.17,
       "ipa": {
         "uk": "ʃɪər",
         "us": "ʃɪr"
@@ -1098,8 +1129,8 @@
     {
       "id": "26-071",
       "word": "shelter",
-      "start": 134.11,
-      "end": 135.32,
+      "start": 138.67,
+      "end": 139.88,
       "ipa": {
         "uk": "ˈʃeltər",
         "us": "ˈʃelt̬ɚ"
@@ -1114,8 +1145,8 @@
     {
       "id": "26-072",
       "word": "shepherd",
-      "start": 135.82,
-      "end": 137.18,
+      "start": 140.38,
+      "end": 141.74,
       "ipa": {
         "uk": "ˈʃepəd",
         "us": "ˈʃepɚd"
@@ -1130,8 +1161,8 @@
     {
       "id": "26-073",
       "word": "shield",
-      "start": 137.68,
-      "end": 139.3,
+      "start": 142.24,
+      "end": 143.86,
       "ipa": {
         "uk": "ʃiːld",
         "us": "ʃiːld"
@@ -1146,8 +1177,8 @@
     {
       "id": "26-074",
       "word": "shipment",
-      "start": 139.8,
-      "end": 140.89,
+      "start": 144.36,
+      "end": 145.45,
       "ipa": {
         "uk": "ˈʃɪpmənt",
         "us": "ˈʃɪpmənt"
@@ -1161,8 +1192,8 @@
     {
       "id": "26-075",
       "word": "shove",
-      "start": 141.39,
-      "end": 143.24,
+      "start": 145.95,
+      "end": 147.8,
       "ipa": {
         "uk": "ʃʌv",
         "us": "ʃʌv"
@@ -1177,8 +1208,8 @@
     {
       "id": "26-076",
       "word": "shrewd",
-      "start": 143.74,
-      "end": 145.27,
+      "start": 148.3,
+      "end": 149.83,
       "ipa": {
         "uk": "ʃruːd",
         "us": "ʃruːd"
@@ -1192,8 +1223,8 @@
     {
       "id": "26-077",
       "word": "shrink",
-      "start": 145.77,
-      "end": 147.43,
+      "start": 150.33,
+      "end": 151.99,
       "ipa": {
         "uk": "ʃrɪŋk",
         "us": "ʃrɪŋk"
@@ -1208,8 +1239,8 @@
     {
       "id": "26-078",
       "word": "shrub",
-      "start": 147.93,
-      "end": 149.49,
+      "start": 152.49,
+      "end": 154.05,
       "ipa": {
         "uk": "ʃrʌb",
         "us": "ʃrʌb"
@@ -1223,8 +1254,8 @@
     {
       "id": "26-079",
       "word": "shrug",
-      "start": 149.99,
-      "end": 151.49,
+      "start": 154.55,
+      "end": 156.05,
       "ipa": {
         "uk": "ʃrʌɡ",
         "us": "ʃrʌɡ"
@@ -1239,8 +1270,8 @@
     {
       "id": "26-080",
       "word": "shutter",
-      "start": 151.99,
-      "end": 153.19,
+      "start": 156.55,
+      "end": 157.75,
       "ipa": {
         "uk": "ˈʃʌtər",
         "us": "ˈʃʌt̬ɚ"
@@ -1254,8 +1285,8 @@
     {
       "id": "26-081",
       "word": "shuttle",
-      "start": 153.69,
-      "end": 155.1,
+      "start": 158.25,
+      "end": 159.66,
       "ipa": {
         "uk": "ˈʃʌtəl",
         "us": "ˈʃʌt̬əl"
@@ -1270,8 +1301,8 @@
     {
       "id": "26-082",
       "word": "siege",
-      "start": 155.6,
-      "end": 156.86,
+      "start": 160.16,
+      "end": 161.42,
       "ipa": {
         "uk": "siːdʒ",
         "us": "siːdʒ"
@@ -1285,8 +1316,8 @@
     {
       "id": "26-083",
       "word": "sieve",
-      "start": 157.36,
-      "end": 158.54,
+      "start": 161.92,
+      "end": 163.1,
       "ipa": {
         "uk": "sɪv",
         "us": "sɪv"
@@ -1301,8 +1332,8 @@
     {
       "id": "26-084",
       "word": "sightseeing",
-      "start": 159.04,
-      "end": 161.0,
+      "start": 163.6,
+      "end": 165.56,
       "ipa": {
         "uk": "ˈsaɪtˌsiːɪŋ",
         "us": "ˈsaɪtˌsiːɪŋ"
@@ -1316,8 +1347,8 @@
     {
       "id": "26-085",
       "word": "signal",
-      "start": 161.5,
-      "end": 162.84,
+      "start": 166.06,
+      "end": 167.4,
       "ipa": {
         "uk": "ˈsɪɡnəl",
         "us": "ˈsɪɡnəl"
@@ -1333,8 +1364,8 @@
     {
       "id": "26-086",
       "word": "significant",
-      "start": 163.34,
-      "end": 164.58,
+      "start": 167.9,
+      "end": 169.14,
       "ipa": {
         "uk": "sɪɡˈnɪfɪkənt",
         "us": "sɪɡˈnɪfəkənt"
@@ -1348,8 +1379,8 @@
     {
       "id": "26-087",
       "word": "signify",
-      "start": 165.08,
-      "end": 166.84,
+      "start": 169.64,
+      "end": 171.4,
       "ipa": {
         "uk": "ˈsɪɡnɪfaɪ",
         "us": "ˈsɪɡnəfaɪ"
@@ -1363,8 +1394,8 @@
     {
       "id": "26-088",
       "word": "silicon",
-      "start": 167.34,
-      "end": 168.52,
+      "start": 171.9,
+      "end": 173.08,
       "ipa": {
         "uk": "ˈsɪlɪkən",
         "us": "ˈsɪləkən"
@@ -1378,8 +1409,8 @@
     {
       "id": "26-089",
       "word": "similar",
-      "start": 169.02,
-      "end": 170.58,
+      "start": 173.58,
+      "end": 175.14,
       "ipa": {
         "uk": "ˈsɪmɪlər",
         "us": "ˈsɪməlɚ"
@@ -1393,8 +1424,8 @@
     {
       "id": "26-090",
       "word": "simulate",
-      "start": 171.08,
-      "end": 172.89,
+      "start": 175.64,
+      "end": 177.45,
       "ipa": {
         "uk": "ˈsɪmjəleɪt",
         "us": "ˈsɪmjəleɪt"
@@ -1408,8 +1439,8 @@
     {
       "id": "26-091",
       "word": "simultaneous",
-      "start": 173.39,
-      "end": 175.16,
+      "start": 177.95,
+      "end": 179.72,
       "ipa": {
         "uk": "ˌsɪməlˈteɪniəs",
         "us": "ˌsaɪməlˈteɪniəs"

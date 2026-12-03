@@ -137,14 +137,19 @@ def english_span(x, seg, latin_end=None):
     return (a, b)
 
 
-def split_inner_english(x, segs, zw):
+def split_inner_english(x, segs, zw, extra=()):
     """Cut a segment where another English word starts after Chinese ("elastic 松紧带… electric 电的…"):
     without a long enough pause the silence split keeps them together, and every English word must start a segment.
-    The cut goes into the pause before the English word; with no pause at all it is made only after a real gloss."""
+    The cut goes into the pause before the English word; with no pause at all it is made only after a real gloss.
+    `extra`: English start times found later by the one-by-one gap re-check (tools/work/LNN/cuts.json)."""
     out = []
     for a, b in segs:
         ws = [w for w in zw if a - 0.3 <= (w[1] + w[2]) / 2 <= b + 0.3]
         cuts, n_cjk, k = [], 0, 0
+        for t in extra:
+            if a + 0.25 < t < b - 0.25:
+                ps = [p for p in pauses(x, max(a, t - 0.6), min(b, t + 0.15), min_len=0.05)]
+                cuts.append(min(ps, key=lambda p: abs(p[1] - t)) if ps else (t - 0.05, t - 0.05))
         while k < len(ws):
             t = ws[k][0]
             if cjk(t):
@@ -167,7 +172,7 @@ def split_inner_english(x, segs, zw):
                     cuts.append((ls - 0.08, ls - 0.08))
             n_cjk, k = 0, m
         cur = a
-        for ps, pe in cuts:
+        for ps, pe in sorted(cuts):
             if ps - cur >= 0.25 and b - pe >= 0.25:
                 out.append((cur, round(ps, 2))); cur = round(pe, 2)
         out.append((cur, b))
@@ -297,7 +302,7 @@ def cached(path, fresh, fn):
 
 
 # ----------------------------------------------------------------------------- the pipeline
-def build(n, args, wl, rec_holder):
+def build(n, args, wl, rec_holder, again_ok=False):
     t0 = time.time()
     src = os.path.join(args.src, f"Lesson_{n:02d}.mp3")
     kind = sniff(src)
@@ -326,7 +331,9 @@ def build(n, args, wl, rec_holder):
                                     initial_prompt=ZH_PROMPT, vad_filter=False)
         return [(w.word, round(w.start, 2), round(w.end, 2), round(w.probability, 2)) for s in out for w in s.words]
     zw = cached(os.path.join(work, "zh_whole.json"), fresh, whole_zh)
-    segs = split_inner_english(x, segs, zw)
+    cpath = os.path.join(work, "cuts.json")
+    extra_cuts = json.load(open(cpath, encoding="utf-8")) if os.path.exists(cpath) else []
+    segs = split_inner_english(x, segs, zw, extra_cuts)
     say(f"{len(x) / SR:.0f}s audio, {len(segs)} segments")
 
     # caches keyed by segment number (en_heads.json, probe.json) follow their segment when the segmentation changes
@@ -744,6 +751,88 @@ def build(n, args, wl, rec_holder):
         if best_:
             flags.setdefault(i, []).append(f"按中文释义改为 {wl.word.get(best_[1], best_[1])}（原为 {wl.word.get(want, want)}，释义吻合度 {own:.2f} → {best_[0]:.2f}）")
             chain[i] = best_[1]
+
+    # 6d) long Chinese runs the previous word's gloss does not explain (possible missed words): recognise every
+    #     segment in them on its own, language not forced. Out of the whole recording's context an English word
+    #     the Chinese pass wrote as Chinese often comes out in Latin letters ("BAST" -> vast, "…制止WITNESS").
+    gpath = os.path.join(work, "gaps.json")
+    gc = {} if fresh or not os.path.exists(gpath) else json.load(open(gpath, encoding="utf-8"))
+
+    def gap_runs():
+        order_ = sorted(chain); out = []
+        for p, i in enumerate(order_ + [len(segs)]):
+            a = order_[p - 1] if p > 0 else first - 1
+            run = [r for r in range(max(a + 1, first), i) if r not in chain]
+            if not run:
+                continue
+            ka = chain.get(a, "")
+            dur = sum(segs[r][1] - segs[r][0] for r in run)
+            ov = overlap("".join(zh_text[r] for r in run), gloss_full(ka)) if ka else 0
+            if (dur > 9 and ov < 0.45) or (len(run) >= 8 and ov < 0.35) or (a < first and dur > 2):
+                out.append(run)
+        return out
+
+    found_, new_cuts = 0, []
+    for run in gap_runs():
+        for r in run:
+            a_, b_ = segs[r]
+            k_ = f"{a_:.2f}-{b_:.2f}"
+            if k_ not in gc:
+                gc[k_] = rec().single(x, (a_, min(b_, a_ + 12)), None)
+            lang, lp, text, ws = gc[k_]
+            groups, cur_ = [], []
+            for w in ws:
+                if has_latin(w[0]) and not cjk(w[0]):
+                    cur_.append(w)
+                elif cur_:
+                    groups.append(cur_); cur_ = []
+            if cur_:
+                groups.append(cur_)
+            for g in groups:
+                said = " ".join(w[0].strip() for w in g)
+                if len(key(said)) < 3:
+                    continue
+                lo, hi = bounds(r)
+                k, s, _, _ = fuzzy(r, said)
+                if not k or (lo and k <= lo) or (hi and k >= hi):
+                    continue
+                after_ = cjk("".join(w[0] for w in ws if w[1] >= g[-1][2] - 0.05)) + (zh_text[r + 1] if r + 1 < len(segs) else "")
+                gb = overlap(after_, gloss_full(k))
+                if not (s >= 0.8 or (s >= 0.6 and gb >= 0.3)):
+                    continue
+                # the token(s) that spell the word ("toe toe la chain in toxic": the clip starts at "toxic")
+                tj, ts_ = 0, -1.0
+                for j in range(len(g)):
+                    for m_ in (1, 2, 3):
+                        sc_ = sim(key("".join(w[0] for w in g[j:j + m_])), k)
+                        if sc_ > ts_ + 0.05:
+                            tj, ts_ = j, sc_
+                t_on = g[tj][1]
+                st = a_
+                if t_on > a_ + 0.4:          # the English comes after Chinese (or another word) inside this segment
+                    st = max([pe for ps, pe in pauses(x, a_, b_) if pe <= t_on + 0.05], default=t_on - 0.05)
+                    if all(abs(c - t_on) > 0.3 for c in extra_cuts):
+                        # cut the segment there next time, so what comes before it is checked as a segment of its own
+                        extra_cuts.append(round(t_on, 2)); new_cuts.append(round(t_on, 2))
+                sp = english_span(x, (st, b_), g[-1][2])
+                heard_ = hear(sp)
+                if cjk(heard_) and not has_latin(heard_):
+                    continue
+                if not (same(heard_, k) or sim(key(heard_), k) >= 0.6):
+                    continue
+                chain[r] = k; spans[r] = sp; heardv[r] = heard_; confirmed.add(r); found_ += 1
+                flags.setdefault(r, []).append(f"漏词复查找回：单独识别为 {said!r}，英文复核听成 {heard_!r}")
+                if sp[1] < b_ - 0.05:
+                    flags[r].append("英文和中文连在一起，已按停顿切开")
+                break
+    json.dump(gc, open(gpath, "w", encoding="utf-8"), ensure_ascii=False)
+    say(f"gap re-check: {found_} words found, chain: {len(chain)} words")
+    if new_cuts:
+        json.dump(sorted(extra_cuts), open(cpath, "w", encoding="utf-8"))
+        if again_ok:
+            json.dump(vc, open(vpath, "w", encoding="utf-8"), ensure_ascii=False)
+            say(f"new cuts inside segments at {new_cuts}: building this lesson again")
+            return "again"
     json.dump(vc, open(vpath, "w", encoding="utf-8"), ensure_ascii=False)
     order = sorted(chain)
 
@@ -918,7 +1007,9 @@ if __name__ == "__main__":
     failed = []
     for n in parse_lessons(args.lessons):
         try:
-            build(n, args, wl, holder)
+            for round_ in range(3):   # again after new cuts inside segments (each round only adds cuts)
+                if build(n, args, wl, holder, again_ok=round_ < 2) != "again":
+                    break
         except Exception as e:  # keep going with the other lessons, report at the end
             import traceback
             traceback.print_exc()

@@ -12,6 +12,7 @@ def key(w): return re.sub(r"[^a-z]", "", w.lower())
 US = [("our", "or"), ("ise", "ize"), ("yse", "yze"), ("tre", "ter"), ("ence", "ense")]
 def norm(k):
     for a, b in US: k = k.replace(a, b)
+    if len(k) > 5 and k.endswith("ll"): k = k[:-1]        # fulfill/fulfil, enroll/enrol
     return k[1:] if k.startswith("ae") else k
 
 

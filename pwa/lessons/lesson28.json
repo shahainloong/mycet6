@@ -2,7 +2,7 @@
   "lesson": 28,
   "title": "Lesson 28",
   "audio": "lesson28.mp3",
-  "duration": 170.4,
+  "duration": 171.79,
   "words": [
     {
       "id": "28-001",
@@ -620,10 +620,26 @@
       "zh": "主管；负责人；（大楼的）看管人；（英国）警官；警司"
     },
     {
+      "id": "28-092",
+      "word": "superior",
+      "start": 75.1,
+      "end": 75.99,
+      "ipa": {
+        "uk": "suːˈpɪəriər",
+        "us": "səˈpɪriɚ"
+      },
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "en": "better than average or better than other people or things of the same type; A superior person believes that or acts as if they are better than other people.; higher in rank or social position than others",
+      "zh": "好于平均的；好过其他的；优越的；（人）高傲的；傲慢的；有优越感的"
+    },
+    {
       "id": "28-041",
       "word": "superiority",
-      "start": 75.1,
-      "end": 77.48,
+      "start": 76.49,
+      "end": 78.87,
       "ipa": {
         "uk": "suːˌpɪəriˈɒrəti",
         "us": "səˌpɪriˈɔːrət̬i"
@@ -637,8 +653,8 @@
     {
       "id": "28-042",
       "word": "supersonic",
-      "start": 77.98,
-      "end": 79.3,
+      "start": 79.37,
+      "end": 80.69,
       "ipa": {
         "uk": "ˌsuːpəˈsɒnɪk",
         "us": "ˌsuːpɚˈsɑːnɪk"
@@ -652,8 +668,8 @@
     {
       "id": "28-043",
       "word": "supervise",
-      "start": 79.8,
-      "end": 81.69,
+      "start": 81.19,
+      "end": 83.08,
       "ipa": {
         "uk": "ˈsuːpəvaɪz",
         "us": "ˈsuːpɚvaɪz"
@@ -667,8 +683,8 @@
     {
       "id": "28-044",
       "word": "supplement",
-      "start": 82.19,
-      "end": 83.67,
+      "start": 83.58,
+      "end": 85.06,
       "ipa": {
         "uk": "ˈsʌplɪmənt",
         "us": "ˈsʌpləmənt"
@@ -683,8 +699,8 @@
     {
       "id": "28-045",
       "word": "supplementary",
-      "start": 84.17,
-      "end": 85.79,
+      "start": 85.56,
+      "end": 87.18,
       "ipa": {
         "uk": "ˌsʌplɪˈmentəri",
         "us": "ˌsʌpləˈment̬ɚi"
@@ -698,8 +714,8 @@
     {
       "id": "28-046",
       "word": "suppress",
-      "start": 86.29,
-      "end": 87.72,
+      "start": 87.68,
+      "end": 89.11,
       "ipa": {
         "uk": "səˈpres",
         "us": "səˈpres"
@@ -713,8 +729,8 @@
     {
       "id": "28-047",
       "word": "supreme",
-      "start": 88.22,
-      "end": 89.6,
+      "start": 89.61,
+      "end": 90.99,
       "ipa": {
         "uk": "suːˈpriːm",
         "us": "suːˈpriːm"
@@ -728,8 +744,8 @@
     {
       "id": "28-048",
       "word": "surge",
-      "start": 90.1,
-      "end": 91.32,
+      "start": 91.49,
+      "end": 92.71,
       "ipa": {
         "uk": "sɜːdʒ",
         "us": "sɝːdʒ"
@@ -744,8 +760,8 @@
     {
       "id": "28-049",
       "word": "surgeon",
-      "start": 91.82,
-      "end": 93.08,
+      "start": 93.21,
+      "end": 94.47,
       "ipa": {
         "uk": "ˈsɜːdʒən",
         "us": "ˈsɝːdʒən"
@@ -759,8 +775,8 @@
     {
       "id": "28-050",
       "word": "surgery",
-      "start": 93.58,
-      "end": 94.93,
+      "start": 94.97,
+      "end": 96.32,
       "ipa": {
         "uk": "ˈsɜːdʒəri",
         "us": "ˈsɝːdʒəri"
@@ -774,8 +790,8 @@
     {
       "id": "28-051",
       "word": "surpass",
-      "start": 95.43,
-      "end": 96.75,
+      "start": 96.82,
+      "end": 98.14,
       "ipa": {
         "uk": "səˈpɑːs",
         "us": "sɚˈpæs"
@@ -789,8 +805,8 @@
     {
       "id": "28-052",
       "word": "surplus",
-      "start": 97.25,
-      "end": 98.54,
+      "start": 98.64,
+      "end": 99.93,
       "ipa": {
         "uk": "ˈsɜːpləs",
         "us": "ˈsɝːpləs"
@@ -805,8 +821,8 @@
     {
       "id": "28-053",
       "word": "survey",
-      "start": 99.04,
-      "end": 100.26,
+      "start": 100.43,
+      "end": 101.65,
       "ipa": {
         "uk": "ˈsɜːveɪ",
         "us": "ˈsɝːveɪ"
@@ -821,8 +837,8 @@
     {
       "id": "28-054",
       "word": "survival",
-      "start": 100.76,
-      "end": 102.03,
+      "start": 102.15,
+      "end": 103.42,
       "ipa": {
         "uk": "səˈvaɪvəl",
         "us": "sɚˈvaɪvəl"
@@ -837,8 +853,8 @@
     {
       "id": "28-055",
       "word": "survive",
-      "start": 102.53,
-      "end": 103.79,
+      "start": 103.92,
+      "end": 105.18,
       "ipa": {
         "uk": "səˈvaɪv",
         "us": "sɚˈvaɪv"
@@ -852,8 +868,8 @@
     {
       "id": "28-056",
       "word": "susceptible",
-      "start": 104.29,
-      "end": 105.83,
+      "start": 105.68,
+      "end": 107.22,
       "ipa": {
         "uk": "səˈseptəbəl",
         "us": "səˈseptəbəl"
@@ -867,8 +883,8 @@
     {
       "id": "28-057",
       "word": "suspension",
-      "start": 106.33,
-      "end": 107.79,
+      "start": 107.72,
+      "end": 109.18,
       "ipa": {
         "uk": "səˈspenʃən",
         "us": "səˈspenʃən"
@@ -882,8 +898,8 @@
     {
       "id": "28-058",
       "word": "suspicion",
-      "start": 108.29,
-      "end": 109.89,
+      "start": 109.68,
+      "end": 111.28,
       "ipa": {
         "uk": "səˈspɪʃən",
         "us": "səˈspɪʃən"
@@ -897,8 +913,8 @@
     {
       "id": "28-059",
       "word": "suspicious",
-      "start": 110.39,
-      "end": 111.77,
+      "start": 111.78,
+      "end": 113.16,
       "ipa": {
         "uk": "səˈspɪʃəs",
         "us": "səˈspɪʃəs"
@@ -912,8 +928,8 @@
     {
       "id": "28-060",
       "word": "sustain",
-      "start": 112.27,
-      "end": 113.28,
+      "start": 113.66,
+      "end": 114.67,
       "ipa": {
         "uk": "səˈsteɪn",
         "us": "səˈsteɪn"
@@ -927,8 +943,8 @@
     {
       "id": "28-061",
       "word": "swamp",
-      "start": 113.78,
-      "end": 115.06,
+      "start": 115.17,
+      "end": 116.45,
       "ipa": {
         "uk": "swɒmp",
         "us": "swɑːmp"
@@ -943,8 +959,8 @@
     {
       "id": "28-062",
       "word": "swap",
-      "start": 115.56,
-      "end": 116.84,
+      "start": 116.95,
+      "end": 118.23,
       "ipa": {
         "uk": "swɒp",
         "us": "swɑːp"
@@ -959,8 +975,8 @@
     {
       "id": "28-063",
       "word": "symbol",
-      "start": 117.34,
-      "end": 118.58,
+      "start": 118.73,
+      "end": 119.97,
       "ipa": {
         "uk": "ˈsɪmbəl",
         "us": "ˈsɪmbəl"
@@ -974,8 +990,8 @@
     {
       "id": "28-064",
       "word": "symbolic",
-      "start": 119.08,
-      "end": 120.63,
+      "start": 120.47,
+      "end": 122.02,
       "ipa": {
         "uk": "sɪmˈbɒlɪk",
         "us": "sɪmˈbɑːlɪk"
@@ -989,8 +1005,8 @@
     {
       "id": "28-065",
       "word": "symmetry",
-      "start": 121.13,
-      "end": 122.73,
+      "start": 122.52,
+      "end": 124.12,
       "ipa": {
         "uk": "ˈsɪmətri",
         "us": "ˈsɪmətri"
@@ -1004,8 +1020,8 @@
     {
       "id": "28-066",
       "word": "sympathetic",
-      "start": 123.23,
-      "end": 124.58,
+      "start": 124.62,
+      "end": 125.97,
       "ipa": {
         "uk": "ˌsɪmpəˈθetɪk",
         "us": "ˌsɪmpəˈθet̬ɪk"
@@ -1019,8 +1035,8 @@
     {
       "id": "28-067",
       "word": "sympathy",
-      "start": 125.08,
-      "end": 126.29,
+      "start": 126.47,
+      "end": 127.68,
       "ipa": {
         "uk": "ˈsɪmpəθi",
         "us": "ˈsɪmpəθi"
@@ -1034,8 +1050,8 @@
     {
       "id": "28-068",
       "word": "symphony",
-      "start": 126.79,
-      "end": 128.38,
+      "start": 128.18,
+      "end": 129.77,
       "ipa": {
         "uk": "ˈsɪmfəni",
         "us": "ˈsɪmfəni"
@@ -1049,8 +1065,8 @@
     {
       "id": "28-069",
       "word": "symposium",
-      "start": 128.88,
-      "end": 130.21,
+      "start": 130.27,
+      "end": 131.6,
       "ipa": {
         "uk": "sɪmˈpəʊziəm",
         "us": "sɪmˈpoʊziəm"
@@ -1064,8 +1080,8 @@
     {
       "id": "28-070",
       "word": "syndrome",
-      "start": 130.71,
-      "end": 131.87,
+      "start": 132.1,
+      "end": 133.26,
       "ipa": {
         "uk": "ˈsɪndrəʊm",
         "us": "ˈsɪndroʊm"
@@ -1079,8 +1095,8 @@
     {
       "id": "28-071",
       "word": "synthesis",
-      "start": 132.37,
-      "end": 133.35,
+      "start": 133.76,
+      "end": 134.74,
       "ipa": {
         "uk": "ˈsɪnθəsɪs",
         "us": "ˈsɪnθəsɪs"
@@ -1094,8 +1110,8 @@
     {
       "id": "28-072",
       "word": "tack",
-      "start": 133.85,
-      "end": 135.19,
+      "start": 135.24,
+      "end": 136.58,
       "ipa": {
         "uk": "tæk",
         "us": "tæk"
@@ -1110,8 +1126,8 @@
     {
       "id": "28-073",
       "word": "tackle",
-      "start": 135.69,
-      "end": 137.17,
+      "start": 137.08,
+      "end": 138.56,
       "ipa": {
         "uk": "ˈtækəl",
         "us": "ˈtækəl"
@@ -1126,8 +1142,8 @@
     {
       "id": "28-074",
       "word": "tame",
-      "start": 137.67,
-      "end": 139.0,
+      "start": 139.06,
+      "end": 140.39,
       "ipa": {
         "uk": "teɪm",
         "us": "teɪm"
@@ -1142,8 +1158,8 @@
     {
       "id": "28-075",
       "word": "tan",
-      "start": 139.5,
-      "end": 140.64,
+      "start": 140.89,
+      "end": 142.03,
       "ipa": {
         "uk": "tæn",
         "us": "tæn"
@@ -1160,8 +1176,8 @@
     {
       "id": "28-076",
       "word": "tangle",
-      "start": 141.14,
-      "end": 142.46,
+      "start": 142.53,
+      "end": 143.85,
       "ipa": {
         "uk": "ˈtæŋɡəl",
         "us": "ˈtæŋɡəl"
@@ -1176,8 +1192,8 @@
     {
       "id": "28-077",
       "word": "tanker",
-      "start": 142.96,
-      "end": 144.22,
+      "start": 144.35,
+      "end": 145.61,
       "ipa": {
         "uk": "ˈtæŋkər",
         "us": "ˈtæŋkɚ"
@@ -1191,8 +1207,8 @@
     {
       "id": "28-078",
       "word": "target",
-      "start": 144.72,
-      "end": 146.19,
+      "start": 146.11,
+      "end": 147.58,
       "ipa": {
         "uk": "ˈtɑːɡɪt",
         "us": "ˈtɑːrɡɪt"
@@ -1207,8 +1223,8 @@
     {
       "id": "28-079",
       "word": "tariff",
-      "start": 146.69,
-      "end": 148.08,
+      "start": 148.08,
+      "end": 149.47,
       "ipa": {
         "uk": "ˈtærɪf",
         "us": "ˈterɪf"
@@ -1222,8 +1238,8 @@
     {
       "id": "28-080",
       "word": "tease",
-      "start": 148.58,
-      "end": 149.75,
+      "start": 149.97,
+      "end": 151.14,
       "ipa": {
         "uk": "tiːz",
         "us": "tiːz"
@@ -1238,8 +1254,8 @@
     {
       "id": "28-081",
       "word": "tedious",
-      "start": 150.25,
-      "end": 151.12,
+      "start": 151.64,
+      "end": 152.51,
       "ipa": {
         "uk": "ˈtiːdiəs",
         "us": "ˈtiːdiəs"
@@ -1253,8 +1269,8 @@
     {
       "id": "28-082",
       "word": "telecommunications",
-      "start": 151.62,
-      "end": 153.52,
+      "start": 153.01,
+      "end": 154.91,
       "ipa": {
         "uk": "ˌtelɪkəˌmjuːnɪˈkeɪʃənz",
         "us": "ˌteləkəˌmjuːnəˈkeɪʃənz"
@@ -1268,8 +1284,8 @@
     {
       "id": "28-083",
       "word": "temper",
-      "start": 154.02,
-      "end": 155.3,
+      "start": 155.41,
+      "end": 156.69,
       "ipa": {
         "uk": "ˈtempər",
         "us": "ˈtempɚ"
@@ -1284,8 +1300,8 @@
     {
       "id": "28-084",
       "word": "temperament",
-      "start": 155.8,
-      "end": 157.31,
+      "start": 157.19,
+      "end": 158.7,
       "ipa": {
         "uk": "ˈtempərəmənt",
         "us": "ˈtempɚəmənt"
@@ -1299,8 +1315,8 @@
     {
       "id": "28-085",
       "word": "tempo",
-      "start": 157.81,
-      "end": 159.0,
+      "start": 159.2,
+      "end": 160.39,
       "ipa": {
         "uk": "ˈtempəʊ",
         "us": "ˈtempoʊ"
@@ -1314,8 +1330,8 @@
     {
       "id": "28-086",
       "word": "tempt",
-      "start": 159.5,
-      "end": 160.69,
+      "start": 160.89,
+      "end": 162.08,
       "ipa": {
         "uk": "tempt",
         "us": "tempt"
@@ -1329,8 +1345,8 @@
     {
       "id": "28-087",
       "word": "tenant",
-      "start": 161.19,
-      "end": 162.45,
+      "start": 162.58,
+      "end": 163.84,
       "ipa": {
         "uk": "ˈtenənt",
         "us": "ˈtenənt"
@@ -1344,8 +1360,8 @@
     {
       "id": "28-088",
       "word": "tendency",
-      "start": 162.95,
-      "end": 164.47,
+      "start": 164.34,
+      "end": 165.86,
       "ipa": {
         "uk": "ˈtendənsi",
         "us": "ˈtendənsi"
@@ -1359,8 +1375,8 @@
     {
       "id": "28-089",
       "word": "tentative",
-      "start": 164.97,
-      "end": 166.74,
+      "start": 166.36,
+      "end": 168.13,
       "ipa": {
         "uk": "ˈtentətɪv",
         "us": "ˈtent̬ət̬ɪv"
@@ -1374,8 +1390,8 @@
     {
       "id": "28-090",
       "word": "terminate",
-      "start": 167.24,
-      "end": 168.73,
+      "start": 168.63,
+      "end": 170.12,
       "ipa": {
         "uk": "ˈtɜːmɪneɪt",
         "us": "ˈtɝːməneɪt"
@@ -1389,8 +1405,8 @@
     {
       "id": "28-091",
       "word": "terrace",
-      "start": 169.23,
-      "end": 170.4,
+      "start": 170.62,
+      "end": 171.79,
       "ipa": {
         "uk": "ˈterəs",
         "us": "ˈterəs"

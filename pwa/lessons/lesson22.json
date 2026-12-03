@@ -2,7 +2,7 @@
   "lesson": 22,
   "title": "Lesson 22",
   "audio": "lesson22.mp3",
-  "duration": 144.6,
+  "duration": 146.4,
   "words": [
     {
       "id": "22-001",
@@ -563,10 +563,25 @@
       "zh": "麻痹；瘫痪；不知所措；（行动）瘫痪；停顿"
     },
     {
+      "id": "22-085",
+      "word": "paralyze",
+      "start": 61.39,
+      "end": 62.69,
+      "ipa": {
+        "uk": "ˈpærəlaɪz",
+        "us": "ˈperəlaɪz"
+      },
+      "pos": [
+        "verb"
+      ],
+      "en": "to cause a person, animal, or part of the body to lose the ability to move or feel; to cause a person, group, or organization to stop working or acting normally",
+      "zh": "使麻痹；使瘫痪；使丧失活动力；使不能正常运作；使陷入瘫痪"
+    },
+    {
       "id": "22-037",
       "word": "parameter",
-      "start": 61.39,
-      "end": 62.56,
+      "start": 63.19,
+      "end": 64.36,
       "ipa": {
         "uk": "pəˈræmɪtər",
         "us": "pəˈræmət̬ɚ"
@@ -580,8 +595,8 @@
     {
       "id": "22-038",
       "word": "parasite",
-      "start": 63.06,
-      "end": 64.38,
+      "start": 64.86,
+      "end": 66.18,
       "ipa": {
         "uk": "ˈpærəsaɪt",
         "us": "ˈperəsaɪt"
@@ -595,8 +610,8 @@
     {
       "id": "22-039",
       "word": "partial",
-      "start": 64.88,
-      "end": 66.05,
+      "start": 66.68,
+      "end": 67.85,
       "ipa": {
         "uk": "ˈpɑːʃəl",
         "us": "ˈpɑːrʃəl"
@@ -610,8 +625,8 @@
     {
       "id": "22-040",
       "word": "participant",
-      "start": 66.55,
-      "end": 67.98,
+      "start": 68.35,
+      "end": 69.78,
       "ipa": {
         "uk": "pɑːˈtɪsɪpənt",
         "us": "pɑːrˈtɪsəpənt"
@@ -625,8 +640,8 @@
     {
       "id": "22-041",
       "word": "partition",
-      "start": 68.48,
-      "end": 69.68,
+      "start": 70.28,
+      "end": 71.48,
       "ipa": {
         "uk": "pɑːˈtɪʃən",
         "us": "pɑːrˈtɪʃən"
@@ -641,8 +656,8 @@
     {
       "id": "22-042",
       "word": "passion",
-      "start": 70.18,
-      "end": 71.3,
+      "start": 71.98,
+      "end": 73.1,
       "ipa": {
         "uk": "ˈpæʃən",
         "us": "ˈpæʃən"
@@ -656,8 +671,8 @@
     {
       "id": "22-043",
       "word": "passive",
-      "start": 71.8,
-      "end": 72.79,
+      "start": 73.6,
+      "end": 74.59,
       "ipa": {
         "uk": "ˈpæsɪv",
         "us": "ˈpæsɪv"
@@ -672,8 +687,8 @@
     {
       "id": "22-044",
       "word": "pastime",
-      "start": 73.29,
-      "end": 74.6,
+      "start": 75.09,
+      "end": 76.4,
       "ipa": {
         "uk": "ˈpɑːstaɪm",
         "us": "ˈpæstaɪm"
@@ -687,8 +702,8 @@
     {
       "id": "22-045",
       "word": "pastry",
-      "start": 75.1,
-      "end": 76.26,
+      "start": 76.9,
+      "end": 78.06,
       "ipa": {
         "uk": "ˈpeɪstri",
         "us": "ˈpeɪstri"
@@ -702,8 +717,8 @@
     {
       "id": "22-046",
       "word": "pasture",
-      "start": 76.76,
-      "end": 77.83,
+      "start": 78.56,
+      "end": 79.63,
       "ipa": {
         "uk": "ˈpɑːstʃər",
         "us": "ˈpæstʃɚ"
@@ -717,8 +732,8 @@
     {
       "id": "22-047",
       "word": "patent",
-      "start": 78.33,
-      "end": 79.55,
+      "start": 80.13,
+      "end": 81.35,
       "ipa": {
         "uk": "ˈpeɪtənt",
         "us": "ˈpætənt"
@@ -734,8 +749,8 @@
     {
       "id": "22-048",
       "word": "paternity",
-      "start": 80.05,
-      "end": 81.21,
+      "start": 81.85,
+      "end": 83.01,
       "ipa": {
         "uk": "pəˈtɜːnəti",
         "us": "pəˈtɝːnət̬i"
@@ -749,8 +764,8 @@
     {
       "id": "22-049",
       "word": "pathetic",
-      "start": 81.71,
-      "end": 82.86,
+      "start": 83.51,
+      "end": 84.66,
       "ipa": {
         "uk": "pəˈθetɪk",
         "us": "pəˈθet̬ɪk"
@@ -764,8 +779,8 @@
     {
       "id": "22-050",
       "word": "patriot",
-      "start": 83.36,
-      "end": 84.76,
+      "start": 85.16,
+      "end": 86.56,
       "ipa": {
         "uk": "ˈpætriət",
         "us": "ˈpeɪtriɑːt"
@@ -779,8 +794,8 @@
     {
       "id": "22-051",
       "word": "patriotic",
-      "start": 85.26,
-      "end": 86.74,
+      "start": 87.06,
+      "end": 88.54,
       "ipa": {
         "uk": "ˌpætriˈɒtɪk",
         "us": "ˌpeɪtriˈɑːt̬ɪk"
@@ -794,8 +809,8 @@
     {
       "id": "22-052",
       "word": "patrol",
-      "start": 87.24,
-      "end": 88.32,
+      "start": 89.04,
+      "end": 90.12,
       "ipa": {
         "uk": "pəˈtrəʊl",
         "us": "pəˈtroʊl"
@@ -810,8 +825,8 @@
     {
       "id": "22-053",
       "word": "patron",
-      "start": 88.82,
-      "end": 89.97,
+      "start": 90.62,
+      "end": 91.77,
       "ipa": {
         "uk": "ˈpeɪtrən",
         "us": "ˈpeɪtrən"
@@ -825,8 +840,8 @@
     {
       "id": "22-054",
       "word": "pattern",
-      "start": 90.47,
-      "end": 91.4,
+      "start": 92.27,
+      "end": 93.2,
       "ipa": {
         "uk": "ˈpætən",
         "us": "ˈpæt̬ɚn"
@@ -840,8 +855,8 @@
     {
       "id": "22-055",
       "word": "pave",
-      "start": 91.9,
-      "end": 93.07,
+      "start": 93.7,
+      "end": 94.87,
       "ipa": {
         "uk": "peɪv",
         "us": "peɪv"
@@ -855,8 +870,8 @@
     {
       "id": "22-056",
       "word": "peak",
-      "start": 93.57,
-      "end": 94.76,
+      "start": 95.37,
+      "end": 96.56,
       "ipa": {
         "uk": "piːk",
         "us": "piːk"
@@ -872,8 +887,8 @@
     {
       "id": "22-057",
       "word": "pearl",
-      "start": 95.26,
-      "end": 96.26,
+      "start": 97.06,
+      "end": 98.06,
       "ipa": {
         "uk": "pɜːl",
         "us": "pɝːl"
@@ -887,8 +902,8 @@
     {
       "id": "22-058",
       "word": "peculiar",
-      "start": 96.76,
-      "end": 97.85,
+      "start": 98.56,
+      "end": 99.65,
       "ipa": {
         "uk": "pɪˈkjuːliər",
         "us": "pɪˈkjuːljɚ"
@@ -902,8 +917,8 @@
     {
       "id": "22-059",
       "word": "pedal",
-      "start": 98.35,
-      "end": 99.27,
+      "start": 100.15,
+      "end": 101.07,
       "ipa": {
         "uk": "ˈpedəl",
         "us": "ˈpedəl"
@@ -919,8 +934,8 @@
     {
       "id": "22-060",
       "word": "pedestrian",
-      "start": 99.77,
-      "end": 101.23,
+      "start": 101.57,
+      "end": 103.03,
       "ipa": {
         "uk": "pəˈdestriən",
         "us": "pəˈdestriən"
@@ -935,8 +950,8 @@
     {
       "id": "22-061",
       "word": "peel",
-      "start": 101.73,
-      "end": 102.69,
+      "start": 103.53,
+      "end": 104.49,
       "ipa": {
         "uk": "piːl",
         "us": "piːl"
@@ -951,8 +966,8 @@
     {
       "id": "22-062",
       "word": "peg",
-      "start": 103.19,
-      "end": 103.77,
+      "start": 104.99,
+      "end": 105.57,
       "ipa": {
         "uk": "peɡ",
         "us": "peɡ"
@@ -967,8 +982,8 @@
     {
       "id": "22-063",
       "word": "penalty",
-      "start": 104.27,
-      "end": 105.51,
+      "start": 106.07,
+      "end": 107.31,
       "ipa": {
         "uk": "ˈpenəlti",
         "us": "ˈpenəlti"
@@ -982,8 +997,8 @@
     {
       "id": "22-064",
       "word": "pendulum",
-      "start": 106.01,
-      "end": 107.44,
+      "start": 107.81,
+      "end": 109.24,
       "ipa": {
         "uk": "ˈpendʒələm",
         "us": "ˈpendʒələm"
@@ -997,8 +1012,8 @@
     {
       "id": "22-065",
       "word": "penguin",
-      "start": 107.94,
-      "end": 109.04,
+      "start": 109.74,
+      "end": 110.84,
       "ipa": {
         "uk": "ˈpeŋɡwɪn",
         "us": "ˈpeŋɡwɪn"
@@ -1012,8 +1027,8 @@
     {
       "id": "22-066",
       "word": "peninsula",
-      "start": 109.54,
-      "end": 111.02,
+      "start": 111.34,
+      "end": 112.82,
       "ipa": {
         "uk": "pəˈnɪnsjələ",
         "us": "pəˈnɪnsələ"
@@ -1027,8 +1042,8 @@
     {
       "id": "22-067",
       "word": "perception",
-      "start": 111.52,
-      "end": 112.51,
+      "start": 113.32,
+      "end": 114.31,
       "ipa": {
         "uk": "pəˈsepʃən",
         "us": "pɚ-"
@@ -1042,8 +1057,8 @@
     {
       "id": "22-068",
       "word": "perfection",
-      "start": 113.01,
-      "end": 114.37,
+      "start": 114.81,
+      "end": 116.17,
       "ipa": {
         "uk": "pəˈfekʃən",
         "us": "pɚˈfekʃən"
@@ -1057,8 +1072,8 @@
     {
       "id": "22-069",
       "word": "performance",
-      "start": 114.87,
-      "end": 116.18,
+      "start": 116.67,
+      "end": 117.98,
       "ipa": {
         "uk": "pəˈfɔːməns",
         "us": "pɚˈfɔːrməns"
@@ -1072,8 +1087,8 @@
     {
       "id": "22-070",
       "word": "perfume",
-      "start": 116.68,
-      "end": 117.88,
+      "start": 118.48,
+      "end": 119.68,
       "ipa": {
         "uk": "ˈpɜːfjuːm",
         "us": "ˈpɝːfjuːm"
@@ -1087,8 +1102,8 @@
     {
       "id": "22-071",
       "word": "periodic",
-      "start": 118.38,
-      "end": 119.66,
+      "start": 120.18,
+      "end": 121.46,
       "ipa": {
         "uk": "ˌpɪəriˈɒdɪk",
         "us": "ˌpɪriˈɑːdɪk"
@@ -1102,8 +1117,8 @@
     {
       "id": "22-072",
       "word": "periodic",
-      "start": 120.16,
-      "end": 121.46,
+      "start": 121.96,
+      "end": 123.26,
       "ipa": {
         "uk": "ˌpɪəriˈɒdɪk",
         "us": "ˌpɪriˈɑːdɪk"
@@ -1117,8 +1132,8 @@
     {
       "id": "22-073",
       "word": "perish",
-      "start": 121.96,
-      "end": 123.2,
+      "start": 123.76,
+      "end": 125.0,
       "ipa": {
         "uk": "ˈperɪʃ",
         "us": "ˈperɪʃ"
@@ -1132,8 +1147,8 @@
     {
       "id": "22-074",
       "word": "permanent",
-      "start": 123.7,
-      "end": 124.93,
+      "start": 125.5,
+      "end": 126.73,
       "ipa": {
         "uk": "ˈpɜːmənənt",
         "us": "ˈpɝːmənənt"
@@ -1148,8 +1163,8 @@
     {
       "id": "22-075",
       "word": "permeate",
-      "start": 125.43,
-      "end": 126.77,
+      "start": 127.23,
+      "end": 128.57,
       "ipa": {
         "uk": "ˈpɜːmieɪt",
         "us": "ˈpɝːmieɪt"
@@ -1163,8 +1178,8 @@
     {
       "id": "22-076",
       "word": "permissible",
-      "start": 127.27,
-      "end": 128.63,
+      "start": 129.07,
+      "end": 130.43,
       "ipa": {
         "uk": "pəˈmɪsəbəl",
         "us": "pɚˈmɪsəbəl"
@@ -1178,8 +1193,8 @@
     {
       "id": "22-077",
       "word": "perpetual",
-      "start": 129.13,
-      "end": 130.61,
+      "start": 130.93,
+      "end": 132.41,
       "ipa": {
         "uk": "pəˈpetʃuəl",
         "us": "pɚˈpetʃuəl"
@@ -1193,8 +1208,8 @@
     {
       "id": "22-078",
       "word": "perplex",
-      "start": 131.11,
-      "end": 132.46,
+      "start": 132.91,
+      "end": 134.26,
       "ipa": {
         "uk": "pəˈpleks",
         "us": "pɚˈpleks"
@@ -1208,8 +1223,8 @@
     {
       "id": "22-079",
       "word": "persist",
-      "start": 132.96,
-      "end": 134.55,
+      "start": 134.76,
+      "end": 136.35,
       "ipa": {
         "uk": "pəˈsɪst",
         "us": "pɚˈsɪst"
@@ -1223,8 +1238,8 @@
     {
       "id": "22-080",
       "word": "persistent",
-      "start": 135.05,
-      "end": 136.4,
+      "start": 136.85,
+      "end": 138.2,
       "ipa": {
         "uk": "pəˈsɪstənt",
         "us": "pɚˈsɪstənt"
@@ -1238,8 +1253,8 @@
     {
       "id": "22-081",
       "word": "personality",
-      "start": 136.9,
-      "end": 138.55,
+      "start": 138.7,
+      "end": 140.35,
       "ipa": {
         "uk": "ˌpɜːsənˈæləti",
         "us": "ˌpɝːsənˈælət̬i"
@@ -1253,8 +1268,8 @@
     {
       "id": "22-082",
       "word": "perspective",
-      "start": 139.05,
-      "end": 140.72,
+      "start": 140.85,
+      "end": 142.52,
       "ipa": {
         "uk": "pəˈspektɪv",
         "us": "pɚˈspektɪv"
@@ -1268,8 +1283,8 @@
     {
       "id": "22-083",
       "word": "persuasion",
-      "start": 141.22,
-      "end": 142.57,
+      "start": 143.02,
+      "end": 144.37,
       "ipa": {
         "uk": "pəˈsweɪʒən",
         "us": "pɚˈsweɪʒən"
@@ -1283,8 +1298,8 @@
     {
       "id": "22-084",
       "word": "pessimistic",
-      "start": 143.07,
-      "end": 144.6,
+      "start": 144.87,
+      "end": 146.4,
       "ipa": {
         "uk": "ˌpesɪˈmɪstɪk",
         "us": "ˌpesəˈmɪstɪk"

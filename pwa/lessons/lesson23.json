@@ -2,7 +2,7 @@
   "lesson": 23,
   "title": "Lesson 23",
   "audio": "lesson23.mp3",
-  "duration": 125.16,
+  "duration": 127.98,
   "words": [
     {
       "id": "23-001",
@@ -880,10 +880,42 @@
       "zh": "首位的；首要的；（尤用于新闻报道）总理；首相"
     },
     {
+      "id": "23-086",
+      "word": "premise",
+      "start": 83.06,
+      "end": 84.02,
+      "ipa": {
+        "uk": "ˈpremɪs",
+        "us": "ˈpremɪs"
+      },
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "en": "an idea or theory on which a statement or action is based; to base a theory, argument, etc. on an idea, thought, or belief",
+      "zh": "（作为先决条件的）假定；前提；假定…为先决条件；作为…的前提"
+    },
+    {
+      "id": "23-087",
+      "word": "premium",
+      "start": 84.52,
+      "end": 85.38,
+      "ipa": {
+        "uk": "ˈpriːmiəm",
+        "us": "ˈpriːmiəm"
+      },
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "en": "an amount that is more than usual; an amount of money paid to get insurance; the highest quality fuel that can be used in cars",
+      "zh": "奖金；津贴；加价；附加费；保险费；优质汽油"
+    },
+    {
       "id": "23-058",
       "word": "preparatory",
-      "start": 83.06,
-      "end": 84.43,
+      "start": 85.88,
+      "end": 87.25,
       "ipa": {
         "uk": "prɪˈpærətəri",
         "us": "prɪˈperətɔːri"
@@ -897,8 +929,8 @@
     {
       "id": "23-059",
       "word": "prescient",
-      "start": 84.93,
-      "end": 85.98,
+      "start": 87.75,
+      "end": 88.8,
       "ipa": {
         "uk": "ˈpresiənt",
         "us": "ˈpreʃənt"
@@ -912,8 +944,8 @@
     {
       "id": "23-060",
       "word": "prescription",
-      "start": 86.48,
-      "end": 88.0,
+      "start": 89.3,
+      "end": 90.82,
       "ipa": {
         "uk": "prɪˈskrɪpʃən",
         "us": "prɪˈskrɪpʃən"
@@ -927,8 +959,8 @@
     {
       "id": "23-061",
       "word": "presentation",
-      "start": 88.5,
-      "end": 90.08,
+      "start": 91.32,
+      "end": 92.9,
       "ipa": {
         "uk": "ˌprezənˈteɪʃən",
         "us": "ˌprezənˈteɪʃən"
@@ -942,8 +974,8 @@
     {
       "id": "23-062",
       "word": "preserve",
-      "start": 90.58,
-      "end": 91.72,
+      "start": 93.4,
+      "end": 94.54,
       "ipa": {
         "uk": "prɪˈzɜːv",
         "us": "prɪˈzɝːv"
@@ -958,8 +990,8 @@
     {
       "id": "23-063",
       "word": "preside",
-      "start": 92.22,
-      "end": 93.18,
+      "start": 95.04,
+      "end": 96.0,
       "ipa": {
         "uk": "prɪˈzaɪd",
         "us": "prɪˈzaɪd"
@@ -973,8 +1005,8 @@
     {
       "id": "23-064",
       "word": "pressure",
-      "start": 93.68,
-      "end": 94.42,
+      "start": 96.5,
+      "end": 97.24,
       "ipa": {
         "uk": "ˈpreʃər",
         "us": "ˈpreʃɚ"
@@ -989,8 +1021,8 @@
     {
       "id": "23-065",
       "word": "prestige",
-      "start": 94.92,
-      "end": 96.08,
+      "start": 97.74,
+      "end": 98.9,
       "ipa": {
         "uk": "presˈtiːʒ",
         "us": "presˈtiːʒ"
@@ -1005,8 +1037,8 @@
     {
       "id": "23-066",
       "word": "presumably",
-      "start": 96.58,
-      "end": 97.65,
+      "start": 99.4,
+      "end": 100.47,
       "ipa": {
         "uk": "prɪˈzjuːməbli",
         "us": "prɪˈzuːməbli"
@@ -1020,8 +1052,8 @@
     {
       "id": "23-067",
       "word": "presume",
-      "start": 98.15,
-      "end": 99.03,
+      "start": 100.97,
+      "end": 101.85,
       "ipa": {
         "uk": "prɪˈzjuːm",
         "us": "prɪˈzuːm"
@@ -1035,8 +1067,8 @@
     {
       "id": "23-068",
       "word": "pretext",
-      "start": 99.53,
-      "end": 100.65,
+      "start": 102.35,
+      "end": 103.47,
       "ipa": {
         "uk": "ˈpriːtekst",
         "us": "ˈpriːtekst"
@@ -1050,8 +1082,8 @@
     {
       "id": "23-069",
       "word": "prevail",
-      "start": 101.15,
-      "end": 102.05,
+      "start": 103.97,
+      "end": 104.87,
       "ipa": {
         "uk": "prɪˈveɪl",
         "us": "prɪˈveɪl"
@@ -1065,8 +1097,8 @@
     {
       "id": "23-070",
       "word": "prevalence",
-      "start": 102.55,
-      "end": 103.58,
+      "start": 105.37,
+      "end": 106.4,
       "ipa": {
         "uk": "ˈprevələns",
         "us": "ˈprevələns"
@@ -1080,8 +1112,8 @@
     {
       "id": "23-071",
       "word": "prevalent",
-      "start": 104.08,
-      "end": 105.0,
+      "start": 106.9,
+      "end": 107.82,
       "ipa": {
         "uk": "ˈprevələnt",
         "us": "ˈprevələnt"
@@ -1095,8 +1127,8 @@
     {
       "id": "23-072",
       "word": "preview",
-      "start": 105.5,
-      "end": 106.3,
+      "start": 108.32,
+      "end": 109.12,
       "ipa": {
         "uk": "ˈpriːvjuː",
         "us": "ˈpriːvjuː"
@@ -1111,8 +1143,8 @@
     {
       "id": "23-073",
       "word": "previous",
-      "start": 106.8,
-      "end": 107.82,
+      "start": 109.62,
+      "end": 110.64,
       "ipa": {
         "uk": "ˈpriːviəs",
         "us": "ˈpriːviəs"
@@ -1127,8 +1159,8 @@
     {
       "id": "23-074",
       "word": "prey",
-      "start": 108.32,
-      "end": 109.02,
+      "start": 111.14,
+      "end": 111.84,
       "ipa": {
         "uk": "preɪ",
         "us": "preɪ"
@@ -1142,8 +1174,8 @@
     {
       "id": "23-075",
       "word": "priest",
-      "start": 109.52,
-      "end": 110.38,
+      "start": 112.34,
+      "end": 113.2,
       "ipa": {
         "uk": "priːst",
         "us": "priːst"
@@ -1157,8 +1189,8 @@
     {
       "id": "23-076",
       "word": "primarily",
-      "start": 110.88,
-      "end": 111.98,
+      "start": 113.7,
+      "end": 114.8,
       "ipa": {
         "uk": "praɪˈmerəli",
         "us": "praɪˈmerəli"
@@ -1172,8 +1204,8 @@
     {
       "id": "23-077",
       "word": "primary",
-      "start": 112.48,
-      "end": 113.39,
+      "start": 115.3,
+      "end": 116.21,
       "ipa": {
         "uk": "ˈpraɪməri",
         "us": "ˈpraɪmeri"
@@ -1188,8 +1220,8 @@
     {
       "id": "23-078",
       "word": "prime",
-      "start": 113.89,
-      "end": 114.66,
+      "start": 116.71,
+      "end": 117.48,
       "ipa": {
         "uk": "praɪm",
         "us": "praɪm"
@@ -1205,8 +1237,8 @@
     {
       "id": "23-079",
       "word": "primitive",
-      "start": 115.16,
-      "end": 116.12,
+      "start": 117.98,
+      "end": 118.94,
       "ipa": {
         "uk": "ˈprɪmɪtɪv",
         "us": "ˈprɪmət̬ɪv"
@@ -1220,8 +1252,8 @@
     {
       "id": "23-080",
       "word": "principal",
-      "start": 116.62,
-      "end": 117.51,
+      "start": 119.44,
+      "end": 120.33,
       "ipa": {
         "uk": "ˈprɪnsəpəl",
         "us": "ˈprɪnsəpəl"
@@ -1236,8 +1268,8 @@
     {
       "id": "23-081",
       "word": "principle",
-      "start": 118.01,
-      "end": 118.88,
+      "start": 120.83,
+      "end": 121.7,
       "ipa": {
         "uk": "ˈprɪnsəpəl",
         "us": "ˈprɪnsəpəl"
@@ -1251,8 +1283,8 @@
     {
       "id": "23-082",
       "word": "priority",
-      "start": 119.38,
-      "end": 120.6,
+      "start": 122.2,
+      "end": 123.42,
       "ipa": {
         "uk": "praɪˈɒrəti",
         "us": "praɪˈɔːrət̬i"
@@ -1266,8 +1298,8 @@
     {
       "id": "23-083",
       "word": "privacy",
-      "start": 121.1,
-      "end": 122.04,
+      "start": 123.92,
+      "end": 124.86,
       "ipa": {
         "uk": "ˈprɪvəsi",
         "us": "ˈpraɪvəsi"
@@ -1281,8 +1313,8 @@
     {
       "id": "23-084",
       "word": "privilege",
-      "start": 122.54,
-      "end": 123.49,
+      "start": 125.36,
+      "end": 126.31,
       "ipa": {
         "uk": "ˈprɪvəlɪdʒ",
         "us": "ˈprɪvəlɪdʒ"
@@ -1296,8 +1328,8 @@
     {
       "id": "23-085",
       "word": "probability",
-      "start": 123.99,
-      "end": 125.16,
+      "start": 126.81,
+      "end": 127.98,
       "ipa": {
         "uk": "ˌprɒbəˈbɪləti",
         "us": "ˌprɑːbəˈbɪlət̬i"
