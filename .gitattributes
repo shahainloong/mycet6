@@ -1,0 +1,6 @@
+# The lesson data is hashed byte for byte (pwa/lessons/index.json, tools/sw_stamp.json):
+# keep LF line endings in the working copy on Windows too, whatever core.autocrlf says.
+pwa/** text=auto eol=lf
+tools/** text=auto eol=lf
+*.mp3 binary
+*.png binary
