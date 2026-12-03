@@ -17,6 +17,7 @@ store.settings = Object.assign({}, defaults, store.settings);
 store.settings.mode = { one: "one", list: "all", loop: "all" }[store.settings.mode] || store.settings.mode;
 if (!["all", "one", "rand"].includes(store.settings.mode)) store.settings.mode = "all";
 store.stars = store.stars || {};
+store.best = store.best || {};          // word id -> best 跟读 score
 store.last = store.last || {};
 const S = store.settings;
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) { /* storage full or disabled */ } };
@@ -80,6 +81,7 @@ async function openLesson(file, keepId) {
   // python -m http.server answers no Range requests, and without them the browser cannot seek a streamed mp3.
   if (audioUrl) URL.revokeObjectURL(audioUrl);
   audioUrl = URL.createObjectURL(blob);
+  lessonBlob = blob; refBuf = null;     // 跟读 decodes it on first use
   audio.src = audioUrl;
   audio.load();
   const at = keepId ? words.findIndex((w) => w.id === keepId) : -1;
@@ -171,7 +173,7 @@ function nextIndex(i) {
 }
 
 function start() {
-  if (!words.length) return;
+  if (!words.length || recording) return;
   playing = true; reps = 0;
   if (S.starOnly && !store.stars[words[cur].id]) {
     const p = pool(); cur = p.find((i) => i >= cur) ?? p[0];
@@ -277,6 +279,9 @@ function renderList() {
     st.onclick = () => toggleStar(i);
     const row = document.createElement("button"); row.type = "button"; row.className = "row";
     const ww = document.createElement("span"); ww.className = "w"; ww.textContent = w.word;
+    if (store.best[w.id]) {
+      const b = document.createElement("small"); b.className = "best"; b.textContent = "最高 " + store.best[w.id]; ww.append(b);
+    }
     const ip = document.createElement("span"); ip.className = "ipa";
     ip.textContent = ipaText(w).map(([k, v]) => `${k} /${v}/`).join("  ");
     const zh = document.createElement("span"); zh.className = "zh"; zh.textContent = w.zh || "";
@@ -336,6 +341,8 @@ document.addEventListener("keydown", (e) => {
   if (e.altKey || e.ctrlKey || e.metaKey) return;
   const tag = e.target.tagName;
   const inField = tag === "SELECT" || tag === "INPUT" || tag === "TEXTAREA";
+  if ((e.key === "r" || e.key === "R") && !inField) { e.preventDefault(); $("#rec").click(); return; }
+  if (recording) return;                    // keep the model and the microphone undisturbed while recording
   switch (e.key) {
     case "ArrowRight": case "ArrowDown": if (inField) return; e.preventDefault(); step(1); break;
     case "ArrowLeft": case "ArrowUp": if (inField) return; e.preventDefault(); step(-1); break;
@@ -349,6 +356,126 @@ document.addEventListener("keydown", (e) => {
     default: return;
   }
 });
+
+/* ---------- 跟读本词 (shadowing): as on the old lesson pages ----------
+ * Play the model clip, record the learner, compare in the browser with shadow.js (window.SHADOW), show the scores,
+ * the pitch curves and per-part similarity, and keep each word's best score. */
+let lessonBlob = null, actx = null, refBuf = null, refFor = null;
+let stream = null, userBuf = null, lastW = null, recording = false, stopRec = null;
+const rmsg = (t) => { $("#rmsg").textContent = t; };
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+async function ensureRef() {
+  if (!actx) actx = new (window.AudioContext || window.webkitAudioContext)();
+  if (actx.state === "suspended") await actx.resume();
+  if (!refBuf || refFor !== lesson.file) {
+    const file = lesson.file;
+    const b = await actx.decodeAudioData(await lessonBlob.arrayBuffer());
+    if (lesson.file === file) { refBuf = b; refFor = file; }
+  }
+}
+function playBuf(b, off, dur) {
+  return new Promise((res) => {
+    const s = actx.createBufferSource(); s.buffer = b; s.connect(actx.destination); s.onended = res;
+    if (off == null) s.start(); else s.start(0, off, dur);
+  });
+}
+function refPCM(w) {
+  const sr = refBuf.sampleRate;
+  return SHADOW.resample(refBuf.getChannelData(0).subarray(Math.floor(w.start * sr), Math.floor(w.end * sr)), sr);
+}
+
+async function shadow() {
+  const w = words[cur];
+  if (!w || recording || !lessonBlob) return;
+  if (typeof MediaRecorder === "undefined" || !navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+    rmsg("当前浏览器不支持录音，请换用最新版 Chrome、Edge 或 Safari。"); return;
+  }
+  stopAll();
+  recording = true; lastW = w;
+  const btn = $("#rec"); btn.disabled = true;
+  try {
+    await ensureRef();
+    if (!stream) stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+  } catch (e) {
+    rmsg(e && e.name === "NotAllowedError"
+      ? "无法使用麦克风：请在地址栏左侧允许这个网页使用麦克风，然后再试。"
+      : "无法使用麦克风：" + ((e && (e.message || e.name)) || "未知错误"));
+    recording = false; btn.disabled = false; return;
+  }
+  rmsg("先听示范…");
+  await playBuf(refBuf, w.start, w.end - w.start);
+  await sleep(200);
+  const chunks = [], mr = new MediaRecorder(stream);
+  mr.ondataavailable = (e) => { if (e.data.size) chunks.push(e.data); };
+  const done = new Promise((r) => { mr.onstop = r; });
+  mr.start();
+  btn.disabled = false; btn.classList.add("on"); btn.textContent = "⏹ 读完了，点这里结束"; rmsg("请跟读…");
+  const t = setTimeout(() => { if (mr.state !== "inactive") mr.stop(); }, Math.max(2.5, (w.end - w.start) * 2.5 + 1) * 1000);
+  stopRec = () => { clearTimeout(t); if (mr.state !== "inactive") mr.stop(); };
+  await done;
+  stopRec = null; btn.disabled = true; btn.classList.remove("on"); btn.textContent = "🎤 跟读本词"; rmsg("分析中…");
+  try {
+    userBuf = await actx.decodeAudioData(await new Blob(chunks, { type: mr.mimeType }).arrayBuffer());
+    const r = SHADOW.analyze(refPCM(w), SHADOW.resample(userBuf.getChannelData(0), userBuf.sampleRate));
+    if (r) { showResult(w, r); rmsg(""); } else rmsg("没有录到清晰的声音，请靠近麦克风再试一次。");
+  } catch (e) {
+    rmsg("录音分析失败，请再试一次。");
+  }
+  recording = false; btn.disabled = false;
+}
+
+function showResult(w, r) {
+  $("#res").hidden = false;
+  $("#rWord").innerHTML = ""; const b = document.createElement("b"); b.textContent = w.word;
+  $("#rWord").append(b, " 的跟读结果");
+  $("#sT").textContent = r.total; $("#sP").textContent = r.pron;
+  $("#sI").textContent = r.inton == null ? "-" : r.inton; $("#sD").textContent = r.dur;
+  // the quarter of the word least like the model
+  const n = r.cost.length, win = Math.max(3, Math.round(n * 0.25));
+  let bi = 0, bv = -1;
+  for (let i = 0; i + win <= n; i++) { let s = 0; for (let k = 0; k < win; k++) s += r.cost[i + k]; if (s > bv) { bv = s; bi = i; } }
+  const f = (bi + win / 2) / n, part = f < 0.34 ? "前段" : f < 0.67 ? "中段" : "后段";
+  const tips = [r.total >= 85 ? "非常接近示范。" : r.total >= 70 ? `不错，最不像的是单词的${part}。` : `差别比较大，建议先多听几遍示范，重点练单词的${part}。`];
+  if (r.durRatio > 1.3) tips.push("你读得比示范慢。"); else if (r.durRatio < 0.77) tips.push("你读得比示范快。");
+  if (r.inton != null && r.inton < 60) tips.push("语调起伏和示范不同，注意重音位置和升降调。");
+  $("#tip").textContent = tips.join("");
+  if (r.total > (store.best[w.id] || 0)) { store.best[w.id] = r.total; save(); renderList(); render(); }
+  draw(r);
+  $("#res").scrollIntoView({ block: "nearest", behavior: "smooth" });
+}
+
+function draw(r) {
+  const c = $("#cv"), g = c.getContext("2d"), W = c.width, H = c.height;
+  const cs = getComputedStyle(document.documentElement), col = (v) => cs.getPropertyValue(v).trim();
+  g.clearRect(0, 0, W, H); g.font = "13px system-ui,sans-serif"; g.fillStyle = col("--mute");
+  g.fillText("音高曲线：实线为示范，虚线为你", 4, 14);
+  const n = r.cost.length, vals = [...r.refC, ...r.usrC].filter((v) => v != null);
+  const lo = Math.min(-3, ...vals), hi = Math.max(3, ...vals), top = 24, bot = 118;
+  const X = (i) => 6 + (W - 12) * i / Math.max(1, n - 1), Y = (v) => bot - (bot - top) * (v - lo) / (hi - lo);
+  const line = (arr, color, dash) => {
+    g.strokeStyle = color; g.lineWidth = 3; g.setLineDash(dash); g.beginPath();
+    let on = false;
+    arr.forEach((v, i) => { if (v == null) { on = false; return; } if (on) g.lineTo(X(i), Y(v)); else g.moveTo(X(i), Y(v)); on = true; });
+    g.stroke(); g.setLineDash([]);
+  };
+  line(r.refC, col("--acc"), []); line(r.usrC, col("--ink"), [7, 5]);
+  g.fillStyle = col("--mute"); g.fillText("各部分相似度：绿色接近，红色差别大", 4, H - 34);
+  for (let i = 0; i < n; i++) {
+    const q = Math.max(0, Math.min(1, (r.cost[i] - 1.5) / 2.5));
+    g.fillStyle = `hsl(${Math.round(120 * (1 - q))},60%,45%)`;
+    g.fillRect(6 + (W - 12) * i / n, H - 26, Math.ceil((W - 12) / n) + 1, 18);
+  }
+}
+
+$("#rec").onclick = () => { if (stopRec) stopRec(); else shadow(); };
+$("#hRef").onclick = () => { if (refBuf && lastW) playBuf(refBuf, lastW.start, lastW.end - lastW.start); };
+$("#hMe").onclick = () => { if (userBuf) playBuf(userBuf); };
+$("#hBoth").onclick = async () => {
+  if (!refBuf || !lastW || !userBuf) return;
+  await playBuf(refBuf, lastW.start, lastW.end - lastW.start); await sleep(300); await playBuf(userBuf);
+};
+$("#hAgain").onclick = () => shadow();
 
 /* ---------- offline download ---------- */
 async function isCached(l) {
