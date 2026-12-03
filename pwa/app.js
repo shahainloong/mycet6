@@ -249,8 +249,6 @@ function render() {
   zh.textContent = w.zh || "";
   zh.classList.toggle("show", revealed.has("card"));
   $("#cEn").textContent = w.en || "";
-  const p = pool();
-  $("#cMeta").textContent = `第 ${cur + 1} / ${words.length} 个` + (S.starOnly ? `（星标 ${p.length} 个）` : "") + (playing && S.mode !== "one" && S.repeat !== 1 ? `，第 ${reps + 1}${S.repeat ? " / " + S.repeat : ""} 遍` : "");
   document.querySelectorAll("#list li").forEach((li, i) => {
     const on = i === cur;
     if (li.classList.contains("cur") !== on) li.classList.toggle("cur", on);
