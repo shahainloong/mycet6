@@ -83,7 +83,17 @@ body.hide-zh .czh:not(.show){color:transparent;background:var(--soft);border-rad
 .best{margin-left:8px;font:600 12px system-ui,sans-serif;color:var(--acc);white-space:nowrap}
 
 /* settings */
-.settings{padding:18px 20px}
+.settings{padding:0 20px}
+.settings summary{display:flex;align-items:center;gap:10px;min-height:52px;cursor:pointer;list-style:none;color:var(--mute);font-size:14px}
+.settings summary::-webkit-details-marker{display:none}
+.settings .gear{font-size:16px}
+.settings .sum{flex:1;min-width:0;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.settings .more{color:var(--acc);font-weight:600;white-space:nowrap}
+.settings .more::after{content:" ▾"}
+.settings[open] .more::after{content:" ▴"}
+.settings[open]{padding-bottom:16px}
+.settings[open] summary{border-bottom:1px solid var(--line);margin-bottom:14px}
+.settings .keys{margin:12px 0 0}
 .seg{display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-bottom:14px}
 .seg button{flex:1;min-height:44px;border:0;background:transparent}
 .seg button[aria-pressed="true"]{background:var(--acc);color:var(--on);font-weight:600}
