@@ -1,7 +1,7 @@
 /* Service worker: offline shell + per-lesson data cache.
  * Bump VERSION whenever index.html, styles.css, app.js, manifest.json or icons change
  * (tools/validate.py fails if they changed but VERSION did not). */
-const VERSION = "v4";
+const VERSION = "v5";
 const SHELL = `shell-${VERSION}`;
 const DATA = "lessons-data";
 const SHELL_FILES = [
@@ -30,9 +30,27 @@ self.addEventListener("fetch", (e) => {
   const path = url.pathname;
   if (path.endsWith("/lessons/index.json")) { e.respondWith(networkFirst(req)); return; }
   if (path.includes("/lessons/")) { e.respondWith(lessonData(req, url)); return; }
-  if (req.mode === "navigate") { e.respondWith(caches.match("index.html").then((r) => r || fetch(req))); return; }
-  e.respondWith(caches.match(req, { ignoreSearch: true }).then((r) => r || fetch(req)));
+  e.respondWith(shellFile(req));
 });
+
+/* Page files: network first, so a plain reload shows the latest version whenever the server is reachable;
+ * the cached copy (refreshed on every successful load) is used only offline or when the server does not answer. */
+async function shellFile(req) {
+  const cache = await caches.open(SHELL);
+  const key = req.mode === "navigate" ? new URL("index.html", self.registration.scope).href : stripQuery(req.url);
+  try {
+    const r = await Promise.race([
+      fetch(new Request(req.url, { cache: "no-cache" })),
+      new Promise((_, reject) => setTimeout(() => reject(new Error("timeout")), 3000)),
+    ]);
+    if (r.ok) await cache.put(key, r.clone());
+    return r;
+  } catch (err) {
+    const r = await cache.match(key, { ignoreSearch: true });
+    if (r) return r;
+    throw err;
+  }
+}
 
 async function networkFirst(req) {
   const cache = await caches.open(DATA);

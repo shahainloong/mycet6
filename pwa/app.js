@@ -63,16 +63,24 @@ async function loadIndex() {
   markOffline();
 }
 
+let audioUrl = null, openSeq = 0;
 async function openLesson(file, keepId) {
   stopAll();
+  const seq = ++openSeq;
   lesson = index.lessons.find((l) => l.file === file) || index.lessons[0];
   $("#lesson").value = lesson.file;
   $("#cWord").textContent = "加载中…";
-  const r = await fetch(lessonUrl(lesson, "json"));
+  const [r, ra] = await Promise.all([fetch(lessonUrl(lesson, "json")), fetch(lessonUrl(lesson, "mp3"))]);
   if (!r.ok) throw new Error("lesson " + r.status);
-  const data = await r.json();
+  if (!ra.ok) throw new Error("audio " + ra.status);
+  const [data, blob] = await Promise.all([r.json(), ra.blob()]);
+  if (seq !== openSeq) return;          // another lesson was picked while this one loaded
   words = data.words;
-  audio.src = lessonUrl(lesson, "mp3");
+  // The whole recording (about 1 MB) is played from memory: jumping to a word then works whatever serves the file.
+  // python -m http.server answers no Range requests, and without them the browser cannot seek a streamed mp3.
+  if (audioUrl) URL.revokeObjectURL(audioUrl);
+  audioUrl = URL.createObjectURL(blob);
+  audio.src = audioUrl;
   audio.load();
   const at = keepId ? words.findIndex((w) => w.id === keepId) : -1;
   cur = at >= 0 ? at : 0;
