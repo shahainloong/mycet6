@@ -42,7 +42,12 @@ python -I tools\build_lesson.py 1-5 13 20-30   # 生成多课；结束时自动�
 python -I tools\build_lesson.py 13 --fresh     # 忽略识别缓存重新识别
 python -I tools\validate.py                    # 校验，0 个错误才算通过
 python -I tools\compare_ref.py 2 3 4 5 13 14 15   # 和人工参考词表对照
+python -I tools\export_audio.py 1-30           # 导出给普通播放器用的 mp3（带字幕），见下
 ```
+
+`export_audio.py` 默认输出到原始录音目录旁边：`英文朗读/Lesson NN 英文.mp3`（整课，字幕按每个词计时）和
+`英文朗读（单词）/Lesson NN/NNN word.mp3`（每个词一个文件，下一曲就是下一个词）。每个 mp3 都写了 ID3v2.3 标签
+（标题、专辑、曲目号）和内嵌字幕（USLT，LRC 格式），旁边另有同名 `.lrc`。课程重新生成后要重新导出。
 
 本地预览：IDEA 运行配置“PWA 本地服务”（`python -m http.server 8766 -d pwa`），浏览器打开 `http://localhost:8766`。
 PWA 不能用 `file://` 打开（读不到课程数据，也没有离线缓存）。
