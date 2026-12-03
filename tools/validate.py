@@ -145,7 +145,8 @@ def check_sw():
         err(f"页面文件改过了，但 sw.js 的 VERSION 还是 {version}：请升版本号，否则用户会一直看到旧缓存")
         return
     if not stamp or stamp != {"version": version, "hash": digest}:
-        json.dump({"version": version, "hash": digest}, open(STAMP, "w"), indent=2)
+        with open(STAMP, "w", encoding="utf-8", newline="\n") as f:
+            json.dump({"version": version, "hash": digest}, f, indent=2)
         warn(f"已记录页面文件指纹（VERSION {version}）")
 
 
