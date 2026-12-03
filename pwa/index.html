@@ -13,7 +13,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="单词跟读">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=v6">
 </head>
 <body>
 <header class="top">
@@ -99,6 +99,7 @@
 </main>
 
 <audio id="audio" preload="auto"></audio>
-<script src="app.js" defer></script>
+<!-- ?v= must equal VERSION in sw.js (validate.py checks): a new version is a new URL, so no browser cache serves an old file -->
+<script src="app.js?v=v6" defer></script>
 </body>
 </html>
