@@ -125,7 +125,6 @@ PWA 不能用 `file://` 打开（读不到课程数据，也没有离线缓存�
 ## 工作方式
 
 - 每次改动：从最新的 `master` 开分支（`feature/…`、`fix/…`、`docs/…`）→ 提交 → 推送 → 用 `gh` 开 PR → 用户说“合并”后用 `gh pr merge --merge` 合并（保留合并提交）→ 切回 `master` 并 `git pull --ff-only`。
-  提交信息结尾加 `Co-Authored-By` 行。
 - **界面改动先给用户看效果**：在 `try/…` 试用分支上改好，让用户在自己的浏览器刷新查看，用户选定后再升版本号、提交、开 PR；不要就删掉试用分支。
 - 合并前跑 `validate.py`（0 个错误）和 `node --check pwa/app.js pwa/sw.js pwa/shadow.js`。
 - **内置浏览器的限制**：注册不了 Service Worker、不能用麦克风。离线缓存、“有新版本”提示和真实录音要请用户在自己的浏览器里确认，并在 PR 里写明没测到的部分。
