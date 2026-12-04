@@ -333,7 +333,8 @@ def build(n, args, wl, rec_holder, again_ok=False):
     zw = cached(os.path.join(work, "zh_whole.json"), fresh, whole_zh)
     cpath = os.path.join(work, "cuts.json")
     extra_cuts = json.load(open(cpath, encoding="utf-8")) if os.path.exists(cpath) else []
-    segs = split_inner_english(x, segs, zw, extra_cuts)
+    fixes = load_fixes().get(str(n), [])          # corrections found by listening (tools/fixes.json)
+    segs = split_inner_english(x, segs, zw, extra_cuts + [f["at"] for f in fixes])
     say(f"{len(x) / SR:.0f}s audio, {len(segs)} segments")
 
     # caches keyed by segment number (en_heads.json, probe.json) follow their segment when the segmentation changes
@@ -643,6 +644,8 @@ def build(n, args, wl, rec_holder, again_ok=False):
     # Words the one-by-one check confirms are anchors; the order between anchors decides what the others may be.
     heardv = {i: hear(spans[i]) for i in order}
     confirmed = {i for i in order if same(heardv[i], chain[i])}
+    # chosen by the first passes AND heard exactly so one by one: two independent results agree (used in 6c)
+    agreed = {i: chain[i] for i in order if key(heardv[i]) == chain[i]}
 
     def anchor_bounds(i):
         lo = max([chain[j] for j in confirmed if j < i and j in chain], default="")
@@ -721,6 +724,16 @@ def build(n, args, wl, rec_holder, again_ok=False):
             dcache[k] = gloss_of(k) + (s_["zh"] if s_ else "")
         return dcache[k]
 
+    icache = {}
+
+    def ipas(k):
+        """The word's dictionary pronunciations (UK and US, stress marks dropped), to tell homophones."""
+        if k not in icache:
+            d = cambridge.lookup(wl.word.get(k, k), offline=args.offline_dict)
+            s_ = cambridge.summarize(d) if d.get("found") else None
+            icache[k] = {v.replace("ˈ", "").replace("ˌ", "") for v in (s_["ipa"].values() if s_ else []) if v}
+        return icache[k]
+
     for i in sorted(chain):
         want = chain[i]
         nxt = min([j for j in chain if j > i], default=len(segs))
@@ -730,6 +743,10 @@ def build(n, args, wl, rec_holder, again_ok=False):
         own = overlap(spoken_, gloss_full(want))
         if own >= 0.35:
             continue
+        # Chosen first and heard exactly so one by one ("Disposal", "Distort"): only a homophone may replace it
+        # ("fowl" -> "foul": same sound, only the Chinese can tell). A word the one-by-one check alone put there
+        # ("concede" heard as "Conceit") is still decided by the Chinese, as before.
+        heard_exact = agreed.get(i) == want
         lo, hi = anchor_bounds(i)
         if lo and hi: pool = wl.between(lo, hi)
         elif lo: pool = wl.between(lo, "", limit=120)
@@ -741,6 +758,8 @@ def build(n, args, wl, rec_holder, again_ok=False):
         nearby = {chain[j] for j in chain if j != i and abs(j - i) <= 3}
         for k in list(pool) + [b for b in (lo, hi) if b]:
             if k == want or k in nearby or max(sim(hk, k), sim(want, k)) < 0.6:
+                continue
+            if heard_exact and not (ipas(k) & ipas(want)):
                 continue
             ov = overlap(spoken_, gloss_full(k))
             near = max(sim(hk, k), sim(want, k)) >= 0.75
@@ -834,6 +853,28 @@ def build(n, args, wl, rec_holder, again_ok=False):
             say(f"new cuts inside segments at {new_cuts}: building this lesson again")
             return "again"
     json.dump(vc, open(vpath, "w", encoding="utf-8"), ensure_ascii=False)
+
+    # 6e) corrections found by listening (tools/fixes.json): the word read at that time, whatever was chosen
+    for f in fixes:
+        r = min(range(len(segs)), key=lambda j: abs(segs[j][0] - f["at"]))
+        if abs(segs[r][0] - f["at"]) > 0.6:
+            log.append(f"人工更正未生效：原音频 {f['at']}s 附近没有段落起点（{f['word']}）")
+            continue
+        k = key(f["word"])
+        for j in [j for j in chain if j != r and abs(spans[j][0] - f["at"]) <= 0.6]:
+            del chain[j]; flags.pop(j, None)               # the same reading picked on a neighbouring segment
+        old = chain.get(r)
+        chain[r] = k
+        # where the word ends: ask the recognizer (a short pause inside the word must not end the clip)
+        a_, b_ = segs[r]
+        fk = f"fix:{a_:.2f}-{b_:.2f}"
+        if fk not in vc:
+            vc[fk] = rec().single(x, (a_, min(b_, a_ + 4.0)), "en", EN_PROMPT)[3]
+        hit = [w_ for w_ in vc[fk] if sim(key(w_[0]), k) >= 0.6]
+        spans[r] = english_span(x, segs[r], hit[0][2] if hit else None)
+        flags[r] = ["人工更正" + (f"（原为 {wl.word.get(old, old)}）" if old and old != k else "")]
+    if fixes:
+        json.dump(vc, open(vpath, "w", encoding="utf-8"), ensure_ascii=False)
     order = sorted(chain)
 
     # 7) Chinese gloss re-check against the dictionary
@@ -963,6 +1004,13 @@ def load_overrides():
     if not os.path.exists(p):
         return {}
     return {k.lower(): v for k, v in json.load(open(p, encoding="utf-8")).items() if not k.startswith("_")}
+
+
+def load_fixes():
+    p = os.path.join(HERE, "fixes.json")
+    if not os.path.exists(p):
+        return {}
+    return {k: v for k, v in json.load(open(p, encoding="utf-8")).items() if not k.startswith("_")}
 
 
 def write_index():

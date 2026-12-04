@@ -1115,19 +1115,19 @@
       "zh": "周期（性）的；定期的"
     },
     {
-      "id": "22-072",
-      "word": "periodic",
+      "id": "22-086",
+      "word": "periodical",
       "start": 121.96,
       "end": 123.26,
       "ipa": {
-        "uk": "ˌpɪəriˈɒdɪk",
-        "us": "ˌpɪriˈɑːdɪk"
+        "uk": "ˌpɪəriˈɒdɪkəl",
+        "us": "ˌpɪriˈɑːdɪkəl"
       },
       "pos": [
-        "adjective"
+        "noun"
       ],
-      "en": "happening repeatedly over a period of time",
-      "zh": "周期（性）的；定期的"
+      "en": "a magazine or newspaper, especially on a serious subject, that is published regularly",
+      "zh": "（尤指学术）期刊"
     },
     {
       "id": "22-073",
@@ -1311,5 +1311,7 @@
       "zh": "悲观的"
     }
   ],
-  "retired": []
+  "retired": [
+    "22-072"
+  ]
 }

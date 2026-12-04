@@ -16,6 +16,8 @@
 | `tools/cambridge.py` | 剑桥英汉词典查询（音标、词性、释义），限速每秒 1 次，缓存在 `tools/dict_cache/` |
 | `tools/cet6.txt` | 四六级词表，来自 KyleBing/english-vocabulary（BSD-3），流水线用它纠正听错的词 |
 | `tools/overrides.json` | 剑桥词典查不到或需要更正的词，手工补音标/词性/释义（例如 predestine） |
+| `tools/fixes.json` | 用户听音发现的漏词/错词：按课写 `{"at": 原录音秒数, "word": 单词}`，每次重跑都会生效（见下文“人工更正”） |
+| `tools/export_audio.py` | 导出给普通播放器用的 mp3 和字幕 |
 | `tools/sw_stamp.json` | `validate.py` 记录的页面文件指纹，用来检查改了页面是否升了版本号 |
 | `tools/make_icons.py` | 生成 `pwa/icons/` 下的图标（纯 Python） |
 | `mycet6/` | 旧网站（第 1–5、11–15 课的单页练习，音频以 base64 内嵌）。**保持不动**，除非用户明确要求 |
@@ -120,6 +122,11 @@ PWA 不能用 `file://` 打开（读不到课程数据，也没有离线缓存�
   改了切段逻辑时，按段号存的缓存会按段落起止时间自动迁移，不用全部重跑。
 - 质量基准：第 2、3、4、5、13、14、15 课和人工参考词表逐词一致（只有英美拼写差异）。改流水线后必须用 `compare_ref.py` 回归这几课，不能多出或漏掉词。
   第 1、11、12 课的参考词表来自旧网站，本身有错，以录音为准。
+- **人工更正**：用户听音报告的错词或漏词，先用识别器单独听一下那一段确认（`Recognizer().single(x, (a, b), "en", EN_PROMPT)`），
+  再看能不能修流水线本身（例如第 12 课 disposal、distort 被“按中文释义改为”改错，修法是：英文复核听到的正好是这个词时，不再按释义改）。
+  修不了的写进 `tools/fixes.json`：`at` 是原录音里英文开始的秒数（构建报告里的“原音频”时间），流水线会在那里切段并收录这个词，
+  报告里标“人工更正”。改完重跑这一课，跑 `compare_ref.py` 回归，并重新导出 mp3（`export_audio.py`）。
+  注意 id 按“单词 + 第几次出现”沿用：改名的词会得到新 id，旧 id 进 `retired`。
 - 已知认不出的词：第 29 课 tow，第 30 课 vacant、vegetation。人工听音的核对清单生成在 `tools/work/听音核对清单.md`（脚本 `tools/work/make_report.py <构建日志>`；`tools/work/` 不进仓库，只在本机）。
 
 ## 工作方式

@@ -314,22 +314,22 @@
       "zh": "同事；同僚"
     },
     {
-      "id": "07-021",
-      "word": "collision",
+      "id": "07-063",
+      "word": "collide",
       "start": 37.38,
       "end": 38.76,
       "ipa": {
-        "uk": "kəˈlɪʒən",
-        "us": "kəˈlɪʒən"
+        "uk": "kəˈlaɪd",
+        "us": "kəˈlaɪd"
       },
       "pos": [
-        "noun"
+        "verb"
       ],
-      "en": "an accident that happens when two vehicles hit each other with force; a strong disagreement",
-      "zh": "（车辆的）碰撞；互撞；冲突；抵触"
+      "en": "(especially of moving objects) to hit something violently",
+      "zh": "（尤指移动的物体）相撞；碰撞"
     },
     {
-      "id": "07-022",
+      "id": "07-021",
       "word": "collision",
       "start": 39.26,
       "end": 40.17,
@@ -868,19 +868,19 @@
       "zh": "竞争；参加赛跑；参与竞争；争夺"
     },
     {
-      "id": "07-057",
-      "word": "competent",
+      "id": "07-064",
+      "word": "competence",
       "start": 103.53,
       "end": 104.82,
       "ipa": {
-        "uk": "ˈkɒmpɪtənt",
-        "us": "ˈkɑːmpət̬ənt"
+        "uk": "ˈkɒmpɪtəns",
+        "us": "ˈkɑːmpət̬əns"
       },
       "pos": [
-        "adjective"
+        "noun"
       ],
-      "en": "able to do something well",
-      "zh": "有能力的；能干的；称职的"
+      "en": "the ability to do something well",
+      "zh": "能力；才干；水平"
     },
     {
       "id": "07-058",
@@ -958,5 +958,8 @@
       "zh": "抱怨；牢骚；投诉；不满；病；疾病"
     }
   ],
-  "retired": []
+  "retired": [
+    "07-022",
+    "07-057"
+  ]
 }

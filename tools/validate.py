@@ -101,6 +101,15 @@ def check_lesson(fn, all_ids):
         for w in words:
             if w["id"] in before and before[w["id"]] != key(w["word"]):
                 warn(f"{fn}: id {w['id']} 的拼写由 {before[w['id']]} 改为 {w['word']}（进度会跟着这个 id）")
+        # the same word (k-th reading of it) must keep its id: retiring it and handing out a new one loses stars and scores
+        def by_reading(ws):
+            seen, out = {}, {}
+            for w in sorted(ws, key=lambda w: w["start"]):
+                k = key(w["word"]); seen[k] = seen.get(k, 0) + 1; out[(k, seen[k])] = w["id"]
+            return out
+        was, now_ = by_reading(old.get("words", [])), by_reading(words)
+        moved = [f"{k}#{c}: {was[(k, c)]} → {i}" for (k, c), i in now_.items() if (k, c) in was and was[(k, c)] != i]
+        if moved: err(f"{fn}: 这些词还在，但 id 变了：{moved[:10]}")
     return d
 
 
