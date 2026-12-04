@@ -1,7 +1,7 @@
 /* Service worker: offline shell + per-lesson data cache.
  * Bump VERSION whenever index.html, styles.css, app.js, manifest.json or icons change
  * (tools/validate.py fails if they changed but VERSION did not). */
-const VERSION = "v11";
+const VERSION = "v12";
 const SHELL = `shell-${VERSION}`;
 const DATA = "lessons-data";
 const SHELL_FILES = [
