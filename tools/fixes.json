@@ -1,0 +1,6 @@
+{
+  "_comment": "Corrections found by listening, applied on every rebuild. Key = lesson number. Each entry: at = seconds in the ORIGINAL recording (tools: the 原音频 time in the build report) where the English word starts, word = the word read there. The recording is cut at that time if needed, the word is included (replacing whatever the pipeline put there), and the report marks it 人工更正.",
+  "12": [
+    {"at": 751.5, "word": "electron", "note": "read right after electrify's Chinese without a pause; the recognizers heard only Chinese there"}
+  ]
+}

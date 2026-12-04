@@ -935,19 +935,19 @@
       "zh": "美感的；审美的；美学的；美的；艺术的"
     },
     {
-      "id": "01-062",
-      "word": "affectionate",
+      "id": "01-071",
+      "word": "affection",
       "start": 106.46,
       "end": 107.98,
       "ipa": {
-        "uk": "əˈfekʃənət",
-        "us": "əˈfekʃənət"
+        "uk": "əˈfekʃən",
+        "us": "əˈfekʃən"
       },
       "pos": [
-        "adjective"
+        "noun"
       ],
-      "en": "showing feelings of liking or love",
-      "zh": "表示爱的；充满深情的；有感情的"
+      "en": "a feeling of liking for a person or place; feelings of liking or love; to succeed in persuading someone to love you",
+      "zh": "喜爱；钟爱；挚爱"
     },
     {
       "id": "01-063",
@@ -1072,5 +1072,7 @@
       "zh": "使（局势等）更严重；加剧；使（病情）恶化；加重；激怒；使恼火"
     }
   ],
-  "retired": []
+  "retired": [
+    "01-062"
+  ]
 }

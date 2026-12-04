@@ -2,7 +2,7 @@
   "lesson": 21,
   "title": "Lesson 21",
   "audio": "lesson21.mp3",
-  "duration": 140.43,
+  "duration": 142.33,
   "words": [
     {
       "id": "21-001",
@@ -752,10 +752,25 @@
       "zh": "得到；获得；（尤指情况）存在"
     },
     {
-      "id": "21-050",
-      "word": "occupation",
+      "id": "21-084",
+      "word": "occasional",
       "start": 84.66,
       "end": 86.03,
+      "ipa": {
+        "uk": "əˈkeɪʒənəl",
+        "us": "əˈkeɪʒənəl"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "not happening or done often or regularly",
+      "zh": "偶尔的；不经常的"
+    },
+    {
+      "id": "21-050",
+      "word": "occupation",
+      "start": 86.53,
+      "end": 87.93,
       "ipa": {
         "uk": "ˌɒkjəˈpeɪʃən",
         "us": "ˌɑːkjəˈpeɪʃən"
@@ -769,8 +784,8 @@
     {
       "id": "21-051",
       "word": "occupy",
-      "start": 86.53,
-      "end": 87.55,
+      "start": 88.43,
+      "end": 89.45,
       "ipa": {
         "uk": "ˈɒkjəpaɪ",
         "us": "ˈɑːkjəpaɪ"
@@ -784,8 +799,8 @@
     {
       "id": "21-052",
       "word": "occur",
-      "start": 88.05,
-      "end": 89.07,
+      "start": 89.95,
+      "end": 90.97,
       "ipa": {
         "uk": "əˈkɜːr",
         "us": "əˈkɝː"
@@ -799,8 +814,8 @@
     {
       "id": "21-083",
       "word": "odor",
-      "start": 89.57,
-      "end": 90.62,
+      "start": 91.47,
+      "end": 92.52,
       "ipa": {
         "uk": "ˈəʊdər",
         "us": "ˈoʊdɚ"
@@ -814,8 +829,8 @@
     {
       "id": "21-054",
       "word": "offence",
-      "start": 91.12,
-      "end": 92.32,
+      "start": 93.02,
+      "end": 94.22,
       "ipa": {
         "uk": "əˈfens",
         "us": "əˈfens"
@@ -829,8 +844,8 @@
     {
       "id": "21-082",
       "word": "offensive",
-      "start": 92.82,
-      "end": 93.93,
+      "start": 94.72,
+      "end": 95.83,
       "ipa": {
         "uk": "əˈfensɪv",
         "us": "əˈfensɪv"
@@ -845,8 +860,8 @@
     {
       "id": "21-055",
       "word": "offset",
-      "start": 94.43,
-      "end": 95.64,
+      "start": 96.33,
+      "end": 97.54,
       "ipa": {
         "uk": "ˌɒfˈset",
         "us": "ˌɑːfˈset"
@@ -860,8 +875,8 @@
     {
       "id": "21-056",
       "word": "offspring",
-      "start": 96.14,
-      "end": 97.42,
+      "start": 98.04,
+      "end": 99.32,
       "ipa": {
         "uk": "ˈɒfsprɪŋ",
         "us": "ˈɑːfsprɪŋ"
@@ -875,8 +890,8 @@
     {
       "id": "21-057",
       "word": "olive",
-      "start": 97.92,
-      "end": 99.3,
+      "start": 99.82,
+      "end": 101.2,
       "ipa": {
         "uk": "ˈɒlɪv",
         "us": "ˈɑːlɪv"
@@ -890,8 +905,8 @@
     {
       "id": "21-058",
       "word": "ongoing",
-      "start": 99.8,
-      "end": 101.06,
+      "start": 101.7,
+      "end": 102.96,
       "ipa": {
         "uk": "ˈɒŋˌɡəʊɪŋ",
         "us": "ˈɑːnˌɡoʊɪŋ"
@@ -905,8 +920,8 @@
     {
       "id": "21-059",
       "word": "opaque",
-      "start": 101.56,
-      "end": 102.71,
+      "start": 103.46,
+      "end": 104.61,
       "ipa": {
         "uk": "əʊˈpeɪk",
         "us": "oʊˈpeɪk"
@@ -920,8 +935,8 @@
     {
       "id": "21-060",
       "word": "opponent",
-      "start": 103.21,
-      "end": 104.4,
+      "start": 105.11,
+      "end": 106.3,
       "ipa": {
         "uk": "əˈpəʊnənt",
         "us": "əˈpoʊnənt"
@@ -935,8 +950,8 @@
     {
       "id": "21-061",
       "word": "oppose",
-      "start": 104.9,
-      "end": 106.26,
+      "start": 106.8,
+      "end": 108.16,
       "ipa": {
         "uk": "əˈpəʊz",
         "us": "əˈpoʊz"
@@ -950,8 +965,8 @@
     {
       "id": "21-062",
       "word": "oppress",
-      "start": 106.76,
-      "end": 107.85,
+      "start": 108.66,
+      "end": 109.75,
       "ipa": {
         "uk": "əˈpres",
         "us": "əˈpres"
@@ -965,8 +980,8 @@
     {
       "id": "21-063",
       "word": "optical",
-      "start": 108.35,
-      "end": 109.64,
+      "start": 110.25,
+      "end": 111.54,
       "ipa": {
         "uk": "ˈɒptɪkəl",
         "us": "ˈɑːptɪkəl"
@@ -980,8 +995,8 @@
     {
       "id": "21-064",
       "word": "optimism",
-      "start": 110.14,
-      "end": 111.68,
+      "start": 112.04,
+      "end": 113.58,
       "ipa": {
         "uk": "ˈɒptɪmɪzəm",
         "us": "ˈɑːptəmɪzəm"
@@ -995,8 +1010,8 @@
     {
       "id": "21-065",
       "word": "optimistic",
-      "start": 112.18,
-      "end": 114.03,
+      "start": 114.08,
+      "end": 115.93,
       "ipa": {
         "uk": "ˌɒptɪˈmɪstɪk",
         "us": "ˌɑːptəˈmɪstɪk"
@@ -1010,8 +1025,8 @@
     {
       "id": "21-066",
       "word": "optimum",
-      "start": 114.53,
-      "end": 115.74,
+      "start": 116.43,
+      "end": 117.64,
       "ipa": {
         "uk": "ˈɒptɪməm",
         "us": "ˈɑːptəməm"
@@ -1025,8 +1040,8 @@
     {
       "id": "21-067",
       "word": "option",
-      "start": 116.24,
-      "end": 117.3,
+      "start": 118.14,
+      "end": 119.2,
       "ipa": {
         "uk": "ˈɒpʃən",
         "us": "ˈɑːpʃən"
@@ -1040,8 +1055,8 @@
     {
       "id": "21-068",
       "word": "orbit",
-      "start": 117.8,
-      "end": 118.77,
+      "start": 119.7,
+      "end": 120.67,
       "ipa": {
         "uk": "ˈɔːbɪt",
         "us": "ˈɔːrbɪt"
@@ -1056,8 +1071,8 @@
     {
       "id": "21-069",
       "word": "orchestra",
-      "start": 119.27,
-      "end": 120.47,
+      "start": 121.17,
+      "end": 122.37,
       "ipa": {
         "uk": "ˈɔːkɪstrə",
         "us": "ˈɔːrkəstrə"
@@ -1071,8 +1086,8 @@
     {
       "id": "21-070",
       "word": "ore",
-      "start": 120.97,
-      "end": 122.06,
+      "start": 122.87,
+      "end": 123.96,
       "ipa": {
         "uk": "ɔːr",
         "us": "ɔːr"
@@ -1086,8 +1101,8 @@
     {
       "id": "21-071",
       "word": "orient",
-      "start": 122.56,
-      "end": 124.19,
+      "start": 124.46,
+      "end": 126.09,
       "ipa": {
         "uk": "ˈɔːriənt",
         "us": "ˈɔːriənt"
@@ -1101,8 +1116,8 @@
     {
       "id": "21-072",
       "word": "orient",
-      "start": 124.69,
-      "end": 126.37,
+      "start": 126.59,
+      "end": 128.27,
       "ipa": {
         "uk": "ˈɔːriənt",
         "us": "ˈɔːriənt"
@@ -1116,8 +1131,8 @@
     {
       "id": "21-073",
       "word": "oriental",
-      "start": 126.87,
-      "end": 128.06,
+      "start": 128.77,
+      "end": 129.96,
       "ipa": {
         "uk": "ˌɔːriˈentəl",
         "us": "ˌɔːriˈent̬əl"
@@ -1131,8 +1146,8 @@
     {
       "id": "21-074",
       "word": "orientation",
-      "start": 128.56,
-      "end": 129.96,
+      "start": 130.46,
+      "end": 131.86,
       "ipa": {
         "uk": "ˌɔːrienˈteɪʃən",
         "us": "ˌɔːrienˈteɪʃən"
@@ -1146,8 +1161,8 @@
     {
       "id": "21-075",
       "word": "origin",
-      "start": 130.46,
-      "end": 131.69,
+      "start": 132.36,
+      "end": 133.59,
       "ipa": {
         "uk": "ˈɒrɪdʒɪn",
         "us": "ˈɔːrədʒɪn"
@@ -1161,8 +1176,8 @@
     {
       "id": "21-076",
       "word": "original",
-      "start": 132.19,
-      "end": 133.31,
+      "start": 134.09,
+      "end": 135.21,
       "ipa": {
         "uk": "əˈrɪdʒənəl",
         "us": "əˈrɪdʒənəl"
@@ -1177,8 +1192,8 @@
     {
       "id": "21-077",
       "word": "originate",
-      "start": 133.81,
-      "end": 135.08,
+      "start": 135.71,
+      "end": 136.98,
       "ipa": {
         "uk": "əˈrɪdʒəneɪt",
         "us": "əˈrɪdʒəneɪt"
@@ -1192,8 +1207,8 @@
     {
       "id": "21-078",
       "word": "ornament",
-      "start": 135.58,
-      "end": 136.76,
+      "start": 137.48,
+      "end": 138.66,
       "ipa": {
         "uk": "ˈɔːnəmənt",
         "us": "ˈɔːrnəmənt"
@@ -1208,8 +1223,8 @@
     {
       "id": "21-079",
       "word": "orthodox",
-      "start": 137.26,
-      "end": 138.69,
+      "start": 139.16,
+      "end": 140.59,
       "ipa": {
         "uk": "ˈɔːθədɒks",
         "us": "ˈɔːrθədɑːks"
@@ -1223,8 +1238,8 @@
     {
       "id": "21-080",
       "word": "outbreak",
-      "start": 139.19,
-      "end": 140.43,
+      "start": 141.09,
+      "end": 142.33,
       "ipa": {
         "uk": "ˈaʊtbreɪk",
         "us": "ˈaʊtbreɪk"

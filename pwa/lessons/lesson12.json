@@ -2,7 +2,7 @@
   "lesson": 12,
   "title": "Lesson 12",
   "audio": "lesson12.mp3",
-  "duration": 175.66,
+  "duration": 178.04,
   "words": [
     {
       "id": "12-001",
@@ -312,22 +312,22 @@
       "zh": "一次性的；用后可扔掉的；一次性产品"
     },
     {
-      "id": "12-021",
-      "word": "dispose",
+      "id": "12-102",
+      "word": "disposal",
       "start": 35.3,
       "end": 36.67,
       "ipa": {
-        "uk": "dɪˈspəʊz",
-        "us": "dɪˈspoʊz"
+        "uk": "dɪˈspəʊzəl",
+        "us": "dɪˈspoʊzəl"
       },
       "pos": [
-        "verb"
+        "noun"
       ],
-      "en": "to make someone feel a particular way towards someone or something",
-      "zh": "v. 去掉， 销毁； 处理， 解决； 使倾向于"
+      "en": "the act of getting rid of something, especially by throwing it away; available to be used by someone",
+      "zh": "清除；处理；抛弃"
     },
     {
-      "id": "12-022",
+      "id": "12-021",
       "word": "dispose",
       "start": 37.17,
       "end": 38.5,
@@ -433,19 +433,21 @@
       "zh": "区分；分辨；使有所区别；使自己出类拔萃；表现突出"
     },
     {
-      "id": "12-029",
-      "word": "distortion",
+      "id": "12-103",
+      "word": "distort",
       "start": 49.61,
       "end": 50.79,
       "ipa": {
-        "uk": "dɪˈstɔːʃən",
-        "us": "dɪˈstɔːrʃən"
+        "uk": "dɪˈstɔːt",
+        "us": "dɪˈstɔːrt"
       },
       "pos": [
+        "verb",
+        "adjective",
         "noun"
       ],
-      "en": "a change to the intended or true meaning of something; a change to the original or natural shape of something; a change in or loss of sound quality, due to changes in the shape of the sound wave",
-      "zh": "歪曲；曲解；扭曲；扭歪；变形；（声音）失真"
+      "en": "to change the shape of something so that it looks strange or unnatural; to change something so that it is false or wrong, or no longer means what it was intended to mean; to change or affect something, especially in a way that makes it worse",
+      "zh": "v. 歪曲；扭曲"
     },
     {
       "id": "12-030",
@@ -1493,10 +1495,25 @@
       "zh": "使电气化；使激动；使兴奋"
     },
     {
+      "id": "12-104",
+      "word": "electron",
+      "start": 169.32,
+      "end": 171.2,
+      "ipa": {
+        "uk": "iˈlektrɒn",
+        "us": "iˈlektrɑːn"
+      },
+      "pos": [
+        "noun"
+      ],
+      "en": "an extremely small piece of matter with a negative electrical charge",
+      "zh": "电子"
+    },
+    {
       "id": "12-098",
       "word": "electronic",
-      "start": 169.32,
-      "end": 170.62,
+      "start": 171.7,
+      "end": 173.0,
       "ipa": {
         "uk": "ˌelekˈtrɒnɪk",
         "us": "iˌlekˈtrɑːnɪk"
@@ -1510,8 +1527,8 @@
     {
       "id": "12-099",
       "word": "elegant",
-      "start": 171.12,
-      "end": 172.36,
+      "start": 173.5,
+      "end": 174.74,
       "ipa": {
         "uk": "ˈelɪɡənt",
         "us": "ˈeləɡənt"
@@ -1525,8 +1542,8 @@
     {
       "id": "12-100",
       "word": "element",
-      "start": 172.86,
-      "end": 173.88,
+      "start": 175.24,
+      "end": 176.26,
       "ipa": {
         "uk": "ˈelɪmənt",
         "us": "ˈeləmənt"
@@ -1540,8 +1557,8 @@
     {
       "id": "12-101",
       "word": "elementary",
-      "start": 174.38,
-      "end": 175.66,
+      "start": 176.76,
+      "end": 178.04,
       "ipa": {
         "uk": "ˌelɪˈmentəri",
         "us": "ˌeləˈment̬ɚi"
@@ -1553,5 +1570,8 @@
       "zh": "基本的；初级的；基础的"
     }
   ],
-  "retired": []
+  "retired": [
+    "12-022",
+    "12-029"
+  ]
 }

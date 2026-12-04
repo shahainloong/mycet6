@@ -2,7 +2,7 @@
   "lesson": 19,
   "title": "Lesson 19",
   "audio": "lesson19.mp3",
-  "duration": 150.27,
+  "duration": 152.04,
   "words": [
     {
       "id": "19-001",
@@ -757,10 +757,25 @@
       "zh": "（意义）字面的；根本的；逐字（翻译）的"
     },
     {
-      "id": "19-050",
-      "word": "literature",
+      "id": "19-089",
+      "word": "literary",
       "start": 82.15,
       "end": 83.38,
+      "ipa": {
+        "uk": "ˈlɪtərəri",
+        "us": "ˈlɪt̬əreri"
+      },
+      "pos": [
+        "adjective"
+      ],
+      "en": "relating to literature (= written artistic works, especially those with a high and lasting artistic value)",
+      "zh": "文学的；与文学相关的"
+    },
+    {
+      "id": "19-050",
+      "word": "literature",
+      "start": 83.88,
+      "end": 85.15,
       "ipa": {
         "uk": "ˈlɪtrətʃər",
         "us": "ˈlɪt̬ɚətʃɚ"
@@ -774,8 +789,8 @@
     {
       "id": "19-051",
       "word": "litter",
-      "start": 83.88,
-      "end": 84.54,
+      "start": 85.65,
+      "end": 86.31,
       "ipa": {
         "uk": "ˈlɪtər",
         "us": "ˈlɪt̬ɚ"
@@ -790,8 +805,8 @@
     {
       "id": "19-052",
       "word": "locality",
-      "start": 85.04,
-      "end": 86.49,
+      "start": 86.81,
+      "end": 88.26,
       "ipa": {
         "uk": "ləˈkæləti",
         "us": "loʊˈkælət̬i"
@@ -805,8 +820,8 @@
     {
       "id": "19-053",
       "word": "locomotive",
-      "start": 86.99,
-      "end": 88.67,
+      "start": 88.76,
+      "end": 90.44,
       "ipa": {
         "uk": "ˌləʊkəˈməʊtɪv",
         "us": "ˌloʊkəˈmoʊt̬ɪv"
@@ -821,8 +836,8 @@
     {
       "id": "19-054",
       "word": "lofty",
-      "start": 89.17,
-      "end": 90.21,
+      "start": 90.94,
+      "end": 91.98,
       "ipa": {
         "uk": "ˈlɒfti",
         "us": "ˈlɑːfti"
@@ -836,8 +851,8 @@
     {
       "id": "19-055",
       "word": "logical",
-      "start": 90.71,
-      "end": 91.68,
+      "start": 92.48,
+      "end": 93.45,
       "ipa": {
         "uk": "ˈlɒdʒɪkəl",
         "us": "ˈlɑːdʒɪkəl"
@@ -851,8 +866,8 @@
     {
       "id": "19-056",
       "word": "longevity",
-      "start": 92.18,
-      "end": 93.51,
+      "start": 93.95,
+      "end": 95.28,
       "ipa": {
         "uk": "lɒnˈdʒevəti",
         "us": "lɑːnˈdʒevət̬i"
@@ -866,8 +881,8 @@
     {
       "id": "19-057",
       "word": "loom",
-      "start": 94.01,
-      "end": 95.24,
+      "start": 95.78,
+      "end": 97.01,
       "ipa": {
         "uk": "luːm",
         "us": "luːm"
@@ -882,8 +897,8 @@
     {
       "id": "19-058",
       "word": "lounge",
-      "start": 95.74,
-      "end": 97.17,
+      "start": 97.51,
+      "end": 98.94,
       "ipa": {
         "uk": "laʊndʒ",
         "us": "laʊndʒ"
@@ -897,8 +912,8 @@
     {
       "id": "19-059",
       "word": "loyal",
-      "start": 97.67,
-      "end": 98.86,
+      "start": 99.44,
+      "end": 100.63,
       "ipa": {
         "uk": "ˈlɔɪəl",
         "us": "ˈlɔɪəl"
@@ -912,8 +927,8 @@
     {
       "id": "19-060",
       "word": "loyalty",
-      "start": 99.36,
-      "end": 100.57,
+      "start": 101.13,
+      "end": 102.34,
       "ipa": {
         "uk": "ˈlɔɪəlti",
         "us": "ˈlɔɪəlt̬i"
@@ -927,8 +942,8 @@
     {
       "id": "19-061",
       "word": "lubricate",
-      "start": 101.07,
-      "end": 102.23,
+      "start": 102.84,
+      "end": 104.0,
       "ipa": {
         "uk": "ˈluːbrɪkeɪt",
         "us": "ˈluːbrəkeɪt"
@@ -942,8 +957,8 @@
     {
       "id": "19-062",
       "word": "luggage",
-      "start": 102.73,
-      "end": 104.0,
+      "start": 104.5,
+      "end": 105.77,
       "ipa": {
         "uk": "ˈlʌɡɪdʒ",
         "us": "ˈlʌɡɪdʒ"
@@ -957,8 +972,8 @@
     {
       "id": "19-063",
       "word": "luminous",
-      "start": 104.5,
-      "end": 105.85,
+      "start": 106.27,
+      "end": 107.62,
       "ipa": {
         "uk": "ˈluːmɪnəs",
         "us": "ˈluːmənəs"
@@ -972,8 +987,8 @@
     {
       "id": "19-064",
       "word": "lunar",
-      "start": 106.35,
-      "end": 107.22,
+      "start": 108.12,
+      "end": 108.99,
       "ipa": {
         "uk": "ˈluːnər",
         "us": "ˈluːnɚ"
@@ -987,8 +1002,8 @@
     {
       "id": "19-065",
       "word": "lure",
-      "start": 107.72,
-      "end": 108.74,
+      "start": 109.49,
+      "end": 110.51,
       "ipa": {
         "uk": "lʊər",
         "us": "lʊr"
@@ -1003,8 +1018,8 @@
     {
       "id": "19-066",
       "word": "luxury",
-      "start": 109.24,
-      "end": 110.58,
+      "start": 111.01,
+      "end": 112.35,
       "ipa": {
         "uk": "ˈlʌkʃəri",
         "us": "ˈlʌkʃɚi"
@@ -1018,8 +1033,8 @@
     {
       "id": "19-067",
       "word": "machinery",
-      "start": 111.08,
-      "end": 112.34,
+      "start": 112.85,
+      "end": 114.11,
       "ipa": {
         "uk": "məˈʃiːnəri",
         "us": "məˈʃiːnɚi"
@@ -1033,8 +1048,8 @@
     {
       "id": "19-068",
       "word": "magistrate",
-      "start": 112.84,
-      "end": 114.08,
+      "start": 114.61,
+      "end": 115.85,
       "ipa": {
         "uk": "ˈmædʒɪstreɪt",
         "us": "ˈmædʒəstreɪt"
@@ -1048,8 +1063,8 @@
     {
       "id": "19-069",
       "word": "magnet",
-      "start": 114.58,
-      "end": 115.84,
+      "start": 116.35,
+      "end": 117.61,
       "ipa": {
         "uk": "ˈmæɡnət",
         "us": "ˈmæɡnət"
@@ -1063,8 +1078,8 @@
     {
       "id": "19-070",
       "word": "magnetic",
-      "start": 116.34,
-      "end": 117.59,
+      "start": 118.11,
+      "end": 119.36,
       "ipa": {
         "uk": "mæɡˈnetɪk",
         "us": "mæɡˈnet̬ɪk"
@@ -1078,8 +1093,8 @@
     {
       "id": "19-071",
       "word": "magnificent",
-      "start": 118.09,
-      "end": 119.75,
+      "start": 119.86,
+      "end": 121.52,
       "ipa": {
         "uk": "mæɡˈnɪfɪsənt",
         "us": "mæɡˈnɪfəsənt"
@@ -1093,8 +1108,8 @@
     {
       "id": "19-072",
       "word": "magnify",
-      "start": 120.25,
-      "end": 121.54,
+      "start": 122.02,
+      "end": 123.31,
       "ipa": {
         "uk": "ˈmæɡnɪfaɪ",
         "us": "ˈmæɡnəfaɪ"
@@ -1108,8 +1123,8 @@
     {
       "id": "19-073",
       "word": "magnitude",
-      "start": 122.04,
-      "end": 123.46,
+      "start": 123.81,
+      "end": 125.23,
       "ipa": {
         "uk": "ˈmæɡnɪtʃuːd",
         "us": "ˈmæɡnətuːd"
@@ -1123,8 +1138,8 @@
     {
       "id": "19-074",
       "word": "maintain",
-      "start": 123.96,
-      "end": 125.35,
+      "start": 125.73,
+      "end": 127.12,
       "ipa": {
         "uk": "meɪnˈteɪn",
         "us": "meɪnˈteɪn"
@@ -1138,8 +1153,8 @@
     {
       "id": "19-075",
       "word": "majesty",
-      "start": 125.85,
-      "end": 127.16,
+      "start": 127.62,
+      "end": 128.93,
       "ipa": {
         "uk": "ˈmædʒəsti",
         "us": "ˈmædʒəsti"
@@ -1153,8 +1168,8 @@
     {
       "id": "19-076",
       "word": "majority",
-      "start": 127.66,
-      "end": 129.03,
+      "start": 129.43,
+      "end": 130.8,
       "ipa": {
         "uk": "məˈdʒɒrəti",
         "us": "məˈdʒɔːrət̬i"
@@ -1168,8 +1183,8 @@
     {
       "id": "19-077",
       "word": "management",
-      "start": 129.53,
-      "end": 131.14,
+      "start": 131.3,
+      "end": 132.91,
       "ipa": {
         "uk": "ˈmænɪdʒmənt",
         "us": "ˈmænədʒmənt"
@@ -1183,8 +1198,8 @@
     {
       "id": "19-078",
       "word": "maneuver",
-      "start": 131.64,
-      "end": 132.93,
+      "start": 133.41,
+      "end": 134.7,
       "ipa": {
         "uk": "məˈnuːvər",
         "us": "məˈnuːvɚ"
@@ -1199,8 +1214,8 @@
     {
       "id": "19-079",
       "word": "manifest",
-      "start": 133.43,
-      "end": 134.75,
+      "start": 135.2,
+      "end": 136.52,
       "ipa": {
         "uk": "ˈmænɪfest",
         "us": "ˈmænəfest"
@@ -1216,8 +1231,8 @@
     {
       "id": "19-080",
       "word": "manipulate",
-      "start": 135.25,
-      "end": 136.41,
+      "start": 137.02,
+      "end": 138.18,
       "ipa": {
         "uk": "məˈnɪpjəleɪt",
         "us": "məˈnɪpjəleɪt"
@@ -1231,8 +1246,8 @@
     {
       "id": "19-081",
       "word": "mansion",
-      "start": 136.91,
-      "end": 137.95,
+      "start": 138.68,
+      "end": 139.72,
       "ipa": {
         "uk": "ˈmænʃən",
         "us": "ˈmænʃən"
@@ -1246,8 +1261,8 @@
     {
       "id": "19-082",
       "word": "manual",
-      "start": 138.45,
-      "end": 139.55,
+      "start": 140.22,
+      "end": 141.32,
       "ipa": {
         "uk": "ˈmænjuəl",
         "us": "ˈmænjuəl"
@@ -1262,8 +1277,8 @@
     {
       "id": "19-083",
       "word": "manufacturer",
-      "start": 140.05,
-      "end": 141.5,
+      "start": 141.82,
+      "end": 143.27,
       "ipa": {
         "uk": "ˌmænjəˈfæktʃərər",
         "us": "ˌmænjəˈfæktʃɚɚ"
@@ -1277,8 +1292,8 @@
     {
       "id": "19-084",
       "word": "manufacturer",
-      "start": 142.0,
-      "end": 143.42,
+      "start": 143.77,
+      "end": 145.19,
       "ipa": {
         "uk": "ˌmænjəˈfæktʃərər",
         "us": "ˌmænjəˈfæktʃɚɚ"
@@ -1292,8 +1307,8 @@
     {
       "id": "19-085",
       "word": "manuscript",
-      "start": 143.92,
-      "end": 145.42,
+      "start": 145.69,
+      "end": 147.19,
       "ipa": {
         "uk": "ˈmænjəskrɪpt",
         "us": "ˈmænjəskrɪpt"
@@ -1307,8 +1322,8 @@
     {
       "id": "19-086",
       "word": "marble",
-      "start": 145.92,
-      "end": 147.02,
+      "start": 147.69,
+      "end": 148.79,
       "ipa": {
         "uk": "ˈmɑːbəl",
         "us": "ˈmɑːrbəl"
@@ -1322,8 +1337,8 @@
     {
       "id": "19-087",
       "word": "margin",
-      "start": 147.52,
-      "end": 148.69,
+      "start": 149.29,
+      "end": 150.46,
       "ipa": {
         "uk": "ˈmɑːdʒɪn",
         "us": "ˈmɑːrdʒɪn"
@@ -1337,8 +1352,8 @@
     {
       "id": "19-088",
       "word": "marginal",
-      "start": 149.19,
-      "end": 150.27,
+      "start": 150.96,
+      "end": 152.04,
       "ipa": {
         "uk": "ˈmɑːdʒɪnəl",
         "us": "ˈmɑːrdʒɪnəl"
