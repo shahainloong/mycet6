@@ -13,7 +13,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="单词跟读">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<link rel="stylesheet" href="styles.css?v=v10">
+<link rel="stylesheet" href="styles.css?v=v11">
 </head>
 <body>
 <header class="top">
@@ -21,10 +21,10 @@
     <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 11v2"/></svg>
     <b>单词跟读</b>
   </div>
-  <label class="pick">
-    <span class="sr">选择课程</span>
+  <!-- a div, not a label: the box is stretched across the bar, and a click anywhere in a label opens its select -->
+  <div class="pick">
     <select id="lesson" aria-label="选择课程"></select>
-  </label>
+  </div>
   <button id="dl" class="ghost" type="button">离线下载</button>
 </header>
 
@@ -119,7 +119,7 @@
 
 <audio id="audio" preload="auto"></audio>
 <!-- ?v= must equal VERSION in sw.js (validate.py checks): a new version is a new URL, so no browser cache serves an old file -->
-<script src="shadow.js?v=v10" defer></script>
-<script src="app.js?v=v10" defer></script>
+<script src="shadow.js?v=v11" defer></script>
+<script src="app.js?v=v11" defer></script>
 </body>
 </html>
