@@ -19,13 +19,13 @@ button{cursor:pointer}
 
 /* header */
 .top{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:12px;
-  background:var(--hdr);color:#fff;padding:calc(10px + env(safe-area-inset-top,0)) 20px 10px}
+  background:var(--hdr);color:#fff;padding:calc(6px + env(safe-area-inset-top,0)) 20px 6px}   /* slim bar: 34px controls + 6px above and below */
 .brand{display:flex;align-items:center;gap:8px;color:#7FD6C6;white-space:nowrap}
 .brand b{color:#fff;font-size:17px}
 .pick{flex:1;display:flex;justify-content:center}
-.pick select{min-height:44px;min-width:0;max-width:260px;width:100%;padding:0 12px;border-radius:10px;
-  border:1px solid #3A5568;background:#16303F;color:#fff;font-size:16px}
-.ghost{min-height:44px;padding:0 14px;border-radius:10px;border:1px solid #3A5568;background:transparent;color:#fff;white-space:nowrap}
+.pick select{min-height:34px;height:34px;min-width:0;max-width:260px;width:100%;padding:0 12px;border-radius:10px;
+  border:1px solid #3A5568;background:#16303F;color:#fff;font-size:15px}
+.ghost{min-height:34px;padding:0 14px;font-size:15px;border-radius:10px;border:1px solid #3A5568;background:transparent;color:#fff;white-space:nowrap}
 .banner{display:flex;justify-content:center;align-items:center;gap:12px;padding:8px 16px;background:var(--mark);color:var(--ink)}
 .banner button{min-height:36px;padding:0 14px;border-radius:8px;border:0;background:var(--acc);color:var(--on);font-weight:600}
 .toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0));transform:translateX(-50%);z-index:9;
@@ -33,8 +33,8 @@ button{cursor:pointer}
 
 /* layout */
 main{max-width:1200px;margin:0 auto;padding:24px 24px 40px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px;align-items:start}
-.col{display:flex;flex-direction:column;gap:16px;position:sticky;top:88px;
-  max-height:calc(100vh - 100px);overflow-y:auto;overscroll-behavior:contain;padding:4px;margin:-4px}  /* tall with the result panel open */
+.col{display:flex;flex-direction:column;gap:16px;position:sticky;top:70px;
+  max-height:calc(100vh - 82px);overflow-y:auto;overscroll-behavior:contain;padding:4px;margin:-4px}  /* tall with the result panel open */
 .col>*{flex-shrink:0}  /* scroll the column instead of squeezing its sections */
 .card,.settings,.listwrap{background:var(--panel);border:1px solid var(--line);border-radius:16px}
 
@@ -130,6 +130,7 @@ body.hide-zh .zh:not(.show){color:transparent;background:var(--soft);border-radi
   .top2{gap:12px}
   .top2 .n{font-size:46px;min-width:64px}
   .top{padding-left:12px;padding-right:12px;gap:8px}
+  .pick select,.ghost{min-height:40px;height:40px}   /* phones: keep a comfortable touch target */
   .brand b{display:none}
   .card{min-height:0;padding:18px 14px}
   .transport{position:fixed;left:0;right:0;bottom:0;z-index:4;background:var(--panel);border-top:1px solid var(--line);
