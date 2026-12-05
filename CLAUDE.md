@@ -54,6 +54,20 @@ python -I tools\export_audio.py 1-30           # 导出给普通播放器用的 
 线上地址：`https://shahainloong.github.io/mycet6/`。`.github/workflows/pages.yml` 在每次合并到 `master`（改了 `pwa/`）后自动发布 `pwa/` 文件夹，
 一两分钟后生效；也可以在 GitHub 的 Actions 页手动运行。录音和词典内容用户确认可以公开。
 
+发布流程用的官方组件（2026-12 升级，都跑在 Node.js 24 上）：
+
+| 组件 | 版本 | 当时的最新正式版 |
+|---|---|---|
+| `actions/checkout` | `@v7` | v7.0.1 |
+| `actions/configure-pages` | `@v6` | v6.0.0 |
+| `actions/upload-pages-artifact` | `@v5` | v5.0.0（内部用 `upload-artifact` v7） |
+| `actions/deploy-pages` | `@v5` | v5.0.1 |
+
+- 发布运行出现弃用提示（例如 “Node.js XX is deprecated”）时再升级。查最新版本：`gh release list -R actions/checkout --limit 1 --exclude-pre-releases`
+  （PowerShell 里不要用 `gh api … --jq '…'`，引号会被拆坏）；先看新大版本的发布说明有没有破坏性改动。
+- Pages 环境只允许从 `master` 发布，改了流程只能合并后看第一次运行：`gh run list --workflow pages.yml --limit 1`，
+  `gh run watch <id> --exit-status`；运行的提示（annotations）应为空。
+
 本地预览：IDEA 运行配置“PWA 本地服务”（`python -m http.server 8766 -d pwa`），浏览器打开 `http://localhost:8766`。
 PWA 不能用 `file://` 打开（读不到课程数据，也没有离线缓存）。
 
