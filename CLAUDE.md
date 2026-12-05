@@ -51,6 +51,9 @@ python -I tools\export_audio.py 1-30           # 导出给普通播放器用的 
 `英文朗读（单词）/Lesson NN/NNN word.mp3`（每个词一个文件，下一曲就是下一个词）。每个 mp3 都写了 ID3v2.3 标签
 （标题、专辑、曲目号）和内嵌字幕（USLT，LRC 格式），旁边另有同名 `.lrc`。课程重新生成后要重新导出。
 
+线上地址：`https://shahainloong.github.io/mycet6/`。`.github/workflows/pages.yml` 在每次合并到 `master`（改了 `pwa/`）后自动发布 `pwa/` 文件夹，
+一两分钟后生效；也可以在 GitHub 的 Actions 页手动运行。录音和词典内容用户确认可以公开。
+
 本地预览：IDEA 运行配置“PWA 本地服务”（`python -m http.server 8766 -d pwa`），浏览器打开 `http://localhost:8766`。
 PWA 不能用 `file://` 打开（读不到课程数据，也没有离线缓存）。
 
