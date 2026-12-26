@@ -33,12 +33,18 @@
 
   /* ---------- open / close ---------- */
   q("#recOpen").onclick = () => {
+    if (typeof recording !== "undefined" && recording) { toast("请先结束“跟读本词”"); return; }   // app.js has the microphone
     if (typeof stopAll === "function") { stopAll(); if (typeof setPlayState === "function") setPlayState(); }
     renderChips(); renderChain();
     if (dlg.showModal) dlg.showModal(); else dlg.setAttribute("open", "");
   };
   q("#rpX").onclick = () => dlg.close ? dlg.close() : dlg.removeAttribute("open");
-  dlg.addEventListener("close", () => { if (rec) stopRecording(); if (window.speechSynthesis) speechSynthesis.cancel(); });
+  dlg.addEventListener("close", () => { if (rec) stopRecording(); hush(); });
+  // stop every sound of this panel: the model voice and any take being played
+  function hush() {
+    if (window.speechSynthesis) speechSynthesis.cancel();
+    document.querySelectorAll("#rpTakes audio").forEach((a) => a.pause());
+  }
   // the word page's shortcuts (space, R, arrows…) must not fire while this panel is open
   dlg.addEventListener("keydown", (e) => { if (e.key !== "Escape") e.stopPropagation(); });
 
@@ -85,31 +91,38 @@
   if (window.speechSynthesis) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
   else q("#rpListen").hidden = true;
 
+  let spoken = 0;
+  // resolves true when read to the end, false when cancelled (another sentence, recording, panel closed) or failed
   function speak(text) {
+    const my = ++spoken;
     return new Promise((res) => {
-      if (!window.speechSynthesis || !text) return res();
+      if (!window.speechSynthesis || !text) return res(false);
       speechSynthesis.cancel();
       const u = new SpeechSynthesisUtterance(text);
       u.lang = voice ? voice.lang : "en-US"; if (voice) u.voice = voice;
       u.rate = +q("#rpRate").value || 0.9;
-      u.onend = u.onerror = () => res();
+      u.onend = () => res(my === spoken && dlg.open && !rec && !starting);
+      u.onerror = () => res(false);
       speechSynthesis.speak(u);
     });
   }
-  q("#rpListen").onclick = () => { if (!rec) speak(sentence()); };
+  q("#rpListen").onclick = () => { if (!rec && !starting) { hush(); speak(sentence()); } };
 
   /* ---------- recording ---------- */
+  let starting = false;   // waiting for the microphone (permission prompt)
   let rec = null;   // {mr, stream, chunks, t0, timer, actx, raf, asr, heard, interim}
   const fmt = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
 
   recBtn.onclick = () => { if (rec) stopRecording(); else startRecording(); };
 
   async function startRecording() {
+    if (starting) return;                       // a second click would open a second microphone nobody closes
     if (typeof MediaRecorder === "undefined" || !navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
       say("当前浏览器不支持录音，请换用最新版 Chrome、Edge 或 Safari。"); return;
     }
-    if (window.speechSynthesis) speechSynthesis.cancel();
+    hush();                                     // or the model voice / an old take ends up in the recording
     let stream;
+    starting = true;
     try {
       stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } });
     } catch (e) {
@@ -117,7 +130,8 @@
         ? "无法使用麦克风：请在地址栏左侧允许这个网页使用麦克风，然后再试。"
         : "无法使用麦克风：" + ((e && (e.message || e.name)) || "未知错误"));
       return;
-    }
+    } finally { starting = false; }
+    if (!dlg.open) { stream.getTracks().forEach((t) => t.stop()); return; }   // closed while the browser was asking
     const mr = new MediaRecorder(stream), chunks = [];
     mr.ondataavailable = (e) => { if (e.data.size) chunks.push(e.data); };
     rec = { mr, stream, chunks, t0: Date.now(), text: sentence(), heard: "", interim: "" };
@@ -185,8 +199,9 @@
     const type = mr.mimeType || chunks[0].type || "audio/webm";
     takes.unshift({ url: URL.createObjectURL(new Blob(chunks, { type })), type, dur, text: r.text, heard, asr: !!r.asr, at: new Date() });
     while (takes.length > MAX_TAKES) URL.revokeObjectURL(takes.pop().url);
-    say(""); renderTakes();
-    const a = q("#rpTakes audio"); if (a) a.play().catch(() => {});   // hear yourself straight away
+    if (!rec) say("");
+    renderTakes();
+    const a = q("#rpTakes audio"); if (a && dlg.open && !rec && !starting) a.play().catch(() => {});   // hear yourself straight away
   }
 
   /* ---------- what was heard vs the sentence ---------- */
@@ -198,15 +213,17 @@
   };
   // which words of the sentence were heard: longest common subsequence over normalised words
   function compare(target, heard) {
-    const T = target.split(/\s+/).filter(Boolean), H = heard.split(/\s+/).map(norm).filter(Boolean), t = T.map(norm);
+    const words = target.split(/\s+/).filter(Boolean), own = [], t = [];
+    words.forEach((w, i) => w.split(/[-–—]/).forEach((p) => { own.push(i); t.push(norm(p)); }));   // "heads-up" is heard as "heads up"
+    const H = heard.split(/[\s–—-]+/).map(norm).filter(Boolean);
     const L = Array.from({ length: t.length + 1 }, () => new Array(H.length + 1).fill(0));
     for (let i = t.length - 1; i >= 0; i--) for (let j = H.length - 1; j >= 0; j--)
       L[i][j] = t[i] && t[i] === H[j] ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
-    const ok = new Array(T.length).fill(false);
+    const ok = new Array(t.length).fill(false);
     for (let i = 0, j = 0; i < t.length && j < H.length;) {
       if (t[i] && t[i] === H[j]) { ok[i] = true; i++; j++; } else if (L[i + 1][j] >= L[i][j + 1]) i++; else j++;
     }
-    return T.map((w, i) => ({ w, ok: ok[i] || !t[i] }));
+    return words.map((w, i) => ({ w, ok: t.every((p, k) => own[k] !== i || ok[k] || !p) }));
   }
   function clearHeard() { q("#rpHeard").hidden = true; q("#rpHeard").textContent = ""; }
 
@@ -237,7 +254,7 @@
       const au = document.createElement("audio"); au.controls = true; au.preload = "metadata"; au.src = k.url;
       const bar = document.createElement("div"); bar.className = "rpact";
       const btn = (label, fn) => { const b = document.createElement("button"); b.type = "button"; b.textContent = label; b.onclick = fn; bar.append(b); return b; };
-      if (window.speechSynthesis) btn("对比播放", async () => { au.pause(); au.currentTime = 0; await speak(k.text); au.play().catch(() => {}); });
+      if (window.speechSynthesis) btn("对比播放", async () => { if (rec || starting) return; hush(); au.currentTime = 0; if (await speak(k.text)) au.play().catch(() => {}); });
       const dl = document.createElement("a"); dl.textContent = "保存"; dl.href = k.url;
       dl.download = `录音练习-${k.at.getHours()}${String(k.at.getMinutes()).padStart(2, "0")}-${takes.length - i}.${/mp4|aac/.test(k.type) ? "m4a" : /ogg/.test(k.type) ? "ogg" : "webm"}`;
       bar.append(dl);
@@ -256,7 +273,7 @@
       for (let k = Math.max(0, w.length - 1); k >= 0; k--) {
         const li = document.createElement("li"), b = document.createElement("button");
         b.type = "button"; b.textContent = w.slice(k).join(" ");
-        b.onclick = () => speak(b.textContent);
+        b.onclick = () => { if (!rec && !starting) { hush(); speak(b.textContent); } };
         li.append(b); ol.append(li);
       }
     });
