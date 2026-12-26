@@ -8,7 +8,7 @@
 
 | 路径 | 内容 |
 |---|---|
-| `pwa/` | 单词跟读 PWA：`index.html`、`styles.css`、`app.js`（全部页面逻辑）、`shadow.js`（跟读打分算法）、`sw.js`（Service Worker）、`manifest.json`、`icons/` |
+| `pwa/` | 单词跟读 PWA：`index.html`、`styles.css`、`app.js`（全部页面逻辑）、`shadow.js`（跟读打分算法）、`recorder.js`（录音练习）、`sw.js`（Service Worker）、`manifest.json`、`icons/` |
 | `pwa/lessons/` | 课程数据：`lessonNN.json` + `lessonNN.mp3`（只含英文朗读），以及 `index.json`（课程清单和 hash）。由流水线生成，不要手改 |
 | `tools/build_lesson.py` | 生成流水线：原录音 → 课程 JSON + 音频 |
 | `tools/validate.py` | 校验课程数据和 PWA，改完任何东西都要跑 |
@@ -94,9 +94,9 @@ PWA 不能用 `file://` 打开（读不到课程数据，也没有离线缓存�
 
 ## 修改页面文件时（重要）
 
-1. **升版本号**：改了 `index.html`、`styles.css`、`app.js`、`shadow.js`、`manifest.json` 或图标，必须同时：
+1. **升版本号**：改了 `index.html`、`styles.css`、`app.js`、`shadow.js`、`recorder.js`、`manifest.json` 或图标，必须同时：
    - 把 `pwa/sw.js` 里的 `const VERSION = "vN"` 加一；
-   - 把 `index.html` 里 `styles.css?v=vN`、`shadow.js?v=vN`、`app.js?v=vN` 改成同样的版本号。
+   - 把 `index.html` 里 `styles.css?v=vN`、`shadow.js?v=vN`、`app.js?v=vN`、`recorder.js?v=vN` 改成同样的版本号。
    `validate.py` 会检查两者一致，并在页面文件变了而版本没升时报错。
 2. **重新记录指纹**：在功能分支上反复修改时，如果 `validate.py` 报“页面文件改过了，但 VERSION 还是 vN”，而 vN 是这个分支新升的、还没合并，
    先把指纹恢复成 master 的再校验：`git show master:tools/sw_stamp.json | Set-Content -NoNewline -Encoding ascii tools\sw_stamp.json`。
@@ -114,6 +114,9 @@ PWA 不能用 `file://` 打开（读不到课程数据，也没有离线缓存�
 - **播放方式**和旧页面一致：循环全部（默认）/ 重复单词 / 随机顺序；每词重复默认 2 遍，间隔默认 1.5 秒。停止时点列表里的词只读一遍。
 - **跟读本词**：先播示范，再录音，用 `shadow.js`（原样取自旧页面：MFCC + DTW + 音高）比较，给总分和发音/语调/时长分、音高曲线、建议；
   每词最高分存在 `store.best`。录音只在浏览器里分析。
+- **录音练习**（`recorder.js`，顶栏“录音练习”打开的 `<dialog>`）：录下自己读任意句子并回放，可听示范（浏览器自带语音）、对比播放、倒着练。
+  录音只在内存里，刷新就没了；句子和选项存在 localStorage 的 `cet6pwa:rec`。“同时识别”用浏览器的语音识别，Chrome/Edge 会把声音发到它们的服务器。
+  录音、示范和回放要互斥：开始录音或关闭面板时先停掉所有声音，等待麦克风授权期间不能重复开始。
 - 宽屏下播放按钮和跟读按钮在单词卡片里、释义上面（换词时位置不变）；手机上播放条固定在屏幕底部。播放设置默认收起成一行摘要。
 - 设置、星标、最高分、上次位置都存在 localStorage 的 `cet6pwa:v1` 里。
 - 快捷键：← → 切换单词，空格 播放/暂停，回车 重播，R 跟读，S 星标，H 隐藏中文；媒体键和耳机按键可切换上一个/下一个。
@@ -150,6 +153,6 @@ PWA 不能用 `file://` 打开（读不到课程数据，也没有离线缓存�
 
 - 每次改动：从最新的 `master` 开分支（`feature/…`、`fix/…`、`docs/…`）→ 提交 → 推送 → 用 `gh` 开 PR → 用户说“合并”后用 `gh pr merge --merge` 合并（保留合并提交）→ 切回 `master` 并 `git pull --ff-only`。
 - **界面改动先给用户看效果**：在 `try/…` 试用分支上改好，让用户在自己的浏览器刷新查看，用户选定后再升版本号、提交、开 PR；不要就删掉试用分支。
-- 合并前跑 `validate.py`（0 个错误）和 `node --check pwa/app.js pwa/sw.js pwa/shadow.js`。
+- 合并前跑 `validate.py`（0 个错误）和 `node --check pwa/app.js pwa/sw.js pwa/shadow.js pwa/recorder.js`。
 - **内置浏览器的限制**：注册不了 Service Worker、不能用麦克风。离线缓存、“有新版本”提示和真实录音要请用户在自己的浏览器里确认，并在 PR 里写明没测到的部分。
   测试时 `http://127.0.0.1:8766` 和 `http://localhost:8766` 是不同的源，缓存互不影响，可以用来避开旧缓存。

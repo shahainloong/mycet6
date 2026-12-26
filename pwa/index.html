@@ -13,7 +13,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="单词跟读">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<link rel="stylesheet" href="styles.css?v=v12">
+<link rel="stylesheet" href="styles.css?v=v13">
 </head>
 <body>
 <header class="top">
@@ -25,6 +25,7 @@
   <div class="pick">
     <select id="lesson" aria-label="选择课程"></select>
   </div>
+  <button id="recOpen" class="ghost" type="button" aria-label="录音练习">录音<span class="wide">练习</span></button>
   <button id="dl" class="ghost" type="button">离线下载</button>
 </header>
 
@@ -117,9 +118,40 @@
   </section>
 </main>
 
+<!-- 录音练习: free recording of any sentence (recorder.js) -->
+<dialog id="rp" class="rp" aria-labelledby="rpT">
+  <div class="rphead"><b id="rpT">录音练习</b><button id="rpX" class="rpx" type="button" aria-label="关闭">×</button></div>
+  <label class="rplab" for="rpText">要练的句子（可以自己改）</label>
+  <textarea id="rpText" rows="3" spellcheck="false"></textarea>
+  <div class="rpchips" id="rpChips" aria-label="常用句子"></div>
+  <div class="rpbar">
+    <button id="rpListen" type="button">▶ 听示范</button>
+    <label class="rprate">语速
+      <select id="rpRate">
+        <option value="0.7">0.7×</option><option value="0.8">0.8×</option><option value="0.9">0.9×</option><option value="1">1×</option><option value="1.1">1.1×</option>
+      </select>
+    </label>
+    <button id="rpKeep" type="button">☆ 收藏这句</button>
+  </div>
+  <button id="rpRec" class="rbtn rpmic" type="button">● 开始录音</button>
+  <div id="rpLive" class="rplive" hidden><div class="rpmeter"><i id="rpLvl"></i></div><span id="rpTime">0:00</span></div>
+  <label id="rpAsrRow" class="rpchk"><input type="checkbox" id="rpAsr">同时识别我说的话，标出没听到的词</label>
+  <div id="rpHeard" class="rpheard" hidden></div>
+  <div id="rpMsg" class="rmsg" role="status" aria-live="polite"></div>
+  <h3 class="rph3">我的录音</h3>
+  <p id="rpNone" class="rpnone">还没有录音。点“开始录音”，说完点“停止”，就能马上听到自己的声音。</p>
+  <ol id="rpTakes" class="rptakes"></ol>
+  <details class="rpchain">
+    <summary>倒着练：从最后一个词开始，一点点加长（点一行听示范）</summary>
+    <ol id="rpChain"></ol>
+  </details>
+  <p class="rnote">录音只保存在这个页面里，关掉或刷新页面就没了，想留下就点“保存”。示范用的是浏览器自带的英语语音。识别功能用的是浏览器的语音识别，Chrome 和 Edge 会把声音发到它们的识别服务；不想用可以取消勾选。</p>
+</dialog>
+
 <audio id="audio" preload="auto"></audio>
 <!-- ?v= must equal VERSION in sw.js (validate.py checks): a new version is a new URL, so no browser cache serves an old file -->
-<script src="shadow.js?v=v12" defer></script>
-<script src="app.js?v=v12" defer></script>
+<script src="shadow.js?v=v13" defer></script>
+<script src="app.js?v=v13" defer></script>
+<script src="recorder.js?v=v13" defer></script>
 </body>
 </html>

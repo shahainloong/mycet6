@@ -10,7 +10,7 @@ ROOT = os.path.dirname(HERE)
 PWA = os.path.join(ROOT, "pwa")
 LESSONS = os.path.join(PWA, "lessons")
 STAMP = os.path.join(HERE, "sw_stamp.json")
-SHELL = ["index.html", "styles.css", "app.js", "shadow.js", "manifest.json"]
+SHELL = ["index.html", "styles.css", "app.js", "shadow.js", "recorder.js", "manifest.json"]
 
 errors, warns = [], []
 def err(m): errors.append(m)
@@ -144,7 +144,7 @@ def check_sw():
         if f not in shell: err(f"sw.js 没有预缓存 {f}")
     # the page loads its script and style with ?v=<VERSION>, so a browser cache never hands out an old copy
     page = open(os.path.join(PWA, "index.html"), encoding="utf-8").read()
-    for f in ("styles.css", "app.js", "shadow.js"):
+    for f in ("styles.css", "app.js", "shadow.js", "recorder.js"):
         if f'{f}?v={version}"' not in page:
             err(f"index.html 引用 {f} 时要带 ?v={version}（和 sw.js 的 VERSION 一致）")
     man = json.load(open(os.path.join(PWA, "manifest.json"), encoding="utf-8"))
