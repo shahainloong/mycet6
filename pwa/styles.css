@@ -123,6 +123,60 @@ body.hide-zh .czh:not(.show){color:transparent;background:var(--soft);border-rad
 .zh{grid-column:2;grid-row:1/3;font-size:14px;color:var(--ink);align-self:center}
 body.hide-zh .zh:not(.show){color:transparent;background:var(--soft);border-radius:6px;text-shadow:0 0 8px var(--mute);user-select:none}
 
+/* 录音练习 (recorder.js): a panel over the page */
+.rp{width:min(640px,100%);max-height:calc(100dvh - 32px);padding:0 20px 18px;border:1px solid var(--line);border-radius:16px;
+  background:var(--panel);color:var(--ink);overflow-y:auto;overscroll-behavior:contain}
+.rp::backdrop{background:rgba(6,18,26,.55)}
+.rphead{position:sticky;top:0;z-index:1;display:flex;align-items:center;justify-content:space-between;
+  background:var(--panel);padding:14px 0 10px;border-bottom:1px solid var(--line);margin-bottom:12px}
+.rphead b{font-size:18px}
+.rpx{width:44px;height:44px;border:0;background:none;font-size:28px;line-height:1;color:var(--mute);margin-right:-10px}
+.rplab{display:block;font-size:13px;color:var(--mute);margin-bottom:4px}
+.rp textarea{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--soft);color:var(--ink);
+  font:500 18px/1.45 Georgia,"Times New Roman",serif;resize:vertical}
+.rpchips{display:flex;gap:6px;overflow-x:auto;padding:8px 0 2px;scrollbar-width:thin}
+.rpchip{display:flex;flex:none;align-items:center;border:1px solid var(--line);border-radius:999px;background:var(--panel);max-width:300px}
+.rpchip.mine{border-color:var(--acc)}
+.rpchip button{border:0;background:none;padding:6px 12px;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-height:36px}
+.rpchip .rpdel{padding:6px 10px 6px 0;color:var(--mute);font-size:16px}
+.rpbar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:12px 0}
+.rpbar>button{min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
+.rpbar #rpListen{background:var(--hdr);color:#fff;border-color:var(--hdr);font-weight:600}
+.rprate{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--mute)}
+.rprate select{min-height:44px;padding:0 8px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);font-size:15px}
+.rpmic{display:block;width:100%;min-height:56px;font-size:17px}
+.rplive{display:flex;align-items:center;gap:12px;margin-top:10px}
+.rpmeter{flex:1;height:10px;border-radius:5px;background:var(--soft);overflow:hidden}
+.rpmeter i{display:block;height:100%;width:0;background:var(--acc);transition:width .08s linear}
+#rpTime{font-variant-numeric:tabular-nums;color:var(--mute);font-size:14px}
+.rpchk{display:flex;align-items:center;gap:8px;min-height:44px;font-size:14px;color:var(--mute);cursor:pointer}
+.rpchk input{width:20px;height:20px;accent-color:var(--acc)}
+.rpheard{font-size:14px;color:var(--mute);background:var(--soft);border-radius:8px;padding:6px 10px}
+.rph3{font-size:15px;margin:14px 0 8px}
+.rpnone{color:var(--mute);font-size:14px;margin:0}
+.rptakes{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.rptakes li{border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.rptakes li:first-child{border-color:var(--acc);background:var(--mark)}
+.rphd{display:flex;justify-content:space-between;font-size:13px;color:var(--mute)}
+.rphd b{color:var(--ink)}
+.rpsaid{margin:6px 0;font:17px/1.5 Georgia,"Times New Roman",serif}
+.rpsaid .miss{color:#C0392B;text-decoration:underline wavy;text-underline-offset:3px}
+.rpsaid small{display:block;font:13px/1.4 system-ui,sans-serif;color:var(--mute);margin-top:2px}
+.rptakes audio{display:block;width:100%;height:40px}
+.rpact{display:flex;gap:8px;margin-top:6px}
+.rpact button,.rpact a{flex:1;display:grid;place-items:center;min-height:40px;border:1px solid var(--line);border-radius:8px;
+  background:var(--panel);color:var(--ink);font-size:14px;text-decoration:none}
+.rpchain{margin-top:14px;border-top:1px solid var(--line);padding-top:6px}
+.rpchain summary{min-height:44px;display:flex;align-items:center;cursor:pointer;color:var(--acc);font-weight:600;font-size:14px}
+.rpchain ol{margin:4px 0 0;padding-left:22px}
+.rpchain button{border:0;background:none;padding:6px 0;text-align:left;font:16px/1.4 Georgia,"Times New Roman",serif;color:var(--ink);min-height:36px}
+@media (max-width:860px){
+  .rp{max-width:none;width:100%;max-height:100dvh;height:100dvh;margin:0;border-radius:0;border:0;padding:0 14px calc(18px + env(safe-area-inset-bottom,0))}
+  .rphead{padding-top:calc(10px + env(safe-area-inset-top,0))}
+  #recOpen{padding:0 10px}
+  #recOpen .wide{display:none}
+}
+
 @media (max-width:860px){
   main{grid-template-columns:1fr;padding:12px 12px 120px;gap:12px}
   .col{position:static;max-height:none;overflow:visible}
