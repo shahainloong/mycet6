@@ -8,7 +8,7 @@ const DICT_URL = "https://dictionary.cambridge.org/dictionary/english-chinese-si
 
 // Play modes as on the old lesson pages: "all" 循环全部 (every word `repeat` times, then the next, from the top again
 // at the end), "one" 重复单词 (the current word until paused), "rand" 随机顺序 (like "all", next word at random).
-const defaults = { mode: "all", repeat: 2, rate: 1, gap: 1.5, hideZh: false, starOnly: false };
+const defaults = { mode: "all", repeat: 2, rate: 1, gap: 1.5, hideZh: false, starOnly: false, theme: "auto" };
 const store = (() => {
   try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; }
 })();
@@ -82,6 +82,7 @@ async function openLesson(file, keepId) {
   if (audioUrl) URL.revokeObjectURL(audioUrl);
   audioUrl = URL.createObjectURL(blob);
   lessonBlob = blob; refBuf = null;     // 跟读 decodes it on first use
+  peaks = null; loadPeaks(blob, seq);
   audio.src = audioUrl;
   audio.load();
   const at = keepId ? words.findIndex((w) => w.id === keepId) : -1;
@@ -197,6 +198,78 @@ function step(d) {
   store.last.id = words[cur].id; save();
 }
 
+/* ---------- the word's waveform ----------
+ * Real peaks of the recording, BARS per word. While the word plays the bars fill up; after 跟读本词 the lower half
+ * shows the learner's take, so the two can be compared at a glance. Decorative for assistive tech (aria-hidden). */
+const BARS = 72;
+let peaks = null;                 // per word of the open lesson: {bars: BARS values 0..1, from, to: seconds of the audible part}
+const takePeaks = new Map();      // word id -> bars of the last take (this visit only)
+function barsOf(pcm) {
+  const out = new Float32Array(BARS), n = pcm.length / BARS;
+  let top = 0;
+  for (let b = 0; b < BARS; b++) {
+    let s = 0; const a = Math.floor(b * n), e = Math.max(a + 1, Math.floor((b + 1) * n));
+    for (let i = a; i < e && i < pcm.length; i++) s = Math.max(s, Math.abs(pcm[i]));
+    out[b] = s; top = Math.max(top, s);
+  }
+  return out.map((v) => v / (top || 1));
+}
+// [first, last) sample of the audible part. The same rule for the model and the take, or the two halves would not line up:
+// 10 ms frames within 32 dB of the loudest one.
+function audible(pcm, sr) {
+  const F = Math.max(1, Math.round(sr / 100)), e = []; let top = 0;
+  for (let i = 0; i + F <= pcm.length; i += F) { let s = 0; for (let j = i; j < i + F; j++) s += pcm[j] * pcm[j]; e.push(s); top = Math.max(top, s); }
+  let a = 0, b = e.length - 1; const th = top * Math.pow(10, -3.2);
+  while (a < b && e[a] < th) a++;
+  while (b > a && e[b] < th) b--;
+  return [a * F, Math.min(pcm.length, (b + 1) * F)];
+}
+async function loadPeaks(blob, seq) {
+  try {
+    const Off = window.OfflineAudioContext || window.webkitOfflineAudioContext;
+    const sr = 8000, buf = await new Off(1, 1, sr).decodeAudioData(await blob.arrayBuffer());   // 8 kHz: a few MB, enough for a picture
+    if (seq !== openSeq) return;
+    const x = buf.getChannelData(0), r = buf.sampleRate;
+    peaks = words.map((w) => {
+      const p = x.subarray(Math.floor(w.start * r), Math.floor(w.end * r));
+      const [a, b] = audible(p, r);                     // leave out the silence around the word
+      return { bars: barsOf(p.subarray(a, b)), from: w.start + a / r, to: w.start + b / r };
+    });
+  } catch (e) { peaks = null; }   // no picture; everything else works
+  $("#wave").hidden = !peaks;
+  drawWave();
+}
+let waveRaf = 0;
+function drawWave() {
+  const c = $("#wave"), w = words[cur];
+  if (!w || !peaks || !peaks[cur] || c.hidden) return;
+  const dpr = window.devicePixelRatio || 1, W = c.clientWidth, H = c.clientHeight;
+  if (!W) return;
+  if (c.width !== Math.round(W * dpr) || c.height !== Math.round(H * dpr)) { c.width = Math.round(W * dpr); c.height = Math.round(H * dpr); }
+  const g = c.getContext("2d"), cs = getComputedStyle(document.documentElement);
+  const acc = cs.getPropertyValue("--acc").trim(), rest = cs.getPropertyValue("--rest").trim(), you = cs.getPropertyValue("--you").trim();
+  g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, W, H);
+  const on = segActive && !audio.paused;
+  const pk = peaks[cur], done = on ? (audio.currentTime - pk.from) / (pk.to - pk.from) : 1;
+  const mine = takePeaks.get(w.id), step_ = W / BARS, bw = Math.max(2, step_ * 0.56), half = H / 2;
+  const bar = (x, y, h) => { g.beginPath(); if (g.roundRect) g.roundRect(x, y, bw, h, bw / 2); else g.rect(x, y, bw, h); g.fill(); };
+  for (let b = 0; b < BARS; b++) {
+    const x = b * step_ + (step_ - bw) / 2, v = pk.bars[b];
+    g.fillStyle = b / BARS <= done ? acc : rest;
+    if (mine) {
+      const h = Math.max(bw, v * (half - 3)); bar(x, half - 1.5 - h, h);
+      const m = Math.max(bw, mine[b] * (half - 3)); g.fillStyle = you; bar(x, half + 1.5, m);
+    } else { const h = Math.max(bw, v * H); bar(x, (H - h) / 2, h); }
+  }
+  cancelAnimationFrame(waveRaf);
+  if (on) waveRaf = requestAnimationFrame(drawWave);
+}
+audio.addEventListener("play", drawWave);
+audio.addEventListener("pause", drawWave);
+window.addEventListener("resize", drawWave);
+window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", drawWave);
+$("#wave").onclick = () => { if (!recording) { playWord(cur); setPlayState(); } };
+
 /* ---------- media session (lock screen, headset, media keys) ---------- */
 function setPlayState() {
   const on = playing || segActive;
@@ -233,7 +306,7 @@ function render() {
   const w = words[cur];
   if (!w) { $("#cWord").textContent = "没有单词"; return; }
   $("#cWord").textContent = w.word;
-  $("#cPos").textContent = (w.pos || []).join(" · ");
+  $("#cPos").textContent = (w.pos || []).join(", ");
   const ip = $("#cIpa"); ip.textContent = "";
   for (const [k, v] of ipaText(w)) {
     const s = document.createElement("span"); const i = document.createElement("i");
@@ -243,12 +316,13 @@ function render() {
   const a = document.createElement("a");
   a.className = "cdict"; a.target = "_blank"; a.rel = "noopener";
   a.href = DICT_URL + encodeURIComponent(w.word.toLowerCase().replace(/\s+/g, "-"));
-  a.textContent = "查词典 ↗"; a.title = "在剑桥英汉词典中查看";
+  a.textContent = "查词典"; a.title = "在剑桥英汉词典中查看";
   ip.append(a);
   const zh = $("#cZh");
   zh.textContent = w.zh || "";
   zh.classList.toggle("show", revealed.has("card"));
   $("#cEn").textContent = w.en || "";
+  drawWave();
   document.querySelectorAll("#list li").forEach((li, i) => {
     const on = i === cur;
     if (li.classList.contains("cur") !== on) li.classList.toggle("cur", on);
@@ -297,7 +371,7 @@ function renderList() {
 }
 function updateCount() {
   const n = words.filter((w) => store.stars[w.id]).length;
-  $("#count").textContent = `${lesson ? lesson.title : ""} · ${words.length} 词 · 星标 ${n}`;
+  $("#count").textContent = `${lesson ? lesson.title : ""}　${words.length} 词${n ? `，${n} 个星标` : ""}`;
 }
 function toggleStar(i) {
   const w = words[i]; if (!w) return;
@@ -328,7 +402,10 @@ function applySettingsUI() {
   parts.push(opt("#rate"), "间隔 " + opt("#gap"));
   if (S.hideZh) parts.push("隐藏中文");
   if (S.starOnly) parts.push("只练星标");
-  $("#setSum").textContent = parts.join(" · ");
+  $("#setSum").textContent = parts.join("，");
+  $("#theme").value = S.theme;
+  if (S.theme === "auto") delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme = S.theme;
+  drawWave();
 }
 // remember whether the settings are open (folded by default)
 $("#setBox").open = !!store.setOpen;
@@ -339,6 +416,7 @@ $("#repeat").onchange = (e) => { S.repeat = +e.target.value; reps = 0; save(); r
 $("#rate").onchange = (e) => { S.rate = +e.target.value; audio.playbackRate = S.rate; if (segActive) scheduleEnd(); save(); };
 $("#gap").onchange = (e) => { S.gap = +e.target.value; save(); };
 $("#hideZh").onchange = (e) => { S.hideZh = e.target.checked; revealed.clear(); document.querySelectorAll(".zh.show").forEach((z) => z.classList.remove("show")); save(); applySettingsUI(); render(); };
+$("#theme").onchange = (e) => { S.theme = e.target.value; save(); };   // applied by the change listener on #setBox
 $("#starOnly").onchange = (e) => { S.starOnly = e.target.checked; save(); renderList(); render(); };
 $("#cZh").onclick = () => { if (revealed.has("card")) revealed.delete("card"); else revealed.add("card"); render(); };
 $("#play").onclick = toggle;
@@ -421,13 +499,14 @@ async function shadow() {
   mr.ondataavailable = (e) => { if (e.data.size) chunks.push(e.data); };
   const done = new Promise((r) => { mr.onstop = r; });
   mr.start();
-  btn.disabled = false; btn.classList.add("on"); btn.textContent = "⏹ 读完了，点这里结束"; rmsg("请跟读…");
+  btn.disabled = false; btn.classList.add("on"); btn.textContent = "读完了，点这里结束"; rmsg("请跟读…");
   const t = setTimeout(() => { if (mr.state !== "inactive") mr.stop(); }, Math.max(2.5, (w.end - w.start) * 2.5 + 1) * 1000);
   stopRec = () => { clearTimeout(t); if (mr.state !== "inactive") mr.stop(); };
   await done;
-  stopRec = null; btn.disabled = true; btn.classList.remove("on"); btn.textContent = "🎤 跟读本词"; rmsg("分析中…");
+  stopRec = null; btn.disabled = true; btn.classList.remove("on"); btn.textContent = "跟读本词"; rmsg("分析中…");
   try {
     userBuf = await actx.decodeAudioData(await new Blob(chunks, { type: mr.mimeType }).arrayBuffer());
+    const mine = userBuf.getChannelData(0); takePeaks.set(w.id, barsOf(mine.subarray(...audible(mine, userBuf.sampleRate)))); drawWave();
     const r = SHADOW.analyze(refPCM(w), SHADOW.resample(userBuf.getChannelData(0), userBuf.sampleRate));
     if (r) { showResult(w, r); rmsg(""); } else rmsg("没有录到清晰的声音，请靠近麦克风再试一次。");
   } catch (e) {
@@ -470,7 +549,7 @@ function draw(r) {
     arr.forEach((v, i) => { if (v == null) { on = false; return; } if (on) g.lineTo(X(i), Y(v)); else g.moveTo(X(i), Y(v)); on = true; });
     g.stroke(); g.setLineDash([]);
   };
-  line(r.refC, col("--acc"), []); line(r.usrC, col("--ink"), [7, 5]);
+  line(r.refC, col("--acc"), []); line(r.usrC, col("--you"), [7, 5]);
   g.fillStyle = col("--mute"); g.fillText("各部分相似度：绿色接近，红色差别大", 4, H - 34);
   for (let i = 0; i < n; i++) {
     const q = Math.max(0, Math.min(1, (r.cost[i] - 1.5) / 2.5));
