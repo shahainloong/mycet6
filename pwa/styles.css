@@ -48,7 +48,7 @@ main{max-width:1200px;margin:0 auto;padding:24px 24px 40px;display:grid;grid-tem
 .listwrap{background:var(--panel);border-radius:14px}   /* the word itself sits on the page, not in a box */
 
 /* current word */
-.card{padding:20px 0 8px}
+.card{padding:20px 0 8px;text-align:center}
 .cpos{color:var(--mute);font-size:14px;min-height:1.4em}
 .cword{font:600 clamp(44px,6.4vw,80px)/1.08 var(--word);letter-spacing:-.015em;margin:0 0 6px;overflow-wrap:anywhere}
 .cipa{font-family:"Segoe UI","Lucida Sans Unicode","Arial Unicode MS",sans-serif;font-size:18px;min-height:1.5em}
@@ -57,12 +57,12 @@ main{max-width:1200px;margin:0 auto;padding:24px 24px 40px;display:grid;grid-tem
 .cipa i{font-style:normal;color:var(--mute);font-size:13px;margin-right:4px}
 .cipa .cdict{margin-left:14px;font-family:inherit;font-size:13px;font-weight:600;color:var(--acc);white-space:nowrap}
 .cipa .cdict:hover{text-decoration-thickness:2px}
-.czh{display:block;width:100%;margin:20px 0 4px;padding:6px 0;border:0;background:none;font-size:20px;line-height:1.5;text-align:left;min-height:44px;color:var(--ink)}
-.cen{color:var(--mute);font-size:15px;max-width:68ch;min-height:1.4em}
+.czh{display:block;width:100%;margin:20px 0 4px;padding:6px 0;border:0;background:none;font-size:20px;line-height:1.5;text-align:center;min-height:44px;color:var(--ink)}
+.cen{color:var(--mute);font-size:15px;width:fit-content;max-width:min(68ch,100%);margin:0 auto;text-align:left;min-height:1.4em}   /* one line: centred; longer: left-aligned, easier to read */
 body.hide-zh .czh:not(.show){color:transparent;background:var(--soft);border-radius:8px;text-shadow:0 0 12px var(--mute)}
 
 /* transport */
-.ctl{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 20px}
+.ctl{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:14px 28px}
 .transport{display:flex;justify-content:center;align-items:center;gap:14px}
 .round{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--panel);display:grid;place-items:center;padding:0}
 .round svg{width:24px;height:24px;fill:currentColor;stroke:currentColor;stroke-width:1.5;stroke-linejoin:round}

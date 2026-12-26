@@ -306,7 +306,7 @@ function render() {
   const w = words[cur];
   if (!w) { $("#cWord").textContent = "没有单词"; return; }
   $("#cWord").textContent = w.word;
-  $("#cPos").textContent = (w.pos || []).join(", ");
+  $("#cPos").textContent = (w.pos || []).join(" · ");
   const ip = $("#cIpa"); ip.textContent = "";
   for (const [k, v] of ipaText(w)) {
     const s = document.createElement("span"); const i = document.createElement("i");
@@ -402,7 +402,7 @@ function applySettingsUI() {
   parts.push(opt("#rate"), "间隔 " + opt("#gap"));
   if (S.hideZh) parts.push("隐藏中文");
   if (S.starOnly) parts.push("只练星标");
-  $("#setSum").textContent = parts.join("，");
+  $("#setSum").textContent = parts.join(" · ");
   $("#theme").value = S.theme;
   if (S.theme === "auto") delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme = S.theme;
   drawWave();
