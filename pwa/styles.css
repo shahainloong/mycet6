@@ -1,7 +1,7 @@
 /* Two voices, two colours: --acc (teal) is the model reading, --you (orange-red) is the learner. Keep them for that. */
 :root{
-  --bg:#EFF4F4;--panel:#fff;--ink:#0F2A3A;--mute:#4B6272;--line:#D0DCDF;
-  --acc:#0F6B5E;--rest:#B5D3CD;--you:#BC3F12;--on:#fff;--mark:#DDEFEB;--soft:#EEF3F5;--hdr:#0F2A3A;--star:#A86400;
+  --bg:#F4F8F7;--panel:#fff;--ink:#0F2A3A;--mute:#4B6272;--line:#D0DCDF;
+  --acc:#0F6B5E;--rest:#B5D3CD;--you:#BC3F12;--on:#fff;--mark:#D8EAE5;--soft:#E9F1EF;--hdr:#0F2A3A;--star:#A86400;
   /* Matthew Carter's two text faces, drawn for legibility: Sitka on Windows, Charter on Apple devices */
   --word:"Sitka Display","Sitka",Charter,"Bitstream Charter",Cambria,"Noto Serif",serif;
   color-scheme:light;
@@ -43,9 +43,10 @@ button{cursor:pointer}
 /* layout */
 main{max-width:1200px;margin:0 auto;padding:24px 24px 40px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px;align-items:start}
 .col{display:flex;flex-direction:column;gap:16px;position:sticky;top:70px;
-  max-height:calc(100vh - 82px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:var(--line) transparent;padding:4px;margin:-4px}  /* tall with the result panel open */
+  max-height:calc(100vh - 82px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:transparent transparent;padding:4px;margin:-4px}  /* tall with the result panel open */
+.col:hover,.col:focus-within{scrollbar-color:var(--line) transparent}   /* no bar between the columns until it is needed */
 .col>*{flex-shrink:0}  /* scroll the column instead of squeezing its sections */
-.listwrap{background:var(--panel);border-radius:14px}   /* the word itself sits on the page, not in a box */
+/* one surface: the word and the list both sit on the page; only hairlines and the current row's tint mark parts */
 
 /* current word */
 .card{padding:20px 0 8px;text-align:center}
@@ -64,7 +65,7 @@ body.hide-zh .czh:not(.show){color:transparent;background:var(--soft);border-rad
 /* transport */
 .ctl{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:14px 28px}
 .transport{display:flex;justify-content:center;align-items:center;gap:14px}
-.round{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--panel);display:grid;place-items:center;padding:0}
+.round{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:transparent;display:grid;place-items:center;padding:0}
 .round svg{width:24px;height:24px;fill:currentColor;stroke:currentColor;stroke-width:1.5;stroke-linejoin:round}
 .round.primary{width:68px;height:68px;background:var(--acc);border:0;color:var(--on)}
 .round.primary svg{width:30px;height:30px}
@@ -77,7 +78,7 @@ body.hide-zh .czh:not(.show){color:transparent;background:var(--soft);border-rad
 .rbtn.on{background:var(--you);color:var(--on)}
 .rmsg{color:var(--mute);font-size:14px;margin-top:10px;min-height:1.3em}
 .card .rmsg:empty{display:none}
-.res{background:var(--panel);border-radius:14px;padding:18px 20px}
+.res{border-top:1px solid var(--line);padding:18px 0}
 .rword{color:var(--mute);font-size:13px;margin-bottom:8px}
 .rword b{color:var(--ink);font:600 18px var(--word)}
 .top2{display:flex;align-items:center;gap:24px}
@@ -116,13 +117,13 @@ body.hide-zh .czh:not(.show){color:transparent;background:var(--soft);border-rad
 .keys{color:var(--mute);font-size:13px;margin:0 4px}
 
 /* list */
-.listwrap{overflow:hidden}
 .listhead{display:flex;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid var(--line)}
 .badge{font-size:12px;padding:2px 8px;border-radius:999px;background:var(--mark);color:var(--acc);font-weight:600}
 .list{list-style:none;margin:0;padding:0}
 .list li{display:grid;grid-template-columns:36px 44px minmax(0,1fr);align-items:center;border-top:1px solid var(--line);min-height:56px}
 .list li:first-child{border-top:0}
-.list li.cur{background:var(--mark);box-shadow:inset 4px 0 var(--acc)}
+.list li.cur{background:var(--mark);box-shadow:inset 4px 0 var(--acc);border-radius:0 10px 10px 0}
+.list li.cur,.list li.cur+li{border-top-color:transparent}
 .list li.dim{opacity:.45}
 .num{color:var(--mute);font-size:13px;text-align:right;padding-right:4px;font-variant-numeric:tabular-nums}
 .star{width:44px;height:44px;border:0;background:none;font-size:20px;color:var(--mute);padding:0}
@@ -193,7 +194,6 @@ body.hide-zh .zh:not(.show){color:transparent;background:var(--soft);border-radi
 @media (max-width:860px){
   main{grid-template-columns:1fr;padding:12px 12px 120px;gap:12px}
   .col{position:static;max-height:none;overflow:visible}
-  .res{padding:16px 14px}
   .top2{gap:12px}
   .top2 .n{font-size:46px;min-width:64px}
   .top{padding-left:12px;padding-right:12px;gap:8px}
