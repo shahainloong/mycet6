@@ -26,7 +26,7 @@
   const dlg = q("#rp"), txt = q("#rpText"), recBtn = q("#rpRec"), msg = q("#rpMsg");
   const say = (t) => { msg.textContent = t; };
   txt.value = st.text || PRESETS[0];
-  q("#rpRate").value = String(st.rate || 0.9);
+  q("#rpRate").value = String(st.rate || 1);
   const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
   q("#rpAsrRow").hidden = !SR;
   q("#rpAsr").checked = !!SR && st.asr;
@@ -100,7 +100,7 @@
       speechSynthesis.cancel();
       const u = new SpeechSynthesisUtterance(text);
       u.lang = voice ? voice.lang : "en-US"; if (voice) u.voice = voice;
-      u.rate = +q("#rpRate").value || 0.9;
+      u.rate = +q("#rpRate").value || 1;
       u.onend = () => res(my === spoken && dlg.open && !rec && !starting);
       u.onerror = () => res(false);
       speechSynthesis.speak(u);
