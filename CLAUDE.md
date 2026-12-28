@@ -8,7 +8,7 @@
 
 | 路径 | 内容 |
 |---|---|
-| `pwa/` | 单词跟读 PWA：`index.html`、`styles.css`、`app.js`（全部页面逻辑）、`shadow.js`（跟读打分算法）、`recorder.js`（录音练习）、`examples.js`（例句、重音节拍、字母动画）、`scenes.js`（例句动画小场景）、`sw.js`（Service Worker）、`manifest.json`、`icons/` |
+| `pwa/` | 单词跟读 PWA：`index.html`、`styles.css`、`app.js`（全部页面逻辑）、`shadow.js`（跟读打分算法）、`recorder.js`（录音练习）、`examples.js`（例句、重音节拍、字母动画）、`scenes.js`（例句动画的画图工具）、`scenes/lessonNN.js`（每课的动画小场景，打开那一课才加载）、`sw.js`（Service Worker）、`manifest.json`、`icons/` |
 | `pwa/lessons/` | 课程数据：`lessonNN.json` + `lessonNN.mp3`（只含英文朗读），以及 `index.json`（课程清单和 hash）。由流水线生成，不要手改 |
 | `tools/build_lesson.py` | 生成流水线：原录音 → 课程 JSON + 音频 |
 | `tools/validate.py` | 校验课程数据和 PWA，改完任何东西都要跑 |
@@ -122,12 +122,12 @@ PWA 不能用 `file://` 打开（读不到课程数据，也没有离线缓存�
   深色配色在 `styles.css` 里有两份（跟随系统、手动选深色），改颜色时要一起改。外观选择存在 `settings.theme`。
 - **波形**（`app.js` 的 `loadPeaks`/`drawWave`）：整课音频按 8 kHz 解码一次算出每词 72 根柱子；跟读后下半边画用户的录音。
   示范和录音必须用同一个 `audible()` 去掉首尾静音，否则上下两半对不齐。
-- **例句和动画**（目前只有第 15 课）。给一课加例句：
+- **例句和动画**（目前有第 14、15 课）。给一课加例句：
   1. 写 `tools/examples/lessonNN.txt`（照第 15 课的格式）。例句原创，不抄词典；5–14 个词，除目标词外用简单词，日常和书面混合。
      音节里重读的那节前面加 `'`，以剑桥音标为准，脚本会核对。
   2. `python -I tools\build_examples.py NN`，再把 `lessonNN` 加进 `examples.js` 的 `HAVE`（`validate.py` 会检查）。
-  3. 在 `scenes.js` 里画场景：320×150 的 SVG，画例句里的场面；颜色用页面变量，人脸和深色细节用 `SKIN`、`var(--deep)`，深浅色都要看得清；
-     动画写成 `k("s-名字 时长 …")`，关键帧放 `styles.css`，次数有限，停在完整的画面上。场景按单词拼写取，不同课的同一个词共用。
+  3. 在 `scenes/lessonNN.js` 里画场景（`addScenes(关键帧, 画图工具 => ({单词: …}))`，工具在 `scenes.js`；改了也要升版本号）：320×150 的 SVG，画例句里的场面；颜色用页面变量，人脸和深色细节用 `SKIN`、`var(--deep)`，深浅色都要看得清；
+     动画写成 `k("s-名字 时长 …")`，共用的关键帧 `s-…` 在 `styles.css`，本课自己的写在 `addScenes` 的第一个参数里，次数有限，停在完整的画面上。键是小写单词；同一拼写有两个词条时用 id（如 `"14-015"`）。
   - 画完要按几个时间点截图逐个看。变色动画要量字母本身的颜色：`.syl` 上不能加 `color` 过渡，否则会挡住外层的变色（flush 踩过）。
   - 内置浏览器放不出例句朗读，声音要请用户听。
 - 宽屏下播放按钮和跟读按钮在单词卡片里、释义上面（换词时位置不变）；手机上播放条固定在屏幕底部。播放设置默认收起成一行摘要。

@@ -1,7 +1,7 @@
 /* Service worker: offline shell + per-lesson data cache.
  * Bump VERSION whenever index.html, styles.css, app.js, shadow.js, recorder.js, manifest.json or icons change
  * (tools/validate.py fails if they changed but VERSION did not). */
-const VERSION = "v24";
+const VERSION = "v25";
 const SHELL = `shell-${VERSION}`;
 const DATA = "lessons-data";
 const SHELL_FILES = [
@@ -28,7 +28,7 @@ self.addEventListener("fetch", (e) => {
   const url = new URL(req.url);
   if (url.origin !== location.origin) return;
   const path = url.pathname;
-  if (path.endsWith("/lessons/index.json") || path.includes("/examples/")) { e.respondWith(networkFirst(req)); return; }
+  if (path.endsWith("/lessons/index.json") || path.includes("/examples/") || path.includes("/scenes/")) { e.respondWith(networkFirst(req)); return; }
   if (path.includes("/lessons/")) { e.respondWith(lessonData(req, url)); return; }
   e.respondWith(shellFile(req));
 });

@@ -6,17 +6,27 @@
  *  - one example sentence per word: read aloud by the browser's English voice, or taken to 录音练习
  * app.js calls EX.load / EX.word / EX.beat; lessons without a file simply show the plain word. */
 const EX = (() => {
-  const HAVE = ["lesson15"];                       // lessons with examples
+  const HAVE = ["lesson14", "lesson15"];           // lessons with examples (examples/NAME.json and scenes/NAME.js)
+  const V = (document.currentScript.src.match(/\?v=.*/) || [""])[0];   // same version as the page
   const LETTERS = new Set(["float", "wave", "flutter", "giggle", "pop"]);   // motions that move single letters
   const q = (s) => document.querySelector(s);
   let data = null, shown = null, entry = null, seq = 0, reading = false;
   const calm = () => !S.anim || matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+  const drawn = {};
+  function loadScenes(file) {                      // once per lesson; without it the page just has no pictures
+    return drawn[file] = drawn[file] || new Promise((res) => {
+      const s = document.createElement("script"); s.src = `scenes/${file}.js${V}`;
+      s.onload = res; s.onerror = () => { delete drawn[file]; res(); };
+      document.head.append(s);
+    });
+  }
+
   async function load(file) {
     const my = ++seq; data = null; shown = null; hush();
     if (HAVE.includes(file)) {
       try {
-        const r = await fetch(`examples/${file}.json`);
+        const [r] = await Promise.all([fetch(`examples/${file}.json`), loadScenes(file)]);
         if (my !== seq) return;
         if (r.ok) data = await r.json();
       } catch (e) { /* offline and never loaded: the page works without examples */ }
@@ -32,7 +42,7 @@ const EX = (() => {
     if (!e) { shown = null; entry = null; return false; }
     if (shown === w.id) return true;              // render() runs often: keep a running motion
     shown = w.id; entry = e; hush();
-    draw(w.word); sentence(e); act(); scene(w.word);
+    draw(w.word); sentence(e); act(); scene(w);
     return true;
   }
   function draw(text) {
@@ -68,13 +78,14 @@ const EX = (() => {
   }
 
   /* ---------- the scene ---------- */
-  function scene(text) {
-    const box = q("#exScene"), svg = SCENES[text.toLowerCase()];
+  let pictured = null;
+  function scene(w) {
+    pictured = w;
+    const box = q("#exScene"), svg = entry && (SCENES[w.id] || SCENES[w.word.toLowerCase()]);
     box.hidden = !svg || !S.anim;
-    box.dataset.word = text;
     box.innerHTML = box.hidden ? "" : `<svg viewBox="0 0 320 150" aria-hidden="true">${svg}</svg>`;   // our own drawings only
   }
-  q("#exScene").onclick = () => scene(q("#exScene").dataset.word);
+  q("#exScene").onclick = () => { if (pictured) scene(pictured); };
 
   /* ---------- the beat: p = how far the recording is (0..1), null = not playing ---------- */
   function beat(p) {
@@ -131,7 +142,7 @@ const EX = (() => {
   q("#exRec").onclick = () => { if (entry && window.RP) { hush(); RP.open(plain(entry)); } };
   q("#exZh").onclick = () => q("#exZh").classList.toggle("show");
   q("#cWord").addEventListener("click", act);
-  return { load, word, beat, hush, read, scene, urls: () => HAVE.map((f) => `examples/${f}.json`) };
+  return { load, word, beat, hush, read, scene, urls: () => HAVE.flatMap((f) => [`examples/${f}.json`, `scenes/${f}.js${V}`]) };
 })();
 window.EX_ready = true;
 if (lesson) EX.load(lesson.file);     // app.js may have opened the lesson before this file ran

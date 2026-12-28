@@ -1,0 +1,693 @@
+{
+ "14-001": {
+  "syl": [
+   "ex",
+   "ot",
+   "ic"
+  ],
+  "st": 1,
+  "en": "The market sells *exotic* fruit from all over the world.",
+  "zh": "这个市场出售来自世界各地的异国水果。"
+ },
+ "14-002": {
+  "syl": [
+   "ex",
+   "pand"
+  ],
+  "st": 1,
+  "en": "The company plans to *expand* into Europe next year.",
+  "zh": "公司计划明年把业务扩展到欧洲。",
+  "act": "grow"
+ },
+ "14-003": {
+  "syl": [
+   "ex",
+   "pan",
+   "sion"
+  ],
+  "st": 1,
+  "en": "The *expansion* of the airport will take two years.",
+  "zh": "机场扩建需要两年时间。",
+  "act": "grow"
+ },
+ "14-004": {
+  "syl": [
+   "ex",
+   "pec",
+   "tan",
+   "cy"
+  ],
+  "st": 1,
+  "en": "The crowd waited for the singer with great *expectancy*.",
+  "zh": "人群满怀期待地等着歌手出场。"
+ },
+ "14-005": {
+  "syl": [
+   "ex",
+   "pe",
+   "di",
+   "tion"
+  ],
+  "st": 2,
+  "en": "They are planning an *expedition* to the South Pole.",
+  "zh": "他们正在筹划一次南极探险。"
+ },
+ "14-006": {
+  "syl": [
+   "ex",
+   "pel"
+  ],
+  "st": 1,
+  "en": "The school may *expel* students who cheat in exams.",
+  "zh": "学校可能会开除考试作弊的学生。"
+ },
+ "14-007": {
+  "syl": [
+   "ex",
+   "pend"
+  ],
+  "st": 1,
+  "en": "Don't *expend* too much energy on small problems.",
+  "zh": "不要在小问题上耗费太多精力。"
+ },
+ "14-008": {
+  "syl": [
+   "ex",
+   "pen",
+   "di",
+   "ture"
+  ],
+  "st": 1,
+  "en": "We need to cut our *expenditure* on travel.",
+  "zh": "我们需要削减差旅方面的开支。"
+ },
+ "14-009": {
+  "syl": [
+   "ex",
+   "pense"
+  ],
+  "st": 1,
+  "en": "The company will cover the *expense* of your trip.",
+  "zh": "公司会承担你这次出差的费用。"
+ },
+ "14-010": {
+  "syl": [
+   "ex",
+   "pert"
+  ],
+  "st": 0,
+  "en": "Ask an *expert* before you repair the wiring yourself.",
+  "zh": "自己修电线之前，先问问专业人士。"
+ },
+ "14-011": {
+  "syl": [
+   "ex",
+   "per",
+   "tise"
+  ],
+  "st": 2,
+  "en": "We need someone with *expertise* in data security.",
+  "zh": "我们需要一个精通数据安全的人。"
+ },
+ "14-012": {
+  "syl": [
+   "ex",
+   "pire"
+  ],
+  "st": 1,
+  "en": "My passport will *expire* at the end of this month.",
+  "zh": "我的护照这个月底就到期了。"
+ },
+ "14-013": {
+  "syl": [
+   "ex",
+   "plic",
+   "it"
+  ],
+  "st": 1,
+  "en": "She gave us *explicit* instructions for using the machine.",
+  "zh": "她把机器的使用方法给我们讲得清清楚楚。"
+ },
+ "14-014": {
+  "syl": [
+   "ex",
+   "ploit"
+  ],
+  "st": 1,
+  "en": "We should *exploit* wind power more fully.",
+  "zh": "我们应该更充分地利用风能。"
+ },
+ "14-015": {
+  "syl": [
+   "ex",
+   "ploit"
+  ],
+  "st": 0,
+  "en": "Children love stories about the hero's brave *exploits*.",
+  "zh": "孩子们喜欢听那位英雄的英勇事迹。"
+ },
+ "14-016": {
+  "syl": [
+   "ex",
+   "plore"
+  ],
+  "st": 1,
+  "en": "We rented bikes to *explore* the old town.",
+  "zh": "我们租了自行车去逛老城区。"
+ },
+ "14-017": {
+  "syl": [
+   "ex",
+   "pose"
+  ],
+  "st": 1,
+  "en": "Don't *expose* your skin to the sun for too long.",
+  "zh": "不要让皮肤在太阳下晒太久。"
+ },
+ "14-018": {
+  "syl": [
+   "ex",
+   "po",
+   "si",
+   "tion"
+  ],
+  "st": 2,
+  "en": "Thousands of people visited the car *exposition*.",
+  "zh": "成千上万的人参观了这次车展。"
+ },
+ "14-019": {
+  "syl": [
+   "ex",
+   "pres",
+   "sion"
+  ],
+  "st": 1,
+  "en": "I knew from her *expression* that something was wrong.",
+  "zh": "从她的表情我就知道出事了。"
+ },
+ "14-020": {
+  "syl": [
+   "ex",
+   "qui",
+   "site"
+  ],
+  "st": 1,
+  "en": "The box was decorated with *exquisite* gold flowers.",
+  "zh": "盒子上装饰着精美的金色花朵。"
+ },
+ "14-021": {
+  "syl": [
+   "ex",
+   "ten",
+   "sive"
+  ],
+  "st": 1,
+  "en": "The storm caused *extensive* damage along the coast.",
+  "zh": "暴风雨给沿海地区造成了大面积的破坏。"
+ },
+ "14-022": {
+  "syl": [
+   "ex",
+   "tent"
+  ],
+  "st": 1,
+  "en": "We still don't know the full *extent* of the problem.",
+  "zh": "我们还不清楚这个问题到底有多严重。"
+ },
+ "14-023": {
+  "syl": [
+   "ex",
+   "ter",
+   "nal"
+  ],
+  "st": 1,
+  "en": "The *external* walls of the house need painting.",
+  "zh": "这座房子的外墙需要粉刷了。"
+ },
+ "14-024": {
+  "syl": [
+   "ex",
+   "tinct"
+  ],
+  "st": 1,
+  "en": "Dinosaurs have been *extinct* for millions of years.",
+  "zh": "恐龙已经灭绝几千万年了。",
+  "act": "gloom"
+ },
+ "14-025": {
+  "syl": [
+   "ex",
+   "tin",
+   "guish"
+  ],
+  "st": 1,
+  "en": "It took ten hours to *extinguish* the fire.",
+  "zh": "花了十个小时才把火扑灭。"
+ },
+ "14-026": {
+  "syl": [
+   "ex",
+   "tract"
+  ],
+  "st": 1,
+  "en": "The dentist had to *extract* one of my teeth.",
+  "zh": "牙医不得不拔掉我的一颗牙。"
+ },
+ "14-027": {
+  "syl": [
+   "ex",
+   "tract"
+  ],
+  "st": 0,
+  "en": "Add a little vanilla *extract* to the cake mix.",
+  "zh": "往蛋糕糊里加一点香草精。"
+ },
+ "14-028": {
+  "syl": [
+   "ex",
+   "traor",
+   "di",
+   "na",
+   "ry"
+  ],
+  "st": 1,
+  "en": "It was *extraordinary* to see snow in the desert.",
+  "zh": "在沙漠里看到下雪，真是不可思议。"
+ },
+ "14-029": {
+  "syl": [
+   "ex",
+   "trav",
+   "a",
+   "gant"
+  ],
+  "st": 1,
+  "en": "Spending a month's salary on shoes is *extravagant*.",
+  "zh": "花一个月工资买鞋太奢侈了。"
+ },
+ "14-030": {
+  "syl": [
+   "ex",
+   "treme"
+  ],
+  "st": 1,
+  "en": "Few plants can survive the *extreme* heat of the desert.",
+  "zh": "很少有植物能在沙漠的极端高温下存活。"
+ },
+ "14-031": {
+  "syl": [
+   "fab",
+   "ric"
+  ],
+  "st": 0,
+  "en": "This *fabric* feels soft and is easy to wash.",
+  "zh": "这种布料手感柔软，也容易清洗。",
+  "act": "wave"
+ },
+ "14-032": {
+  "syl": [
+   "fab",
+   "ri",
+   "cate"
+  ],
+  "st": 0,
+  "en": "He admitted that he had *fabricated* the whole story.",
+  "zh": "他承认整件事都是他编造的。"
+ },
+ "14-033": {
+  "syl": [
+   "fac",
+   "et"
+  ],
+  "st": 0,
+  "en": "Cost is only one *facet* of the problem.",
+  "zh": "成本只是这个问题的一个方面。"
+ },
+ "14-034": {
+  "syl": [
+   "fa",
+   "cil",
+   "i",
+   "tate"
+  ],
+  "st": 1,
+  "en": "The new app will *facilitate* communication between teams.",
+  "zh": "这款新应用会让团队之间的沟通更方便。"
+ },
+ "14-035": {
+  "syl": [
+   "fac",
+   "tor"
+  ],
+  "st": 0,
+  "en": "Price was the key *factor* in our decision.",
+  "zh": "价格是我们做决定的关键因素。"
+ },
+ "14-036": {
+  "syl": [
+   "fac",
+   "ul",
+   "ty"
+  ],
+  "st": 0,
+  "en": "The whole *faculty* came to the graduation ceremony.",
+  "zh": "全体教师都参加了毕业典礼。"
+ },
+ "14-037": {
+  "syl": [
+   "faith"
+  ],
+  "st": 0,
+  "en": "I have complete *faith* in my partner.",
+  "zh": "我完全信任我的搭档。"
+ },
+ "14-038": {
+  "syl": [
+   "fake"
+  ],
+  "st": 0,
+  "en": "The expensive watch turned out to be a *fake*.",
+  "zh": "那块昂贵的手表原来是假货。",
+  "act": "shake"
+ },
+ "14-039": {
+  "syl": [
+   "false",
+   "hood"
+  ],
+  "st": 0,
+  "en": "The article was full of *falsehoods*.",
+  "zh": "那篇文章满篇都是谎言。"
+ },
+ "14-040": {
+  "syl": [
+   "fam",
+   "ine"
+  ],
+  "st": 0,
+  "en": "Years without rain led to a terrible *famine*.",
+  "zh": "连年无雨导致了一场可怕的饥荒。"
+ },
+ "14-041": {
+  "syl": [
+   "fan",
+   "tas",
+   "tic"
+  ],
+  "st": 1,
+  "en": "We had a *fantastic* view from the top of the tower.",
+  "zh": "我们从塔顶看到了极美的景色。"
+ },
+ "14-042": {
+  "syl": [
+   "fan",
+   "ta",
+   "sy"
+  ],
+  "st": 0,
+  "en": "He lives in a *fantasy* world of dragons and castles.",
+  "zh": "他活在一个有龙和城堡的幻想世界里。"
+ },
+ "14-043": {
+  "syl": [
+   "fas",
+   "ci",
+   "nate"
+  ],
+  "st": 0,
+  "en": "Trains have always *fascinated* my little son.",
+  "zh": "火车一直让我的小儿子着迷。"
+ },
+ "14-044": {
+  "syl": [
+   "fa",
+   "tal"
+  ],
+  "st": 0,
+  "en": "A fall from this height could be *fatal*.",
+  "zh": "从这个高度掉下去可能会丧命。"
+ },
+ "14-045": {
+  "syl": [
+   "fa",
+   "tigue"
+  ],
+  "st": 1,
+  "en": "Working late every night leads to *fatigue*.",
+  "zh": "每天晚上加班会让人疲惫不堪。",
+  "act": "gloom"
+ },
+ "14-046": {
+  "syl": [
+   "fea",
+   "si",
+   "ble"
+  ],
+  "st": 0,
+  "en": "Is it *feasible* to finish the work by Friday?",
+  "zh": "星期五之前完成这项工作可行吗？"
+ },
+ "14-047": {
+  "syl": [
+   "feast"
+  ],
+  "st": 0,
+  "en": "Grandma cooked a *feast* for the whole family.",
+  "zh": "奶奶为全家人做了一桌大餐。"
+ },
+ "14-048": {
+  "syl": [
+   "fea",
+   "ture"
+  ],
+  "st": 0,
+  "en": "The best *feature* of this phone is the camera.",
+  "zh": "这款手机最大的亮点是相机。"
+ },
+ "14-049": {
+  "syl": [
+   "fed",
+   "er",
+   "al"
+  ],
+  "st": 0,
+  "en": "The *federal* government plans to raise taxes again.",
+  "zh": "联邦政府计划再次加税。"
+ },
+ "14-050": {
+  "syl": [
+   "fed",
+   "er",
+   "a",
+   "tion"
+  ],
+  "st": 2,
+  "en": "Eight small states joined together to form a *federation*.",
+  "zh": "八个小邦联合起来，组成了一个联邦。"
+ },
+ "14-051": {
+  "syl": [
+   "fee",
+   "ble"
+  ],
+  "st": 0,
+  "en": "The lamp gave only a *feeble* light.",
+  "zh": "那盏灯只发出微弱的光。",
+  "act": "gloom"
+ },
+ "14-052": {
+  "syl": [
+   "fel",
+   "low",
+   "ship"
+  ],
+  "st": 0,
+  "en": "She won a *fellowship* to do research at Oxford.",
+  "zh": "她获得了去牛津做研究的奖学金。"
+ },
+ "14-053": {
+  "syl": [
+   "fem",
+   "i",
+   "nine"
+  ],
+  "st": 0,
+  "en": "The room was decorated in a soft, *feminine* style.",
+  "zh": "房间的装饰风格柔和而女性化。"
+ },
+ "14-054": {
+  "syl": [
+   "fem",
+   "i",
+   "nin",
+   "i",
+   "ty"
+  ],
+  "st": 2,
+  "en": "Her designs mix strength with *femininity*.",
+  "zh": "她的设计把力量感和女性气质融合在一起。"
+ },
+ "14-055": {
+  "syl": [
+   "fer",
+   "ry"
+  ],
+  "st": 0,
+  "en": "Take the *ferry* across the harbor at sunset.",
+  "zh": "日落时分，坐渡轮穿过海港吧。"
+ },
+ "14-056": {
+  "syl": [
+   "fer",
+   "ti",
+   "liz",
+   "er"
+  ],
+  "st": 0,
+  "en": "A little *fertilizer* will help the plants grow.",
+  "zh": "施一点肥能帮助植物生长。"
+ },
+ "14-057": {
+  "syl": [
+   "fic",
+   "tion"
+  ],
+  "st": 0,
+  "en": "I prefer science *fiction* to history books.",
+  "zh": "比起历史书，我更喜欢科幻小说。"
+ },
+ "14-058": {
+  "syl": [
+   "fig",
+   "ure"
+  ],
+  "st": 0,
+  "en": "A tall *figure* was standing in the doorway.",
+  "zh": "门口站着一个高大的人影。"
+ },
+ "14-059": {
+  "syl": [
+   "fi",
+   "nance"
+  ],
+  "st": 0,
+  "en": "The bank agreed to *finance* our new shop.",
+  "zh": "银行同意为我们的新店提供资金。"
+ },
+ "14-060": {
+  "syl": [
+   "fi",
+   "nan",
+   "cial"
+  ],
+  "st": 1,
+  "en": "The family is having serious *financial* problems.",
+  "zh": "这家人正面临严重的经济困难。"
+ },
+ "14-061": {
+  "syl": [
+   "fi",
+   "nite"
+  ],
+  "st": 0,
+  "en": "The world's supply of oil is *finite*.",
+  "zh": "全世界的石油储量是有限的。"
+ },
+ "14-062": {
+  "syl": [
+   "fit",
+   "ting"
+  ],
+  "st": 0,
+  "en": "A song was a *fitting* end to the party.",
+  "zh": "用一首歌来结束聚会再合适不过了。"
+ },
+ "14-063": {
+  "syl": [
+   "fix",
+   "ture"
+  ],
+  "st": 0,
+  "en": "The old bathroom *fixtures* need to be replaced.",
+  "zh": "浴室里的旧设备需要更换了。"
+ },
+ "14-064": {
+  "syl": [
+   "flank"
+  ],
+  "st": 0,
+  "en": "Two guards *flanked* the singer as she left.",
+  "zh": "歌手离开时，两名保镖护在她两侧。"
+ },
+ "14-065": {
+  "syl": [
+   "flap"
+  ],
+  "st": 0,
+  "en": "The bird *flapped* its wings and flew away.",
+  "zh": "那只鸟拍了拍翅膀，飞走了。",
+  "act": "flutter"
+ },
+ "14-066": {
+  "syl": [
+   "flare"
+  ],
+  "st": 0,
+  "en": "The match *flared* brightly in the dark.",
+  "zh": "火柴在黑暗中猛地亮了起来。",
+  "act": "glow"
+ },
+ "14-067": {
+  "syl": [
+   "flask"
+  ],
+  "st": 0,
+  "en": "She carries a *flask* of hot tea in winter.",
+  "zh": "冬天她总是随身带一壶热茶。"
+ },
+ "14-068": {
+  "syl": [
+   "flat"
+  ],
+  "st": 0,
+  "en": "We had to stop because of a *flat* tire.",
+  "zh": "因为轮胎没气了，我们只好停车。"
+ },
+ "14-069": {
+  "syl": [
+   "flat",
+   "ter"
+  ],
+  "st": 0,
+  "en": "Don't try to *flatter* me just to get a day off.",
+  "zh": "别为了请一天假就来拍我马屁。"
+ },
+ "14-070": {
+  "syl": [
+   "flaw"
+  ],
+  "st": 0,
+  "en": "There is a small *flaw* in this vase.",
+  "zh": "这个花瓶上有一处小瑕疵。"
+ },
+ "14-071": {
+  "syl": [
+   "flex",
+   "i",
+   "ble"
+  ],
+  "st": 0,
+  "en": "Yoga keeps your body strong and *flexible*.",
+  "zh": "瑜伽能让身体保持强健又柔韧。",
+  "act": "wave"
+ },
+ "14-072": {
+  "syl": [
+   "fling"
+  ],
+  "st": 0,
+  "en": "Don't just *fling* your coat on the sofa!",
+  "zh": "别把外套随手往沙发上一扔！",
+  "act": "glide"
+ }
+}
