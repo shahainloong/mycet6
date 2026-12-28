@@ -1,0 +1,97 @@
+# 例句：序号 | 音节（' 在重读音节前） | 动画（可空） | 例句（*…* 是目标词） | 翻译
+# 由 tools/build_examples.py 生成 pwa/examples/lessonNN.json。例句为原创，不抄词典。
+001 | 'el-e-vate | float | The stage was *elevated* so that everyone could see. | 舞台升高了，好让每个人都能看见。
+002 | e-'lic-it |  | Her question *elicited* no answer from the class. | 她的提问没有引出全班任何人的回答。
+003 | 'el-i-gi-ble |  | You must be eighteen to be *eligible* to vote. | 年满十八岁才有资格投票。
+004 | e-'lim-i-nate |  | Our team was *eliminated* in the first round. | 我们队在第一轮就被淘汰了。
+005 | e-'lite |  | Only a few *elite* climbers have reached this peak. | 只有少数顶尖登山者登上过这座山峰。
+006 | 'el-o-quent |  | Her *eloquent* speech moved everyone in the hall. | 她动人的演讲打动了大厅里的每一个人。
+007 | em-'bark |  | Passengers may *embark* on the ship at noon. | 乘客中午可以登船。
+008 | em-'bar-rass | flush | It *embarrassed* him to forget her name. | 忘了她的名字，让他很尴尬。
+009 | em-'bed |  | A tiny chip is *embedded* in the card. | 卡片里嵌着一枚很小的芯片。
+010 | em-'bod-y |  | The statue *embodies* the spirit of freedom. | 这座雕像体现了自由的精神。
+011 | e-'merge |  | The sun *emerged* from behind the clouds. | 太阳从云层后面露了出来。
+012 | e-'mer-gen-cy | shake | Call this number in an *emergency*. | 遇到紧急情况请拨打这个号码。
+013 | e-'mo-tion |  | He finds it hard to show his *emotions*. | 他觉得很难表露自己的感情。
+014 | 'em-pha-sis |  | The school puts great *emphasis* on reading. | 这所学校非常重视阅读。
+015 | 'em-pha-size | grow | She *emphasized* the key words in red. | 她用红色突出了关键词。
+016 | em-'pir-i-cal |  | There is no *empirical* evidence for this claim. | 这种说法没有实验证据支持。
+017 | em-'ploy-ment |  | The new factory will provide *employment* for many people. | 新工厂将为许多人提供就业机会。
+018 | en-'clo-sure |  | The zoo built a larger *enclosure* for the panda. | 动物园为大熊猫建了一个更大的围场。
+019 | en-'coun-ter |  | I *encountered* an old friend at the station. | 我在车站偶遇了一位老朋友。
+020 | en-'cour-age |  | My parents always *encouraged* me to try new things. | 父母总是鼓励我尝试新事物。
+021 | en-'deav-or |  | They *endeavored* to finish the bridge before winter. | 他们努力要在冬天到来之前把桥建好。
+022 | en-'dow |  | A local businessman *endowed* the new children's hospital. | 当地一位商人出资捐助了新的儿童医院。
+023 | en-'dur-ance |  | Long-distance running requires great *endurance*. | 长跑需要很强的耐力。
+024 | en-'dure |  | This tree has *endured* a hundred cold winters. | 这棵树熬过了一百个寒冬。
+025 | en-er-'get-ic | shake | My grandmother is still *energetic* at eighty. | 我奶奶八十岁了，依然精力充沛。
+026 | en-'force |  | The police strictly *enforce* the speed limit here. | 警察在这里严格执行限速规定。
+027 | en-'gage |  | A good teacher knows how to *engage* the class. | 好老师懂得怎样吸引全班同学。
+028 | en-'gage-ment |  | They announced their *engagement* at dinner last night. | 昨晚吃饭时，他们宣布了订婚的消息。
+029 | 'en-gine | shake | The *engine* makes a strange noise when it starts. | 发动机启动时会发出奇怪的声音。
+030 | en-'hance |  | A little salt will *enhance* the flavor of the soup. | 加一点盐能让汤的味道更好。
+031 | en-'light-en | glow | Could you *enlighten* me on how this works? | 你能给我讲讲这是怎么运作的吗？
+032 | en-'light-en-ment | glow | He spent years in the mountains seeking *enlightenment*. | 他在山中多年，寻求觉悟。
+033 | e-'nor-mous | grow | An *enormous* whale swam under our small boat. | 一头巨大的鲸鱼从我们的小船下面游过。
+034 | en-'rich |  | Reading *enriches* your mind and your vocabulary. | 阅读能充实你的头脑，丰富你的词汇。
+035 | en-'roll |  | She *enrolled* in an evening cooking class. | 她报名参加了一个晚间烹饪班。
+036 | en-'sue |  | The lights went out, and chaos *ensued*. | 灯灭了，随后一片混乱。
+037 | en-'tail |  | The job *entails* a lot of travel. | 这份工作需要经常出差。
+038 | en-ter-'tain-ment |  | A magician provided the *entertainment* at the party. | 聚会上有一位魔术师表演助兴。
+039 | en-'thu-si-asm |  | The children sang with great *enthusiasm*. | 孩子们满怀热情地唱着歌。
+040 | en-thu-si-'as-tic |  | *Enthusiastic* fans waited all night for tickets. | 热情的粉丝为了买票等了一整夜。
+041 | en-'ti-tle |  | This ticket *entitles* you to a free drink. | 凭这张票你可以免费领一杯饮料。
+042 | 'en-ti-ty |  | The two departments are now separate *entities*. | 这两个部门现在是各自独立的实体。
+043 | en-tre-pre-'neur |  | The young *entrepreneur* started her business in a garage. | 这位年轻的创业者是在车库里起家的。
+044 | en-'vi-ron-ment |  | Plastic waste is harmful to the *environment*. | 塑料垃圾对环境有害。
+045 | en-'vis-age |  | The architect *envisages* a city full of gardens. | 那位建筑师设想着一座处处是花园的城市。
+046 | 'ep-och |  | The invention of the computer opened a new *epoch*. | 计算机的发明开启了一个新时代。
+047 | e-'qual-i-ty |  | The new law promotes *equality* between men and women. | 新法律促进男女平等。
+048 | e-'qua-tor |  | Countries near the *equator* are hot all year round. | 赤道附近的国家全年都很热。
+049 | e-'quip |  | Every room is *equipped* with a smoke alarm. | 每个房间都装有烟雾报警器。
+050 | e-'quiv-a-lent |  | One kilometer is *equivalent* to a thousand meters. | 一公里等于一千米。
+051 | e-'rect |  | Workers *erected* a statue in the main square. | 工人们在中心广场竖起了一座雕像。
+052 | e-'ro-sion |  | Trees help prevent soil *erosion* on the hills. | 树木有助于防止山坡水土流失。
+053 | er-'ro-ne-ous |  | The report was based on *erroneous* data. | 这份报告依据的是错误的数据。
+054 | e-'rupt | shake | The volcano *erupted* without any warning. | 火山毫无预兆地喷发了。
+055 | es-'cort |  | The officer *escorted* the old lady to her car. | 警官护送那位老太太上了车。
+056 | 'es-sence |  | The *essence* of good design is simplicity. | 好设计的精髓在于简洁。
+057 | es-'sen-tial |  | Water is *essential* for all living things. | 水对一切生物都必不可少。
+058 | es-'tab-lish |  | The university was *established* over a century ago. | 这所大学创办于一百多年前。
+059 | es-'tate |  | The family owns a large *estate* in the country. | 这家人在乡下拥有一座大庄园。
+060 | es-'thet-ic |  | The bridge has both practical and *esthetic* value. | 这座桥既有实用价值，又有审美价值。
+061 | 'es-ti-mate |  | We *estimate* that the repairs will take a week. | 我们估计维修需要一周时间。
+062 | 'es-ti-mate |  | The builder gave us a rough *estimate* of the cost. | 建筑商给了我们一个大概的费用估价。
+063 | e-'ter-nal |  | They promised each other *eternal* love. | 他们向彼此许下永恒的爱。
+064 | 'eth-nic |  | The city is home to many *ethnic* groups. | 这座城市居住着许多民族的人。
+065 | e-'val-u-ate |  | Teachers *evaluate* each student's progress twice a year. | 老师每年两次评估每个学生的进步。
+066 | 'ev-i-dence |  | The police found no *evidence* at the scene. | 警方在现场没有找到证据。
+067 | 'ev-i-dent |  | It was *evident* that he had eaten the cake. | 很明显，蛋糕是他吃掉的。
+068 | 'e-vil | gloom | The hero finally defeated the *evil* king. | 英雄终于打败了邪恶的国王。
+069 | e-'voke |  | The old song *evoked* memories of my childhood. | 这首老歌唤起了我对童年的回忆。
+070 | ev-o-'lu-tion |  | The museum shows the *evolution* of the telephone. | 博物馆展示了电话的演变过程。
+071 | ex-'ag-ger-ate | grow | He always *exaggerates* the size of the fish he caught. | 他总是夸大自己钓到的鱼有多大。
+072 | ex-ag-ger-'a-tion | grow | It's no *exaggeration* to say this bag weighs a ton. | 说这个包有一吨重，一点也不夸张。
+073 | ex-'ceed |  | Do not *exceed* the speed limit near the school. | 在学校附近不要超速。
+074 | ex-'ceed-ing-ly |  | The final exam was *exceedingly* difficult. | 期末考试难得不得了。
+075 | ex-'cep-tion |  | Everyone wore black, with one *exception*. | 所有人都穿黑色，只有一个人例外。
+076 | ex-'cep-tion-al | shine | She has an *exceptional* talent for music. | 她有非凡的音乐天赋。
+077 | ex-'cess |  | He often drinks coffee to *excess*. | 他经常喝咖啡喝过量。
+078 | 'ex-cess |  | There is an extra charge for *excess* baggage. | 行李超重要额外收费。
+079 | ex-'ces-sive |  | *Excessive* noise from upstairs kept me awake. | 楼上噪音太大，吵得我睡不着。
+080 | ex-'change |  | We *exchanged* gifts on New Year's Eve. | 我们在除夕夜交换了礼物。
+081 | ex-'claim |  | "What a beautiful view!" she *exclaimed*. | “景色真美啊！”她惊叹道。
+082 | ex-'clude |  | The price *excludes* the cost of shipping. | 这个价格不包括运费。
+083 | ex-'clu-sive |  | Hotel guests have *exclusive* use of the pool. | 泳池只供酒店客人使用。
+084 | ex-'cur-sion |  | We went on a school *excursion* to the lake. | 我们参加了学校组织的湖边郊游。
+085 | 'ex-e-cute |  | The plan was carefully *executed* step by step. | 计划一步一步地得到了认真执行。
+086 | ex-e-'cu-tion |  | The idea was good, but the *execution* was poor. | 想法很好，但执行得很差。
+087 | ex-'ec-u-tive |  | The company hired a new chief *executive*. | 公司聘请了一位新的首席执行官。
+088 | ex-'em-pla-ry |  | He won an award for his *exemplary* service. | 他因堪称楷模的服务获了奖。
+089 | ex-'em-pli-fy |  | This building *exemplifies* modern architecture. | 这栋楼是现代建筑的典范。
+090 | ex-'empt |  | Children under six are *exempt* from the entrance fee. | 六岁以下儿童免收门票。
+091 | ex-'ert |  | She *exerted* all her strength to open the door. | 她用尽全身力气才把门推开。
+092 | ex-'haust | gloom | The long climb completely *exhausted* the hikers. | 漫长的攀登让徒步者筋疲力尽。
+093 | ex-'hib-it |  | The museum will *exhibit* his early paintings. | 博物馆将展出他的早期画作。
+094 | 'ex-ile |  | The poet spent ten years in *exile*. | 那位诗人流亡了十年。
+095 | ex-'is-tence |  | Scientists debate the *existence* of life on other planets. | 科学家们争论其他星球上是否存在生命。

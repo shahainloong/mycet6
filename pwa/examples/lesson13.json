@@ -1,0 +1,959 @@
+{
+ "13-001": {
+  "syl": [
+   "el",
+   "e",
+   "vate"
+  ],
+  "st": 0,
+  "en": "The stage was *elevated* so that everyone could see.",
+  "zh": "舞台升高了，好让每个人都能看见。",
+  "act": "float"
+ },
+ "13-002": {
+  "syl": [
+   "e",
+   "lic",
+   "it"
+  ],
+  "st": 1,
+  "en": "Her question *elicited* no answer from the class.",
+  "zh": "她的提问没有引出全班任何人的回答。"
+ },
+ "13-003": {
+  "syl": [
+   "el",
+   "i",
+   "gi",
+   "ble"
+  ],
+  "st": 0,
+  "en": "You must be eighteen to be *eligible* to vote.",
+  "zh": "年满十八岁才有资格投票。"
+ },
+ "13-004": {
+  "syl": [
+   "e",
+   "lim",
+   "i",
+   "nate"
+  ],
+  "st": 1,
+  "en": "Our team was *eliminated* in the first round.",
+  "zh": "我们队在第一轮就被淘汰了。"
+ },
+ "13-005": {
+  "syl": [
+   "e",
+   "lite"
+  ],
+  "st": 1,
+  "en": "Only a few *elite* climbers have reached this peak.",
+  "zh": "只有少数顶尖登山者登上过这座山峰。"
+ },
+ "13-006": {
+  "syl": [
+   "el",
+   "o",
+   "quent"
+  ],
+  "st": 0,
+  "en": "Her *eloquent* speech moved everyone in the hall.",
+  "zh": "她动人的演讲打动了大厅里的每一个人。"
+ },
+ "13-007": {
+  "syl": [
+   "em",
+   "bark"
+  ],
+  "st": 1,
+  "en": "Passengers may *embark* on the ship at noon.",
+  "zh": "乘客中午可以登船。"
+ },
+ "13-008": {
+  "syl": [
+   "em",
+   "bar",
+   "rass"
+  ],
+  "st": 1,
+  "en": "It *embarrassed* him to forget her name.",
+  "zh": "忘了她的名字，让他很尴尬。",
+  "act": "flush"
+ },
+ "13-009": {
+  "syl": [
+   "em",
+   "bed"
+  ],
+  "st": 1,
+  "en": "A tiny chip is *embedded* in the card.",
+  "zh": "卡片里嵌着一枚很小的芯片。"
+ },
+ "13-010": {
+  "syl": [
+   "em",
+   "bod",
+   "y"
+  ],
+  "st": 1,
+  "en": "The statue *embodies* the spirit of freedom.",
+  "zh": "这座雕像体现了自由的精神。"
+ },
+ "13-011": {
+  "syl": [
+   "e",
+   "merge"
+  ],
+  "st": 1,
+  "en": "The sun *emerged* from behind the clouds.",
+  "zh": "太阳从云层后面露了出来。"
+ },
+ "13-012": {
+  "syl": [
+   "e",
+   "mer",
+   "gen",
+   "cy"
+  ],
+  "st": 1,
+  "en": "Call this number in an *emergency*.",
+  "zh": "遇到紧急情况请拨打这个号码。",
+  "act": "shake"
+ },
+ "13-013": {
+  "syl": [
+   "e",
+   "mo",
+   "tion"
+  ],
+  "st": 1,
+  "en": "He finds it hard to show his *emotions*.",
+  "zh": "他觉得很难表露自己的感情。"
+ },
+ "13-014": {
+  "syl": [
+   "em",
+   "pha",
+   "sis"
+  ],
+  "st": 0,
+  "en": "The school puts great *emphasis* on reading.",
+  "zh": "这所学校非常重视阅读。"
+ },
+ "13-015": {
+  "syl": [
+   "em",
+   "pha",
+   "size"
+  ],
+  "st": 0,
+  "en": "She *emphasized* the key words in red.",
+  "zh": "她用红色突出了关键词。",
+  "act": "grow"
+ },
+ "13-016": {
+  "syl": [
+   "em",
+   "pir",
+   "i",
+   "cal"
+  ],
+  "st": 1,
+  "en": "There is no *empirical* evidence for this claim.",
+  "zh": "这种说法没有实验证据支持。"
+ },
+ "13-017": {
+  "syl": [
+   "em",
+   "ploy",
+   "ment"
+  ],
+  "st": 1,
+  "en": "The new factory will provide *employment* for many people.",
+  "zh": "新工厂将为许多人提供就业机会。"
+ },
+ "13-018": {
+  "syl": [
+   "en",
+   "clo",
+   "sure"
+  ],
+  "st": 1,
+  "en": "The zoo built a larger *enclosure* for the panda.",
+  "zh": "动物园为大熊猫建了一个更大的围场。"
+ },
+ "13-019": {
+  "syl": [
+   "en",
+   "coun",
+   "ter"
+  ],
+  "st": 1,
+  "en": "I *encountered* an old friend at the station.",
+  "zh": "我在车站偶遇了一位老朋友。"
+ },
+ "13-020": {
+  "syl": [
+   "en",
+   "cour",
+   "age"
+  ],
+  "st": 1,
+  "en": "My parents always *encouraged* me to try new things.",
+  "zh": "父母总是鼓励我尝试新事物。"
+ },
+ "13-021": {
+  "syl": [
+   "en",
+   "deav",
+   "or"
+  ],
+  "st": 1,
+  "en": "They *endeavored* to finish the bridge before winter.",
+  "zh": "他们努力要在冬天到来之前把桥建好。"
+ },
+ "13-022": {
+  "syl": [
+   "en",
+   "dow"
+  ],
+  "st": 1,
+  "en": "A local businessman *endowed* the new children's hospital.",
+  "zh": "当地一位商人出资捐助了新的儿童医院。"
+ },
+ "13-023": {
+  "syl": [
+   "en",
+   "dur",
+   "ance"
+  ],
+  "st": 1,
+  "en": "Long-distance running requires great *endurance*.",
+  "zh": "长跑需要很强的耐力。"
+ },
+ "13-024": {
+  "syl": [
+   "en",
+   "dure"
+  ],
+  "st": 1,
+  "en": "This tree has *endured* a hundred cold winters.",
+  "zh": "这棵树熬过了一百个寒冬。"
+ },
+ "13-025": {
+  "syl": [
+   "en",
+   "er",
+   "get",
+   "ic"
+  ],
+  "st": 2,
+  "en": "My grandmother is still *energetic* at eighty.",
+  "zh": "我奶奶八十岁了，依然精力充沛。",
+  "act": "shake"
+ },
+ "13-026": {
+  "syl": [
+   "en",
+   "force"
+  ],
+  "st": 1,
+  "en": "The police strictly *enforce* the speed limit here.",
+  "zh": "警察在这里严格执行限速规定。"
+ },
+ "13-027": {
+  "syl": [
+   "en",
+   "gage"
+  ],
+  "st": 1,
+  "en": "A good teacher knows how to *engage* the class.",
+  "zh": "好老师懂得怎样吸引全班同学。"
+ },
+ "13-028": {
+  "syl": [
+   "en",
+   "gage",
+   "ment"
+  ],
+  "st": 1,
+  "en": "They announced their *engagement* at dinner last night.",
+  "zh": "昨晚吃饭时，他们宣布了订婚的消息。"
+ },
+ "13-029": {
+  "syl": [
+   "en",
+   "gine"
+  ],
+  "st": 0,
+  "en": "The *engine* makes a strange noise when it starts.",
+  "zh": "发动机启动时会发出奇怪的声音。",
+  "act": "shake"
+ },
+ "13-030": {
+  "syl": [
+   "en",
+   "hance"
+  ],
+  "st": 1,
+  "en": "A little salt will *enhance* the flavor of the soup.",
+  "zh": "加一点盐能让汤的味道更好。"
+ },
+ "13-031": {
+  "syl": [
+   "en",
+   "light",
+   "en"
+  ],
+  "st": 1,
+  "en": "Could you *enlighten* me on how this works?",
+  "zh": "你能给我讲讲这是怎么运作的吗？",
+  "act": "glow"
+ },
+ "13-032": {
+  "syl": [
+   "en",
+   "light",
+   "en",
+   "ment"
+  ],
+  "st": 1,
+  "en": "He spent years in the mountains seeking *enlightenment*.",
+  "zh": "他在山中多年，寻求觉悟。",
+  "act": "glow"
+ },
+ "13-033": {
+  "syl": [
+   "e",
+   "nor",
+   "mous"
+  ],
+  "st": 1,
+  "en": "An *enormous* whale swam under our small boat.",
+  "zh": "一头巨大的鲸鱼从我们的小船下面游过。",
+  "act": "grow"
+ },
+ "13-034": {
+  "syl": [
+   "en",
+   "rich"
+  ],
+  "st": 1,
+  "en": "Reading *enriches* your mind and your vocabulary.",
+  "zh": "阅读能充实你的头脑，丰富你的词汇。"
+ },
+ "13-035": {
+  "syl": [
+   "en",
+   "roll"
+  ],
+  "st": 1,
+  "en": "She *enrolled* in an evening cooking class.",
+  "zh": "她报名参加了一个晚间烹饪班。"
+ },
+ "13-036": {
+  "syl": [
+   "en",
+   "sue"
+  ],
+  "st": 1,
+  "en": "The lights went out, and chaos *ensued*.",
+  "zh": "灯灭了，随后一片混乱。"
+ },
+ "13-037": {
+  "syl": [
+   "en",
+   "tail"
+  ],
+  "st": 1,
+  "en": "The job *entails* a lot of travel.",
+  "zh": "这份工作需要经常出差。"
+ },
+ "13-038": {
+  "syl": [
+   "en",
+   "ter",
+   "tain",
+   "ment"
+  ],
+  "st": 2,
+  "en": "A magician provided the *entertainment* at the party.",
+  "zh": "聚会上有一位魔术师表演助兴。"
+ },
+ "13-039": {
+  "syl": [
+   "en",
+   "thu",
+   "si",
+   "asm"
+  ],
+  "st": 1,
+  "en": "The children sang with great *enthusiasm*.",
+  "zh": "孩子们满怀热情地唱着歌。"
+ },
+ "13-040": {
+  "syl": [
+   "en",
+   "thu",
+   "si",
+   "as",
+   "tic"
+  ],
+  "st": 3,
+  "en": "*Enthusiastic* fans waited all night for tickets.",
+  "zh": "热情的粉丝为了买票等了一整夜。"
+ },
+ "13-041": {
+  "syl": [
+   "en",
+   "ti",
+   "tle"
+  ],
+  "st": 1,
+  "en": "This ticket *entitles* you to a free drink.",
+  "zh": "凭这张票你可以免费领一杯饮料。"
+ },
+ "13-042": {
+  "syl": [
+   "en",
+   "ti",
+   "ty"
+  ],
+  "st": 0,
+  "en": "The two departments are now separate *entities*.",
+  "zh": "这两个部门现在是各自独立的实体。"
+ },
+ "13-043": {
+  "syl": [
+   "en",
+   "tre",
+   "pre",
+   "neur"
+  ],
+  "st": 3,
+  "en": "The young *entrepreneur* started her business in a garage.",
+  "zh": "这位年轻的创业者是在车库里起家的。"
+ },
+ "13-044": {
+  "syl": [
+   "en",
+   "vi",
+   "ron",
+   "ment"
+  ],
+  "st": 1,
+  "en": "Plastic waste is harmful to the *environment*.",
+  "zh": "塑料垃圾对环境有害。"
+ },
+ "13-045": {
+  "syl": [
+   "en",
+   "vis",
+   "age"
+  ],
+  "st": 1,
+  "en": "The architect *envisages* a city full of gardens.",
+  "zh": "那位建筑师设想着一座处处是花园的城市。"
+ },
+ "13-046": {
+  "syl": [
+   "ep",
+   "och"
+  ],
+  "st": 0,
+  "en": "The invention of the computer opened a new *epoch*.",
+  "zh": "计算机的发明开启了一个新时代。"
+ },
+ "13-047": {
+  "syl": [
+   "e",
+   "qual",
+   "i",
+   "ty"
+  ],
+  "st": 1,
+  "en": "The new law promotes *equality* between men and women.",
+  "zh": "新法律促进男女平等。"
+ },
+ "13-048": {
+  "syl": [
+   "e",
+   "qua",
+   "tor"
+  ],
+  "st": 1,
+  "en": "Countries near the *equator* are hot all year round.",
+  "zh": "赤道附近的国家全年都很热。"
+ },
+ "13-049": {
+  "syl": [
+   "e",
+   "quip"
+  ],
+  "st": 1,
+  "en": "Every room is *equipped* with a smoke alarm.",
+  "zh": "每个房间都装有烟雾报警器。"
+ },
+ "13-050": {
+  "syl": [
+   "e",
+   "quiv",
+   "a",
+   "lent"
+  ],
+  "st": 1,
+  "en": "One kilometer is *equivalent* to a thousand meters.",
+  "zh": "一公里等于一千米。"
+ },
+ "13-051": {
+  "syl": [
+   "e",
+   "rect"
+  ],
+  "st": 1,
+  "en": "Workers *erected* a statue in the main square.",
+  "zh": "工人们在中心广场竖起了一座雕像。"
+ },
+ "13-052": {
+  "syl": [
+   "e",
+   "ro",
+   "sion"
+  ],
+  "st": 1,
+  "en": "Trees help prevent soil *erosion* on the hills.",
+  "zh": "树木有助于防止山坡水土流失。"
+ },
+ "13-053": {
+  "syl": [
+   "er",
+   "ro",
+   "ne",
+   "ous"
+  ],
+  "st": 1,
+  "en": "The report was based on *erroneous* data.",
+  "zh": "这份报告依据的是错误的数据。"
+ },
+ "13-054": {
+  "syl": [
+   "e",
+   "rupt"
+  ],
+  "st": 1,
+  "en": "The volcano *erupted* without any warning.",
+  "zh": "火山毫无预兆地喷发了。",
+  "act": "shake"
+ },
+ "13-055": {
+  "syl": [
+   "es",
+   "cort"
+  ],
+  "st": 1,
+  "en": "The officer *escorted* the old lady to her car.",
+  "zh": "警官护送那位老太太上了车。"
+ },
+ "13-056": {
+  "syl": [
+   "es",
+   "sence"
+  ],
+  "st": 0,
+  "en": "The *essence* of good design is simplicity.",
+  "zh": "好设计的精髓在于简洁。"
+ },
+ "13-057": {
+  "syl": [
+   "es",
+   "sen",
+   "tial"
+  ],
+  "st": 1,
+  "en": "Water is *essential* for all living things.",
+  "zh": "水对一切生物都必不可少。"
+ },
+ "13-058": {
+  "syl": [
+   "es",
+   "tab",
+   "lish"
+  ],
+  "st": 1,
+  "en": "The university was *established* over a century ago.",
+  "zh": "这所大学创办于一百多年前。"
+ },
+ "13-059": {
+  "syl": [
+   "es",
+   "tate"
+  ],
+  "st": 1,
+  "en": "The family owns a large *estate* in the country.",
+  "zh": "这家人在乡下拥有一座大庄园。"
+ },
+ "13-060": {
+  "syl": [
+   "es",
+   "thet",
+   "ic"
+  ],
+  "st": 1,
+  "en": "The bridge has both practical and *esthetic* value.",
+  "zh": "这座桥既有实用价值，又有审美价值。"
+ },
+ "13-061": {
+  "syl": [
+   "es",
+   "ti",
+   "mate"
+  ],
+  "st": 0,
+  "en": "We *estimate* that the repairs will take a week.",
+  "zh": "我们估计维修需要一周时间。"
+ },
+ "13-062": {
+  "syl": [
+   "es",
+   "ti",
+   "mate"
+  ],
+  "st": 0,
+  "en": "The builder gave us a rough *estimate* of the cost.",
+  "zh": "建筑商给了我们一个大概的费用估价。"
+ },
+ "13-063": {
+  "syl": [
+   "e",
+   "ter",
+   "nal"
+  ],
+  "st": 1,
+  "en": "They promised each other *eternal* love.",
+  "zh": "他们向彼此许下永恒的爱。"
+ },
+ "13-064": {
+  "syl": [
+   "eth",
+   "nic"
+  ],
+  "st": 0,
+  "en": "The city is home to many *ethnic* groups.",
+  "zh": "这座城市居住着许多民族的人。"
+ },
+ "13-065": {
+  "syl": [
+   "e",
+   "val",
+   "u",
+   "ate"
+  ],
+  "st": 1,
+  "en": "Teachers *evaluate* each student's progress twice a year.",
+  "zh": "老师每年两次评估每个学生的进步。"
+ },
+ "13-066": {
+  "syl": [
+   "ev",
+   "i",
+   "dence"
+  ],
+  "st": 0,
+  "en": "The police found no *evidence* at the scene.",
+  "zh": "警方在现场没有找到证据。"
+ },
+ "13-067": {
+  "syl": [
+   "ev",
+   "i",
+   "dent"
+  ],
+  "st": 0,
+  "en": "It was *evident* that he had eaten the cake.",
+  "zh": "很明显，蛋糕是他吃掉的。"
+ },
+ "13-068": {
+  "syl": [
+   "e",
+   "vil"
+  ],
+  "st": 0,
+  "en": "The hero finally defeated the *evil* king.",
+  "zh": "英雄终于打败了邪恶的国王。",
+  "act": "gloom"
+ },
+ "13-069": {
+  "syl": [
+   "e",
+   "voke"
+  ],
+  "st": 1,
+  "en": "The old song *evoked* memories of my childhood.",
+  "zh": "这首老歌唤起了我对童年的回忆。"
+ },
+ "13-070": {
+  "syl": [
+   "ev",
+   "o",
+   "lu",
+   "tion"
+  ],
+  "st": 2,
+  "en": "The museum shows the *evolution* of the telephone.",
+  "zh": "博物馆展示了电话的演变过程。"
+ },
+ "13-071": {
+  "syl": [
+   "ex",
+   "ag",
+   "ger",
+   "ate"
+  ],
+  "st": 1,
+  "en": "He always *exaggerates* the size of the fish he caught.",
+  "zh": "他总是夸大自己钓到的鱼有多大。",
+  "act": "grow"
+ },
+ "13-072": {
+  "syl": [
+   "ex",
+   "ag",
+   "ger",
+   "a",
+   "tion"
+  ],
+  "st": 3,
+  "en": "It's no *exaggeration* to say this bag weighs a ton.",
+  "zh": "说这个包有一吨重，一点也不夸张。",
+  "act": "grow"
+ },
+ "13-073": {
+  "syl": [
+   "ex",
+   "ceed"
+  ],
+  "st": 1,
+  "en": "Do not *exceed* the speed limit near the school.",
+  "zh": "在学校附近不要超速。"
+ },
+ "13-074": {
+  "syl": [
+   "ex",
+   "ceed",
+   "ing",
+   "ly"
+  ],
+  "st": 1,
+  "en": "The final exam was *exceedingly* difficult.",
+  "zh": "期末考试难得不得了。"
+ },
+ "13-075": {
+  "syl": [
+   "ex",
+   "cep",
+   "tion"
+  ],
+  "st": 1,
+  "en": "Everyone wore black, with one *exception*.",
+  "zh": "所有人都穿黑色，只有一个人例外。"
+ },
+ "13-076": {
+  "syl": [
+   "ex",
+   "cep",
+   "tion",
+   "al"
+  ],
+  "st": 1,
+  "en": "She has an *exceptional* talent for music.",
+  "zh": "她有非凡的音乐天赋。",
+  "act": "shine"
+ },
+ "13-077": {
+  "syl": [
+   "ex",
+   "cess"
+  ],
+  "st": 1,
+  "en": "He often drinks coffee to *excess*.",
+  "zh": "他经常喝咖啡喝过量。"
+ },
+ "13-078": {
+  "syl": [
+   "ex",
+   "cess"
+  ],
+  "st": 0,
+  "en": "There is an extra charge for *excess* baggage.",
+  "zh": "行李超重要额外收费。"
+ },
+ "13-079": {
+  "syl": [
+   "ex",
+   "ces",
+   "sive"
+  ],
+  "st": 1,
+  "en": "*Excessive* noise from upstairs kept me awake.",
+  "zh": "楼上噪音太大，吵得我睡不着。"
+ },
+ "13-080": {
+  "syl": [
+   "ex",
+   "change"
+  ],
+  "st": 1,
+  "en": "We *exchanged* gifts on New Year's Eve.",
+  "zh": "我们在除夕夜交换了礼物。"
+ },
+ "13-081": {
+  "syl": [
+   "ex",
+   "claim"
+  ],
+  "st": 1,
+  "en": "\"What a beautiful view!\" she *exclaimed*.",
+  "zh": "“景色真美啊！”她惊叹道。"
+ },
+ "13-082": {
+  "syl": [
+   "ex",
+   "clude"
+  ],
+  "st": 1,
+  "en": "The price *excludes* the cost of shipping.",
+  "zh": "这个价格不包括运费。"
+ },
+ "13-083": {
+  "syl": [
+   "ex",
+   "clu",
+   "sive"
+  ],
+  "st": 1,
+  "en": "Hotel guests have *exclusive* use of the pool.",
+  "zh": "泳池只供酒店客人使用。"
+ },
+ "13-084": {
+  "syl": [
+   "ex",
+   "cur",
+   "sion"
+  ],
+  "st": 1,
+  "en": "We went on a school *excursion* to the lake.",
+  "zh": "我们参加了学校组织的湖边郊游。"
+ },
+ "13-085": {
+  "syl": [
+   "ex",
+   "e",
+   "cute"
+  ],
+  "st": 0,
+  "en": "The plan was carefully *executed* step by step.",
+  "zh": "计划一步一步地得到了认真执行。"
+ },
+ "13-086": {
+  "syl": [
+   "ex",
+   "e",
+   "cu",
+   "tion"
+  ],
+  "st": 2,
+  "en": "The idea was good, but the *execution* was poor.",
+  "zh": "想法很好，但执行得很差。"
+ },
+ "13-087": {
+  "syl": [
+   "ex",
+   "ec",
+   "u",
+   "tive"
+  ],
+  "st": 1,
+  "en": "The company hired a new chief *executive*.",
+  "zh": "公司聘请了一位新的首席执行官。"
+ },
+ "13-088": {
+  "syl": [
+   "ex",
+   "em",
+   "pla",
+   "ry"
+  ],
+  "st": 1,
+  "en": "He won an award for his *exemplary* service.",
+  "zh": "他因堪称楷模的服务获了奖。"
+ },
+ "13-089": {
+  "syl": [
+   "ex",
+   "em",
+   "pli",
+   "fy"
+  ],
+  "st": 1,
+  "en": "This building *exemplifies* modern architecture.",
+  "zh": "这栋楼是现代建筑的典范。"
+ },
+ "13-090": {
+  "syl": [
+   "ex",
+   "empt"
+  ],
+  "st": 1,
+  "en": "Children under six are *exempt* from the entrance fee.",
+  "zh": "六岁以下儿童免收门票。"
+ },
+ "13-091": {
+  "syl": [
+   "ex",
+   "ert"
+  ],
+  "st": 1,
+  "en": "She *exerted* all her strength to open the door.",
+  "zh": "她用尽全身力气才把门推开。"
+ },
+ "13-092": {
+  "syl": [
+   "ex",
+   "haust"
+  ],
+  "st": 1,
+  "en": "The long climb completely *exhausted* the hikers.",
+  "zh": "漫长的攀登让徒步者筋疲力尽。",
+  "act": "gloom"
+ },
+ "13-093": {
+  "syl": [
+   "ex",
+   "hib",
+   "it"
+  ],
+  "st": 1,
+  "en": "The museum will *exhibit* his early paintings.",
+  "zh": "博物馆将展出他的早期画作。"
+ },
+ "13-094": {
+  "syl": [
+   "ex",
+   "ile"
+  ],
+  "st": 0,
+  "en": "The poet spent ten years in *exile*.",
+  "zh": "那位诗人流亡了十年。"
+ },
+ "13-095": {
+  "syl": [
+   "ex",
+   "is",
+   "tence"
+  ],
+  "st": 1,
+  "en": "Scientists debate the *existence* of life on other planets.",
+  "zh": "科学家们争论其他星球上是否存在生命。"
+ }
+}
