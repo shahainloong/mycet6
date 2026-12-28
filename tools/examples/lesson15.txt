@@ -1,0 +1,79 @@
+# 例句：序号 | 音节（' 在重读音节前） | 动画（可空） | 例句（*…* 是目标词） | 翻译
+# 由 tools/build_examples.py 生成 pwa/examples/lessonNN.json。例句为原创，不抄词典。
+001 | 'flip | flip | *Flip* the pancake when the edges turn brown. | 等煎饼边缘变成棕色，就把它翻过来。
+002 | 'float | float | Paper boats can *float* for only a few minutes. | 纸船只能在水上漂几分钟。
+003 | 'fluc-tu-ate | wave | Our sales *fluctuate* a lot from month to month. | 我们每个月的销售额波动很大。
+004 | fluo-'res-cent | glow | The office has old *fluorescent* lights that keep blinking. | 办公室里的旧荧光灯总是闪个不停。
+005 | 'flush | flush | His face began to *flush* when everyone looked at him. | 大家都看着他时，他的脸红了起来。
+006 | 'flut-ter | flutter | Flags *flutter* in the wind outside the hotel. | 旗子在酒店外面随风飘动。
+007 | 'foam |  | I like coffee with a lot of milk *foam* on top. | 我喜欢上面有厚厚一层奶泡的咖啡。
+008 | 'fo-cus | focus | Turn off your phone so you can *focus* on the report. | 把手机关掉，这样你才能专心写报告。
+009 | 'foil |  | Wrap the fish in *foil* before you bake it. | 烤鱼之前先用锡纸把它包好。
+010 | 'fold | fold | Please *fold* the letter and put it in the envelope. | 请把信折好，放进信封里。
+011 | 'force |  | You can't *force* people to agree with you. | 你不能强迫别人同意你的看法。
+012 | 'fore-most |  | She is one of the *foremost* experts on climate change. | 她是气候变化领域最顶尖的专家之一。
+013 | fore-'see |  | Nobody could *foresee* how fast the market would change. | 谁也没能预见市场会变化得这么快。
+014 | 'forge |  | The two companies hope to *forge* a closer relationship. | 两家公司希望建立更紧密的关系。
+015 | 'for-mal |  | Do I need to wear *formal* clothes to the dinner? | 参加晚宴需要穿正装吗？
+016 | 'for-mat |  | Please send me the file in a different *format*. | 请把文件换个格式发给我。
+017 | for-'mi-da-ble |  | The team faces a *formidable* opponent in the final. | 这支队伍在决赛中要面对一个强劲的对手。
+018 | 'for-mu-la |  | There is no simple *formula* for success. | 成功没有简单的公式。
+019 | 'for-mu-late |  | We need more data to *formulate* a clear plan. | 我们需要更多数据才能制订出清晰的计划。
+020 | 'fort |  | The old *fort* was built to protect the harbor. | 这座古堡当年是为了保护港口而建的。
+021 | 'forth-com-ing |  | Details of the *forthcoming* meeting will be sent by email. | 即将召开的会议的详情会通过邮件发送。
+022 | 'fo-rum |  | I found the answer on an online *forum*. | 我在一个网上论坛里找到了答案。
+023 | 'fos-sil |  | The children found a small *fossil* on the beach. | 孩子们在海滩上发现了一小块化石。
+024 | 'fos-ter |  | Team lunches help *foster* trust among coworkers. | 团队聚餐有助于增进同事之间的信任。
+025 | 'foul |  | There was a *foul* smell coming from the fridge. | 冰箱里传来一股恶臭。
+026 | 'frac-tion |  | The new phone costs only a *fraction* of the price. | 这款新手机只要几分之一的价钱。
+027 | 'frac-ture | break | He fell off his bike and *fractured* his arm. | 他从自行车上摔下来，手臂骨折了。
+028 | 'frag-ile | shake | Be careful with that box; the glasses inside are *fragile*. | 小心那个箱子，里面的玻璃杯很容易碎。
+029 | 'fra-grance |  | The *fragrance* of flowers filled the whole room. | 整个房间都弥漫着花香。
+030 | 'fran-tic | shake | Things got *frantic* in the last hour before the deadline. | 截止前的最后一小时，大家忙得一团乱。
+031 | 'fraud |  | The bank called me about a possible credit card *fraud*. | 银行打电话给我，说可能发生了信用卡诈骗。
+032 | 'fre-quen-cy | pulse | The *frequency* of extreme weather is increasing. | 极端天气出现得越来越频繁。
+033 | 'fre-quent | pulse | She makes *frequent* trips to Singapore for work. | 她经常因为工作去新加坡出差。
+034 | 'fric-tion | rub | Unclear roles often cause *friction* within a team. | 职责不清常常会引起团队内部的摩擦。
+035 | 'fringe |  | They live on the *fringe* of the city. | 他们住在城市的边缘。
+036 | frus-'tra-tion |  | I understand your *frustration* with the slow service. | 服务太慢让您很懊恼，我能理解。
+037 | 'fu-el |  | Rising *fuel* prices make travel more expensive. | 燃油价格上涨让出行变得更贵。
+038 | ful-'fil |  | He worked two jobs to *fulfil* his dream of studying abroad. | 他打两份工，来实现出国留学的梦想。
+039 | 'func-tion |  | What is the main *function* of this button? | 这个按钮的主要功能是什么？
+040 | 'fund |  | The city will *fund* a new library next year. | 市政府明年将出资建一座新图书馆。
+041 | fun-da-'men-tal |  | Trust is *fundamental* to any good relationship. | 信任是任何良好关系的根本。
+042 | 'fu-ri-ous | shake | My boss was *furious* when the system crashed again. | 系统又一次崩溃，老板气坏了。
+043 | 'fur-nish |  | It took us a month to *furnish* the new apartment. | 我们花了一个月才给新公寓配齐家具。
+044 | 'fur-ni-ture |  | We bought some second-hand *furniture* online. | 我们在网上买了一些二手家具。
+045 | fur-ther-'more |  | The plan is risky; *furthermore*, it is too expensive. | 这个计划有风险，而且成本太高。
+046 | 'fu-ry |  | She slammed the door in *fury*. | 她怒气冲冲地摔上了门。
+047 | 'fuse | join | The lights went out because a *fuse* had blown. | 灯灭了，因为保险丝烧断了。
+048 | 'fu-sion | join | The restaurant serves a *fusion* of Thai and French food. | 这家餐厅供应泰法融合菜。
+049 | 'gal-ax-y |  | There are billions of stars in our *galaxy*. | 我们的银河系里有数十亿颗恒星。
+050 | 'gam-ble |  | Starting a business is always a bit of a *gamble*. | 创业总归有点像一场赌博。
+051 | 'gar-bage |  | Could you take out the *garbage* before you leave? | 你走之前能把垃圾带出去吗？
+052 | 'gar-ment |  | Each *garment* is checked by hand before it is sold. | 每件衣服出售前都经过人工检查。
+053 | 'gasp | gasp | The magician's last trick made everyone *gasp*. | 魔术师的最后一个戏法让所有人都倒吸一口气。
+054 | 'gauge |  | We did a quick survey to *gauge* customer interest. | 我们做了个简单的调查，来判断顾客的兴趣。
+055 | 'gaze |  | They sat on the beach and *gazed* at the stars. | 他们坐在海滩上，凝望着星空。
+056 | 'gear |  | Don't forget to pack your rain *gear* for the trip. | 旅行时别忘了带上雨具。
+057 | 'gen-er-al-ize |  | It's unfair to *generalize* from just one example. | 只凭一个例子就下结论是不公平的。
+058 | 'gen-er-ate | pop | Solar panels *generate* enough power for the whole building. | 太阳能板发的电够整栋楼使用。
+059 | 'gen-er-ous |  | It was *generous* of you to pay for dinner. | 你请大家吃晚饭，真是大方。
+060 | ge-'net-ic |  | Some diseases are caused by *genetic* problems. | 有些疾病是由基因问题引起的。
+061 | 'gen-u-ine |  | Is this a *genuine* leather bag or a copy? | 这个包是真皮的还是仿的？
+062 | ge-'ol-o-gy |  | She studied *geology* because she loves rocks and mountains. | 她喜欢岩石和山，所以学了地质学。
+063 | gi-'gan-tic | grow | A *gigantic* tree blocked the road after the storm. | 暴风雨过后，一棵巨大的树挡住了路。
+064 | 'gig-gle | giggle | The kids started to *giggle* during the serious speech. | 在那场严肃的演讲中，孩子们咯咯地笑了起来。
+065 | 'giv-en |  | *Given* the traffic, we should leave an hour early. | 考虑到路上堵车，我们应该提前一小时出发。
+066 | 'glam-or |  | He was attracted by the *glamor* of the film industry. | 他被电影行业的光鲜魅力所吸引。
+067 | 'glance |  | I only had time to *glance* at your email. | 我只来得及扫一眼你的邮件。
+068 | 'gland |  | This *gland* helps control how your body uses energy. | 这个腺体帮助控制身体如何使用能量。
+069 | 'glare | glow | The *glare* of the sun made it hard to drive. | 刺眼的阳光让人很难开车。
+070 | 'gleam | shine | He polished the car until it began to *gleam*. | 他把车擦得闪闪发亮。
+071 | 'glide | glide | Skaters *glide* across the ice with no effort at all. | 滑冰的人毫不费力地在冰面上滑行。
+072 | 'glit-ter | shine | The city lights *glitter* on the river at night. | 夜晚，城市的灯光在河面上闪烁。
+073 | 'gloom | gloom | The bad news filled the office with *gloom*. | 坏消息让整个办公室一片愁云。
+074 | 'gloom-y | gloom | It's hard to get up on a *gloomy* winter morning. | 在阴沉的冬日早晨，很难起床。
+075 | 'glow | glow | The candles *glow* softly on the dinner table. | 蜡烛在餐桌上发出柔和的光。
+076 | 'gor-geous |  | You look *gorgeous* in that red dress! | 你穿那条红裙子真漂亮！
+077 | 'gos-sip |  | Don't believe every bit of office *gossip* you hear. | 别把听到的每一条办公室八卦都当真。

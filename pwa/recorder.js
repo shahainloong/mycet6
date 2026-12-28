@@ -38,6 +38,11 @@
     renderChips(); renderChain();
     if (dlg.showModal) dlg.showModal(); else dlg.setAttribute("open", "");
   };
+  // for examples.js: the chosen English voice, and "practise this sentence"
+  window.RP = {
+    voice: () => voice,
+    open: (s) => { txt.value = s; st.text = s; save(); q("#recOpen").click(); },
+  };
   q("#rpX").onclick = () => dlg.close ? dlg.close() : dlg.removeAttribute("open");
   dlg.addEventListener("close", () => { if (rec) stopRecording(); hush(); });
   // stop every sound of this panel: the model voice and any take being played
