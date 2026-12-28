@@ -5,7 +5,7 @@
  * Key = the word in lower case, or a word id ("14-015") when one spelling has two entries.
  * Hand-drawn SVG, 320 x 150, page colours only (var(--…)), so they follow light and dark mode.
  * Motion is CSS: class "k" + style --a (keyframes, duration, easing, count) runs a few times and stops on a good
- * last frame. Shared keyframes s-… are in styles.css. Each scene shows what its sentence says. */
+ * last frame. Shared keyframes s-… and t-… are in styles.css. Each scene shows what its sentence says. */
 const SCENES = {};
 const SCENE_KIT = (() => {
   const k = (anim, extra = "") => `class="k" style="--a:${anim};${extra}"`;
@@ -27,7 +27,18 @@ const SCENE_KIT = (() => {
   const house = (x, y, wall = "var(--panel)", roof = "var(--you)") => `<path d="M${x} ${y - 34}h46v34h-46z" fill="${wall}" stroke="var(--ink)" stroke-width="3"/><path d="M${x - 7} ${y - 32}l30-26 30 26z" fill="${roof}"/><path d="M${x + 17} ${y - 20}h12v20h-12z" fill="var(--deep)"/>`;
   const star = (x, y, r = 12, d = 0) => `<path d="M${x} ${y - r}l${r / 4} ${r * 0.75} ${r * 0.75} ${r / 4}-${r * 0.75} ${r / 4}-${r / 4} ${r * 0.75}-${r / 4}-${r * 0.75}-${r * 0.75}-${r / 4} ${r * 0.75}-${r / 4}z" fill="var(--sun)" ${k(`s-twinkle 1.4s ease-in-out ${d}s 3 both`, at(x, y))}/>`;
   const night = '<rect width="320" height="150" rx="10" fill="#0F2A3A"/>';
-  return { k, at, ground, range, eye, car, SKIN, LINE, eyes, carShape, furn, person, house, star, night };
+  const put = (x, y, s, inner) => `<g transform="translate(${x} ${y}) scale(${s})">${inner}</g>`;
+  const txt = (x, y, size, s, fill = "var(--ink)", extra = "") => `<text x="${x}" y="${y}" font-size="${size}" font-weight="700" fill="${fill}" text-anchor="middle" ${extra}>${s}</text>`;
+  const flame = (x, y, s = 1) => put(x, y, s, `<path d="M0 0q-22 0-22-22 0-14 12-24 0 10 6 12-2-18 10-30 0 16 10 24 8 8 8 18 0 22-24 22z" fill="var(--you)"/><path d="M0 0q-11 0-11-11 0-8 9-17 0 7 6 10 7 5 7 9 0 9-11 9z" fill="var(--sun)"/>`);
+  const bill = (x, y) => `<rect x="${x}" y="${y}" width="40" height="22" rx="2" fill="var(--acc)"/><circle cx="${x + 20}" cy="${y + 11}" r="6" fill="var(--panel)"/>`;
+  const coin = (x, y, r = 11) => `<circle cx="${x}" cy="${y}" r="${r}" fill="var(--sun)" stroke="var(--deep)" stroke-width="2"/>${txt(x, y + r * 0.45, r * 1.3, "$", "var(--deep)")}`;
+  const cactus = (x, y) => `<path d="M${x} ${y}v-56M${x - 18} ${y - 40}v10q0 8 18 8M${x + 18} ${y - 48}v12q0 8-18 8" fill="none" stroke="#3E8E5A" stroke-width="11" stroke-linecap="round"/>`;
+  const sun = (x, y, r = 18) => `<g ${k("s-spin 9s linear 1", at(x, y))}><circle cx="${x}" cy="${y}" r="${r}" fill="var(--sun)"/>${range(8, (i) => `<path d="M${x} ${y - r - 5}v-9" stroke="var(--sun)" stroke-width="5" stroke-linecap="round" transform="rotate(${i * 45} ${x} ${y})"/>`)}</g>`;
+  const waves = (y) => [0, 1].map((r) => `<path d="M-40 ${y + r * 15}q20-10 40 0${"t40 0".repeat(10)}V170H-40z" fill="var(--acc)" opacity="${r ? 0.9 : 0.55}" ${k(`s-sea${r} 3.6s linear 2`)}/>`).join("");
+  const plane = (c) => `<path d="M0 0q34-8 62-6 12 2 12 7t-12 6H8L-6-12h8zM30 4L14 26h10L46 5z" fill="${c}"/>`;
+  const glass = (x, y) => `<circle cx="${x}" cy="${y}" r="23" fill="var(--mark)" fill-opacity=".45" stroke="var(--ink)" stroke-width="6"/><path d="M${x + 17} ${y + 17}l22 23" stroke="var(--ink)" stroke-width="9" stroke-linecap="round"/>`;
+  const gown = (x, y, c, s = 1) => person(x, y, c, s) + put(x, y - 52 * s, s, '<path d="M0-20l20 8-20 8-20-8z" fill="var(--ink)"/><path d="M16-11v12" stroke="var(--sun)" stroke-width="2.5"/>');
+  return { k, at, ground, range, eye, car, SKIN, LINE, eyes, carShape, furn, person, house, star, night, put, txt, flame, bill, coin, cactus, sun, waves, plane, glass, gown };
 })();
 function addScenes(css, make) {
   if (css) { const s = document.createElement("style"); s.textContent = css; document.head.append(s); }
