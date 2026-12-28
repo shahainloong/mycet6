@@ -151,7 +151,9 @@ def check_sw():
     for ic in man.get("icons", []):
         if not os.path.exists(os.path.join(PWA, ic["src"])): err(f"manifest 图标 {ic['src']} 不存在")
     h = hashlib.sha1()
-    for f in sorted(set(SHELL) | {x for x in shell if x.startswith("icons/")}):
+    sc = os.path.join(PWA, "scenes")
+    drawn = {"scenes/" + f for f in os.listdir(sc) if f.endswith(".js")} if os.path.isdir(sc) else set()   # loaded with ?v=<VERSION> too
+    for f in sorted(set(SHELL) | drawn | {x for x in shell if x.startswith("icons/")}):
         h.update(f.encode()); h.update(open(os.path.join(PWA, f), "rb").read())
     digest = h.hexdigest()[:16]
     stamp = json.load(open(STAMP)) if os.path.exists(STAMP) else None
@@ -171,6 +173,8 @@ def check_examples(lessons):
     js = open(os.path.join(PWA, "examples.js"), encoding="utf-8").read()
     listed = {f + ".json" for f in re.findall(r'"([^"]+)"', re.search(r"const HAVE = \[(.*?)\]", js, re.S).group(1))}
     if have != listed: err(f"examples.js 的 HAVE 和 pwa/examples/ 里的文件不一致：{sorted(have ^ listed)}")
+    for f in sorted(listed):
+        if not os.path.exists(os.path.join(PWA, "scenes", f[:-2])): err(f"缺少动画场景文件 pwa/scenes/{f[:-2]}")
     for fn in sorted(have & set(lessons)):
         ids = {w["id"] for w in lessons[fn]["words"]}; ex = set(json.load(open(os.path.join(d, fn), encoding="utf-8")))
         if ids != ex: err(f"examples/{fn} 和课程单词对不上：{sorted(ids ^ ex)[:10]}（改 tools/examples 后重跑 build_examples.py）")

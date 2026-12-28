@@ -1,0 +1,74 @@
+# 例句：序号 | 音节（' 在重读音节前） | 动画（可空） | 例句（*…* 是目标词） | 翻译
+# 由 tools/build_examples.py 生成 pwa/examples/lessonNN.json。例句为原创，不抄词典。
+001 | ex-'ot-ic |  | The market sells *exotic* fruit from all over the world. | 这个市场出售来自世界各地的异国水果。
+002 | ex-'pand | grow | The company plans to *expand* into Europe next year. | 公司计划明年把业务扩展到欧洲。
+003 | ex-'pan-sion | grow | The *expansion* of the airport will take two years. | 机场扩建需要两年时间。
+004 | ex-'pec-tan-cy |  | The crowd waited for the singer with great *expectancy*. | 人群满怀期待地等着歌手出场。
+005 | ex-pe-'di-tion |  | They are planning an *expedition* to the South Pole. | 他们正在筹划一次南极探险。
+006 | ex-'pel |  | The school may *expel* students who cheat in exams. | 学校可能会开除考试作弊的学生。
+007 | ex-'pend |  | Don't *expend* too much energy on small problems. | 不要在小问题上耗费太多精力。
+008 | ex-'pen-di-ture |  | We need to cut our *expenditure* on travel. | 我们需要削减差旅方面的开支。
+009 | ex-'pense |  | The company will cover the *expense* of your trip. | 公司会承担你这次出差的费用。
+010 | 'ex-pert |  | Ask an *expert* before you repair the wiring yourself. | 自己修电线之前，先问问专业人士。
+011 | ex-per-'tise |  | We need someone with *expertise* in data security. | 我们需要一个精通数据安全的人。
+012 | ex-'pire |  | My passport will *expire* at the end of this month. | 我的护照这个月底就到期了。
+013 | ex-'plic-it |  | She gave us *explicit* instructions for using the machine. | 她把机器的使用方法给我们讲得清清楚楚。
+014 | ex-'ploit |  | We should *exploit* wind power more fully. | 我们应该更充分地利用风能。
+015 | 'ex-ploit |  | Children love stories about the hero's brave *exploits*. | 孩子们喜欢听那位英雄的英勇事迹。
+016 | ex-'plore |  | We rented bikes to *explore* the old town. | 我们租了自行车去逛老城区。
+017 | ex-'pose |  | Don't *expose* your skin to the sun for too long. | 不要让皮肤在太阳下晒太久。
+018 | ex-po-'si-tion |  | Thousands of people visited the car *exposition*. | 成千上万的人参观了这次车展。
+019 | ex-'pres-sion |  | I knew from her *expression* that something was wrong. | 从她的表情我就知道出事了。
+020 | ex-'qui-site |  | The box was decorated with *exquisite* gold flowers. | 盒子上装饰着精美的金色花朵。
+021 | ex-'ten-sive |  | The storm caused *extensive* damage along the coast. | 暴风雨给沿海地区造成了大面积的破坏。
+022 | ex-'tent |  | We still don't know the full *extent* of the problem. | 我们还不清楚这个问题到底有多严重。
+023 | ex-'ter-nal |  | The *external* walls of the house need painting. | 这座房子的外墙需要粉刷了。
+024 | ex-'tinct | gloom | Dinosaurs have been *extinct* for millions of years. | 恐龙已经灭绝几千万年了。
+025 | ex-'tin-guish |  | It took ten hours to *extinguish* the fire. | 花了十个小时才把火扑灭。
+026 | ex-'tract |  | The dentist had to *extract* one of my teeth. | 牙医不得不拔掉我的一颗牙。
+027 | 'ex-tract |  | Add a little vanilla *extract* to the cake mix. | 往蛋糕糊里加一点香草精。
+028 | ex-'traor-di-na-ry |  | It was *extraordinary* to see snow in the desert. | 在沙漠里看到下雪，真是不可思议。
+029 | ex-'trav-a-gant |  | Spending a month's salary on shoes is *extravagant*. | 花一个月工资买鞋太奢侈了。
+030 | ex-'treme |  | Few plants can survive the *extreme* heat of the desert. | 很少有植物能在沙漠的极端高温下存活。
+031 | 'fab-ric | wave | This *fabric* feels soft and is easy to wash. | 这种布料手感柔软，也容易清洗。
+032 | 'fab-ri-cate |  | He admitted that he had *fabricated* the whole story. | 他承认整件事都是他编造的。
+033 | 'fac-et |  | Cost is only one *facet* of the problem. | 成本只是这个问题的一个方面。
+034 | fa-'cil-i-tate |  | The new app will *facilitate* communication between teams. | 这款新应用会让团队之间的沟通更方便。
+035 | 'fac-tor |  | Price was the key *factor* in our decision. | 价格是我们做决定的关键因素。
+036 | 'fac-ul-ty |  | The whole *faculty* came to the graduation ceremony. | 全体教师都参加了毕业典礼。
+037 | 'faith |  | I have complete *faith* in my partner. | 我完全信任我的搭档。
+038 | 'fake | shake | The expensive watch turned out to be a *fake*. | 那块昂贵的手表原来是假货。
+039 | 'false-hood |  | The article was full of *falsehoods*. | 那篇文章满篇都是谎言。
+040 | 'fam-ine |  | Years without rain led to a terrible *famine*. | 连年无雨导致了一场可怕的饥荒。
+041 | fan-'tas-tic |  | We had a *fantastic* view from the top of the tower. | 我们从塔顶看到了极美的景色。
+042 | 'fan-ta-sy |  | He lives in a *fantasy* world of dragons and castles. | 他活在一个有龙和城堡的幻想世界里。
+043 | 'fas-ci-nate |  | Trains have always *fascinated* my little son. | 火车一直让我的小儿子着迷。
+044 | 'fa-tal |  | A fall from this height could be *fatal*. | 从这个高度掉下去可能会丧命。
+045 | fa-'tigue | gloom | Working late every night leads to *fatigue*. | 每天晚上加班会让人疲惫不堪。
+046 | 'fea-si-ble |  | Is it *feasible* to finish the work by Friday? | 星期五之前完成这项工作可行吗？
+047 | 'feast |  | Grandma cooked a *feast* for the whole family. | 奶奶为全家人做了一桌大餐。
+048 | 'fea-ture |  | The best *feature* of this phone is the camera. | 这款手机最大的亮点是相机。
+049 | 'fed-er-al |  | The *federal* government plans to raise taxes again. | 联邦政府计划再次加税。
+050 | fed-er-'a-tion |  | Eight small states joined together to form a *federation*. | 八个小邦联合起来，组成了一个联邦。
+051 | 'fee-ble | gloom | The lamp gave only a *feeble* light. | 那盏灯只发出微弱的光。
+052 | 'fel-low-ship |  | She won a *fellowship* to do research at Oxford. | 她获得了去牛津做研究的奖学金。
+053 | 'fem-i-nine |  | The room was decorated in a soft, *feminine* style. | 房间的装饰风格柔和而女性化。
+054 | fem-i-'nin-i-ty |  | Her designs mix strength with *femininity*. | 她的设计把力量感和女性气质融合在一起。
+055 | 'fer-ry |  | Take the *ferry* across the harbor at sunset. | 日落时分，坐渡轮穿过海港吧。
+056 | 'fer-ti-liz-er |  | A little *fertilizer* will help the plants grow. | 施一点肥能帮助植物生长。
+057 | 'fic-tion |  | I prefer science *fiction* to history books. | 比起历史书，我更喜欢科幻小说。
+058 | 'fig-ure |  | A tall *figure* was standing in the doorway. | 门口站着一个高大的人影。
+059 | 'fi-nance |  | The bank agreed to *finance* our new shop. | 银行同意为我们的新店提供资金。
+060 | fi-'nan-cial |  | The family is having serious *financial* problems. | 这家人正面临严重的经济困难。
+061 | 'fi-nite |  | The world's supply of oil is *finite*. | 全世界的石油储量是有限的。
+062 | 'fit-ting |  | A song was a *fitting* end to the party. | 用一首歌来结束聚会再合适不过了。
+063 | 'fix-ture |  | The old bathroom *fixtures* need to be replaced. | 浴室里的旧设备需要更换了。
+064 | 'flank |  | Two guards *flanked* the singer as she left. | 歌手离开时，两名保镖护在她两侧。
+065 | 'flap | flutter | The bird *flapped* its wings and flew away. | 那只鸟拍了拍翅膀，飞走了。
+066 | 'flare | glow | The match *flared* brightly in the dark. | 火柴在黑暗中猛地亮了起来。
+067 | 'flask |  | She carries a *flask* of hot tea in winter. | 冬天她总是随身带一壶热茶。
+068 | 'flat |  | We had to stop because of a *flat* tire. | 因为轮胎没气了，我们只好停车。
+069 | 'flat-ter |  | Don't try to *flatter* me just to get a day off. | 别为了请一天假就来拍我马屁。
+070 | 'flaw |  | There is a small *flaw* in this vase. | 这个花瓶上有一处小瑕疵。
+071 | 'flex-i-ble | wave | Yoga keeps your body strong and *flexible*. | 瑜伽能让身体保持强健又柔韧。
+072 | 'fling | glide | Don't just *fling* your coat on the sofa! | 别把外套随手往沙发上一扔！

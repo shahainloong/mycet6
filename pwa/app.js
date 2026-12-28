@@ -334,7 +334,9 @@ function render() {
   if (li && render.lastScrolled !== cur) {
     render.lastScrolled = cur;
     const r = li.getBoundingClientRect();
-    if (r.top < 80 || r.bottom > window.innerHeight - 100) li.scrollIntoView({ block: "center", behavior: "smooth" });
+    // one column (phones): the list is below the card, so following it would hide the word and its scene
+    const card = $("#cWord").getBoundingClientRect(), atCard = matchMedia("(max-width:860px)").matches && card.bottom > 60 && card.top < window.innerHeight;
+    if (!atCard && (r.top < 80 || r.bottom > window.innerHeight - 100)) li.scrollIntoView({ block: "center", behavior: "smooth" });
   }
   updateMeta();
 }
@@ -420,7 +422,7 @@ $("#rate").onchange = (e) => { S.rate = +e.target.value; audio.playbackRate = S.
 $("#gap").onchange = (e) => { S.gap = +e.target.value; save(); };
 $("#hideZh").onchange = (e) => { S.hideZh = e.target.checked; revealed.clear(); document.querySelectorAll(".zh.show").forEach((z) => z.classList.remove("show")); save(); applySettingsUI(); render(); };
 $("#theme").onchange = (e) => { S.theme = e.target.value; save(); };   // applied by the change listener on #setBox
-$("#anim").onchange = (e) => { S.anim = e.target.checked; save(); if (window.EX_ready && words[cur]) EX.scene(words[cur].word); };
+$("#anim").onchange = (e) => { S.anim = e.target.checked; save(); if (window.EX_ready && words[cur]) EX.scene(words[cur]); };
 $("#starOnly").onchange = (e) => { S.starOnly = e.target.checked; save(); renderList(); render(); };
 $("#cZh").onclick = () => { if (revealed.has("card")) revealed.delete("card"); else revealed.add("card"); render(); };
 $("#play").onclick = toggle;
