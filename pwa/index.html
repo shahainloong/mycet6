@@ -15,7 +15,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <script>/* chosen appearance, before the first paint */
 try{const m=JSON.parse(localStorage.getItem("cet6pwa:v1")).settings.theme;if(m==="light"||m==="dark")document.documentElement.dataset.theme=m}catch(e){}</script>
-<link rel="stylesheet" href="styles.css?v=v19">
+<link rel="stylesheet" href="styles.css?v=v24">
 </head>
 <body>
 <header class="top">
@@ -63,6 +63,13 @@ try{const m=JSON.parse(localStorage.getItem("cet6pwa:v1")).settings.theme;if(m==
       <div class="rmsg" id="rmsg" role="status" aria-live="polite"></div>
       <button class="czh" id="cZh" type="button" aria-label="中文释义，点击显示或隐藏"></button>
       <div class="cen" id="cEn"></div>
+      <!-- example sentence (examples.js) -->
+      <div class="ex" id="ex" hidden>
+        <button class="exscene" id="exScene" type="button" aria-label="再看一遍例句动画" hidden></button>
+        <p class="exen" id="exEn" lang="en"></p>
+        <button class="exzh" id="exZh" type="button" aria-label="例句翻译，点击显示或隐藏"></button>
+        <div class="exbar"><button id="exSay" type="button">听例句</button><button id="exRec" type="button">练这句</button></div>
+      </div>
     </section>
 
 
@@ -113,8 +120,9 @@ try{const m=JSON.parse(localStorage.getItem("cet6pwa:v1")).settings.theme;if(m==
       <div class="chk">
         <label><input type="checkbox" id="hideZh">隐藏中文自测</label>
         <label><input type="checkbox" id="starOnly">只练星标</label>
+        <label><input type="checkbox" id="anim">单词动画</label>
       </div>
-      <p class="keys">快捷键：← → 切换单词，空格 播放/暂停，回车 重播，R 跟读本词，S 星标，H 隐藏中文。耳机和系统媒体键可切换上一个、下一个。</p>
+      <p class="keys">快捷键：← → 切换单词，空格 播放/暂停，回车 重播，R 跟读本词，E 听例句，S 星标，H 隐藏中文。耳机和系统媒体键可切换上一个、下一个。</p>
     </details>
   </div>
 
@@ -159,8 +167,10 @@ try{const m=JSON.parse(localStorage.getItem("cet6pwa:v1")).settings.theme;if(m==
 
 <audio id="audio" preload="auto"></audio>
 <!-- ?v= must equal VERSION in sw.js (validate.py checks): a new version is a new URL, so no browser cache serves an old file -->
-<script src="shadow.js?v=v19" defer></script>
-<script src="app.js?v=v19" defer></script>
-<script src="recorder.js?v=v19" defer></script>
+<script src="shadow.js?v=v24" defer></script>
+<script src="app.js?v=v24" defer></script>
+<script src="recorder.js?v=v24" defer></script>
+<script src="scenes.js?v=v24" defer></script>
+<script src="examples.js?v=v24" defer></script>
 </body>
 </html>

@@ -1,0 +1,722 @@
+{
+ "15-001": {
+  "syl": [
+   "flip"
+  ],
+  "st": 0,
+  "en": "*Flip* the pancake when the edges turn brown.",
+  "zh": "等煎饼边缘变成棕色，就把它翻过来。",
+  "act": "flip"
+ },
+ "15-002": {
+  "syl": [
+   "float"
+  ],
+  "st": 0,
+  "en": "Paper boats can *float* for only a few minutes.",
+  "zh": "纸船只能在水上漂几分钟。",
+  "act": "float"
+ },
+ "15-003": {
+  "syl": [
+   "fluc",
+   "tu",
+   "ate"
+  ],
+  "st": 0,
+  "en": "Our sales *fluctuate* a lot from month to month.",
+  "zh": "我们每个月的销售额波动很大。",
+  "act": "wave"
+ },
+ "15-004": {
+  "syl": [
+   "fluo",
+   "res",
+   "cent"
+  ],
+  "st": 1,
+  "en": "The office has old *fluorescent* lights that keep blinking.",
+  "zh": "办公室里的旧荧光灯总是闪个不停。",
+  "act": "glow"
+ },
+ "15-005": {
+  "syl": [
+   "flush"
+  ],
+  "st": 0,
+  "en": "His face began to *flush* when everyone looked at him.",
+  "zh": "大家都看着他时，他的脸红了起来。",
+  "act": "flush"
+ },
+ "15-006": {
+  "syl": [
+   "flut",
+   "ter"
+  ],
+  "st": 0,
+  "en": "Flags *flutter* in the wind outside the hotel.",
+  "zh": "旗子在酒店外面随风飘动。",
+  "act": "flutter"
+ },
+ "15-007": {
+  "syl": [
+   "foam"
+  ],
+  "st": 0,
+  "en": "I like coffee with a lot of milk *foam* on top.",
+  "zh": "我喜欢上面有厚厚一层奶泡的咖啡。"
+ },
+ "15-008": {
+  "syl": [
+   "fo",
+   "cus"
+  ],
+  "st": 0,
+  "en": "Turn off your phone so you can *focus* on the report.",
+  "zh": "把手机关掉，这样你才能专心写报告。",
+  "act": "focus"
+ },
+ "15-009": {
+  "syl": [
+   "foil"
+  ],
+  "st": 0,
+  "en": "Wrap the fish in *foil* before you bake it.",
+  "zh": "烤鱼之前先用锡纸把它包好。"
+ },
+ "15-010": {
+  "syl": [
+   "fold"
+  ],
+  "st": 0,
+  "en": "Please *fold* the letter and put it in the envelope.",
+  "zh": "请把信折好，放进信封里。",
+  "act": "fold"
+ },
+ "15-011": {
+  "syl": [
+   "force"
+  ],
+  "st": 0,
+  "en": "You can't *force* people to agree with you.",
+  "zh": "你不能强迫别人同意你的看法。"
+ },
+ "15-012": {
+  "syl": [
+   "fore",
+   "most"
+  ],
+  "st": 0,
+  "en": "She is one of the *foremost* experts on climate change.",
+  "zh": "她是气候变化领域最顶尖的专家之一。"
+ },
+ "15-013": {
+  "syl": [
+   "fore",
+   "see"
+  ],
+  "st": 1,
+  "en": "Nobody could *foresee* how fast the market would change.",
+  "zh": "谁也没能预见市场会变化得这么快。"
+ },
+ "15-014": {
+  "syl": [
+   "forge"
+  ],
+  "st": 0,
+  "en": "The two companies hope to *forge* a closer relationship.",
+  "zh": "两家公司希望建立更紧密的关系。"
+ },
+ "15-015": {
+  "syl": [
+   "for",
+   "mal"
+  ],
+  "st": 0,
+  "en": "Do I need to wear *formal* clothes to the dinner?",
+  "zh": "参加晚宴需要穿正装吗？"
+ },
+ "15-016": {
+  "syl": [
+   "for",
+   "mat"
+  ],
+  "st": 0,
+  "en": "Please send me the file in a different *format*.",
+  "zh": "请把文件换个格式发给我。"
+ },
+ "15-017": {
+  "syl": [
+   "for",
+   "mi",
+   "da",
+   "ble"
+  ],
+  "st": 1,
+  "en": "The team faces a *formidable* opponent in the final.",
+  "zh": "这支队伍在决赛中要面对一个强劲的对手。"
+ },
+ "15-018": {
+  "syl": [
+   "for",
+   "mu",
+   "la"
+  ],
+  "st": 0,
+  "en": "There is no simple *formula* for success.",
+  "zh": "成功没有简单的公式。"
+ },
+ "15-019": {
+  "syl": [
+   "for",
+   "mu",
+   "late"
+  ],
+  "st": 0,
+  "en": "We need more data to *formulate* a clear plan.",
+  "zh": "我们需要更多数据才能制订出清晰的计划。"
+ },
+ "15-020": {
+  "syl": [
+   "fort"
+  ],
+  "st": 0,
+  "en": "The old *fort* was built to protect the harbor.",
+  "zh": "这座古堡当年是为了保护港口而建的。"
+ },
+ "15-021": {
+  "syl": [
+   "forth",
+   "com",
+   "ing"
+  ],
+  "st": 0,
+  "en": "Details of the *forthcoming* meeting will be sent by email.",
+  "zh": "即将召开的会议的详情会通过邮件发送。"
+ },
+ "15-022": {
+  "syl": [
+   "fo",
+   "rum"
+  ],
+  "st": 0,
+  "en": "I found the answer on an online *forum*.",
+  "zh": "我在一个网上论坛里找到了答案。"
+ },
+ "15-023": {
+  "syl": [
+   "fos",
+   "sil"
+  ],
+  "st": 0,
+  "en": "The children found a small *fossil* on the beach.",
+  "zh": "孩子们在海滩上发现了一小块化石。"
+ },
+ "15-024": {
+  "syl": [
+   "fos",
+   "ter"
+  ],
+  "st": 0,
+  "en": "Team lunches help *foster* trust among coworkers.",
+  "zh": "团队聚餐有助于增进同事之间的信任。"
+ },
+ "15-025": {
+  "syl": [
+   "foul"
+  ],
+  "st": 0,
+  "en": "There was a *foul* smell coming from the fridge.",
+  "zh": "冰箱里传来一股恶臭。"
+ },
+ "15-026": {
+  "syl": [
+   "frac",
+   "tion"
+  ],
+  "st": 0,
+  "en": "The new phone costs only a *fraction* of the price.",
+  "zh": "这款新手机只要几分之一的价钱。"
+ },
+ "15-027": {
+  "syl": [
+   "frac",
+   "ture"
+  ],
+  "st": 0,
+  "en": "He fell off his bike and *fractured* his arm.",
+  "zh": "他从自行车上摔下来，手臂骨折了。",
+  "act": "break"
+ },
+ "15-028": {
+  "syl": [
+   "frag",
+   "ile"
+  ],
+  "st": 0,
+  "en": "Be careful with that box; the glasses inside are *fragile*.",
+  "zh": "小心那个箱子，里面的玻璃杯很容易碎。",
+  "act": "shake"
+ },
+ "15-029": {
+  "syl": [
+   "fra",
+   "grance"
+  ],
+  "st": 0,
+  "en": "The *fragrance* of flowers filled the whole room.",
+  "zh": "整个房间都弥漫着花香。"
+ },
+ "15-030": {
+  "syl": [
+   "fran",
+   "tic"
+  ],
+  "st": 0,
+  "en": "Things got *frantic* in the last hour before the deadline.",
+  "zh": "截止前的最后一小时，大家忙得一团乱。",
+  "act": "shake"
+ },
+ "15-031": {
+  "syl": [
+   "fraud"
+  ],
+  "st": 0,
+  "en": "The bank called me about a possible credit card *fraud*.",
+  "zh": "银行打电话给我，说可能发生了信用卡诈骗。"
+ },
+ "15-032": {
+  "syl": [
+   "fre",
+   "quen",
+   "cy"
+  ],
+  "st": 0,
+  "en": "The *frequency* of extreme weather is increasing.",
+  "zh": "极端天气出现得越来越频繁。",
+  "act": "pulse"
+ },
+ "15-033": {
+  "syl": [
+   "fre",
+   "quent"
+  ],
+  "st": 0,
+  "en": "She makes *frequent* trips to Singapore for work.",
+  "zh": "她经常因为工作去新加坡出差。",
+  "act": "pulse"
+ },
+ "15-034": {
+  "syl": [
+   "fric",
+   "tion"
+  ],
+  "st": 0,
+  "en": "Unclear roles often cause *friction* within a team.",
+  "zh": "职责不清常常会引起团队内部的摩擦。",
+  "act": "rub"
+ },
+ "15-035": {
+  "syl": [
+   "fringe"
+  ],
+  "st": 0,
+  "en": "They live on the *fringe* of the city.",
+  "zh": "他们住在城市的边缘。"
+ },
+ "15-036": {
+  "syl": [
+   "frus",
+   "tra",
+   "tion"
+  ],
+  "st": 1,
+  "en": "I understand your *frustration* with the slow service.",
+  "zh": "服务太慢让您很懊恼，我能理解。"
+ },
+ "15-037": {
+  "syl": [
+   "fu",
+   "el"
+  ],
+  "st": 0,
+  "en": "Rising *fuel* prices make travel more expensive.",
+  "zh": "燃油价格上涨让出行变得更贵。"
+ },
+ "15-038": {
+  "syl": [
+   "ful",
+   "fil"
+  ],
+  "st": 1,
+  "en": "He worked two jobs to *fulfil* his dream of studying abroad.",
+  "zh": "他打两份工，来实现出国留学的梦想。"
+ },
+ "15-039": {
+  "syl": [
+   "func",
+   "tion"
+  ],
+  "st": 0,
+  "en": "What is the main *function* of this button?",
+  "zh": "这个按钮的主要功能是什么？"
+ },
+ "15-040": {
+  "syl": [
+   "fund"
+  ],
+  "st": 0,
+  "en": "The city will *fund* a new library next year.",
+  "zh": "市政府明年将出资建一座新图书馆。"
+ },
+ "15-041": {
+  "syl": [
+   "fun",
+   "da",
+   "men",
+   "tal"
+  ],
+  "st": 2,
+  "en": "Trust is *fundamental* to any good relationship.",
+  "zh": "信任是任何良好关系的根本。"
+ },
+ "15-042": {
+  "syl": [
+   "fu",
+   "ri",
+   "ous"
+  ],
+  "st": 0,
+  "en": "My boss was *furious* when the system crashed again.",
+  "zh": "系统又一次崩溃，老板气坏了。",
+  "act": "shake"
+ },
+ "15-043": {
+  "syl": [
+   "fur",
+   "nish"
+  ],
+  "st": 0,
+  "en": "It took us a month to *furnish* the new apartment.",
+  "zh": "我们花了一个月才给新公寓配齐家具。"
+ },
+ "15-044": {
+  "syl": [
+   "fur",
+   "ni",
+   "ture"
+  ],
+  "st": 0,
+  "en": "We bought some second-hand *furniture* online.",
+  "zh": "我们在网上买了一些二手家具。"
+ },
+ "15-045": {
+  "syl": [
+   "fur",
+   "ther",
+   "more"
+  ],
+  "st": 2,
+  "en": "The plan is risky; *furthermore*, it is too expensive.",
+  "zh": "这个计划有风险，而且成本太高。"
+ },
+ "15-046": {
+  "syl": [
+   "fu",
+   "ry"
+  ],
+  "st": 0,
+  "en": "She slammed the door in *fury*.",
+  "zh": "她怒气冲冲地摔上了门。"
+ },
+ "15-047": {
+  "syl": [
+   "fuse"
+  ],
+  "st": 0,
+  "en": "The lights went out because a *fuse* had blown.",
+  "zh": "灯灭了，因为保险丝烧断了。",
+  "act": "join"
+ },
+ "15-048": {
+  "syl": [
+   "fu",
+   "sion"
+  ],
+  "st": 0,
+  "en": "The restaurant serves a *fusion* of Thai and French food.",
+  "zh": "这家餐厅供应泰法融合菜。",
+  "act": "join"
+ },
+ "15-049": {
+  "syl": [
+   "gal",
+   "ax",
+   "y"
+  ],
+  "st": 0,
+  "en": "There are billions of stars in our *galaxy*.",
+  "zh": "我们的银河系里有数十亿颗恒星。"
+ },
+ "15-050": {
+  "syl": [
+   "gam",
+   "ble"
+  ],
+  "st": 0,
+  "en": "Starting a business is always a bit of a *gamble*.",
+  "zh": "创业总归有点像一场赌博。"
+ },
+ "15-051": {
+  "syl": [
+   "gar",
+   "bage"
+  ],
+  "st": 0,
+  "en": "Could you take out the *garbage* before you leave?",
+  "zh": "你走之前能把垃圾带出去吗？"
+ },
+ "15-052": {
+  "syl": [
+   "gar",
+   "ment"
+  ],
+  "st": 0,
+  "en": "Each *garment* is checked by hand before it is sold.",
+  "zh": "每件衣服出售前都经过人工检查。"
+ },
+ "15-053": {
+  "syl": [
+   "gasp"
+  ],
+  "st": 0,
+  "en": "The magician's last trick made everyone *gasp*.",
+  "zh": "魔术师的最后一个戏法让所有人都倒吸一口气。",
+  "act": "gasp"
+ },
+ "15-054": {
+  "syl": [
+   "gauge"
+  ],
+  "st": 0,
+  "en": "We did a quick survey to *gauge* customer interest.",
+  "zh": "我们做了个简单的调查，来判断顾客的兴趣。"
+ },
+ "15-055": {
+  "syl": [
+   "gaze"
+  ],
+  "st": 0,
+  "en": "They sat on the beach and *gazed* at the stars.",
+  "zh": "他们坐在海滩上，凝望着星空。"
+ },
+ "15-056": {
+  "syl": [
+   "gear"
+  ],
+  "st": 0,
+  "en": "Don't forget to pack your rain *gear* for the trip.",
+  "zh": "旅行时别忘了带上雨具。"
+ },
+ "15-057": {
+  "syl": [
+   "gen",
+   "er",
+   "al",
+   "ize"
+  ],
+  "st": 0,
+  "en": "It's unfair to *generalize* from just one example.",
+  "zh": "只凭一个例子就下结论是不公平的。"
+ },
+ "15-058": {
+  "syl": [
+   "gen",
+   "er",
+   "ate"
+  ],
+  "st": 0,
+  "en": "Solar panels *generate* enough power for the whole building.",
+  "zh": "太阳能板发的电够整栋楼使用。",
+  "act": "pop"
+ },
+ "15-059": {
+  "syl": [
+   "gen",
+   "er",
+   "ous"
+  ],
+  "st": 0,
+  "en": "It was *generous* of you to pay for dinner.",
+  "zh": "你请大家吃晚饭，真是大方。"
+ },
+ "15-060": {
+  "syl": [
+   "ge",
+   "net",
+   "ic"
+  ],
+  "st": 1,
+  "en": "Some diseases are caused by *genetic* problems.",
+  "zh": "有些疾病是由基因问题引起的。"
+ },
+ "15-061": {
+  "syl": [
+   "gen",
+   "u",
+   "ine"
+  ],
+  "st": 0,
+  "en": "Is this a *genuine* leather bag or a copy?",
+  "zh": "这个包是真皮的还是仿的？"
+ },
+ "15-062": {
+  "syl": [
+   "ge",
+   "ol",
+   "o",
+   "gy"
+  ],
+  "st": 1,
+  "en": "She studied *geology* because she loves rocks and mountains.",
+  "zh": "她喜欢岩石和山，所以学了地质学。"
+ },
+ "15-063": {
+  "syl": [
+   "gi",
+   "gan",
+   "tic"
+  ],
+  "st": 1,
+  "en": "A *gigantic* tree blocked the road after the storm.",
+  "zh": "暴风雨过后，一棵巨大的树挡住了路。",
+  "act": "grow"
+ },
+ "15-064": {
+  "syl": [
+   "gig",
+   "gle"
+  ],
+  "st": 0,
+  "en": "The kids started to *giggle* during the serious speech.",
+  "zh": "在那场严肃的演讲中，孩子们咯咯地笑了起来。",
+  "act": "giggle"
+ },
+ "15-065": {
+  "syl": [
+   "giv",
+   "en"
+  ],
+  "st": 0,
+  "en": "*Given* the traffic, we should leave an hour early.",
+  "zh": "考虑到路上堵车，我们应该提前一小时出发。"
+ },
+ "15-066": {
+  "syl": [
+   "glam",
+   "or"
+  ],
+  "st": 0,
+  "en": "He was attracted by the *glamor* of the film industry.",
+  "zh": "他被电影行业的光鲜魅力所吸引。"
+ },
+ "15-067": {
+  "syl": [
+   "glance"
+  ],
+  "st": 0,
+  "en": "I only had time to *glance* at your email.",
+  "zh": "我只来得及扫一眼你的邮件。"
+ },
+ "15-068": {
+  "syl": [
+   "gland"
+  ],
+  "st": 0,
+  "en": "This *gland* helps control how your body uses energy.",
+  "zh": "这个腺体帮助控制身体如何使用能量。"
+ },
+ "15-069": {
+  "syl": [
+   "glare"
+  ],
+  "st": 0,
+  "en": "The *glare* of the sun made it hard to drive.",
+  "zh": "刺眼的阳光让人很难开车。",
+  "act": "glow"
+ },
+ "15-070": {
+  "syl": [
+   "gleam"
+  ],
+  "st": 0,
+  "en": "He polished the car until it began to *gleam*.",
+  "zh": "他把车擦得闪闪发亮。",
+  "act": "shine"
+ },
+ "15-071": {
+  "syl": [
+   "glide"
+  ],
+  "st": 0,
+  "en": "Skaters *glide* across the ice with no effort at all.",
+  "zh": "滑冰的人毫不费力地在冰面上滑行。",
+  "act": "glide"
+ },
+ "15-072": {
+  "syl": [
+   "glit",
+   "ter"
+  ],
+  "st": 0,
+  "en": "The city lights *glitter* on the river at night.",
+  "zh": "夜晚，城市的灯光在河面上闪烁。",
+  "act": "shine"
+ },
+ "15-073": {
+  "syl": [
+   "gloom"
+  ],
+  "st": 0,
+  "en": "The bad news filled the office with *gloom*.",
+  "zh": "坏消息让整个办公室一片愁云。",
+  "act": "gloom"
+ },
+ "15-074": {
+  "syl": [
+   "gloom",
+   "y"
+  ],
+  "st": 0,
+  "en": "It's hard to get up on a *gloomy* winter morning.",
+  "zh": "在阴沉的冬日早晨，很难起床。",
+  "act": "gloom"
+ },
+ "15-075": {
+  "syl": [
+   "glow"
+  ],
+  "st": 0,
+  "en": "The candles *glow* softly on the dinner table.",
+  "zh": "蜡烛在餐桌上发出柔和的光。",
+  "act": "glow"
+ },
+ "15-076": {
+  "syl": [
+   "gor",
+   "geous"
+  ],
+  "st": 0,
+  "en": "You look *gorgeous* in that red dress!",
+  "zh": "你穿那条红裙子真漂亮！"
+ },
+ "15-077": {
+  "syl": [
+   "gos",
+   "sip"
+  ],
+  "st": 0,
+  "en": "Don't believe every bit of office *gossip* you hear.",
+  "zh": "别把听到的每一条办公室八卦都当真。"
+ }
+}

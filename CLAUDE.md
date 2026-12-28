@@ -8,7 +8,7 @@
 
 | 路径 | 内容 |
 |---|---|
-| `pwa/` | 单词跟读 PWA：`index.html`、`styles.css`、`app.js`（全部页面逻辑）、`shadow.js`（跟读打分算法）、`recorder.js`（录音练习）、`sw.js`（Service Worker）、`manifest.json`、`icons/` |
+| `pwa/` | 单词跟读 PWA：`index.html`、`styles.css`、`app.js`（全部页面逻辑）、`shadow.js`（跟读打分算法）、`recorder.js`（录音练习）、`examples.js`（例句、重音节拍、字母动画）、`scenes.js`（例句动画小场景）、`sw.js`（Service Worker）、`manifest.json`、`icons/` |
 | `pwa/lessons/` | 课程数据：`lessonNN.json` + `lessonNN.mp3`（只含英文朗读），以及 `index.json`（课程清单和 hash）。由流水线生成，不要手改 |
 | `tools/build_lesson.py` | 生成流水线：原录音 → 课程 JSON + 音频 |
 | `tools/validate.py` | 校验课程数据和 PWA，改完任何东西都要跑 |
@@ -17,6 +17,7 @@
 | `tools/cet6.txt` | 四六级词表，来自 KyleBing/english-vocabulary（BSD-3），流水线用它纠正听错的词 |
 | `tools/overrides.json` | 剑桥词典查不到或需要更正的词，手工补音标/词性/释义（例如 predestine） |
 | `tools/fixes.json` | 用户听音发现的漏词/错词：按课写 `{"at": 原录音秒数, "word": 单词}`，每次重跑都会生效（见下文“人工更正”） |
+| `tools/examples/lessonNN.txt` | 手写的例句：序号、音节和重音、字母动画、例句、翻译；`tools/build_examples.py` 由它生成 `pwa/examples/lessonNN.json` |
 | `tools/export_audio.py` | 导出给普通播放器用的 mp3 和字幕 |
 | `tools/sw_stamp.json` | `validate.py` 记录的页面文件指纹，用来检查改了页面是否升了版本号 |
 | `tools/make_icons.py` | 生成 `pwa/icons/` 下的图标（纯 Python） |
@@ -94,9 +95,9 @@ PWA 不能用 `file://` 打开（读不到课程数据，也没有离线缓存�
 
 ## 修改页面文件时（重要）
 
-1. **升版本号**：改了 `index.html`、`styles.css`、`app.js`、`shadow.js`、`recorder.js`、`manifest.json` 或图标，必须同时：
+1. **升版本号**：改了 `index.html`、`styles.css`、`app.js`、`shadow.js`、`recorder.js`、`scenes.js`、`examples.js`、`manifest.json` 或图标，必须同时：
    - 把 `pwa/sw.js` 里的 `const VERSION = "vN"` 加一；
-   - 把 `index.html` 里 `styles.css?v=vN`、`shadow.js?v=vN`、`app.js?v=vN`、`recorder.js?v=vN` 改成同样的版本号。
+   - 把 `index.html` 里 `styles.css?v=vN`、`shadow.js?v=vN`、`app.js?v=vN`、`recorder.js?v=vN`、`scenes.js?v=vN`、`examples.js?v=vN` 改成同样的版本号。
    `validate.py` 会检查两者一致，并在页面文件变了而版本没升时报错。
 2. **重新记录指纹**：在功能分支上反复修改时，如果 `validate.py` 报“页面文件改过了，但 VERSION 还是 vN”，而 vN 是这个分支新升的、还没合并，
    先把指纹恢复成 master 的再校验：`git show master:tools/sw_stamp.json | Set-Content -NoNewline -Encoding ascii tools\sw_stamp.json`。
@@ -121,9 +122,17 @@ PWA 不能用 `file://` 打开（读不到课程数据，也没有离线缓存�
   深色配色在 `styles.css` 里有两份（跟随系统、手动选深色），改颜色时要一起改。外观选择存在 `settings.theme`。
 - **波形**（`app.js` 的 `loadPeaks`/`drawWave`）：整课音频按 8 kHz 解码一次算出每词 72 根柱子；跟读后下半边画用户的录音。
   示范和录音必须用同一个 `audible()` 去掉首尾静音，否则上下两半对不齐。
+- **例句和动画**（目前只有第 15 课）。给一课加例句：
+  1. 写 `tools/examples/lessonNN.txt`（照第 15 课的格式）。例句原创，不抄词典；5–14 个词，除目标词外用简单词，日常和书面混合。
+     音节里重读的那节前面加 `'`，以剑桥音标为准，脚本会核对。
+  2. `python -I tools\build_examples.py NN`，再把 `lessonNN` 加进 `examples.js` 的 `HAVE`（`validate.py` 会检查）。
+  3. 在 `scenes.js` 里画场景：320×150 的 SVG，画例句里的场面；颜色用页面变量，人脸和深色细节用 `SKIN`、`var(--deep)`，深浅色都要看得清；
+     动画写成 `k("s-名字 时长 …")`，关键帧放 `styles.css`，次数有限，停在完整的画面上。场景按单词拼写取，不同课的同一个词共用。
+  - 画完要按几个时间点截图逐个看。变色动画要量字母本身的颜色：`.syl` 上不能加 `color` 过渡，否则会挡住外层的变色（flush 踩过）。
+  - 内置浏览器放不出例句朗读，声音要请用户听。
 - 宽屏下播放按钮和跟读按钮在单词卡片里、释义上面（换词时位置不变）；手机上播放条固定在屏幕底部。播放设置默认收起成一行摘要。
 - 设置、星标、最高分、上次位置都存在 localStorage 的 `cet6pwa:v1` 里。
-- 快捷键：← → 切换单词，空格 播放/暂停，回车 重播，R 跟读，S 星标，H 隐藏中文；媒体键和耳机按键可切换上一个/下一个。
+- 快捷键：← → 切换单词，空格 播放/暂停，回车 重播，R 跟读，E 听例句，S 星标，H 隐藏中文；媒体键和耳机按键可切换上一个/下一个。
 
 ## 踩过的坑
 
@@ -157,6 +166,6 @@ PWA 不能用 `file://` 打开（读不到课程数据，也没有离线缓存�
 
 - 每次改动：从最新的 `master` 开分支（`feature/…`、`fix/…`、`docs/…`）→ 提交 → 推送 → 用 `gh` 开 PR → 用户说“合并”后用 `gh pr merge --merge` 合并（保留合并提交）→ 切回 `master` 并 `git pull --ff-only`。
 - **界面改动先给用户看效果**：在 `try/…` 试用分支上改好，让用户在自己的浏览器刷新查看，用户选定后再升版本号、提交、开 PR；不要就删掉试用分支。
-- 合并前跑 `validate.py`（0 个错误）和 `node --check pwa/app.js pwa/sw.js pwa/shadow.js pwa/recorder.js`。
+- 合并前跑 `validate.py`（0 个错误）和 `node --check pwa/app.js pwa/sw.js pwa/shadow.js pwa/recorder.js pwa/scenes.js pwa/examples.js`。
 - **内置浏览器的限制**：注册不了 Service Worker、不能用麦克风。离线缓存、“有新版本”提示和真实录音要请用户在自己的浏览器里确认，并在 PR 里写明没测到的部分。
   测试时 `http://127.0.0.1:8766` 和 `http://localhost:8766` 是不同的源，缓存互不影响，可以用来避开旧缓存。

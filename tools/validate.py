@@ -10,7 +10,7 @@ ROOT = os.path.dirname(HERE)
 PWA = os.path.join(ROOT, "pwa")
 LESSONS = os.path.join(PWA, "lessons")
 STAMP = os.path.join(HERE, "sw_stamp.json")
-SHELL = ["index.html", "styles.css", "app.js", "shadow.js", "recorder.js", "manifest.json"]
+SHELL = ["index.html", "styles.css", "app.js", "shadow.js", "recorder.js", "scenes.js", "examples.js", "manifest.json"]
 
 errors, warns = [], []
 def err(m): errors.append(m)
@@ -144,7 +144,7 @@ def check_sw():
         if f not in shell: err(f"sw.js 没有预缓存 {f}")
     # the page loads its script and style with ?v=<VERSION>, so a browser cache never hands out an old copy
     page = open(os.path.join(PWA, "index.html"), encoding="utf-8").read()
-    for f in ("styles.css", "app.js", "shadow.js", "recorder.js"):
+    for f in ("styles.css", "app.js", "shadow.js", "recorder.js", "scenes.js", "examples.js"):
         if f'{f}?v={version}"' not in page:
             err(f"index.html 引用 {f} 时要带 ?v={version}（和 sw.js 的 VERSION 一致）")
     man = json.load(open(os.path.join(PWA, "manifest.json"), encoding="utf-8"))
@@ -164,6 +164,18 @@ def check_sw():
         warn(f"已记录页面文件指纹（VERSION {version}）")
 
 
+def check_examples(lessons):
+    """pwa/examples/lessonNN.json: exactly the lesson's word ids, and the page knows about every file."""
+    d = os.path.join(PWA, "examples")
+    have = {f for f in os.listdir(d) if f.endswith(".json")} if os.path.isdir(d) else set()
+    js = open(os.path.join(PWA, "examples.js"), encoding="utf-8").read()
+    listed = {f + ".json" for f in re.findall(r'"([^"]+)"', re.search(r"const HAVE = \[(.*?)\]", js, re.S).group(1))}
+    if have != listed: err(f"examples.js 的 HAVE 和 pwa/examples/ 里的文件不一致：{sorted(have ^ listed)}")
+    for fn in sorted(have & set(lessons)):
+        ids = {w["id"] for w in lessons[fn]["words"]}; ex = set(json.load(open(os.path.join(d, fn), encoding="utf-8")))
+        if ids != ex: err(f"examples/{fn} 和课程单词对不上：{sorted(ids ^ ex)[:10]}（改 tools/examples 后重跑 build_examples.py）")
+
+
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     lessons, all_ids = {}, set()
@@ -174,6 +186,7 @@ def main():
                 if d: lessons[fn] = d
     check_index(lessons)
     check_sw()
+    check_examples(lessons)
     total = sum(len(d["words"]) for d in lessons.values())
     for w in warns: print("提示 ", w)
     for e in errors: print("错误 ", e)

@@ -8,7 +8,7 @@ const DICT_URL = "https://dictionary.cambridge.org/dictionary/english-chinese-si
 
 // Play modes as on the old lesson pages: "all" 循环全部 (every word `repeat` times, then the next, from the top again
 // at the end), "one" 重复单词 (the current word until paused), "rand" 随机顺序 (like "all", next word at random).
-const defaults = { mode: "all", repeat: 2, rate: 1, gap: 1.5, hideZh: false, starOnly: false, theme: "auto" };
+const defaults = { mode: "all", repeat: 2, rate: 1, gap: 1.5, hideZh: false, starOnly: false, theme: "auto", anim: true };
 const store = (() => {
   try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; }
 })();
@@ -83,6 +83,7 @@ async function openLesson(file, keepId) {
   audioUrl = URL.createObjectURL(blob);
   lessonBlob = blob; refBuf = null;     // 跟读 decodes it on first use
   peaks = null; loadPeaks(blob, seq);
+  if (window.EX_ready) EX.load(lesson.file);
   audio.src = audioUrl;
   audio.load();
   const at = keepId ? words.findIndex((w) => w.id === keepId) : -1;
@@ -107,6 +108,7 @@ function stopAll() {
 function playWord(i) {
   const w = words[i];
   if (!w) return;
+  if (window.EX_ready) EX.hush();
   token++;
   const my = token;
   clearTimeout(timer); clearTimeout(gapTimer);
@@ -251,6 +253,7 @@ function drawWave() {
   g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, W, H);
   const on = segActive && !audio.paused;
   const pk = peaks[cur], done = on ? (audio.currentTime - pk.from) / (pk.to - pk.from) : 1;
+  if (window.EX_ready) EX.beat(on ? done : null);
   const mine = takePeaks.get(w.id), step_ = W / BARS, bw = Math.max(2, step_ * 0.56), half = H / 2;
   const bar = (x, y, h) => { g.beginPath(); if (g.roundRect) g.roundRect(x, y, bw, h, bw / 2); else g.rect(x, y, bw, h); g.fill(); };
   for (let b = 0; b < BARS; b++) {
@@ -305,7 +308,7 @@ if ("mediaSession" in navigator) {
 function render() {
   const w = words[cur];
   if (!w) { $("#cWord").textContent = "没有单词"; return; }
-  $("#cWord").textContent = w.word;
+  if (!(window.EX_ready && EX.word(w))) $("#cWord").textContent = w.word;
   $("#cPos").textContent = (w.pos || []).join(" · ");
   const ip = $("#cIpa"); ip.textContent = "";
   for (const [k, v] of ipaText(w)) {
@@ -403,7 +406,7 @@ function applySettingsUI() {
   if (S.hideZh) parts.push("隐藏中文");
   if (S.starOnly) parts.push("只练星标");
   $("#setSum").textContent = parts.join(" · ");
-  $("#theme").value = S.theme;
+  $("#theme").value = S.theme; $("#anim").checked = S.anim;
   if (S.theme === "auto") delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme = S.theme;
   drawWave();
 }
@@ -417,6 +420,7 @@ $("#rate").onchange = (e) => { S.rate = +e.target.value; audio.playbackRate = S.
 $("#gap").onchange = (e) => { S.gap = +e.target.value; save(); };
 $("#hideZh").onchange = (e) => { S.hideZh = e.target.checked; revealed.clear(); document.querySelectorAll(".zh.show").forEach((z) => z.classList.remove("show")); save(); applySettingsUI(); render(); };
 $("#theme").onchange = (e) => { S.theme = e.target.value; save(); };   // applied by the change listener on #setBox
+$("#anim").onchange = (e) => { S.anim = e.target.checked; save(); if (window.EX_ready && words[cur]) EX.scene(words[cur].word); };
 $("#starOnly").onchange = (e) => { S.starOnly = e.target.checked; save(); renderList(); render(); };
 $("#cZh").onclick = () => { if (revealed.has("card")) revealed.delete("card"); else revealed.add("card"); render(); };
 $("#play").onclick = toggle;
@@ -440,6 +444,7 @@ document.addEventListener("keydown", (e) => {
     case "MediaTrackNext": e.preventDefault(); playing = true; step(1); setPlayState(); break;
     case "MediaTrackPrevious": e.preventDefault(); playing = true; step(-1); setPlayState(); break;
     case "MediaPlayPause": e.preventDefault(); toggle(); break;
+    case "e": case "E": if (inField) return; if (window.EX_ready) EX.read(); break;
     case "s": case "S": if (inField) return; toggleStar(cur); break;
     case "h": case "H": if (inField) return; $("#hideZh").click(); break;
     default: return;
@@ -600,9 +605,13 @@ $("#dl").onclick = async () => {
     } catch (e) { failed++; }
     done++;
   }
+  // example sentences: small, always fetched again (the service worker keeps the latest copy)
+  for (const u of window.EX_ready ? EX.urls() : []) {
+    try { const r = await fetch(u); if (!r.ok) throw new Error("http"); await r.arrayBuffer(); } catch (e) { failed++; }
+  }
   btn.disabled = false; btn.textContent = "离线下载";
   await markOffline();
-  toast(failed ? `完成，${failed} 课下载失败，可稍后重试` : `全部 ${done} 课已可离线使用`);
+  toast(failed ? `完成，${failed} 项下载失败，可稍后重试` : `全部 ${done} 课已可离线使用`);
 };
 
 /* ---------- service worker ---------- */

@@ -1,11 +1,11 @@
 /* Service worker: offline shell + per-lesson data cache.
  * Bump VERSION whenever index.html, styles.css, app.js, shadow.js, recorder.js, manifest.json or icons change
  * (tools/validate.py fails if they changed but VERSION did not). */
-const VERSION = "v19";
+const VERSION = "v24";
 const SHELL = `shell-${VERSION}`;
 const DATA = "lessons-data";
 const SHELL_FILES = [
-  "./", "index.html", "styles.css", "app.js", "shadow.js", "recorder.js", "manifest.json",
+  "./", "index.html", "styles.css", "app.js", "shadow.js", "recorder.js", "scenes.js", "examples.js", "manifest.json",
   "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable-512.png", "icons/apple-touch-icon.png",
 ];
 
@@ -28,7 +28,7 @@ self.addEventListener("fetch", (e) => {
   const url = new URL(req.url);
   if (url.origin !== location.origin) return;
   const path = url.pathname;
-  if (path.endsWith("/lessons/index.json")) { e.respondWith(networkFirst(req)); return; }
+  if (path.endsWith("/lessons/index.json") || path.includes("/examples/")) { e.respondWith(networkFirst(req)); return; }
   if (path.includes("/lessons/")) { e.respondWith(lessonData(req, url)); return; }
   e.respondWith(shellFile(req));
 });
