@@ -51,6 +51,9 @@ const SCENE_KIT = (() => {
   const paper = (x, y, w, h, n = 0) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="4" fill="var(--panel)" stroke="var(--ink)" stroke-width="3.5"/>${range(n, (i) => `<path d="M${x + 12} ${y + 18 + i * 15}h${(w - 24) * (i % 3 === 2 ? 0.6 : 1)}" stroke="var(--line)" stroke-width="5" stroke-linecap="round"/>`)}`;
   const hair = (x, y, c, s = 1) => put(x, y - 52 * s, s / 0.85, `<path d="M-11 2q0-14 11-14t11 14l3 14h-6V0q-8 0-12-4-1 4-4 5v15h-6z" fill="${c}"/>`);   // on a person(x, y, …, s)
   const girl = (x, y, c, s = 1, h = "#6B4A2F") => person(x, y, c, s) + hair(x, y, h, s);
+  const looks = (x, y, s, m) => put(x, y, s, `<circle cx="-4" cy="-50.5" r="1.4" fill="var(--deep)"/><circle cx="4" cy="-50.5" r="1.4" fill="var(--deep)"/><path d="M-3.5 ${m < 0 ? -44 : -46}q3.5 ${3.5 * m} 7 0" fill="none" stroke="var(--deep)" stroke-width="1.5" stroke-linecap="round"/>`);
+  const guy = (x, y, c, s = 1, m = 1, h = "#6B4A2F") => person(x, y, c, s) + put(x, y, s, `<path d="M-11-53q0-12 11-12t11 12q-5-5-11-5t-11 5z" fill="${h}"/>`) + looks(x, y, s, m);   // person with short hair and a face; m: smile 1 … sad -1
+  const gal = (x, y, c, s = 1, m = 1, h = "#6B4A2F") => girl(x, y, c, s, h) + looks(x, y, s, m);
   const cop = (x, y, s = 1) => person(x, y, "#1E4A7A", s) + put(x, y, s, '<path d="M-12-54q0-10 12-10t12 10l3 4h-30z" fill="#0F2A3A"/><circle cy="-58" r="2.4" fill="#F0B94F"/>');
   const arrow = (x, y, l = 30, c = "var(--ink)") => `<path d="M${x} ${y}h${l}m-10-10l10 10-10 10" fill="none" stroke="${c}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>`;
   const sweat = (x, y, d = 0) => `<path d="M${x} ${y}q8 12 0 17-8-5 0-17z" fill="#5BB7D9" ${k(`s-blink .8s linear ${d}s 6`)}/>`;
@@ -68,7 +71,7 @@ const SCENE_KIT = (() => {
   const wood = (y) => `<path d="M10 ${y}h300v10H10z" fill="#8A5A33"/>`;
   const steam = (x, y, d = 0) => `<path d="M${x} ${y}q8-8 0-16t0-14" fill="none" stroke="var(--mute)" stroke-width="5" stroke-linecap="round" ${k(`s-steam 1.6s ease-out ${d}s 4 both`, "--dx:4px;")}/>`;
   return { k, at, ground, range, eye, car, SKIN, LINE, eyes, carShape, furn, person, house, star, night, put, txt, flame, bill, coin, cactus, sun, waves, plane, glass, gown,
-    arm, pop, tick, cross, heart, say, tree, cloud, face, notes, paper, hair, girl, cop, arrow, sweat, bolt, rain, sky, bird, dog, think, bigFace, crown, suit, judge, bike, wood, steam };
+    arm, pop, tick, cross, heart, say, tree, cloud, face, notes, paper, hair, girl, cop, arrow, sweat, bolt, rain, sky, bird, dog, think, bigFace, crown, suit, judge, bike, wood, steam, guy, gal };
 })();
 function addScenes(css, make) {
   if (css) { const s = document.createElement("style"); s.textContent = css; document.head.append(s); }

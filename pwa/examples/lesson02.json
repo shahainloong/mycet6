@@ -1,0 +1,625 @@
+{
+ "02-001": {
+  "syl": [
+   "ag",
+   "gre",
+   "gate"
+  ],
+  "st": 0,
+  "en": "Our team won 5-3 on *aggregate*.",
+  "zh": "我们队以总比分五比三获胜。"
+ },
+ "02-002": {
+  "syl": [
+   "ag",
+   "gre",
+   "gate"
+  ],
+  "st": 0,
+  "en": "Concrete is a mix of cement, water and *aggregate*.",
+  "zh": "混凝土由水泥、水和骨料混合而成。"
+ },
+ "02-003": {
+  "syl": [
+   "ag",
+   "gres",
+   "sive"
+  ],
+  "st": 1,
+  "en": "The *aggressive* goose chased us across the yard.",
+  "zh": "那只凶巴巴的鹅追着我们满院子跑。",
+  "act": "shake"
+ },
+ "02-004": {
+  "syl": [
+   "ag",
+   "o",
+   "ny"
+  ],
+  "st": 0,
+  "en": "He was in *agony* with a toothache.",
+  "zh": "他牙疼得要命。",
+  "act": "gloom"
+ },
+ "02-005": {
+  "syl": [
+   "a",
+   "gree",
+   "a",
+   "ble"
+  ],
+  "st": 1,
+  "en": "We spent an *agreeable* afternoon by the lake.",
+  "zh": "我们在湖边度过了一个惬意的下午。"
+ },
+ "02-006": {
+  "syl": [
+   "aid"
+  ],
+  "st": 0,
+  "en": "Helicopters dropped food *aid* to the flooded village.",
+  "zh": "直升机向被淹的村庄投下了救援食品。"
+ },
+ "02-007": {
+  "syl": [
+   "air-",
+   "con",
+   "di",
+   "tion",
+   "ing"
+  ],
+  "st": 0,
+  "en": "The *air-conditioning* broke on the hottest day.",
+  "zh": "空调在最热的那天坏了。"
+ },
+ "02-008": {
+  "syl": [
+   "aisle"
+  ],
+  "st": 0,
+  "en": "A crying child sat down in the supermarket *aisle*.",
+  "zh": "一个哭闹的孩子坐在超市的过道上。"
+ },
+ "02-009": {
+  "syl": [
+   "a",
+   "larm"
+  ],
+  "st": 1,
+  "en": "The *alarm* rang at six, but he slept on.",
+  "zh": "闹钟六点响了，但他接着睡。",
+  "act": "shake"
+ },
+ "02-010": {
+  "syl": [
+   "al",
+   "bum"
+  ],
+  "st": 0,
+  "en": "Grandma showed us her old photo *album*.",
+  "zh": "奶奶给我们看她的旧相册。"
+ },
+ "02-011": {
+  "syl": [
+   "al",
+   "co",
+   "hol"
+  ],
+  "st": 0,
+  "en": "Never drive after drinking *alcohol*.",
+  "zh": "喝酒后千万不要开车。"
+ },
+ "02-012": {
+  "syl": [
+   "a",
+   "lert"
+  ],
+  "st": 1,
+  "en": "The guard dog stays *alert* all night.",
+  "zh": "看门狗整夜保持警觉。",
+  "act": "pop"
+ },
+ "02-013": {
+  "syl": [
+   "a",
+   "li",
+   "en"
+  ],
+  "st": 0,
+  "en": "The *alien* stepped out of its spaceship.",
+  "zh": "外星人走出了飞船。"
+ },
+ "02-014": {
+  "syl": [
+   "a",
+   "li",
+   "en",
+   "ate"
+  ],
+  "st": 0,
+  "en": "His constant boasting will *alienate* his friends.",
+  "zh": "他总是吹牛，会让朋友们疏远他。"
+ },
+ "02-015": {
+  "syl": [
+   "al",
+   "lege"
+  ],
+  "st": 1,
+  "en": "The hens *allege* that the fox stole their eggs.",
+  "zh": "母鸡们指控狐狸偷了它们的蛋。"
+ },
+ "02-016": {
+  "syl": [
+   "al",
+   "le",
+   "vi",
+   "ate"
+  ],
+  "st": 1,
+  "en": "A hot bath can *alleviate* back pain.",
+  "zh": "热水澡能缓解背痛。"
+ },
+ "02-017": {
+  "syl": [
+   "al",
+   "li",
+   "ance"
+  ],
+  "st": 1,
+  "en": "The two kings formed an *alliance* against the dragon.",
+  "zh": "两位国王结盟对抗恶龙。",
+  "act": "join"
+ },
+ "02-018": {
+  "syl": [
+   "al",
+   "lo",
+   "cate"
+  ],
+  "st": 0,
+  "en": "Let's *allocate* one slice to each person.",
+  "zh": "咱们每人分一片吧。"
+ },
+ "02-019": {
+  "syl": [
+   "al",
+   "low",
+   "ance"
+  ],
+  "st": 1,
+  "en": "He spent his weekly *allowance* on ice cream.",
+  "zh": "他把每周的零花钱都花在了冰淇淋上。"
+ },
+ "02-020": {
+  "syl": [
+   "al",
+   "loy"
+  ],
+  "st": 0,
+  "en": "Bronze is an *alloy* of copper and tin.",
+  "zh": "青铜是铜和锡的合金。",
+  "act": "join"
+ },
+ "02-021": {
+  "syl": [
+   "al",
+   "loy"
+  ],
+  "st": 1,
+  "en": "Not even the rain could *alloy* our joy.",
+  "zh": "连下雨都没能减少我们的快乐。"
+ },
+ "02-022": {
+  "syl": [
+   "al",
+   "ter"
+  ],
+  "st": 0,
+  "en": "The tailor had to *alter* the long trousers.",
+  "zh": "裁缝得把长裤子改短。"
+ },
+ "02-023": {
+  "syl": [
+   "al",
+   "ter",
+   "nate"
+  ],
+  "st": 0,
+  "en": "The lights *alternate* between red and green.",
+  "zh": "灯光红绿交替。"
+ },
+ "02-024": {
+  "syl": [
+   "al",
+   "ter",
+   "nate"
+  ],
+  "st": 1,
+  "en": "We visit Grandma on *alternate* Sundays.",
+  "zh": "我们隔周的周日去看奶奶。"
+ },
+ "02-025": {
+  "syl": [
+   "al",
+   "ter",
+   "na",
+   "tive"
+  ],
+  "st": 1,
+  "en": "The bridge is closed, so take an *alternative* route.",
+  "zh": "桥封闭了，请走另一条路。"
+ },
+ "02-026": {
+  "syl": [
+   "am",
+   "big",
+   "u",
+   "ous"
+  ],
+  "st": 1,
+  "en": "The *ambiguous* sign confused every driver.",
+  "zh": "那块含糊不清的路牌把每个司机都弄糊涂了。"
+ },
+ "02-027": {
+  "syl": [
+   "am",
+   "bi",
+   "tion"
+  ],
+  "st": 1,
+  "en": "Her *ambition* is to become an astronaut.",
+  "zh": "她的志向是当宇航员。",
+  "act": "shine"
+ },
+ "02-028": {
+  "syl": [
+   "am",
+   "bi",
+   "tious"
+  ],
+  "st": 1,
+  "en": "His *ambitious* plan is to row across the ocean.",
+  "zh": "他雄心勃勃地计划划船横渡大洋。"
+ },
+ "02-029": {
+  "syl": [
+   "a",
+   "mend"
+  ],
+  "st": 1,
+  "en": "They voted to *amend* the old law.",
+  "zh": "他们投票决定修改旧法律。"
+ },
+ "02-030": {
+  "syl": [
+   "am",
+   "mu",
+   "ni",
+   "tion"
+  ],
+  "st": 2,
+  "en": "The children used snowballs as *ammunition*.",
+  "zh": "孩子们拿雪球当弹药。"
+ },
+ "02-031": {
+  "syl": [
+   "am",
+   "pli",
+   "fy"
+  ],
+  "st": 0,
+  "en": "This microphone will *amplify* your voice.",
+  "zh": "这个麦克风会放大你的声音。",
+  "act": "grow"
+ },
+ "02-032": {
+  "syl": [
+   "a",
+   "nal",
+   "o",
+   "gous"
+  ],
+  "st": 1,
+  "en": "The heart is *analogous* to a pump.",
+  "zh": "心脏就像一个水泵。"
+ },
+ "02-033": {
+  "syl": [
+   "a",
+   "nal",
+   "o",
+   "gy"
+  ],
+  "st": 1,
+  "en": "She drew an *analogy* between the brain and a computer.",
+  "zh": "她把大脑比作电脑。"
+ },
+ "02-034": {
+  "syl": [
+   "an",
+   "a",
+   "lyse"
+  ],
+  "st": 0,
+  "en": "Scientists *analyse* water from the lake every week.",
+  "zh": "科学家每周分析湖水。"
+ },
+ "02-035": {
+  "syl": [
+   "a",
+   "nal",
+   "y",
+   "sis"
+  ],
+  "st": 1,
+  "en": "A careful *analysis* explained the drop in sales.",
+  "zh": "一份细致的分析解释了销量下降的原因。"
+ },
+ "02-036": {
+  "syl": [
+   "an",
+   "ces",
+   "tor"
+  ],
+  "st": 0,
+  "en": "The wolf is the *ancestor* of the dog.",
+  "zh": "狼是狗的祖先。"
+ },
+ "02-037": {
+  "syl": [
+   "an",
+   "cient"
+  ],
+  "st": 0,
+  "en": "Camels carried us to the *ancient* pyramids.",
+  "zh": "骆驼载着我们去看古老的金字塔。"
+ },
+ "02-038": {
+  "syl": [
+   "an",
+   "ni",
+   "ver",
+   "sa",
+   "ry"
+  ],
+  "st": 2,
+  "en": "They danced on their fiftieth wedding *anniversary*.",
+  "zh": "他们在结婚五十周年纪念日跳起了舞。"
+ },
+ "02-039": {
+  "syl": [
+   "an",
+   "noy"
+  ],
+  "st": 1,
+  "en": "A tiny fly can *annoy* you all night.",
+  "zh": "一只小苍蝇能烦你一整夜。",
+  "act": "shake"
+ },
+ "02-040": {
+  "syl": [
+   "an",
+   "nu",
+   "al"
+  ],
+  "st": 0,
+  "en": "The village holds its *annual* kite festival in spring.",
+  "zh": "村里每年春天都办风筝节。"
+ },
+ "02-041": {
+  "syl": [
+   "a",
+   "non",
+   "y",
+   "mous"
+  ],
+  "st": 1,
+  "en": "She received flowers from an *anonymous* admirer.",
+  "zh": "她收到了一位匿名仰慕者送的花。"
+ },
+ "02-042": {
+  "syl": [
+   "an",
+   "tic",
+   "i",
+   "pate"
+  ],
+  "st": 1,
+  "en": "A good goalkeeper can *anticipate* every shot.",
+  "zh": "优秀的守门员能预判每一次射门。"
+ },
+ "02-043": {
+  "syl": [
+   "an",
+   "tique"
+  ],
+  "st": 1,
+  "en": "This *antique* clock once belonged to a duke.",
+  "zh": "这座古董钟曾经属于一位公爵。"
+ },
+ "02-044": {
+  "syl": [
+   "anx",
+   "i",
+   "e",
+   "ty"
+  ],
+  "st": 1,
+  "en": "He was full of *anxiety* before the exam.",
+  "zh": "考试前他满心焦虑。",
+  "act": "shake"
+ },
+ "02-045": {
+  "syl": [
+   "a",
+   "part",
+   "ment"
+  ],
+  "st": 1,
+  "en": "Their *apartment* is on the top floor.",
+  "zh": "他们的公寓在顶楼。"
+ },
+ "02-046": {
+  "syl": [
+   "a",
+   "pol",
+   "o",
+   "gy"
+  ],
+  "st": 1,
+  "en": "He offered an *apology* and a bunch of flowers.",
+  "zh": "他道了歉，还送上一束花。"
+ },
+ "02-047": {
+  "syl": [
+   "ap",
+   "pa",
+   "rat",
+   "us"
+  ],
+  "st": 2,
+  "en": "Divers need breathing *apparatus* under the water.",
+  "zh": "潜水员在水下需要呼吸装置。"
+ },
+ "02-048": {
+  "syl": [
+   "ap",
+   "peal"
+  ],
+  "st": 1,
+  "en": "The school made an *appeal* for old books.",
+  "zh": "学校呼吁大家捐旧书。"
+ },
+ "02-049": {
+  "syl": [
+   "ap",
+   "pear",
+   "ance"
+  ],
+  "st": 1,
+  "en": "The queen made a brief *appearance* on the balcony.",
+  "zh": "女王在阳台上短暂露面。",
+  "act": "pop"
+ },
+ "02-050": {
+  "syl": [
+   "ap",
+   "pease"
+  ],
+  "st": 1,
+  "en": "He used a toy to *appease* the crying baby.",
+  "zh": "他用玩具哄好了哭闹的宝宝。"
+ },
+ "02-051": {
+  "syl": [
+   "ap",
+   "pen",
+   "dix"
+  ],
+  "st": 1,
+  "en": "The doctor said his *appendix* had to come out.",
+  "zh": "医生说他的阑尾必须切除。"
+ },
+ "02-052": {
+  "syl": [
+   "ap",
+   "plaud"
+  ],
+  "st": 1,
+  "en": "Everyone stood up to *applaud* the brave firefighter.",
+  "zh": "大家都站起来为勇敢的消防员鼓掌。",
+  "act": "wave"
+ },
+ "02-053": {
+  "syl": [
+   "ap",
+   "pli",
+   "ance"
+  ],
+  "st": 1,
+  "en": "This handy *appliance* washes all the dishes.",
+  "zh": "这个方便的电器能洗所有的碗。"
+ },
+ "02-054": {
+  "syl": [
+   "ap",
+   "pli",
+   "ca",
+   "tion"
+  ],
+  "st": 2,
+  "en": "She sent her job *application* by email.",
+  "zh": "她用电子邮件发出了求职申请。"
+ },
+ "02-055": {
+  "syl": [
+   "ap",
+   "ply"
+  ],
+  "st": 1,
+  "en": "These rules *apply* to everyone, even the boss.",
+  "zh": "这些规定适用于所有人，老板也不例外。"
+ },
+ "02-056": {
+  "syl": [
+   "ap",
+   "prais",
+   "al"
+  ],
+  "st": 1,
+  "en": "The expert gave an honest *appraisal* of the ring.",
+  "zh": "专家对这枚戒指做了如实的鉴定。"
+ },
+ "02-057": {
+  "syl": [
+   "ap",
+   "proach"
+  ],
+  "st": 1,
+  "en": "We watched a big ship *approach* the harbor.",
+  "zh": "我们看着一艘大船驶近港口。"
+ },
+ "02-058": {
+  "syl": [
+   "ap",
+   "pro",
+   "pri",
+   "ate"
+  ],
+  "st": 1,
+  "en": "Slippers are not *appropriate* for a wedding.",
+  "zh": "穿拖鞋参加婚礼不合适。"
+ },
+ "02-059": {
+  "syl": [
+   "ap",
+   "pro",
+   "pri",
+   "a",
+   "tion"
+  ],
+  "st": 3,
+  "en": "He was jailed for the *appropriation* of public money.",
+  "zh": "他因侵吞公款入狱。"
+ },
+ "02-060": {
+  "syl": [
+   "ap",
+   "prov",
+   "al"
+  ],
+  "st": 1,
+  "en": "The plan still needs the boss's *approval*.",
+  "zh": "这个计划还需要老板批准。"
+ },
+ "02-061": {
+  "syl": [
+   "ap",
+   "prove"
+  ],
+  "st": 1,
+  "en": "My parents *approve* of my new haircut.",
+  "zh": "爸妈很认可我的新发型。"
+ }
+}

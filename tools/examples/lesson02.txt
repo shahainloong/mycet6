@@ -1,0 +1,63 @@
+# 例句：序号 | 音节（' 在重读音节前） | 动画（可空） | 例句（*…* 是目标词） | 翻译
+# 由 tools/build_examples.py 生成 pwa/examples/lessonNN.json。例句为原创，不抄词典。
+001 | 'ag-gre-gate |  | Our team won 5-3 on *aggregate*. | 我们队以总比分五比三获胜。
+002 | 'ag-gre-gate |  | Concrete is a mix of cement, water and *aggregate*. | 混凝土由水泥、水和骨料混合而成。
+003 | ag-'gres-sive | shake | The *aggressive* goose chased us across the yard. | 那只凶巴巴的鹅追着我们满院子跑。
+004 | 'ag-o-ny | gloom | He was in *agony* with a toothache. | 他牙疼得要命。
+005 | a-'gree-a-ble |  | We spent an *agreeable* afternoon by the lake. | 我们在湖边度过了一个惬意的下午。
+006 | 'aid |  | Helicopters dropped food *aid* to the flooded village. | 直升机向被淹的村庄投下了救援食品。
+007 | 'air-con-di-tion-ing |  | The *air-conditioning* broke on the hottest day. | 空调在最热的那天坏了。
+008 | 'aisle |  | A crying child sat down in the supermarket *aisle*. | 一个哭闹的孩子坐在超市的过道上。
+009 | a-'larm | shake | The *alarm* rang at six, but he slept on. | 闹钟六点响了，但他接着睡。
+010 | 'al-bum |  | Grandma showed us her old photo *album*. | 奶奶给我们看她的旧相册。
+011 | 'al-co-hol |  | Never drive after drinking *alcohol*. | 喝酒后千万不要开车。
+012 | a-'lert | pop | The guard dog stays *alert* all night. | 看门狗整夜保持警觉。
+013 | 'a-li-en |  | The *alien* stepped out of its spaceship. | 外星人走出了飞船。
+014 | 'a-li-en-ate |  | His constant boasting will *alienate* his friends. | 他总是吹牛，会让朋友们疏远他。
+015 | al-'lege |  | The hens *allege* that the fox stole their eggs. | 母鸡们指控狐狸偷了它们的蛋。
+016 | al-'le-vi-ate |  | A hot bath can *alleviate* back pain. | 热水澡能缓解背痛。
+017 | al-'li-ance | join | The two kings formed an *alliance* against the dragon. | 两位国王结盟对抗恶龙。
+018 | 'al-lo-cate |  | Let's *allocate* one slice to each person. | 咱们每人分一片吧。
+019 | al-'low-ance |  | He spent his weekly *allowance* on ice cream. | 他把每周的零花钱都花在了冰淇淋上。
+020 | 'al-loy | join | Bronze is an *alloy* of copper and tin. | 青铜是铜和锡的合金。
+021 | al-'loy |  | Not even the rain could *alloy* our joy. | 连下雨都没能减少我们的快乐。
+022 | 'al-ter |  | The tailor had to *alter* the long trousers. | 裁缝得把长裤子改短。
+023 | 'al-ter-nate |  | The lights *alternate* between red and green. | 灯光红绿交替。
+024 | al-'ter-nate |  | We visit Grandma on *alternate* Sundays. | 我们隔周的周日去看奶奶。
+025 | al-'ter-na-tive |  | The bridge is closed, so take an *alternative* route. | 桥封闭了，请走另一条路。
+026 | am-'big-u-ous |  | The *ambiguous* sign confused every driver. | 那块含糊不清的路牌把每个司机都弄糊涂了。
+027 | am-'bi-tion | shine | Her *ambition* is to become an astronaut. | 她的志向是当宇航员。
+028 | am-'bi-tious |  | His *ambitious* plan is to row across the ocean. | 他雄心勃勃地计划划船横渡大洋。
+029 | a-'mend |  | They voted to *amend* the old law. | 他们投票决定修改旧法律。
+030 | am-mu-'ni-tion |  | The children used snowballs as *ammunition*. | 孩子们拿雪球当弹药。
+031 | 'am-pli-fy | grow | This microphone will *amplify* your voice. | 这个麦克风会放大你的声音。
+032 | a-'nal-o-gous |  | The heart is *analogous* to a pump. | 心脏就像一个水泵。
+033 | a-'nal-o-gy |  | She drew an *analogy* between the brain and a computer. | 她把大脑比作电脑。
+034 | 'an-a-lyse |  | Scientists *analyse* water from the lake every week. | 科学家每周分析湖水。
+035 | a-'nal-y-sis |  | A careful *analysis* explained the drop in sales. | 一份细致的分析解释了销量下降的原因。
+036 | 'an-ces-tor |  | The wolf is the *ancestor* of the dog. | 狼是狗的祖先。
+037 | 'an-cient |  | Camels carried us to the *ancient* pyramids. | 骆驼载着我们去看古老的金字塔。
+038 | an-ni-'ver-sa-ry |  | They danced on their fiftieth wedding *anniversary*. | 他们在结婚五十周年纪念日跳起了舞。
+039 | an-'noy | shake | A tiny fly can *annoy* you all night. | 一只小苍蝇能烦你一整夜。
+040 | 'an-nu-al |  | The village holds its *annual* kite festival in spring. | 村里每年春天都办风筝节。
+041 | a-'non-y-mous |  | She received flowers from an *anonymous* admirer. | 她收到了一位匿名仰慕者送的花。
+042 | an-'tic-i-pate |  | A good goalkeeper can *anticipate* every shot. | 优秀的守门员能预判每一次射门。
+043 | an-'tique |  | This *antique* clock once belonged to a duke. | 这座古董钟曾经属于一位公爵。
+044 | anx-'i-e-ty | shake | He was full of *anxiety* before the exam. | 考试前他满心焦虑。
+045 | a-'part-ment |  | Their *apartment* is on the top floor. | 他们的公寓在顶楼。
+046 | a-'pol-o-gy |  | He offered an *apology* and a bunch of flowers. | 他道了歉，还送上一束花。
+047 | ap-pa-'rat-us |  | Divers need breathing *apparatus* under the water. | 潜水员在水下需要呼吸装置。
+048 | ap-'peal |  | The school made an *appeal* for old books. | 学校呼吁大家捐旧书。
+049 | ap-'pear-ance | pop | The queen made a brief *appearance* on the balcony. | 女王在阳台上短暂露面。
+050 | ap-'pease |  | He used a toy to *appease* the crying baby. | 他用玩具哄好了哭闹的宝宝。
+051 | ap-'pen-dix |  | The doctor said his *appendix* had to come out. | 医生说他的阑尾必须切除。
+052 | ap-'plaud | wave | Everyone stood up to *applaud* the brave firefighter. | 大家都站起来为勇敢的消防员鼓掌。
+053 | ap-'pli-ance |  | This handy *appliance* washes all the dishes. | 这个方便的电器能洗所有的碗。
+054 | ap-pli-'ca-tion |  | She sent her job *application* by email. | 她用电子邮件发出了求职申请。
+055 | ap-'ply |  | These rules *apply* to everyone, even the boss. | 这些规定适用于所有人，老板也不例外。
+056 | ap-'prais-al |  | The expert gave an honest *appraisal* of the ring. | 专家对这枚戒指做了如实的鉴定。
+057 | ap-'proach |  | We watched a big ship *approach* the harbor. | 我们看着一艘大船驶近港口。
+058 | ap-'pro-pri-ate |  | Slippers are not *appropriate* for a wedding. | 穿拖鞋参加婚礼不合适。
+059 | ap-pro-pri-'a-tion |  | He was jailed for the *appropriation* of public money. | 他因侵吞公款入狱。
+060 | ap-'prov-al |  | The plan still needs the boss's *approval*. | 这个计划还需要老板批准。
+061 | ap-'prove |  | My parents *approve* of my new haircut. | 爸妈很认可我的新发型。
