@@ -62,8 +62,13 @@ const SCENE_KIT = (() => {
   const think = (inner) => `<circle cx="84" cy="62" r="4" fill="var(--mark)" stroke="var(--ink)" stroke-width="2"/><circle cx="98" cy="50" r="7" fill="var(--mark)" stroke="var(--ink)" stroke-width="2"/><path d="M120 120q-22-14-10-42-4-36 32-40 14-32 56-26 36-10 54 16 42 4 36 42 14 34-20 46-10 18-40 12H156q-22 10-36-8z" fill="var(--mark)" stroke="var(--ink)" stroke-width="3"/>${inner}`;   // thought of a person at (48, 148) scale 1.5
   const bigFace = (x, y, r, m, h = "#6B4A2F", c = SKIN) => face(x, y, r, m, c) + `<path d="M${x - r} ${y - 4}q${r * 0.04}-${r * 0.95} ${r}-${r * 0.95}t${r} ${r * 0.95}q-${r * 0.4}-${r * 0.42} -${r}-${r * 0.42}t-${r} ${r * 0.42}z" fill="${h}"/>`;
   const crown = (x, y, s = 1) => put(x, y, s, '<path d="M-15 0v-18l8 8 7-12 7 12 8-8V0z" fill="var(--sun)" stroke="var(--deep)" stroke-width="1.5"/>');
+  const suit = (x, y, s, tie = "#D93A2B") => person(x, y, "var(--ink)", s) + put(x, y, s, `<path d="M-6-38H6L0-20z" fill="var(--panel)"/><path d="M-2.500-36h5l1 11-3.500 6-3.500-6z" fill="${tie}"/>`);
+  const judge = (x, y, s) => person(x, y, "var(--deep)", s) + put(x, y, s, `<path d="M-12-50q-2-16 12-16t12 16q3 6 1 12h-6v-12q-7-4-14 0v12h-6q-2-6 1-12z" fill="#E6ECEE" stroke="var(--deep)" stroke-width="1"/>`);
+  const bike = (x, y, s, c) => put(x, y, s, `<g fill="none" stroke-width="4"><circle cx="-24" cy="-16" r="15" stroke="var(--ink)"/><circle cx="24" cy="-16" r="15" stroke="var(--ink)"/><path d="M-24-16l14-24h22l12 24M-10-40l12 24h-26M2-16l10-24-4-10h9M-14-46h10" stroke="${c}" stroke-linecap="round" stroke-linejoin="round"/></g>`);
+  const wood = (y) => `<path d="M10 ${y}h300v10H10z" fill="#8A5A33"/>`;
+  const steam = (x, y, d = 0) => `<path d="M${x} ${y}q8-8 0-16t0-14" fill="none" stroke="var(--mute)" stroke-width="5" stroke-linecap="round" ${k(`s-steam 1.6s ease-out ${d}s 4 both`, "--dx:4px;")}/>`;
   return { k, at, ground, range, eye, car, SKIN, LINE, eyes, carShape, furn, person, house, star, night, put, txt, flame, bill, coin, cactus, sun, waves, plane, glass, gown,
-    arm, pop, tick, cross, heart, say, tree, cloud, face, notes, paper, hair, girl, cop, arrow, sweat, bolt, rain, sky, bird, dog, think, bigFace, crown };
+    arm, pop, tick, cross, heart, say, tree, cloud, face, notes, paper, hair, girl, cop, arrow, sweat, bolt, rain, sky, bird, dog, think, bigFace, crown, suit, judge, bike, wood, steam };
 })();
 function addScenes(css, make) {
   if (css) { const s = document.createElement("style"); s.textContent = css; document.head.append(s); }

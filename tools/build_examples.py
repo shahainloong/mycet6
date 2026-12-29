@@ -13,12 +13,13 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 PWA = os.path.join(os.path.dirname(HERE), "pwa")
 SRC, OUT = os.path.join(HERE, "examples"), os.path.join(PWA, "examples")
 VOWEL = re.compile(r"[aeiouæɑɒɔəɚɛɜɝɪʊʌ]+ː?")
+SOUND = re.compile(r"(?:eɪ|aɪ|ɔɪ|aʊ|əʊ|oʊ|[aeiouæɑɒɔəɚɛɜɝɪʊʌ])ː?")   # one vowel or diphthong
 
 
 def ipa_stress(ipa):
-    """(syllable count, index of the primary stress), counting vowel groups; count is only approximate."""
+    """Possible indexes of the stressed syllable: neighbouring vowels are one syllable (near) or two (co-a-lition)."""
     before = ipa.split("ˈ")[0] if "ˈ" in ipa else ""
-    return len(VOWEL.findall(ipa)), len(VOWEL.findall(before))
+    return {len(VOWEL.findall(before)), len(SOUND.findall(before))}
 
 
 def build(n):
@@ -40,7 +41,7 @@ def build(n):
         ss = [s.lstrip("'") for s in ss]
         if "".join(ss).lower() != re.sub(r"[^a-z]", "", w["word"].lower()): bad(f"音节拼不出这个词：{syl}")
         if len(st) != 1: bad("要有且只有一个重读音节")
-        elif not any(ipa_stress(v)[1] == st[0] for v in w["ipa"].values() if v): bad(f"重音位置和音标不一致：{syl} / {w['ipa']}")
+        elif not any(st[0] in ipa_stress(v) for v in w["ipa"].values() if v): bad(f"重音位置和音标不一致：{syl} / {w['ipa']}")
         m = re.findall(r"\*([^*]+)\*", en)
         stem = w["word"].lower()[:max(3, len(w["word"]) - 2)]
         if len(m) != 1 or not m[0].lower().startswith(stem): bad(f"例句里没有标出这个词：{en}")

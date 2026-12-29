@@ -1,0 +1,57 @@
+# 例句：序号 | 音节（' 在重读音节前） | 动画（可空） | 例句（*…* 是目标词） | 翻译
+# 由 tools/build_examples.py 生成 pwa/examples/lessonNN.json。例句为原创，不抄词典。
+001 | 'com-ple-ment |  | The red scarf *complements* her white coat. | 红围巾和她的白大衣很相配。
+002 | 'com-ple-ment |  | Cheese is the perfect *complement* to wine. | 奶酪配葡萄酒是绝佳的搭配。
+003 | 'com-plex |  | The human brain is an incredibly *complex* organ. | 人脑是一个极其复杂的器官。
+004 | com-'plex-ion | flush | Working outdoors gives her a healthy *complexion*. | 户外工作让她气色很好。
+005 | 'com-pli-cat-ed |  | The instructions were too *complicated* to follow. | 说明书太复杂了，看不懂。
+006 | com-pli-'ca-tion |  | Losing our passports was another *complication*. | 丢了护照又给我们添了麻烦。
+007 | 'com-pli-ment | flush | She blushed when he gave her a *compliment*. | 他夸奖她时，她脸红了。
+008 | com-'ply |  | All drivers must *comply* with the traffic rules. | 所有司机都必须遵守交通规则。
+009 | com-'po-nent |  | He laid out every *component* of the bicycle. | 他把自行车的每个零件都摆了出来。
+010 | com-'pose |  | Mozart *composed* music when he was five. | 莫扎特五岁就会作曲。
+011 | 'com-pos-ite |  | This picture is a *composite* of a cat and a bird. | 这张图是由猫和鸟合成的。
+012 | 'com-pound |  | Water is a *compound* of hydrogen and oxygen. | 水是氢和氧的化合物。
+013 | com-pre-'hen-sion |  | His handwriting is beyond my *comprehension*. | 他的字迹我完全看不懂。
+014 | com-pre-'hen-sive |  | The museum has a *comprehensive* collection of butterflies. | 这家博物馆收藏的蝴蝶种类很全。
+015 | 'com-pro-mise |  | As a *compromise*, they painted the room half blue, half yellow. | 他们各让一步，把房间刷成一半蓝、一半黄。
+055 | com-'pul-so-ry |  | Helmets are *compulsory* on the building site. | 在建筑工地必须戴安全帽。
+016 | com-'pute |  | The machine can *compute* millions of numbers a second. | 这台机器每秒能计算几百万个数字。
+017 | con-'cede |  | He *conceded* defeat and shook her hand. | 他认输了，和她握了握手。
+018 | con-'ceive |  | She *conceived* the idea for her novel on a train. | 她是在火车上想出那部小说的构思的。
+019 | 'con-cen-trate |  | I can't *concentrate* with that hammering. | 外面敲个不停，我没法集中精神。
+020 | con-cen-'tra-tion |  | Threading a needle takes great *concentration*. | 穿针需要非常专心。
+021 | 'con-cept |  | Some children find the *concept* of sharing difficult. | 有些孩子很难理解分享这个概念。
+022 | con-'cep-tion |  | He has no *conception* of time. | 他毫无时间观念。
+023 | con-'cern |  | Her cough is beginning to *concern* me. | 她的咳嗽开始让我担心了。
+024 | con-'cise |  | Keep your speech short and *concise*. | 讲话要简短扼要。
+025 | con-'clude |  | The concert *concluded* with a loud drum solo. | 音乐会以一段响亮的鼓独奏结束。
+026 | con-'clu-sive |  | The DNA test gave *conclusive* proof. | DNA 检测给出了确凿的证据。
+027 | con-'demn |  | World leaders *condemned* the attack. | 各国领导人谴责了这次袭击。
+028 | con-'dense |  | Steam *condenses* on the cold window. | 水蒸气在冰冷的窗户上凝结成水珠。
+029 | con-'duct |  | The students *conducted* an experiment with magnets. | 学生们做了一个磁铁实验。
+030 | 'con-duct |  | The prisoner was freed early for good *conduct*. | 那名囚犯因表现良好提前获释。
+031 | con-'fer |  | The judges *conferred* before choosing the winner. | 评委们商议后才选出获胜者。
+032 | 'con-fer-ence |  | Scientists from forty countries attended the *conference*. | 来自四十个国家的科学家参加了会议。
+033 | 'con-fi-dence |  | The little girl spoke with great *confidence*. | 小女孩讲话时非常自信。
+034 | 'con-fi-dent |  | I'm *confident* that I can reach the top. | 我有信心登上山顶。
+035 | con-fi-'den-tial |  | This file is strictly *confidential*. | 这份文件绝对保密。
+036 | con-fig-u-'ra-tion |  | We tried a new *configuration* of the desks. | 我们试了一种新的桌子摆法。
+037 | con-'fine |  | The flu *confined* him to bed for a week. | 流感让他在床上躺了一个星期。
+038 | con-'firm |  | Please click here to *confirm* your booking. | 请点击这里确认您的预订。
+039 | 'con-flict |  | The two countries have been in *conflict* for years. | 这两个国家多年来一直冲突不断。
+040 | con-'form |  | He refuses to *conform* and wears a cape to work. | 他不肯随大流，披着斗篷去上班。
+041 | con-'front |  | The cat bravely *confronted* the big dog. | 那只猫勇敢地直面大狗。
+042 | con-'fu-sion | wave | The strange road signs caused total *confusion*. | 奇怪的路标让人完全糊涂了。
+043 | 'con-gress |  | The new law was passed by *Congress* yesterday. | 新法律昨天在国会通过了。
+044 | con-'nec-tion |  | The internet *connection* is slow tonight. | 今晚网络连接很慢。
+045 | con-sci-'en-tious |  | A *conscientious* student checks every answer twice. | 认真的学生每道题都检查两遍。
+046 | 'con-scious |  | The patient was *conscious* and talking. | 病人神志清醒，还在说话。
+047 | con-'sec-u-tive |  | It rained for seven *consecutive* days. | 连续下了七天雨。
+048 | con-'sen-sus |  | The family reached a *consensus*: pizza tonight. | 全家达成一致：今晚吃披萨。
+049 | con-'sent |  | You need your parents' *consent* to go on the trip. | 你要得到父母同意才能去旅行。
+050 | 'con-se-quence |  | He ate ten ice creams and suffered the *consequences*. | 他吃了十个冰淇淋，尝到了苦头。
+051 | 'con-se-quent |  | The heavy rain and *consequent* flooding closed the road. | 大雨和随之而来的洪水使道路封闭了。
+052 | 'con-se-quent-ly |  | He overslept and *consequently* missed the bus. | 他睡过头了，因此没赶上公交车。
+053 | con-ser-'va-tion |  | The *conservation* of pandas is a great success. | 大熊猫的保护工作非常成功。
+054 | con-'ser-va-tive |  | He wears *conservative* clothes to the office. | 他上班穿着保守。
