@@ -1,0 +1,558 @@
+{
+ "05-001": {
+  "syl": [
+   "blink"
+  ],
+  "st": 0,
+  "en": "The owl *blinked* slowly in the bright light.",
+  "zh": "猫头鹰在强光下慢慢地眨了眨眼。"
+ },
+ "05-002": {
+  "syl": [
+   "blos",
+   "som"
+  ],
+  "st": 0,
+  "en": "The cherry trees *blossom* in early spring.",
+  "zh": "樱桃树在早春开花。"
+ },
+ "05-003": {
+  "syl": [
+   "blun",
+   "der"
+  ],
+  "st": 0,
+  "en": "Calling the boss by the wrong name was a terrible *blunder*.",
+  "zh": "把老板的名字叫错，真是大错特错。"
+ },
+ "05-004": {
+  "syl": [
+   "blunt"
+  ],
+  "st": 0,
+  "en": "This knife is too *blunt* to cut a tomato.",
+  "zh": "这把刀太钝了，切不了番茄。"
+ },
+ "05-005": {
+  "syl": [
+   "blur"
+  ],
+  "st": 0,
+  "en": "The train passed in a *blur*.",
+  "zh": "火车飞驰而过，只留下一片模糊的影子。"
+ },
+ "05-006": {
+  "syl": [
+   "blush"
+  ],
+  "st": 0,
+  "en": "He *blushes* every time she smiles at him.",
+  "zh": "她每次对他笑，他都会脸红。",
+  "act": "flush"
+ },
+ "05-007": {
+  "syl": [
+   "bo",
+   "nus"
+  ],
+  "st": 0,
+  "en": "Every worker got a *bonus* at Christmas.",
+  "zh": "每个员工圣诞节都拿到了奖金。",
+  "act": "shine"
+ },
+ "05-008": {
+  "syl": [
+   "book",
+   "let"
+  ],
+  "st": 0,
+  "en": "The *booklet* explains how to use the camera.",
+  "zh": "这本小册子讲解怎样使用相机。"
+ },
+ "05-009": {
+  "syl": [
+   "boom"
+  ],
+  "st": 0,
+  "en": "A loud *boom* shook the windows.",
+  "zh": "一声巨响震动了窗户。",
+  "act": "shake"
+ },
+ "05-010": {
+  "syl": [
+   "boost"
+  ],
+  "st": 0,
+  "en": "A cup of coffee *boosts* my energy in the morning.",
+  "zh": "早上一杯咖啡让我精力倍增。",
+  "act": "grow"
+ },
+ "05-011": {
+  "syl": [
+   "booth"
+  ],
+  "st": 0,
+  "en": "We took silly pictures in the photo *booth*.",
+  "zh": "我们在自助拍照亭里拍了搞怪照片。"
+ },
+ "05-012": {
+  "syl": [
+   "bor",
+   "der"
+  ],
+  "st": 0,
+  "en": "A river forms the *border* between the two countries.",
+  "zh": "一条河构成了两国的边界。"
+ },
+ "05-013": {
+  "syl": [
+   "bor",
+   "ing"
+  ],
+  "st": 0,
+  "en": "The speech was so *boring* that everyone fell asleep.",
+  "zh": "演讲太无聊了，所有人都睡着了。",
+  "act": "gloom"
+ },
+ "05-014": {
+  "syl": [
+   "bounce"
+  ],
+  "st": 0,
+  "en": "The ball *bounced* down the stairs.",
+  "zh": "球沿着楼梯一级一级弹了下去。",
+  "act": "pop"
+ },
+ "05-015": {
+  "syl": [
+   "bound"
+  ],
+  "st": 0,
+  "en": "With those dark clouds, it's *bound* to rain.",
+  "zh": "乌云那么厚，肯定要下雨。"
+ },
+ "05-016": {
+  "syl": [
+   "bow",
+   "el"
+  ],
+  "st": 0,
+  "en": "Eating vegetables keeps your *bowels* healthy.",
+  "zh": "吃蔬菜能让肠道保持健康。"
+ },
+ "05-017": {
+  "syl": [
+   "boy",
+   "cott"
+  ],
+  "st": 0,
+  "en": "Shoppers *boycotted* the store over its high prices.",
+  "zh": "因为价格太高，顾客们抵制了那家店。"
+ },
+ "05-018": {
+  "syl": [
+   "brace"
+  ],
+  "st": 0,
+  "en": "My sister wears a *brace* on her teeth.",
+  "zh": "我妹妹戴着牙套。"
+ },
+ "05-019": {
+  "syl": [
+   "brack",
+   "et"
+  ],
+  "st": 0,
+  "en": "Put the date in *brackets* after the title.",
+  "zh": "把日期放在标题后面的括号里。"
+ },
+ "05-020": {
+  "syl": [
+   "brand"
+  ],
+  "st": 0,
+  "en": "This *brand* of shoes is popular with teenagers.",
+  "zh": "这个牌子的鞋很受青少年欢迎。"
+ },
+ "05-021": {
+  "syl": [
+   "breach"
+  ],
+  "st": 0,
+  "en": "The enemy found a *breach* in the castle wall.",
+  "zh": "敌人在城墙上发现了一个缺口。"
+ },
+ "05-022": {
+  "syl": [
+   "break",
+   "down"
+  ],
+  "st": 0,
+  "en": "Our car had a *breakdown* in the desert.",
+  "zh": "我们的车在沙漠里抛锚了。"
+ },
+ "05-023": {
+  "syl": [
+   "break",
+   "through"
+  ],
+  "st": 0,
+  "en": "The new drug is a *breakthrough* in medicine.",
+  "zh": "这种新药是医学上的重大突破。",
+  "act": "shine"
+ },
+ "05-024": {
+  "syl": [
+   "breed"
+  ],
+  "st": 0,
+  "en": "Rabbits *breed* very quickly in spring.",
+  "zh": "兔子在春天繁殖得很快。"
+ },
+ "05-025": {
+  "syl": [
+   "brew"
+  ],
+  "st": 0,
+  "en": "Grandpa *brews* fresh tea every afternoon.",
+  "zh": "爷爷每天下午都泡新茶。"
+ },
+ "05-026": {
+  "syl": [
+   "bribe"
+  ],
+  "st": 0,
+  "en": "The driver tried to *bribe* the police officer.",
+  "zh": "司机想贿赂那名警察。"
+ },
+ "05-027": {
+  "syl": [
+   "brief"
+  ],
+  "st": 0,
+  "en": "The bus made a *brief* stop for snacks.",
+  "zh": "大巴短暂停了一下，让大家买零食。"
+ },
+ "05-028": {
+  "syl": [
+   "brief",
+   "case"
+  ],
+  "st": 0,
+  "en": "He left his *briefcase* on the train.",
+  "zh": "他把公文包落在了火车上。"
+ },
+ "05-029": {
+  "syl": [
+   "bril",
+   "liant"
+  ],
+  "st": 0,
+  "en": "The *brilliant* student solved the problem in seconds.",
+  "zh": "那个聪明绝顶的学生几秒钟就解出了题。",
+  "act": "shine"
+ },
+ "05-030": {
+  "syl": [
+   "brink"
+  ],
+  "st": 0,
+  "en": "The climber stood on the *brink* of the cliff.",
+  "zh": "登山者站在悬崖边上。"
+ },
+ "05-031": {
+  "syl": [
+   "brisk"
+  ],
+  "st": 0,
+  "en": "We took a *brisk* walk in the cold air.",
+  "zh": "我们在冷风里快步走了一会儿。"
+ },
+ "05-032": {
+  "syl": [
+   "bro",
+   "chure"
+  ],
+  "st": 0,
+  "en": "She picked a hotel from the holiday *brochure*.",
+  "zh": "她从度假宣传册里挑了一家酒店。"
+ },
+ "05-033": {
+  "syl": [
+   "bronze"
+  ],
+  "st": 0,
+  "en": "He won a *bronze* medal in swimming.",
+  "zh": "他在游泳比赛中获得了铜牌。"
+ },
+ "05-034": {
+  "syl": [
+   "brood"
+  ],
+  "st": 0,
+  "en": "The hen led her *brood* across the yard.",
+  "zh": "母鸡领着一窝小鸡穿过院子。"
+ },
+ "05-035": {
+  "syl": [
+   "bruise"
+  ],
+  "st": 0,
+  "en": "I *bruised* my knee when I fell off my bike.",
+  "zh": "我从自行车上摔下来，膝盖磕青了。"
+ },
+ "05-036": {
+  "syl": [
+   "bru",
+   "tal"
+  ],
+  "st": 0,
+  "en": "It was a *brutal* fight between two bears.",
+  "zh": "那是两头熊之间的残酷搏斗。",
+  "act": "shake"
+ },
+ "05-037": {
+  "syl": [
+   "bub",
+   "ble"
+  ],
+  "st": 0,
+  "en": "The children blew soap *bubbles* in the garden.",
+  "zh": "孩子们在花园里吹肥皂泡。",
+  "act": "float"
+ },
+ "05-038": {
+  "syl": [
+   "buck"
+  ],
+  "st": 0,
+  "en": "The wild horse *bucked* and threw its rider.",
+  "zh": "野马弓背一跃，把骑手甩了下来。",
+  "act": "shake"
+ },
+ "05-039": {
+  "syl": [
+   "bud"
+  ],
+  "st": 0,
+  "en": "The rose *buds* will open in a few days.",
+  "zh": "玫瑰花苞过几天就会开放。"
+ },
+ "05-040": {
+  "syl": [
+   "bud",
+   "get"
+  ],
+  "st": 0,
+  "en": "We planned a monthly *budget* for food and rent.",
+  "zh": "我们做了每月的伙食和房租预算。"
+ },
+ "05-041": {
+  "syl": [
+   "bug"
+  ],
+  "st": 0,
+  "en": "A *bug* in the program crashed the computer.",
+  "zh": "程序里的一个漏洞让电脑死机了。"
+ },
+ "05-042": {
+  "syl": [
+   "bulk"
+  ],
+  "st": 0,
+  "en": "It's cheaper to buy rice in *bulk*.",
+  "zh": "大批量买米更便宜。"
+ },
+ "05-043": {
+  "syl": [
+   "bull"
+  ],
+  "st": 0,
+  "en": "An angry *bull* chased him across the field.",
+  "zh": "一头愤怒的公牛追着他跑过田野。"
+ },
+ "05-044": {
+  "syl": [
+   "bul",
+   "le",
+   "tin"
+  ],
+  "st": 0,
+  "en": "The news *bulletin* warned of heavy snow.",
+  "zh": "新闻快报提醒有大雪。"
+ },
+ "05-045": {
+  "syl": [
+   "bul",
+   "ly"
+  ],
+  "st": 0,
+  "en": "The *bully* took his lunch every day.",
+  "zh": "那个恶霸每天都抢他的午饭。"
+ },
+ "05-046": {
+  "syl": [
+   "bump"
+  ],
+  "st": 0,
+  "en": "He *bumped* his head on the low door.",
+  "zh": "门太矮，他撞到了头。",
+  "act": "shake"
+ },
+ "05-047": {
+  "syl": [
+   "bur",
+   "den"
+  ],
+  "st": 0,
+  "en": "The donkey carried a heavy *burden* up the hill.",
+  "zh": "驴子驮着沉重的货物上山。"
+ },
+ "05-048": {
+  "syl": [
+   "bu",
+   "reauc",
+   "ra",
+   "cy"
+  ],
+  "st": 1,
+  "en": "Because of *bureaucracy*, the permit took a year.",
+  "zh": "由于官僚作风，许可证办了一年。"
+ },
+ "05-049": {
+  "syl": [
+   "bur",
+   "i",
+   "al"
+  ],
+  "st": 0,
+  "en": "The soldier's *burial* took place on a rainy day.",
+  "zh": "那名士兵的葬礼在一个雨天举行。",
+  "act": "gloom"
+ },
+ "05-050": {
+  "syl": [
+   "bust"
+  ],
+  "st": 0,
+  "en": "A marble *bust* of Beethoven stands on the piano.",
+  "zh": "钢琴上摆着一尊贝多芬的大理石半身像。"
+ },
+ "05-062": {
+  "syl": [
+   "buzz"
+  ],
+  "st": 0,
+  "en": "Bees *buzzed* around the flowers.",
+  "zh": "蜜蜂绕着花嗡嗡地飞。",
+  "act": "flutter"
+ },
+ "05-051": {
+  "syl": [
+   "by",
+   "pass"
+  ],
+  "st": 0,
+  "en": "Take the *bypass* to avoid the city traffic.",
+  "zh": "走绕城路，避开市区的车流。"
+ },
+ "05-052": {
+  "syl": [
+   "cab",
+   "in"
+  ],
+  "st": 0,
+  "en": "They stayed in a wooden *cabin* in the forest.",
+  "zh": "他们住在森林里的一间小木屋里。"
+ },
+ "05-053": {
+  "syl": [
+   "cab",
+   "i",
+   "net"
+  ],
+  "st": 0,
+  "en": "The medicine is in the bathroom *cabinet*.",
+  "zh": "药在浴室的柜子里。"
+ },
+ "05-054": {
+  "syl": [
+   "ca",
+   "ble"
+  ],
+  "st": 0,
+  "en": "A fishing boat damaged the undersea *cable*.",
+  "zh": "一艘渔船弄坏了海底电缆。"
+ },
+ "05-055": {
+  "syl": [
+   "caf",
+   "e",
+   "te",
+   "ri",
+   "a"
+  ],
+  "st": 2,
+  "en": "Students queue for lunch in the school *cafeteria*.",
+  "zh": "学生们在学校食堂排队买午饭。"
+ },
+ "05-056": {
+  "syl": [
+   "cal",
+   "ci",
+   "um"
+  ],
+  "st": 0,
+  "en": "Milk is full of *calcium*, which makes bones strong.",
+  "zh": "牛奶富含钙，能让骨骼强壮。"
+ },
+ "05-057": {
+  "syl": [
+   "cal",
+   "cu",
+   "late"
+  ],
+  "st": 0,
+  "en": "She *calculated* the bill in her head.",
+  "zh": "她用心算算出了账单。"
+ },
+ "05-058": {
+  "syl": [
+   "cal",
+   "o",
+   "rie"
+  ],
+  "st": 0,
+  "en": "A slice of cake has about four hundred *calories*.",
+  "zh": "一块蛋糕大约有四百卡路里。"
+ },
+ "05-059": {
+  "syl": [
+   "can",
+   "cel"
+  ],
+  "st": 0,
+  "en": "The flight was *canceled* because of fog.",
+  "zh": "航班因大雾取消了。"
+ },
+ "05-060": {
+  "syl": [
+   "can",
+   "cer"
+  ],
+  "st": 0,
+  "en": "Smoking can cause lung *cancer*.",
+  "zh": "吸烟会导致肺癌。",
+  "act": "gloom"
+ },
+ "05-061": {
+  "syl": [
+   "can",
+   "di",
+   "date"
+  ],
+  "st": 0,
+  "en": "Three *candidates* are running for mayor.",
+  "zh": "有三名候选人竞选市长。"
+ }
+}

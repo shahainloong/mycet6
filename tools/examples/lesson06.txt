@@ -1,0 +1,69 @@
+# 例句：序号 | 音节（' 在重读音节前） | 动画（可空） | 例句（*…* 是目标词） | 翻译
+# 由 tools/build_examples.py 生成 pwa/examples/lessonNN.json。例句为原创，不抄词典。
+001 | 'cane |  | The old man walks with a *cane*. | 那位老人拄着手杖走路。
+002 | 'can-non | shake | The pirates fired the *cannon* at the ship. | 海盗向那艘船开了炮。
+003 | 'can-vas |  | She painted the sunset on a large *canvas*. | 她把日落画在一块大画布上。
+004 | 'ca-pa-ble |  | This tiny robot is *capable* of lifting a car. | 这个小小的机器人能举起一辆汽车。
+005 | ca-'pac-i-ty |  | The lift has a *capacity* of eight people. | 这部电梯能载八个人。
+006 | 'cape |  | A lighthouse stands at the end of the *cape*. | 海角的尽头矗立着一座灯塔。
+007 | 'cap-sule |  | Take one *capsule* with water after dinner. | 晚饭后用水送服一粒胶囊。
+008 | 'cap-tion |  | The *caption* under the photo made us laugh. | 照片下面的说明文字把我们逗笑了。
+009 | 'cap-tive |  | The princess was held *captive* in a tower. | 公主被囚禁在高塔里。
+010 | 'car-di-nal |  | A red *cardinal* sat on the snowy branch. | 一只红色的主红雀停在积雪的树枝上。
+011 | 'carve |  | He *carved* a bear out of wood. | 他用木头雕了一只熊。
+012 | 'cast |  | Her friends signed the *cast* on her leg. | 朋友们在她腿上的石膏上签了名。
+013 | 'cas-u-al |  | We wear *casual* clothes on Fridays. | 我们星期五穿便装。
+014 | 'cas-u-al |  | He gave her a *casual* wave as he walked past. | 他走过时漫不经心地朝她挥了挥手。
+015 | 'cas-u-al |  | She found a *casual* job picking apples in summer. | 她夏天找了一份摘苹果的临时工。
+016 | 'cas-u-al-ty |  | The ambulance took the *casualties* to the hospital. | 救护车把伤员送到了医院。
+017 | ca-'tas-tro-phe | shake | The asteroid was a *catastrophe* for the dinosaurs. | 那颗小行星对恐龙来说是一场大灾难。
+018 | 'ca-ter |  | The company *caters* for weddings and parties. | 这家公司承办婚宴和聚会。
+019 | ca-'the-dral |  | The *cathedral* took two hundred years to build. | 这座大教堂花了两百年才建成。
+020 | 'cath-o-lic |  | The Pope is the head of the *Catholic* Church. | 教皇是天主教会的领袖。
+021 | 'cau-tion |  | Drive with *caution* on icy roads. | 在结冰的路上开车要小心。
+022 | 'cau-tious |  | The *cautious* cat tested the water with one paw. | 那只谨慎的猫用一只爪子试了试水。
+023 | 'cav-i-ty |  | An owl lives in a *cavity* in the old tree. | 一只猫头鹰住在老树的树洞里。
+024 | 'cel-lar |  | They store wine in the cool *cellar*. | 他们把葡萄酒存放在凉爽的地窖里。
+025 | 'cem-e-ter-y | gloom | We put flowers on her grave in the *cemetery*. | 我们在墓地里她的墓前献了花。
+026 | 'cen-sus |  | The *census* counts everyone in the country. | 人口普查要统计全国的每一个人。
+027 | ce-'ram-ic |  | She makes *ceramic* bowls by hand. | 她手工制作陶瓷碗。
+028 | 'ce-re-al |  | He eats *cereal* with milk every morning. | 他每天早上吃牛奶泡麦片。
+029 | 'cer-tain-ty |  | It's a *certainty* that the sun will rise tomorrow. | 太阳明天会升起，这是确定无疑的。
+030 | 'cer-ti-fy |  | This paper *certifies* that the diamond is real. | 这份文件证明这颗钻石是真的。
+031 | 'chal-lenge |  | Climbing this mountain is a huge *challenge*. | 攀登这座山是一个巨大的挑战。
+032 | cham-'pagne | pop | They drank *champagne* to celebrate the new year. | 他们喝香槟庆祝新年。
+033 | 'cham-pi-on | shine | The boxing *champion* raised his gloves. | 拳击冠军举起了拳套。
+034 | 'chant |  | The fans *chanted* the player's name. | 球迷们一遍遍喊着那位球员的名字。
+035 | 'chap-el |  | They got married in a tiny *chapel* by the sea. | 他们在海边的一座小教堂里结了婚。
+036 | 'char-ac-ter |  | The twins look the same but have different *characters*. | 这对双胞胎长得一样，性格却不同。
+037 | char-ac-ter-'is-tic |  | A long neck is a *characteristic* of giraffes. | 长脖子是长颈鹿的特征。
+038 | 'char-ac-ter-ize |  | Black and white stripes *characterize* the zebra. | 黑白条纹是斑马的特征。
+039 | 'charge |  | They *charge* five dollars to park here. | 在这里停车收费五美元。
+040 | 'chase |  | The cat *chased* the mouse around the kitchen. | 猫在厨房里追着老鼠跑。
+041 | 'cher-ish |  | She *cherishes* the letters from her grandmother. | 她很珍惜奶奶写给她的信。
+042 | 'chief |  | The fire *chief* gave the order to go in. | 消防队长下令冲进去。
+043 | 'chip |  | He ate a whole bag of potato *chips*. | 他吃了整整一袋薯片。
+044 | cho-'les-ter-ol |  | Too much butter raises your *cholesterol*. | 吃太多黄油会使胆固醇升高。
+045 | 'chord |  | He only knows three *chords* on the guitar. | 他只会弹三个吉他和弦。
+046 | 'cho-rus |  | Everyone joined in the *chorus* of the song. | 唱到副歌时大家都跟着唱了起来。
+047 | 'chron-ic | gloom | My father has *chronic* back pain. | 我父亲有慢性背痛。
+048 | 'chunk |  | He bit a big *chunk* out of the sandwich. | 他一口咬掉了一大块三明治。
+049 | cir-cu-'la-tion |  | Exercise improves the *circulation* of the blood. | 运动能促进血液循环。
+050 | 'cir-cum-stance |  | Under no *circumstances* should you open this door. | 在任何情况下都不要打开这扇门。
+051 | 'cir-cus | giggle | The *circus* has clowns, acrobats, and a lion. | 马戏团里有小丑、杂技演员和一头狮子。
+052 | 'cite |  | The student *cited* three books in her essay. | 那名学生在论文里引用了三本书。
+053 | 'cit-i-zen-ship |  | He applied for Canadian *citizenship* last year. | 他去年申请了加拿大国籍。
+054 | 'claim |  | He *claims* he saw a monster in the lake. | 他声称在湖里看见了一只怪兽。
+055 | 'clamp |  | *Clamp* the wood to the table before you saw it. | 锯木头之前，先把它夹在桌子上。
+056 | 'clan |  | Each Scottish *clan* has its own pattern. | 苏格兰的每个宗族都有自己的格子图案。
+057 | 'clar-i-ty | glow | The mountain lake has amazing *clarity*. | 那个高山湖泊清澈得惊人。
+058 | 'clash |  | His green tie *clashes* with his orange shirt. | 他的绿领带和橙色衬衫很不搭。
+059 | 'clasp |  | They *clasped* hands and jumped into the water. | 他们紧握着手跳进了水里。
+060 | 'clas-sic | shine | This old car is a real *classic*. | 这辆老爷车是真正的经典。
+061 | 'clas-si-cal |  | He plays *classical* music on the violin. | 他用小提琴演奏古典音乐。
+062 | clas-si-fi-'ca-tion |  | This book explains the *classification* of animals. | 这本书讲解动物的分类。
+063 | 'clear-ance |  | The store is having a *clearance* sale. | 那家店正在清仓大甩卖。
+064 | 'clerk |  | The hotel *clerk* handed me the key. | 酒店前台把钥匙递给了我。
+065 | 'cli-ent |  | The designer showed the *client* three logos. | 设计师给客户看了三个标志。
+066 | 'cliff |  | Seabirds nest on the steep *cliffs*. | 海鸟在陡峭的悬崖上筑巢。
+067 | 'cli-mate |  | Penguins cannot survive in a hot *climate*. | 企鹅在炎热的气候里无法生存。
