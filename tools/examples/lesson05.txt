@@ -1,0 +1,64 @@
+# 例句：序号 | 音节（' 在重读音节前） | 动画（可空） | 例句（*…* 是目标词） | 翻译
+# 由 tools/build_examples.py 生成 pwa/examples/lessonNN.json。例句为原创，不抄词典。
+001 | 'blink |  | The owl *blinked* slowly in the bright light. | 猫头鹰在强光下慢慢地眨了眨眼。
+002 | 'blos-som |  | The cherry trees *blossom* in early spring. | 樱桃树在早春开花。
+003 | 'blun-der |  | Calling the boss by the wrong name was a terrible *blunder*. | 把老板的名字叫错，真是大错特错。
+004 | 'blunt |  | This knife is too *blunt* to cut a tomato. | 这把刀太钝了，切不了番茄。
+005 | 'blur |  | The train passed in a *blur*. | 火车飞驰而过，只留下一片模糊的影子。
+006 | 'blush | flush | He *blushes* every time she smiles at him. | 她每次对他笑，他都会脸红。
+007 | 'bo-nus | shine | Every worker got a *bonus* at Christmas. | 每个员工圣诞节都拿到了奖金。
+008 | 'book-let |  | The *booklet* explains how to use the camera. | 这本小册子讲解怎样使用相机。
+009 | 'boom | shake | A loud *boom* shook the windows. | 一声巨响震动了窗户。
+010 | 'boost | grow | A cup of coffee *boosts* my energy in the morning. | 早上一杯咖啡让我精力倍增。
+011 | 'booth |  | We took silly pictures in the photo *booth*. | 我们在自助拍照亭里拍了搞怪照片。
+012 | 'bor-der |  | A river forms the *border* between the two countries. | 一条河构成了两国的边界。
+013 | 'bor-ing | gloom | The speech was so *boring* that everyone fell asleep. | 演讲太无聊了，所有人都睡着了。
+014 | 'bounce | pop | The ball *bounced* down the stairs. | 球沿着楼梯一级一级弹了下去。
+015 | 'bound |  | With those dark clouds, it's *bound* to rain. | 乌云那么厚，肯定要下雨。
+016 | 'bow-el |  | Eating vegetables keeps your *bowels* healthy. | 吃蔬菜能让肠道保持健康。
+017 | 'boy-cott |  | Shoppers *boycotted* the store over its high prices. | 因为价格太高，顾客们抵制了那家店。
+018 | 'brace |  | My sister wears a *brace* on her teeth. | 我妹妹戴着牙套。
+019 | 'brack-et |  | Put the date in *brackets* after the title. | 把日期放在标题后面的括号里。
+020 | 'brand |  | This *brand* of shoes is popular with teenagers. | 这个牌子的鞋很受青少年欢迎。
+021 | 'breach |  | The enemy found a *breach* in the castle wall. | 敌人在城墙上发现了一个缺口。
+022 | 'break-down |  | Our car had a *breakdown* in the desert. | 我们的车在沙漠里抛锚了。
+023 | 'break-through | shine | The new drug is a *breakthrough* in medicine. | 这种新药是医学上的重大突破。
+024 | 'breed |  | Rabbits *breed* very quickly in spring. | 兔子在春天繁殖得很快。
+025 | 'brew |  | Grandpa *brews* fresh tea every afternoon. | 爷爷每天下午都泡新茶。
+026 | 'bribe |  | The driver tried to *bribe* the police officer. | 司机想贿赂那名警察。
+027 | 'brief |  | The bus made a *brief* stop for snacks. | 大巴短暂停了一下，让大家买零食。
+028 | 'brief-case |  | He left his *briefcase* on the train. | 他把公文包落在了火车上。
+029 | 'bril-liant | shine | The *brilliant* student solved the problem in seconds. | 那个聪明绝顶的学生几秒钟就解出了题。
+030 | 'brink |  | The climber stood on the *brink* of the cliff. | 登山者站在悬崖边上。
+031 | 'brisk |  | We took a *brisk* walk in the cold air. | 我们在冷风里快步走了一会儿。
+032 | 'bro-chure |  | She picked a hotel from the holiday *brochure*. | 她从度假宣传册里挑了一家酒店。
+033 | 'bronze |  | He won a *bronze* medal in swimming. | 他在游泳比赛中获得了铜牌。
+034 | 'brood |  | The hen led her *brood* across the yard. | 母鸡领着一窝小鸡穿过院子。
+035 | 'bruise |  | I *bruised* my knee when I fell off my bike. | 我从自行车上摔下来，膝盖磕青了。
+036 | 'bru-tal | shake | It was a *brutal* fight between two bears. | 那是两头熊之间的残酷搏斗。
+037 | 'bub-ble | float | The children blew soap *bubbles* in the garden. | 孩子们在花园里吹肥皂泡。
+038 | 'buck | shake | The wild horse *bucked* and threw its rider. | 野马弓背一跃，把骑手甩了下来。
+039 | 'bud |  | The rose *buds* will open in a few days. | 玫瑰花苞过几天就会开放。
+040 | 'bud-get |  | We planned a monthly *budget* for food and rent. | 我们做了每月的伙食和房租预算。
+041 | 'bug |  | A *bug* in the program crashed the computer. | 程序里的一个漏洞让电脑死机了。
+042 | 'bulk |  | It's cheaper to buy rice in *bulk*. | 大批量买米更便宜。
+043 | 'bull |  | An angry *bull* chased him across the field. | 一头愤怒的公牛追着他跑过田野。
+044 | 'bul-le-tin |  | The news *bulletin* warned of heavy snow. | 新闻快报提醒有大雪。
+045 | 'bul-ly |  | The *bully* took his lunch every day. | 那个恶霸每天都抢他的午饭。
+046 | 'bump | shake | He *bumped* his head on the low door. | 门太矮，他撞到了头。
+047 | 'bur-den |  | The donkey carried a heavy *burden* up the hill. | 驴子驮着沉重的货物上山。
+048 | bu-'reauc-ra-cy |  | Because of *bureaucracy*, the permit took a year. | 由于官僚作风，许可证办了一年。
+049 | 'bur-i-al | gloom | The soldier's *burial* took place on a rainy day. | 那名士兵的葬礼在一个雨天举行。
+050 | 'bust |  | A marble *bust* of Beethoven stands on the piano. | 钢琴上摆着一尊贝多芬的大理石半身像。
+062 | 'buzz | flutter | Bees *buzzed* around the flowers. | 蜜蜂绕着花嗡嗡地飞。
+051 | 'by-pass |  | Take the *bypass* to avoid the city traffic. | 走绕城路，避开市区的车流。
+052 | 'cab-in |  | They stayed in a wooden *cabin* in the forest. | 他们住在森林里的一间小木屋里。
+053 | 'cab-i-net |  | The medicine is in the bathroom *cabinet*. | 药在浴室的柜子里。
+054 | 'ca-ble |  | A fishing boat damaged the undersea *cable*. | 一艘渔船弄坏了海底电缆。
+055 | caf-e-'te-ri-a |  | Students queue for lunch in the school *cafeteria*. | 学生们在学校食堂排队买午饭。
+056 | 'cal-ci-um |  | Milk is full of *calcium*, which makes bones strong. | 牛奶富含钙，能让骨骼强壮。
+057 | 'cal-cu-late |  | She *calculated* the bill in her head. | 她用心算算出了账单。
+058 | 'cal-o-rie |  | A slice of cake has about four hundred *calories*. | 一块蛋糕大约有四百卡路里。
+059 | 'can-cel |  | The flight was *canceled* because of fog. | 航班因大雾取消了。
+060 | 'can-cer | gloom | Smoking can cause lung *cancer*. | 吸烟会导致肺癌。
+061 | 'can-di-date |  | Three *candidates* are running for mayor. | 有三名候选人竞选市长。

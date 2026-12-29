@@ -1,0 +1,634 @@
+{
+ "06-001": {
+  "syl": [
+   "cane"
+  ],
+  "st": 0,
+  "en": "The old man walks with a *cane*.",
+  "zh": "那位老人拄着手杖走路。"
+ },
+ "06-002": {
+  "syl": [
+   "can",
+   "non"
+  ],
+  "st": 0,
+  "en": "The pirates fired the *cannon* at the ship.",
+  "zh": "海盗向那艘船开了炮。",
+  "act": "shake"
+ },
+ "06-003": {
+  "syl": [
+   "can",
+   "vas"
+  ],
+  "st": 0,
+  "en": "She painted the sunset on a large *canvas*.",
+  "zh": "她把日落画在一块大画布上。"
+ },
+ "06-004": {
+  "syl": [
+   "ca",
+   "pa",
+   "ble"
+  ],
+  "st": 0,
+  "en": "This tiny robot is *capable* of lifting a car.",
+  "zh": "这个小小的机器人能举起一辆汽车。"
+ },
+ "06-005": {
+  "syl": [
+   "ca",
+   "pac",
+   "i",
+   "ty"
+  ],
+  "st": 1,
+  "en": "The lift has a *capacity* of eight people.",
+  "zh": "这部电梯能载八个人。"
+ },
+ "06-006": {
+  "syl": [
+   "cape"
+  ],
+  "st": 0,
+  "en": "A lighthouse stands at the end of the *cape*.",
+  "zh": "海角的尽头矗立着一座灯塔。"
+ },
+ "06-007": {
+  "syl": [
+   "cap",
+   "sule"
+  ],
+  "st": 0,
+  "en": "Take one *capsule* with water after dinner.",
+  "zh": "晚饭后用水送服一粒胶囊。"
+ },
+ "06-008": {
+  "syl": [
+   "cap",
+   "tion"
+  ],
+  "st": 0,
+  "en": "The *caption* under the photo made us laugh.",
+  "zh": "照片下面的说明文字把我们逗笑了。"
+ },
+ "06-009": {
+  "syl": [
+   "cap",
+   "tive"
+  ],
+  "st": 0,
+  "en": "The princess was held *captive* in a tower.",
+  "zh": "公主被囚禁在高塔里。"
+ },
+ "06-010": {
+  "syl": [
+   "car",
+   "di",
+   "nal"
+  ],
+  "st": 0,
+  "en": "A red *cardinal* sat on the snowy branch.",
+  "zh": "一只红色的主红雀停在积雪的树枝上。"
+ },
+ "06-011": {
+  "syl": [
+   "carve"
+  ],
+  "st": 0,
+  "en": "He *carved* a bear out of wood.",
+  "zh": "他用木头雕了一只熊。"
+ },
+ "06-012": {
+  "syl": [
+   "cast"
+  ],
+  "st": 0,
+  "en": "Her friends signed the *cast* on her leg.",
+  "zh": "朋友们在她腿上的石膏上签了名。"
+ },
+ "06-013": {
+  "syl": [
+   "cas",
+   "u",
+   "al"
+  ],
+  "st": 0,
+  "en": "We wear *casual* clothes on Fridays.",
+  "zh": "我们星期五穿便装。"
+ },
+ "06-014": {
+  "syl": [
+   "cas",
+   "u",
+   "al"
+  ],
+  "st": 0,
+  "en": "He gave her a *casual* wave as he walked past.",
+  "zh": "他走过时漫不经心地朝她挥了挥手。"
+ },
+ "06-015": {
+  "syl": [
+   "cas",
+   "u",
+   "al"
+  ],
+  "st": 0,
+  "en": "She found a *casual* job picking apples in summer.",
+  "zh": "她夏天找了一份摘苹果的临时工。"
+ },
+ "06-016": {
+  "syl": [
+   "cas",
+   "u",
+   "al",
+   "ty"
+  ],
+  "st": 0,
+  "en": "The ambulance took the *casualties* to the hospital.",
+  "zh": "救护车把伤员送到了医院。"
+ },
+ "06-017": {
+  "syl": [
+   "ca",
+   "tas",
+   "tro",
+   "phe"
+  ],
+  "st": 1,
+  "en": "The asteroid was a *catastrophe* for the dinosaurs.",
+  "zh": "那颗小行星对恐龙来说是一场大灾难。",
+  "act": "shake"
+ },
+ "06-018": {
+  "syl": [
+   "ca",
+   "ter"
+  ],
+  "st": 0,
+  "en": "The company *caters* for weddings and parties.",
+  "zh": "这家公司承办婚宴和聚会。"
+ },
+ "06-019": {
+  "syl": [
+   "ca",
+   "the",
+   "dral"
+  ],
+  "st": 1,
+  "en": "The *cathedral* took two hundred years to build.",
+  "zh": "这座大教堂花了两百年才建成。"
+ },
+ "06-020": {
+  "syl": [
+   "cath",
+   "o",
+   "lic"
+  ],
+  "st": 0,
+  "en": "The Pope is the head of the *Catholic* Church.",
+  "zh": "教皇是天主教会的领袖。"
+ },
+ "06-021": {
+  "syl": [
+   "cau",
+   "tion"
+  ],
+  "st": 0,
+  "en": "Drive with *caution* on icy roads.",
+  "zh": "在结冰的路上开车要小心。"
+ },
+ "06-022": {
+  "syl": [
+   "cau",
+   "tious"
+  ],
+  "st": 0,
+  "en": "The *cautious* cat tested the water with one paw.",
+  "zh": "那只谨慎的猫用一只爪子试了试水。"
+ },
+ "06-023": {
+  "syl": [
+   "cav",
+   "i",
+   "ty"
+  ],
+  "st": 0,
+  "en": "An owl lives in a *cavity* in the old tree.",
+  "zh": "一只猫头鹰住在老树的树洞里。"
+ },
+ "06-024": {
+  "syl": [
+   "cel",
+   "lar"
+  ],
+  "st": 0,
+  "en": "They store wine in the cool *cellar*.",
+  "zh": "他们把葡萄酒存放在凉爽的地窖里。"
+ },
+ "06-025": {
+  "syl": [
+   "cem",
+   "e",
+   "ter",
+   "y"
+  ],
+  "st": 0,
+  "en": "We put flowers on her grave in the *cemetery*.",
+  "zh": "我们在墓地里她的墓前献了花。",
+  "act": "gloom"
+ },
+ "06-026": {
+  "syl": [
+   "cen",
+   "sus"
+  ],
+  "st": 0,
+  "en": "The *census* counts everyone in the country.",
+  "zh": "人口普查要统计全国的每一个人。"
+ },
+ "06-027": {
+  "syl": [
+   "ce",
+   "ram",
+   "ic"
+  ],
+  "st": 1,
+  "en": "She makes *ceramic* bowls by hand.",
+  "zh": "她手工制作陶瓷碗。"
+ },
+ "06-028": {
+  "syl": [
+   "ce",
+   "re",
+   "al"
+  ],
+  "st": 0,
+  "en": "He eats *cereal* with milk every morning.",
+  "zh": "他每天早上吃牛奶泡麦片。"
+ },
+ "06-029": {
+  "syl": [
+   "cer",
+   "tain",
+   "ty"
+  ],
+  "st": 0,
+  "en": "It's a *certainty* that the sun will rise tomorrow.",
+  "zh": "太阳明天会升起，这是确定无疑的。"
+ },
+ "06-030": {
+  "syl": [
+   "cer",
+   "ti",
+   "fy"
+  ],
+  "st": 0,
+  "en": "This paper *certifies* that the diamond is real.",
+  "zh": "这份文件证明这颗钻石是真的。"
+ },
+ "06-031": {
+  "syl": [
+   "chal",
+   "lenge"
+  ],
+  "st": 0,
+  "en": "Climbing this mountain is a huge *challenge*.",
+  "zh": "攀登这座山是一个巨大的挑战。"
+ },
+ "06-032": {
+  "syl": [
+   "cham",
+   "pagne"
+  ],
+  "st": 1,
+  "en": "They drank *champagne* to celebrate the new year.",
+  "zh": "他们喝香槟庆祝新年。",
+  "act": "pop"
+ },
+ "06-033": {
+  "syl": [
+   "cham",
+   "pi",
+   "on"
+  ],
+  "st": 0,
+  "en": "The boxing *champion* raised his gloves.",
+  "zh": "拳击冠军举起了拳套。",
+  "act": "shine"
+ },
+ "06-034": {
+  "syl": [
+   "chant"
+  ],
+  "st": 0,
+  "en": "The fans *chanted* the player's name.",
+  "zh": "球迷们一遍遍喊着那位球员的名字。"
+ },
+ "06-035": {
+  "syl": [
+   "chap",
+   "el"
+  ],
+  "st": 0,
+  "en": "They got married in a tiny *chapel* by the sea.",
+  "zh": "他们在海边的一座小教堂里结了婚。"
+ },
+ "06-036": {
+  "syl": [
+   "char",
+   "ac",
+   "ter"
+  ],
+  "st": 0,
+  "en": "The twins look the same but have different *characters*.",
+  "zh": "这对双胞胎长得一样，性格却不同。"
+ },
+ "06-037": {
+  "syl": [
+   "char",
+   "ac",
+   "ter",
+   "is",
+   "tic"
+  ],
+  "st": 3,
+  "en": "A long neck is a *characteristic* of giraffes.",
+  "zh": "长脖子是长颈鹿的特征。"
+ },
+ "06-038": {
+  "syl": [
+   "char",
+   "ac",
+   "ter",
+   "ize"
+  ],
+  "st": 0,
+  "en": "Black and white stripes *characterize* the zebra.",
+  "zh": "黑白条纹是斑马的特征。"
+ },
+ "06-039": {
+  "syl": [
+   "charge"
+  ],
+  "st": 0,
+  "en": "They *charge* five dollars to park here.",
+  "zh": "在这里停车收费五美元。"
+ },
+ "06-040": {
+  "syl": [
+   "chase"
+  ],
+  "st": 0,
+  "en": "The cat *chased* the mouse around the kitchen.",
+  "zh": "猫在厨房里追着老鼠跑。"
+ },
+ "06-041": {
+  "syl": [
+   "cher",
+   "ish"
+  ],
+  "st": 0,
+  "en": "She *cherishes* the letters from her grandmother.",
+  "zh": "她很珍惜奶奶写给她的信。"
+ },
+ "06-042": {
+  "syl": [
+   "chief"
+  ],
+  "st": 0,
+  "en": "The fire *chief* gave the order to go in.",
+  "zh": "消防队长下令冲进去。"
+ },
+ "06-043": {
+  "syl": [
+   "chip"
+  ],
+  "st": 0,
+  "en": "He ate a whole bag of potato *chips*.",
+  "zh": "他吃了整整一袋薯片。"
+ },
+ "06-044": {
+  "syl": [
+   "cho",
+   "les",
+   "ter",
+   "ol"
+  ],
+  "st": 1,
+  "en": "Too much butter raises your *cholesterol*.",
+  "zh": "吃太多黄油会使胆固醇升高。"
+ },
+ "06-045": {
+  "syl": [
+   "chord"
+  ],
+  "st": 0,
+  "en": "He only knows three *chords* on the guitar.",
+  "zh": "他只会弹三个吉他和弦。"
+ },
+ "06-046": {
+  "syl": [
+   "cho",
+   "rus"
+  ],
+  "st": 0,
+  "en": "Everyone joined in the *chorus* of the song.",
+  "zh": "唱到副歌时大家都跟着唱了起来。"
+ },
+ "06-047": {
+  "syl": [
+   "chron",
+   "ic"
+  ],
+  "st": 0,
+  "en": "My father has *chronic* back pain.",
+  "zh": "我父亲有慢性背痛。",
+  "act": "gloom"
+ },
+ "06-048": {
+  "syl": [
+   "chunk"
+  ],
+  "st": 0,
+  "en": "He bit a big *chunk* out of the sandwich.",
+  "zh": "他一口咬掉了一大块三明治。"
+ },
+ "06-049": {
+  "syl": [
+   "cir",
+   "cu",
+   "la",
+   "tion"
+  ],
+  "st": 2,
+  "en": "Exercise improves the *circulation* of the blood.",
+  "zh": "运动能促进血液循环。"
+ },
+ "06-050": {
+  "syl": [
+   "cir",
+   "cum",
+   "stance"
+  ],
+  "st": 0,
+  "en": "Under no *circumstances* should you open this door.",
+  "zh": "在任何情况下都不要打开这扇门。"
+ },
+ "06-051": {
+  "syl": [
+   "cir",
+   "cus"
+  ],
+  "st": 0,
+  "en": "The *circus* has clowns, acrobats, and a lion.",
+  "zh": "马戏团里有小丑、杂技演员和一头狮子。",
+  "act": "giggle"
+ },
+ "06-052": {
+  "syl": [
+   "cite"
+  ],
+  "st": 0,
+  "en": "The student *cited* three books in her essay.",
+  "zh": "那名学生在论文里引用了三本书。"
+ },
+ "06-053": {
+  "syl": [
+   "cit",
+   "i",
+   "zen",
+   "ship"
+  ],
+  "st": 0,
+  "en": "He applied for Canadian *citizenship* last year.",
+  "zh": "他去年申请了加拿大国籍。"
+ },
+ "06-054": {
+  "syl": [
+   "claim"
+  ],
+  "st": 0,
+  "en": "He *claims* he saw a monster in the lake.",
+  "zh": "他声称在湖里看见了一只怪兽。"
+ },
+ "06-055": {
+  "syl": [
+   "clamp"
+  ],
+  "st": 0,
+  "en": "*Clamp* the wood to the table before you saw it.",
+  "zh": "锯木头之前，先把它夹在桌子上。"
+ },
+ "06-056": {
+  "syl": [
+   "clan"
+  ],
+  "st": 0,
+  "en": "Each Scottish *clan* has its own pattern.",
+  "zh": "苏格兰的每个宗族都有自己的格子图案。"
+ },
+ "06-057": {
+  "syl": [
+   "clar",
+   "i",
+   "ty"
+  ],
+  "st": 0,
+  "en": "The mountain lake has amazing *clarity*.",
+  "zh": "那个高山湖泊清澈得惊人。",
+  "act": "glow"
+ },
+ "06-058": {
+  "syl": [
+   "clash"
+  ],
+  "st": 0,
+  "en": "His green tie *clashes* with his orange shirt.",
+  "zh": "他的绿领带和橙色衬衫很不搭。"
+ },
+ "06-059": {
+  "syl": [
+   "clasp"
+  ],
+  "st": 0,
+  "en": "They *clasped* hands and jumped into the water.",
+  "zh": "他们紧握着手跳进了水里。"
+ },
+ "06-060": {
+  "syl": [
+   "clas",
+   "sic"
+  ],
+  "st": 0,
+  "en": "This old car is a real *classic*.",
+  "zh": "这辆老爷车是真正的经典。",
+  "act": "shine"
+ },
+ "06-061": {
+  "syl": [
+   "clas",
+   "si",
+   "cal"
+  ],
+  "st": 0,
+  "en": "He plays *classical* music on the violin.",
+  "zh": "他用小提琴演奏古典音乐。"
+ },
+ "06-062": {
+  "syl": [
+   "clas",
+   "si",
+   "fi",
+   "ca",
+   "tion"
+  ],
+  "st": 3,
+  "en": "This book explains the *classification* of animals.",
+  "zh": "这本书讲解动物的分类。"
+ },
+ "06-063": {
+  "syl": [
+   "clear",
+   "ance"
+  ],
+  "st": 0,
+  "en": "The store is having a *clearance* sale.",
+  "zh": "那家店正在清仓大甩卖。"
+ },
+ "06-064": {
+  "syl": [
+   "clerk"
+  ],
+  "st": 0,
+  "en": "The hotel *clerk* handed me the key.",
+  "zh": "酒店前台把钥匙递给了我。"
+ },
+ "06-065": {
+  "syl": [
+   "cli",
+   "ent"
+  ],
+  "st": 0,
+  "en": "The designer showed the *client* three logos.",
+  "zh": "设计师给客户看了三个标志。"
+ },
+ "06-066": {
+  "syl": [
+   "cliff"
+  ],
+  "st": 0,
+  "en": "Seabirds nest on the steep *cliffs*.",
+  "zh": "海鸟在陡峭的悬崖上筑巢。"
+ },
+ "06-067": {
+  "syl": [
+   "cli",
+   "mate"
+  ],
+  "st": 0,
+  "en": "Penguins cannot survive in a hot *climate*.",
+  "zh": "企鹅在炎热的气候里无法生存。"
+ }
+}
