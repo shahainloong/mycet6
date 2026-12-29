@@ -1,0 +1,545 @@
+{
+ "08-001": {
+  "syl": [
+   "com",
+   "ple",
+   "ment"
+  ],
+  "st": 0,
+  "en": "The red scarf *complements* her white coat.",
+  "zh": "红围巾和她的白大衣很相配。"
+ },
+ "08-002": {
+  "syl": [
+   "com",
+   "ple",
+   "ment"
+  ],
+  "st": 0,
+  "en": "Cheese is the perfect *complement* to wine.",
+  "zh": "奶酪配葡萄酒是绝佳的搭配。"
+ },
+ "08-003": {
+  "syl": [
+   "com",
+   "plex"
+  ],
+  "st": 0,
+  "en": "The human brain is an incredibly *complex* organ.",
+  "zh": "人脑是一个极其复杂的器官。"
+ },
+ "08-004": {
+  "syl": [
+   "com",
+   "plex",
+   "ion"
+  ],
+  "st": 1,
+  "en": "Working outdoors gives her a healthy *complexion*.",
+  "zh": "户外工作让她气色很好。",
+  "act": "flush"
+ },
+ "08-005": {
+  "syl": [
+   "com",
+   "pli",
+   "cat",
+   "ed"
+  ],
+  "st": 0,
+  "en": "The instructions were too *complicated* to follow.",
+  "zh": "说明书太复杂了，看不懂。"
+ },
+ "08-006": {
+  "syl": [
+   "com",
+   "pli",
+   "ca",
+   "tion"
+  ],
+  "st": 2,
+  "en": "Losing our passports was another *complication*.",
+  "zh": "丢了护照又给我们添了麻烦。"
+ },
+ "08-007": {
+  "syl": [
+   "com",
+   "pli",
+   "ment"
+  ],
+  "st": 0,
+  "en": "She blushed when he gave her a *compliment*.",
+  "zh": "他夸奖她时，她脸红了。",
+  "act": "flush"
+ },
+ "08-008": {
+  "syl": [
+   "com",
+   "ply"
+  ],
+  "st": 1,
+  "en": "All drivers must *comply* with the traffic rules.",
+  "zh": "所有司机都必须遵守交通规则。"
+ },
+ "08-009": {
+  "syl": [
+   "com",
+   "po",
+   "nent"
+  ],
+  "st": 1,
+  "en": "He laid out every *component* of the bicycle.",
+  "zh": "他把自行车的每个零件都摆了出来。"
+ },
+ "08-010": {
+  "syl": [
+   "com",
+   "pose"
+  ],
+  "st": 1,
+  "en": "Mozart *composed* music when he was five.",
+  "zh": "莫扎特五岁就会作曲。"
+ },
+ "08-011": {
+  "syl": [
+   "com",
+   "pos",
+   "ite"
+  ],
+  "st": 0,
+  "en": "This picture is a *composite* of a cat and a bird.",
+  "zh": "这张图是由猫和鸟合成的。"
+ },
+ "08-012": {
+  "syl": [
+   "com",
+   "pound"
+  ],
+  "st": 0,
+  "en": "Water is a *compound* of hydrogen and oxygen.",
+  "zh": "水是氢和氧的化合物。"
+ },
+ "08-013": {
+  "syl": [
+   "com",
+   "pre",
+   "hen",
+   "sion"
+  ],
+  "st": 2,
+  "en": "His handwriting is beyond my *comprehension*.",
+  "zh": "他的字迹我完全看不懂。"
+ },
+ "08-014": {
+  "syl": [
+   "com",
+   "pre",
+   "hen",
+   "sive"
+  ],
+  "st": 2,
+  "en": "The museum has a *comprehensive* collection of butterflies.",
+  "zh": "这家博物馆收藏的蝴蝶种类很全。"
+ },
+ "08-015": {
+  "syl": [
+   "com",
+   "pro",
+   "mise"
+  ],
+  "st": 0,
+  "en": "As a *compromise*, they painted the room half blue, half yellow.",
+  "zh": "他们各让一步，把房间刷成一半蓝、一半黄。"
+ },
+ "08-055": {
+  "syl": [
+   "com",
+   "pul",
+   "so",
+   "ry"
+  ],
+  "st": 1,
+  "en": "Helmets are *compulsory* on the building site.",
+  "zh": "在建筑工地必须戴安全帽。"
+ },
+ "08-016": {
+  "syl": [
+   "com",
+   "pute"
+  ],
+  "st": 1,
+  "en": "The machine can *compute* millions of numbers a second.",
+  "zh": "这台机器每秒能计算几百万个数字。"
+ },
+ "08-017": {
+  "syl": [
+   "con",
+   "cede"
+  ],
+  "st": 1,
+  "en": "He *conceded* defeat and shook her hand.",
+  "zh": "他认输了，和她握了握手。"
+ },
+ "08-018": {
+  "syl": [
+   "con",
+   "ceive"
+  ],
+  "st": 1,
+  "en": "She *conceived* the idea for her novel on a train.",
+  "zh": "她是在火车上想出那部小说的构思的。"
+ },
+ "08-019": {
+  "syl": [
+   "con",
+   "cen",
+   "trate"
+  ],
+  "st": 0,
+  "en": "I can't *concentrate* with that hammering.",
+  "zh": "外面敲个不停，我没法集中精神。"
+ },
+ "08-020": {
+  "syl": [
+   "con",
+   "cen",
+   "tra",
+   "tion"
+  ],
+  "st": 2,
+  "en": "Threading a needle takes great *concentration*.",
+  "zh": "穿针需要非常专心。"
+ },
+ "08-021": {
+  "syl": [
+   "con",
+   "cept"
+  ],
+  "st": 0,
+  "en": "Some children find the *concept* of sharing difficult.",
+  "zh": "有些孩子很难理解分享这个概念。"
+ },
+ "08-022": {
+  "syl": [
+   "con",
+   "cep",
+   "tion"
+  ],
+  "st": 1,
+  "en": "He has no *conception* of time.",
+  "zh": "他毫无时间观念。"
+ },
+ "08-023": {
+  "syl": [
+   "con",
+   "cern"
+  ],
+  "st": 1,
+  "en": "Her cough is beginning to *concern* me.",
+  "zh": "她的咳嗽开始让我担心了。"
+ },
+ "08-024": {
+  "syl": [
+   "con",
+   "cise"
+  ],
+  "st": 1,
+  "en": "Keep your speech short and *concise*.",
+  "zh": "讲话要简短扼要。"
+ },
+ "08-025": {
+  "syl": [
+   "con",
+   "clude"
+  ],
+  "st": 1,
+  "en": "The concert *concluded* with a loud drum solo.",
+  "zh": "音乐会以一段响亮的鼓独奏结束。"
+ },
+ "08-026": {
+  "syl": [
+   "con",
+   "clu",
+   "sive"
+  ],
+  "st": 1,
+  "en": "The DNA test gave *conclusive* proof.",
+  "zh": "DNA 检测给出了确凿的证据。"
+ },
+ "08-027": {
+  "syl": [
+   "con",
+   "demn"
+  ],
+  "st": 1,
+  "en": "World leaders *condemned* the attack.",
+  "zh": "各国领导人谴责了这次袭击。"
+ },
+ "08-028": {
+  "syl": [
+   "con",
+   "dense"
+  ],
+  "st": 1,
+  "en": "Steam *condenses* on the cold window.",
+  "zh": "水蒸气在冰冷的窗户上凝结成水珠。"
+ },
+ "08-029": {
+  "syl": [
+   "con",
+   "duct"
+  ],
+  "st": 1,
+  "en": "The students *conducted* an experiment with magnets.",
+  "zh": "学生们做了一个磁铁实验。"
+ },
+ "08-030": {
+  "syl": [
+   "con",
+   "duct"
+  ],
+  "st": 0,
+  "en": "The prisoner was freed early for good *conduct*.",
+  "zh": "那名囚犯因表现良好提前获释。"
+ },
+ "08-031": {
+  "syl": [
+   "con",
+   "fer"
+  ],
+  "st": 1,
+  "en": "The judges *conferred* before choosing the winner.",
+  "zh": "评委们商议后才选出获胜者。"
+ },
+ "08-032": {
+  "syl": [
+   "con",
+   "fer",
+   "ence"
+  ],
+  "st": 0,
+  "en": "Scientists from forty countries attended the *conference*.",
+  "zh": "来自四十个国家的科学家参加了会议。"
+ },
+ "08-033": {
+  "syl": [
+   "con",
+   "fi",
+   "dence"
+  ],
+  "st": 0,
+  "en": "The little girl spoke with great *confidence*.",
+  "zh": "小女孩讲话时非常自信。"
+ },
+ "08-034": {
+  "syl": [
+   "con",
+   "fi",
+   "dent"
+  ],
+  "st": 0,
+  "en": "I'm *confident* that I can reach the top.",
+  "zh": "我有信心登上山顶。"
+ },
+ "08-035": {
+  "syl": [
+   "con",
+   "fi",
+   "den",
+   "tial"
+  ],
+  "st": 2,
+  "en": "This file is strictly *confidential*.",
+  "zh": "这份文件绝对保密。"
+ },
+ "08-036": {
+  "syl": [
+   "con",
+   "fig",
+   "u",
+   "ra",
+   "tion"
+  ],
+  "st": 3,
+  "en": "We tried a new *configuration* of the desks.",
+  "zh": "我们试了一种新的桌子摆法。"
+ },
+ "08-037": {
+  "syl": [
+   "con",
+   "fine"
+  ],
+  "st": 1,
+  "en": "The flu *confined* him to bed for a week.",
+  "zh": "流感让他在床上躺了一个星期。"
+ },
+ "08-038": {
+  "syl": [
+   "con",
+   "firm"
+  ],
+  "st": 1,
+  "en": "Please click here to *confirm* your booking.",
+  "zh": "请点击这里确认您的预订。"
+ },
+ "08-039": {
+  "syl": [
+   "con",
+   "flict"
+  ],
+  "st": 0,
+  "en": "The two countries have been in *conflict* for years.",
+  "zh": "这两个国家多年来一直冲突不断。"
+ },
+ "08-040": {
+  "syl": [
+   "con",
+   "form"
+  ],
+  "st": 1,
+  "en": "He refuses to *conform* and wears a cape to work.",
+  "zh": "他不肯随大流，披着斗篷去上班。"
+ },
+ "08-041": {
+  "syl": [
+   "con",
+   "front"
+  ],
+  "st": 1,
+  "en": "The cat bravely *confronted* the big dog.",
+  "zh": "那只猫勇敢地直面大狗。"
+ },
+ "08-042": {
+  "syl": [
+   "con",
+   "fu",
+   "sion"
+  ],
+  "st": 1,
+  "en": "The strange road signs caused total *confusion*.",
+  "zh": "奇怪的路标让人完全糊涂了。",
+  "act": "wave"
+ },
+ "08-043": {
+  "syl": [
+   "con",
+   "gress"
+  ],
+  "st": 0,
+  "en": "The new law was passed by *Congress* yesterday.",
+  "zh": "新法律昨天在国会通过了。"
+ },
+ "08-044": {
+  "syl": [
+   "con",
+   "nec",
+   "tion"
+  ],
+  "st": 1,
+  "en": "The internet *connection* is slow tonight.",
+  "zh": "今晚网络连接很慢。"
+ },
+ "08-045": {
+  "syl": [
+   "con",
+   "sci",
+   "en",
+   "tious"
+  ],
+  "st": 2,
+  "en": "A *conscientious* student checks every answer twice.",
+  "zh": "认真的学生每道题都检查两遍。"
+ },
+ "08-046": {
+  "syl": [
+   "con",
+   "scious"
+  ],
+  "st": 0,
+  "en": "The patient was *conscious* and talking.",
+  "zh": "病人神志清醒，还在说话。"
+ },
+ "08-047": {
+  "syl": [
+   "con",
+   "sec",
+   "u",
+   "tive"
+  ],
+  "st": 1,
+  "en": "It rained for seven *consecutive* days.",
+  "zh": "连续下了七天雨。"
+ },
+ "08-048": {
+  "syl": [
+   "con",
+   "sen",
+   "sus"
+  ],
+  "st": 1,
+  "en": "The family reached a *consensus*: pizza tonight.",
+  "zh": "全家达成一致：今晚吃披萨。"
+ },
+ "08-049": {
+  "syl": [
+   "con",
+   "sent"
+  ],
+  "st": 1,
+  "en": "You need your parents' *consent* to go on the trip.",
+  "zh": "你要得到父母同意才能去旅行。"
+ },
+ "08-050": {
+  "syl": [
+   "con",
+   "se",
+   "quence"
+  ],
+  "st": 0,
+  "en": "He ate ten ice creams and suffered the *consequences*.",
+  "zh": "他吃了十个冰淇淋，尝到了苦头。"
+ },
+ "08-051": {
+  "syl": [
+   "con",
+   "se",
+   "quent"
+  ],
+  "st": 0,
+  "en": "The heavy rain and *consequent* flooding closed the road.",
+  "zh": "大雨和随之而来的洪水使道路封闭了。"
+ },
+ "08-052": {
+  "syl": [
+   "con",
+   "se",
+   "quent",
+   "ly"
+  ],
+  "st": 0,
+  "en": "He overslept and *consequently* missed the bus.",
+  "zh": "他睡过头了，因此没赶上公交车。"
+ },
+ "08-053": {
+  "syl": [
+   "con",
+   "ser",
+   "va",
+   "tion"
+  ],
+  "st": 2,
+  "en": "The *conservation* of pandas is a great success.",
+  "zh": "大熊猫的保护工作非常成功。"
+ },
+ "08-054": {
+  "syl": [
+   "con",
+   "ser",
+   "va",
+   "tive"
+  ],
+  "st": 1,
+  "en": "He wears *conservative* clothes to the office.",
+  "zh": "他上班穿着保守。"
+ }
+}

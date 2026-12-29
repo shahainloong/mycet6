@@ -1,0 +1,608 @@
+{
+ "07-001": {
+  "syl": [
+   "cli",
+   "max"
+  ],
+  "st": 0,
+  "en": "The film reaches its *climax* on a sinking ship.",
+  "zh": "电影在一艘下沉的船上达到高潮。",
+  "act": "grow"
+ },
+ "07-002": {
+  "syl": [
+   "cling"
+  ],
+  "st": 0,
+  "en": "The baby koala *clings* to its mother.",
+  "zh": "小考拉紧紧抱着妈妈。"
+ },
+ "07-003": {
+  "syl": [
+   "clip"
+  ],
+  "st": 0,
+  "en": "He used a *clip* to hold the papers together.",
+  "zh": "他用一个夹子把文件夹在一起。"
+ },
+ "07-004": {
+  "syl": [
+   "clock",
+   "wise"
+  ],
+  "st": 0,
+  "en": "Turn the key *clockwise* to open the door.",
+  "zh": "顺时针转动钥匙把门打开。"
+ },
+ "07-005": {
+  "syl": [
+   "clone"
+  ],
+  "st": 0,
+  "en": "Scientists *cloned* a sheep named Dolly.",
+  "zh": "科学家克隆了一只名叫多莉的羊。"
+ },
+ "07-006": {
+  "syl": [
+   "clos",
+   "et"
+  ],
+  "st": 0,
+  "en": "Her *closet* is full of shoes.",
+  "zh": "她的壁橱里全是鞋子。"
+ },
+ "07-007": {
+  "syl": [
+   "clue"
+  ],
+  "st": 0,
+  "en": "The footprint gave the police a *clue*.",
+  "zh": "那个脚印给了警方一条线索。"
+ },
+ "07-008": {
+  "syl": [
+   "clus",
+   "ter"
+  ],
+  "st": 0,
+  "en": "A *cluster* of grapes hung from the vine.",
+  "zh": "藤上挂着一串葡萄。"
+ },
+ "07-009": {
+  "syl": [
+   "clutch"
+  ],
+  "st": 0,
+  "en": "The old lady *clutched* her bag tightly.",
+  "zh": "老太太紧紧抓着她的包。"
+ },
+ "07-010": {
+  "syl": [
+   "co",
+   "a",
+   "li",
+   "tion"
+  ],
+  "st": 2,
+  "en": "The three small parties formed a *coalition*.",
+  "zh": "三个小党组成了联盟。"
+ },
+ "07-011": {
+  "syl": [
+   "coarse"
+  ],
+  "st": 0,
+  "en": "The *coarse* wool made my neck itch.",
+  "zh": "粗糙的毛线弄得我脖子发痒。"
+ },
+ "07-012": {
+  "syl": [
+   "co",
+   "caine"
+  ],
+  "st": 1,
+  "en": "Police found *cocaine* hidden in a box of bananas.",
+  "zh": "警方在一箱香蕉里发现了藏着的可卡因。"
+ },
+ "07-013": {
+  "syl": [
+   "cock",
+   "tail"
+  ],
+  "st": 0,
+  "en": "She ordered a *cocktail* with a little umbrella.",
+  "zh": "她点了一杯插着小伞的鸡尾酒。"
+ },
+ "07-014": {
+  "syl": [
+   "cog",
+   "ni",
+   "tive"
+  ],
+  "st": 0,
+  "en": "Chess is good for your *cognitive* skills.",
+  "zh": "下棋有益于认知能力。"
+ },
+ "07-015": {
+  "syl": [
+   "co",
+   "her",
+   "ent"
+  ],
+  "st": 1,
+  "en": "He was too tired to give a *coherent* answer.",
+  "zh": "他累得话都说不清楚了。"
+ },
+ "07-016": {
+  "syl": [
+   "co",
+   "in",
+   "cide"
+  ],
+  "st": 2,
+  "en": "My birthday *coincides* with New Year's Day.",
+  "zh": "我的生日正好是元旦。"
+ },
+ "07-017": {
+  "syl": [
+   "co",
+   "in",
+   "ci",
+   "dence"
+  ],
+  "st": 1,
+  "en": "What a *coincidence*! We're wearing the same shirt.",
+  "zh": "真巧啊！我们穿了一样的衬衫。"
+ },
+ "07-018": {
+  "syl": [
+   "col",
+   "lab",
+   "o",
+   "ra",
+   "tion"
+  ],
+  "st": 3,
+  "en": "The mural is a *collaboration* between ten artists.",
+  "zh": "这幅壁画是十位画家合作完成的。"
+ },
+ "07-019": {
+  "syl": [
+   "col",
+   "lapse"
+  ],
+  "st": 1,
+  "en": "The tower of cards suddenly *collapsed*.",
+  "zh": "纸牌搭的塔突然倒塌了。",
+  "act": "shake"
+ },
+ "07-020": {
+  "syl": [
+   "col",
+   "league"
+  ],
+  "st": 0,
+  "en": "My *colleagues* surprised me with a birthday cake.",
+  "zh": "同事们用生日蛋糕给了我一个惊喜。"
+ },
+ "07-063": {
+  "syl": [
+   "col",
+   "lide"
+  ],
+  "st": 1,
+  "en": "Two skaters *collided* on the ice.",
+  "zh": "两个滑冰的人在冰上撞到了一起。",
+  "act": "shake"
+ },
+ "07-021": {
+  "syl": [
+   "col",
+   "li",
+   "sion"
+  ],
+  "st": 1,
+  "en": "Both drivers were unhurt in the *collision*.",
+  "zh": "两位司机在撞车中都没有受伤。",
+  "act": "shake"
+ },
+ "07-023": {
+  "syl": [
+   "co",
+   "lo",
+   "ni",
+   "al"
+  ],
+  "st": 1,
+  "en": "The old *colonial* house has a wide porch.",
+  "zh": "那座殖民时期的老房子有宽敞的门廊。"
+ },
+ "07-024": {
+  "syl": [
+   "com",
+   "bat"
+  ],
+  "st": 0,
+  "en": "The knights trained for *combat* every day.",
+  "zh": "骑士们每天为战斗而训练。"
+ },
+ "07-025": {
+  "syl": [
+   "com",
+   "bi",
+   "na",
+   "tion"
+  ],
+  "st": 2,
+  "en": "Do you remember the *combination* to the safe?",
+  "zh": "你还记得保险箱的密码吗？"
+ },
+ "07-026": {
+  "syl": [
+   "com",
+   "bine"
+  ],
+  "st": 1,
+  "en": "*Combine* the eggs and flour in a bowl.",
+  "zh": "把鸡蛋和面粉放在碗里混合。"
+ },
+ "07-027": {
+  "syl": [
+   "com",
+   "et"
+  ],
+  "st": 0,
+  "en": "The *comet* will not return for seventy years.",
+  "zh": "这颗彗星七十年后才会再回来。",
+  "act": "float"
+ },
+ "07-028": {
+  "syl": [
+   "com",
+   "ic"
+  ],
+  "st": 0,
+  "en": "The *comic* actor slipped on a banana peel.",
+  "zh": "喜剧演员踩到香蕉皮滑倒了。",
+  "act": "giggle"
+ },
+ "07-029": {
+  "syl": [
+   "com",
+   "mand"
+  ],
+  "st": 1,
+  "en": "The dog sat down at my *command*.",
+  "zh": "我一声令下，狗就坐下了。"
+ },
+ "07-030": {
+  "syl": [
+   "com",
+   "mem",
+   "o",
+   "rate"
+  ],
+  "st": 1,
+  "en": "The monument *commemorates* the soldiers who died.",
+  "zh": "这座纪念碑纪念牺牲的士兵。"
+ },
+ "07-031": {
+  "syl": [
+   "com",
+   "mence"
+  ],
+  "st": 1,
+  "en": "The race will *commence* at nine o'clock.",
+  "zh": "比赛将在九点开始。"
+ },
+ "07-032": {
+  "syl": [
+   "com",
+   "mend"
+  ],
+  "st": 1,
+  "en": "The mayor *commended* the firefighter for his courage.",
+  "zh": "市长表扬了那位消防员的勇气。"
+ },
+ "07-033": {
+  "syl": [
+   "com",
+   "men",
+   "ta",
+   "ry"
+  ],
+  "st": 0,
+  "en": "The live *commentary* made the game more exciting.",
+  "zh": "现场解说让比赛更加激动人心。"
+ },
+ "07-034": {
+  "syl": [
+   "com",
+   "mer",
+   "cial"
+  ],
+  "st": 1,
+  "en": "The show was interrupted by a shampoo *commercial*.",
+  "zh": "节目被一段洗发水广告打断了。"
+ },
+ "07-035": {
+  "syl": [
+   "com",
+   "mis",
+   "sion"
+  ],
+  "st": 1,
+  "en": "The king *commissioned* a portrait of his horse.",
+  "zh": "国王请人给他的马画了一幅肖像。"
+ },
+ "07-036": {
+  "syl": [
+   "com",
+   "mit"
+  ],
+  "st": 1,
+  "en": "Someone *committed* a robbery at the bank last night.",
+  "zh": "昨晚有人在银行实施了抢劫。"
+ },
+ "07-037": {
+  "syl": [
+   "com",
+   "mit",
+   "ment"
+  ],
+  "st": 1,
+  "en": "Getting a dog is a big *commitment*.",
+  "zh": "养狗是一份很大的责任。"
+ },
+ "07-038": {
+  "syl": [
+   "com",
+   "mit",
+   "tee"
+  ],
+  "st": 1,
+  "en": "The *committee* meets on the first Monday.",
+  "zh": "委员会在第一个星期一开会。"
+ },
+ "07-039": {
+  "syl": [
+   "com",
+   "mod",
+   "i",
+   "ty"
+  ],
+  "st": 1,
+  "en": "Coffee is a valuable *commodity*.",
+  "zh": "咖啡是一种重要的商品。"
+ },
+ "07-040": {
+  "syl": [
+   "com",
+   "mon",
+   "place"
+  ],
+  "st": 0,
+  "en": "Robot cleaners are now *commonplace* in homes.",
+  "zh": "扫地机器人如今在家庭中很常见。"
+ },
+ "07-041": {
+  "syl": [
+   "com",
+   "mon",
+   "wealth"
+  ],
+  "st": 0,
+  "en": "The *Commonwealth* includes over fifty countries.",
+  "zh": "英联邦有五十多个国家。"
+ },
+ "07-042": {
+  "syl": [
+   "com",
+   "mu",
+   "ni",
+   "cate"
+  ],
+  "st": 1,
+  "en": "Whales *communicate* with each other by singing.",
+  "zh": "鲸鱼通过歌声互相交流。"
+ },
+ "07-043": {
+  "syl": [
+   "com",
+   "mu",
+   "ni",
+   "ca",
+   "tion"
+  ],
+  "st": 3,
+  "en": "Smoke signals are an old form of *communication*.",
+  "zh": "烟雾信号是一种古老的通讯方式。"
+ },
+ "07-044": {
+  "syl": [
+   "com",
+   "mu",
+   "ni",
+   "ty"
+  ],
+  "st": 1,
+  "en": "The whole *community* helped clean the beach.",
+  "zh": "整个社区都来帮忙清理海滩。"
+ },
+ "07-045": {
+  "syl": [
+   "com",
+   "mute"
+  ],
+  "st": 1,
+  "en": "She *commutes* to work by bike every day.",
+  "zh": "她每天骑车上下班。"
+ },
+ "07-046": {
+  "syl": [
+   "com",
+   "pact"
+  ],
+  "st": 1,
+  "en": "This *compact* car fits into any parking space.",
+  "zh": "这辆小巧的车什么车位都停得进去。"
+ },
+ "07-047": {
+  "syl": [
+   "com",
+   "pact"
+  ],
+  "st": 0,
+  "en": "She took out a *compact* and powdered her nose.",
+  "zh": "她拿出粉盒，往鼻子上扑了点粉。"
+ },
+ "07-048": {
+  "syl": [
+   "com",
+   "pan",
+   "ion"
+  ],
+  "st": 1,
+  "en": "The old man's only *companion* is his parrot.",
+  "zh": "老人唯一的伙伴是他的鹦鹉。"
+ },
+ "07-049": {
+  "syl": [
+   "com",
+   "pa",
+   "ra",
+   "ble"
+  ],
+  "st": 0,
+  "en": "The two hotels are *comparable* in price.",
+  "zh": "这两家酒店价格差不多。"
+ },
+ "07-050": {
+  "syl": [
+   "com",
+   "pare"
+  ],
+  "st": 1,
+  "en": "Don't *compare* yourself with others.",
+  "zh": "不要拿自己和别人比较。"
+ },
+ "07-051": {
+  "syl": [
+   "com",
+   "par",
+   "i",
+   "son"
+  ],
+  "st": 1,
+  "en": "An ant is tiny in *comparison* with an elephant.",
+  "zh": "和大象相比，蚂蚁非常小。"
+ },
+ "07-052": {
+  "syl": [
+   "com",
+   "part",
+   "ment"
+  ],
+  "st": 1,
+  "en": "The suitcase has a secret *compartment*.",
+  "zh": "这个箱子有一个秘密夹层。"
+ },
+ "07-053": {
+  "syl": [
+   "com",
+   "pat",
+   "i",
+   "ble"
+  ],
+  "st": 1,
+  "en": "This charger is not *compatible* with my phone.",
+  "zh": "这个充电器和我的手机不兼容。"
+ },
+ "07-054": {
+  "syl": [
+   "com",
+   "pel"
+  ],
+  "st": 1,
+  "en": "The storm *compelled* the plane to turn back.",
+  "zh": "暴风雨迫使飞机返航。"
+ },
+ "07-055": {
+  "syl": [
+   "com",
+   "pen",
+   "sate"
+  ],
+  "st": 0,
+  "en": "The airline *compensated* us for the lost luggage.",
+  "zh": "航空公司赔偿了我们丢失的行李。"
+ },
+ "07-056": {
+  "syl": [
+   "com",
+   "pete"
+  ],
+  "st": 1,
+  "en": "Four runners will *compete* in the final.",
+  "zh": "四名选手将参加决赛。"
+ },
+ "07-064": {
+  "syl": [
+   "com",
+   "pe",
+   "tence"
+  ],
+  "st": 0,
+  "en": "The test measures your *competence* in English.",
+  "zh": "这项考试衡量你的英语能力。"
+ },
+ "07-058": {
+  "syl": [
+   "com",
+   "pe",
+   "ti",
+   "tion"
+  ],
+  "st": 2,
+  "en": "Her giant pumpkin won the *competition*.",
+  "zh": "她的大南瓜在比赛中获胜了。"
+ },
+ "07-059": {
+  "syl": [
+   "com",
+   "pet",
+   "i",
+   "tive"
+  ],
+  "st": 1,
+  "en": "My brothers are *competitive*, even at breakfast.",
+  "zh": "我的兄弟们争强好胜，连吃早饭都要比。"
+ },
+ "07-060": {
+  "syl": [
+   "com",
+   "pile"
+  ],
+  "st": 1,
+  "en": "He *compiled* a list of his favorite songs.",
+  "zh": "他整理了一份自己最喜欢的歌单。"
+ },
+ "07-061": {
+  "syl": [
+   "com",
+   "plain"
+  ],
+  "st": 1,
+  "en": "The customer *complained* about a fly in his soup.",
+  "zh": "顾客抱怨汤里有只苍蝇。"
+ },
+ "07-062": {
+  "syl": [
+   "com",
+   "plaint"
+  ],
+  "st": 1,
+  "en": "The neighbors made a *complaint* about our loud music.",
+  "zh": "邻居投诉我们的音乐太吵。"
+ }
+}

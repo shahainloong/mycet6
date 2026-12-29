@@ -1,0 +1,64 @@
+# 例句：序号 | 音节（' 在重读音节前） | 动画（可空） | 例句（*…* 是目标词） | 翻译
+# 由 tools/build_examples.py 生成 pwa/examples/lessonNN.json。例句为原创，不抄词典。
+001 | 'cli-max | grow | The film reaches its *climax* on a sinking ship. | 电影在一艘下沉的船上达到高潮。
+002 | 'cling |  | The baby koala *clings* to its mother. | 小考拉紧紧抱着妈妈。
+003 | 'clip |  | He used a *clip* to hold the papers together. | 他用一个夹子把文件夹在一起。
+004 | 'clock-wise |  | Turn the key *clockwise* to open the door. | 顺时针转动钥匙把门打开。
+005 | 'clone |  | Scientists *cloned* a sheep named Dolly. | 科学家克隆了一只名叫多莉的羊。
+006 | 'clos-et |  | Her *closet* is full of shoes. | 她的壁橱里全是鞋子。
+007 | 'clue |  | The footprint gave the police a *clue*. | 那个脚印给了警方一条线索。
+008 | 'clus-ter |  | A *cluster* of grapes hung from the vine. | 藤上挂着一串葡萄。
+009 | 'clutch |  | The old lady *clutched* her bag tightly. | 老太太紧紧抓着她的包。
+010 | co-a-'li-tion |  | The three small parties formed a *coalition*. | 三个小党组成了联盟。
+011 | 'coarse |  | The *coarse* wool made my neck itch. | 粗糙的毛线弄得我脖子发痒。
+012 | co-'caine |  | Police found *cocaine* hidden in a box of bananas. | 警方在一箱香蕉里发现了藏着的可卡因。
+013 | 'cock-tail |  | She ordered a *cocktail* with a little umbrella. | 她点了一杯插着小伞的鸡尾酒。
+014 | 'cog-ni-tive |  | Chess is good for your *cognitive* skills. | 下棋有益于认知能力。
+015 | co-'her-ent |  | He was too tired to give a *coherent* answer. | 他累得话都说不清楚了。
+016 | co-in-'cide |  | My birthday *coincides* with New Year's Day. | 我的生日正好是元旦。
+017 | co-'in-ci-dence |  | What a *coincidence*! We're wearing the same shirt. | 真巧啊！我们穿了一样的衬衫。
+018 | col-lab-o-'ra-tion |  | The mural is a *collaboration* between ten artists. | 这幅壁画是十位画家合作完成的。
+019 | col-'lapse | shake | The tower of cards suddenly *collapsed*. | 纸牌搭的塔突然倒塌了。
+020 | 'col-league |  | My *colleagues* surprised me with a birthday cake. | 同事们用生日蛋糕给了我一个惊喜。
+063 | col-'lide | shake | Two skaters *collided* on the ice. | 两个滑冰的人在冰上撞到了一起。
+021 | col-'li-sion | shake | Both drivers were unhurt in the *collision*. | 两位司机在撞车中都没有受伤。
+023 | co-'lo-ni-al |  | The old *colonial* house has a wide porch. | 那座殖民时期的老房子有宽敞的门廊。
+024 | 'com-bat |  | The knights trained for *combat* every day. | 骑士们每天为战斗而训练。
+025 | com-bi-'na-tion |  | Do you remember the *combination* to the safe? | 你还记得保险箱的密码吗？
+026 | com-'bine |  | *Combine* the eggs and flour in a bowl. | 把鸡蛋和面粉放在碗里混合。
+027 | 'com-et | float | The *comet* will not return for seventy years. | 这颗彗星七十年后才会再回来。
+028 | 'com-ic | giggle | The *comic* actor slipped on a banana peel. | 喜剧演员踩到香蕉皮滑倒了。
+029 | com-'mand |  | The dog sat down at my *command*. | 我一声令下，狗就坐下了。
+030 | com-'mem-o-rate |  | The monument *commemorates* the soldiers who died. | 这座纪念碑纪念牺牲的士兵。
+031 | com-'mence |  | The race will *commence* at nine o'clock. | 比赛将在九点开始。
+032 | com-'mend |  | The mayor *commended* the firefighter for his courage. | 市长表扬了那位消防员的勇气。
+033 | 'com-men-ta-ry |  | The live *commentary* made the game more exciting. | 现场解说让比赛更加激动人心。
+034 | com-'mer-cial |  | The show was interrupted by a shampoo *commercial*. | 节目被一段洗发水广告打断了。
+035 | com-'mis-sion |  | The king *commissioned* a portrait of his horse. | 国王请人给他的马画了一幅肖像。
+036 | com-'mit |  | Someone *committed* a robbery at the bank last night. | 昨晚有人在银行实施了抢劫。
+037 | com-'mit-ment |  | Getting a dog is a big *commitment*. | 养狗是一份很大的责任。
+038 | com-'mit-tee |  | The *committee* meets on the first Monday. | 委员会在第一个星期一开会。
+039 | com-'mod-i-ty |  | Coffee is a valuable *commodity*. | 咖啡是一种重要的商品。
+040 | 'com-mon-place |  | Robot cleaners are now *commonplace* in homes. | 扫地机器人如今在家庭中很常见。
+041 | 'com-mon-wealth |  | The *Commonwealth* includes over fifty countries. | 英联邦有五十多个国家。
+042 | com-'mu-ni-cate |  | Whales *communicate* with each other by singing. | 鲸鱼通过歌声互相交流。
+043 | com-mu-ni-'ca-tion |  | Smoke signals are an old form of *communication*. | 烟雾信号是一种古老的通讯方式。
+044 | com-'mu-ni-ty |  | The whole *community* helped clean the beach. | 整个社区都来帮忙清理海滩。
+045 | com-'mute |  | She *commutes* to work by bike every day. | 她每天骑车上下班。
+046 | com-'pact |  | This *compact* car fits into any parking space. | 这辆小巧的车什么车位都停得进去。
+047 | 'com-pact |  | She took out a *compact* and powdered her nose. | 她拿出粉盒，往鼻子上扑了点粉。
+048 | com-'pan-ion |  | The old man's only *companion* is his parrot. | 老人唯一的伙伴是他的鹦鹉。
+049 | 'com-pa-ra-ble |  | The two hotels are *comparable* in price. | 这两家酒店价格差不多。
+050 | com-'pare |  | Don't *compare* yourself with others. | 不要拿自己和别人比较。
+051 | com-'par-i-son |  | An ant is tiny in *comparison* with an elephant. | 和大象相比，蚂蚁非常小。
+052 | com-'part-ment |  | The suitcase has a secret *compartment*. | 这个箱子有一个秘密夹层。
+053 | com-'pat-i-ble |  | This charger is not *compatible* with my phone. | 这个充电器和我的手机不兼容。
+054 | com-'pel |  | The storm *compelled* the plane to turn back. | 暴风雨迫使飞机返航。
+055 | 'com-pen-sate |  | The airline *compensated* us for the lost luggage. | 航空公司赔偿了我们丢失的行李。
+056 | com-'pete |  | Four runners will *compete* in the final. | 四名选手将参加决赛。
+064 | 'com-pe-tence |  | The test measures your *competence* in English. | 这项考试衡量你的英语能力。
+058 | com-pe-'ti-tion |  | Her giant pumpkin won the *competition*. | 她的大南瓜在比赛中获胜了。
+059 | com-'pet-i-tive |  | My brothers are *competitive*, even at breakfast. | 我的兄弟们争强好胜，连吃早饭都要比。
+060 | com-'pile |  | He *compiled* a list of his favorite songs. | 他整理了一份自己最喜欢的歌单。
+061 | com-'plain |  | The customer *complained* about a fly in his soup. | 顾客抱怨汤里有只苍蝇。
+062 | com-'plaint |  | The neighbors made a *complaint* about our loud music. | 邻居投诉我们的音乐太吵。
