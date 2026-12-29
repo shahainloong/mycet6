@@ -1,0 +1,65 @@
+# 例句：序号 | 音节（' 在重读音节前） | 动画（可空） | 例句（*…* 是目标词） | 翻译
+# 由 tools/build_examples.py 生成 pwa/examples/lessonNN.json。例句为原创，不抄词典。
+001 | con-'serve |  | Turn off the tap to *conserve* water. | 关上水龙头，节约用水。
+002 | con-'sid-er-a-ble | grow | The repairs cost a *considerable* amount of money. | 修理花了相当大的一笔钱。
+003 | con-'sid-er-ate |  | It was *considerate* of you to bring me an umbrella. | 你给我送伞来，真是体贴。
+004 | con-'sist |  | Breakfast *consists* of eggs, toast, and coffee. | 早餐有鸡蛋、吐司和咖啡。
+005 | con-'sis-tent |  | She is a *consistent* archer who rarely misses. | 她是一位发挥稳定的射箭手，很少射偏。
+006 | con-'sole |  | She *consoled* the crying boy with a hug. | 她抱了抱哭泣的男孩，安慰他。
+007 | con-'sol-i-date |  | The two small shops *consolidated* into one big store. | 两家小店合并成了一家大商店。
+008 | con-'spic-u-ous | shine | His yellow hat was *conspicuous* in the crowd. | 他的黄帽子在人群中很显眼。
+009 | 'con-stant |  | The baby needs *constant* attention. | 这个婴儿时刻需要人照看。
+010 | con-'stit-u-ent |  | Flour is the main *constituent* of bread. | 面粉是面包的主要成分。
+011 | 'con-sti-tute |  | Twelve months *constitute* a year. | 十二个月构成一年。
+012 | con-sti-'tu-tion |  | The *constitution* protects the rights of all citizens. | 宪法保护所有公民的权利。
+013 | con-'strain |  | Lack of money *constrained* his travel plans. | 缺钱限制了他的旅行计划。
+014 | con-'struct |  | Beavers *construct* dams from sticks and mud. | 河狸用树枝和泥巴筑坝。
+015 | 'con-struct |  | Money is a social *construct*. | 货币是一种社会构想。
+016 | con-'sult |  | *Consult* a map before you start walking. | 出发步行之前先查一下地图。
+017 | con-'sul-tan-cy |  | She runs a small design *consultancy*. | 她经营着一家小型设计咨询公司。
+018 | con-'sul-tant |  | We hired a *consultant* to improve our sales. | 我们聘请了一位顾问来提高销量。
+019 | con-'sume |  | The fire *consumed* the old wooden barn. | 大火吞没了那座旧木谷仓。
+020 | con-'sum-er |  | *Consumers* compare prices before they buy. | 消费者购买之前会比较价格。
+021 | con-'sump-tion |  | You should reduce your *consumption* of sugar. | 你应该减少糖的摄入量。
+022 | 'con-tact |  | We stay in *contact* by video call. | 我们通过视频通话保持联系。
+023 | con-'tam-i-nate | gloom | Factory waste *contaminated* the river. | 工厂的废物污染了河流。
+024 | 'con-tem-plate |  | He sat by the lake, *contemplating* his future. | 他坐在湖边，思考自己的未来。
+025 | con-'tem-po-rar-y |  | The gallery shows *contemporary* art. | 这家画廊展出当代艺术作品。
+026 | con-'tempt |  | She looked at the liar with *contempt*. | 她轻蔑地看着那个骗子。
+027 | con-'tend |  | Two teams are *contending* for the gold cup. | 两支队伍正在争夺金杯。
+028 | con-'ten-tion |  | The fence was a source of *contention* between the neighbors. | 那道篱笆是邻居之间争执的起因。
+029 | 'con-test |  | She won first prize in a pie-eating *contest*. | 她在吃馅饼比赛中得了第一名。
+030 | con-'test |  | He *contested* the parking fine in court. | 他在法庭上对停车罚款提出了异议。
+031 | con-'tin-u-al | shake | The *continual* ringing of the phone annoyed me. | 电话铃响个不停，让我很烦。
+032 | con-ti-'nu-i-ty |  | The old tree gives the village a sense of *continuity*. | 那棵老树让村子有一种延续感。
+033 | 'con-tract |  | Read the *contract* before you sign it. | 签字之前先把合同看一遍。
+034 | con-'tract |  | Metal *contracts* when it gets cold. | 金属遇冷会收缩。
+035 | con-tra-'dict |  | The two witnesses *contradicted* each other. | 两个证人的说法互相矛盾。
+036 | con-tra-'dic-tion |  | There is a *contradiction* between his words and actions. | 他的言行自相矛盾。
+037 | 'con-trast |  | The black cat makes a sharp *contrast* with the snow. | 黑猫和白雪形成鲜明的对比。
+038 | con-'trib-ute |  | Everyone *contributed* a dish to the party. | 每个人都为聚会带来了一道菜。
+039 | con-tri-'bu-tion | shine | Her *contribution* to science won her a big prize. | 她对科学的贡献为她赢得了大奖。
+040 | con-'trive |  | The boy *contrived* to reach the cookie jar. | 男孩想方设法够到了饼干罐。
+041 | con-tro-'ver-sial |  | The *controversial* new building divided the town. | 那栋有争议的新楼让全镇人意见不一。
+042 | 'con-tro-ver-sy |  | The referee's decision caused a lot of *controversy*. | 裁判的判罚引起了很大争议。
+043 | con-'vene |  | The teachers *convened* a meeting after school. | 老师们放学后召开了会议。
+044 | con-'ve-nience |  | The shop stays open all night for your *convenience*. | 为了方便顾客，这家店通宵营业。
+045 | con-'ven-tion |  | Thousands of fans attended the comic *convention*. | 数千名粉丝参加了漫画大会。
+046 | con-'ven-tion-al |  | She chose a *conventional* white wedding dress. | 她选了一件传统的白色婚纱。
+047 | con-'verge |  | Three roads *converge* at the old bridge. | 三条路在老桥处会合。
+048 | con-'ver-sion |  | The *conversion* of the barn into a house took a year. | 把谷仓改建成住宅花了一年时间。
+049 | con-'vert | glow | Solar panels *convert* sunlight into electricity. | 太阳能板把阳光转化成电能。
+050 | con-'vey |  | A smile can *convey* more than words. | 一个微笑能表达的比言语更多。
+051 | con-'vict |  | The jury *convicted* him of robbery. | 陪审团判定他犯有抢劫罪。
+052 | 'con-vict |  | The escaped *convict* hid in a forest. | 逃犯躲在一片森林里。
+053 | con-'vince |  | The salesman *convinced* her to buy the red car. | 推销员说服她买下了那辆红色的车。
+054 | co-'op-er-a-tive |  | The ants are very *cooperative* when they carry food. | 蚂蚁搬食物时非常齐心协力。
+055 | 'cope |  | How do you *cope* with so much work? | 这么多工作，你是怎么应付的？
+056 | 'cord |  | Don't trip over the power *cord*. | 小心别被电线绊倒。
+057 | 'cor-dial |  | The two presidents had a *cordial* meeting. | 两位总统进行了友好的会晤。
+058 | 'cork | pop | The *cork* flew out of the bottle. | 软木塞从瓶子里飞了出来。
+059 | 'cor-po-rate |  | She climbed the *corporate* ladder to the top. | 她在公司里一步步升到了最高层。
+060 | 'corpse | gloom | The police found a *corpse* by the lake. | 警方在湖边发现了一具尸体。
+061 | 'cor-re-late |  | Height often *correlates* with weight. | 身高往往和体重相关。
+062 | cor-re-'spon-dence |  | Their *correspondence* lasted over forty years. | 他们通信四十多年。
+063 | cor-re-'spon-ding |  | Match each word with its *corresponding* picture. | 把每个单词和对应的图片连起来。

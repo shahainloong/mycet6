@@ -1,0 +1,80 @@
+# 例句：序号 | 音节（' 在重读音节前） | 动画（可空） | 例句（*…* 是目标词） | 翻译
+# 由 tools/build_examples.py 生成 pwa/examples/lessonNN.json。例句为原创，不抄词典。
+001 | cor-'rode |  | Salt water *corrodes* metal quickly. | 盐水会很快腐蚀金属。
+002 | cor-'rupt |  | The *corrupt* official took money under the table. | 那个腐败的官员私下收钱。
+003 | 'cos-tume |  | He wore a pirate *costume* to the party. | 他穿着海盗服装去参加聚会。
+004 | 'coun-cil |  | The city *council* voted to build a park. | 市议会投票决定建一座公园。
+005 | 'coun-sel |  | My grandfather always gives me wise *counsel*. | 我爷爷总是给我明智的忠告。
+006 | 'coun-ter |  | Please pay at the *counter*. | 请到柜台付款。
+007 | 'coun-ter-part |  | Our boss called her *counterpart* in Paris. | 我们老板给巴黎那边的负责人打了电话。
+008 | 'cou-pon |  | She cut the *coupon* out of the newspaper. | 她从报纸上剪下了那张优惠券。
+009 | 'court |  | The judge asked for silence in *court*. | 法官要求法庭上保持安静。
+010 | 'cour-te-sy |  | He held the door open out of *courtesy*. | 他出于礼貌扶着门。
+011 | 'cov-er-age |  | The match had live *coverage* on TV. | 那场比赛有电视直播。
+012 | 'cow-ard | shake | The *coward* hid under the bed. | 那个胆小鬼躲到了床底下。
+013 | 'co-zy | glow | It's *cozy* by the fire on a winter night. | 冬夜坐在炉火旁，温暖又舒适。
+014 | 'cra-dle | wave | The baby fell asleep in the *cradle*. | 宝宝在摇篮里睡着了。
+015 | 'crash | shake | The car *crashed* into a tree. | 汽车撞上了一棵树。
+016 | 'crawl |  | The baby *crawled* across the floor to his toy. | 宝宝爬过地板去拿玩具。
+017 | cre-'a-tion |  | The chef's latest *creation* is a chocolate castle. | 大厨的最新作品是一座巧克力城堡。
+018 | 'cred-i-ble |  | Her story was *credible* because she had photos. | 她的话可信，因为她有照片。
+019 | 'cred-it |  | He got all the *credit* for her idea. | 主意是她出的，功劳却全归了他。
+020 | 'crew |  | The ship's *crew* raised the sails. | 船员们升起了船帆。
+021 | 'crime |  | Stealing a bike is a *crime*. | 偷自行车是犯罪。
+022 | 'crim-i-nal |  | The *criminal* left his fingerprints on the glass. | 罪犯在玻璃杯上留下了指纹。
+023 | 'crip-ple |  | The strike *crippled* the whole railway system. | 罢工使整个铁路系统瘫痪了。
+024 | 'cri-sis | shake | The country is facing an energy *crisis*. | 这个国家正面临能源危机。
+025 | 'crisp |  | I love *crisp* apples in the autumn. | 我喜欢秋天脆生生的苹果。
+026 | cri-'te-ri-on |  | Price is not the only *criterion* for choosing a phone. | 价格不是选手机的唯一标准。
+027 | 'crit-ic |  | The food *critic* gave the restaurant five stars. | 美食评论家给了这家餐馆五颗星。
+028 | 'crit-i-cal |  | The next hour is *critical* for the patient. | 接下来的一小时对病人至关重要。
+029 | 'crit-i-cism |  | He cannot take *criticism* of his singing. | 他听不得别人批评他唱歌。
+030 | 'crit-i-cize |  | My boss *criticizes* everything I do. | 我做什么老板都要批评。
+031 | 'crowd |  | A huge *crowd* filled the square. | 广场上挤满了人。
+032 | 'cru-cial |  | The last penalty kick was *crucial*. | 最后一个点球至关重要。
+033 | 'crum-ble |  | The old castle walls are *crumbling*. | 古堡的城墙正在坍塌。
+034 | 'crush |  | The machine *crushes* old cars into cubes. | 这台机器把旧汽车压成方块。
+035 | 'crys-tal-lize | shine | The salt *crystallized* as the water dried up. | 水分蒸发后，盐结晶了。
+036 | 'cu-cum-ber |  | Slice the *cucumber* and add it to the salad. | 把黄瓜切片，放进沙拉里。
+037 | 'cul-mi-nate |  | The festival *culminated* in a huge firework display. | 节日以盛大的烟花表演达到高潮。
+038 | 'cul-ture |  | Food is an important part of Chinese *culture*. | 饮食是中国文化的重要部分。
+039 | 'cu-mu-la-tive | grow | Small savings have a *cumulative* effect over time. | 小小的积蓄，时间久了会越积越多。
+040 | 'curb |  | The city wants to *curb* traffic in the center. | 市政府想控制市中心的车流量。
+041 | 'cur-rent |  | The strong *current* carried the boat away. | 湍急的水流把小船冲走了。
+042 | 'curse | gloom | The witch put a *curse* on the prince. | 女巫对王子下了诅咒。
+043 | 'cus-tom-ar-y |  | It is *customary* to take off your shoes here. | 按照习惯，在这里要脱鞋。
+044 | 'cute | giggle | What a *cute* little puppy! | 多可爱的小狗啊！
+045 | 'cy-cle |  | The butterfly's life *cycle* has four stages. | 蝴蝶的生命周期有四个阶段。
+046 | 'cyl-in-der |  | A tin can is shaped like a *cylinder*. | 罐头是圆柱形的。
+047 | 'cyn-i-cal |  | He is too *cynical* to believe in true love. | 他太愤世嫉俗，不相信真爱。
+048 | 'dart |  | He threw the *dart* straight at the center. | 他把飞镖直直地投向靶心。
+049 | 'da-ta-base |  | The library keeps its records in a *database*. | 图书馆把记录存在数据库里。
+050 | 'daz-zle | shine | The bright headlights *dazzled* the deer. | 明亮的车灯晃得那头鹿睁不开眼。
+051 | 'dead-line |  | The *deadline* for the essay is midnight. | 论文的截止时间是午夜。
+052 | 'dead-ly |  | This snake's bite is *deadly*. | 被这种蛇咬到会致命。
+053 | 'dean |  | The *dean* gave a speech at graduation. | 院长在毕业典礼上讲了话。
+054 | de-'bate |  | The students *debated* the topic for an hour. | 学生们就这个话题辩论了一个小时。
+055 | 'dec-ade |  | The tree has grown a lot in a *decade*. | 十年间，这棵树长大了很多。
+056 | de-'cay | gloom | Too much sugar causes tooth *decay*. | 吃太多糖会导致蛀牙。
+057 | de-'ceive |  | The wolf *deceived* the girl with a disguise. | 狼用伪装骗过了小女孩。
+058 | 'de-cen-cy |  | He had the *decency* to return the wallet. | 他为人正派，把钱包还了回来。
+059 | 'de-cent |  | You can get a *decent* meal here for ten dollars. | 在这里花十美元就能吃到一顿像样的饭。
+060 | 'dec-i-mal |  | Round the number to two *decimal* places. | 把这个数四舍五入到两位小数。
+061 | de-'ci-sive |  | That was the *decisive* move of the chess game. | 那是这盘棋决定胜负的一步。
+062 | 'dec-o-rate | glow | We *decorated* the Christmas tree with lights. | 我们用彩灯装饰了圣诞树。
+063 | de-'crease |  | The number of tigers has *decreased* sharply. | 老虎的数量急剧减少了。
+064 | de-'cree |  | The king issued a *decree* banning bicycles. | 国王颁布法令，禁止骑自行车。
+065 | 'ded-i-cate |  | He *dedicated* the song to his mother. | 他把这首歌献给母亲。
+066 | de-'duce |  | From the muddy shoes, she *deduced* he had gone out. | 看到沾满泥的鞋，她推断他出去过。
+067 | de-'duct |  | Ten points were *deducted* for the wrong answer. | 答错一题扣了十分。
+068 | 'deem |  | The bridge was *deemed* unsafe for trucks. | 这座桥被认为不适合卡车通行。
+069 | de-'fault |  | The *default* password is 1234, so change it. | 默认密码是 1234，所以要改掉。
+070 | de-'feat |  | The small boy *defeated* the giant. | 小男孩打败了巨人。
+071 | 'de-fect |  | The mug was cheap because of a small *defect*. | 这个杯子有点小瑕疵，所以便宜。
+072 | de-'fen-dant |  | The *defendant* stood up when the judge came in. | 法官进来时，被告站了起来。
+073 | def-er-'en-tial |  | The waiter gave a *deferential* bow. | 服务员恭敬地鞠了一躬。
+074 | de-'fi-ance |  | The child folded his arms in *defiance*. | 那孩子抱着胳膊，一脸不服。
+075 | de-'fi-cien-cy |  | A vitamin C *deficiency* can make you ill. | 缺乏维生素 C 会让你生病。
+076 | 'def-i-cit |  | The company has a *deficit* of two million dollars. | 这家公司亏损两百万美元。
+077 | 'def-i-nite-ly |  | That is *definitely* not a dog. | 那肯定不是狗。
+078 | def-i-'ni-tion |  | Look up the *definition* in a dictionary. | 在词典里查一下定义。

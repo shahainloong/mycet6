@@ -1,0 +1,629 @@
+{
+ "09-001": {
+  "syl": [
+   "con",
+   "serve"
+  ],
+  "st": 1,
+  "en": "Turn off the tap to *conserve* water.",
+  "zh": "关上水龙头，节约用水。"
+ },
+ "09-002": {
+  "syl": [
+   "con",
+   "sid",
+   "er",
+   "a",
+   "ble"
+  ],
+  "st": 1,
+  "en": "The repairs cost a *considerable* amount of money.",
+  "zh": "修理花了相当大的一笔钱。",
+  "act": "grow"
+ },
+ "09-003": {
+  "syl": [
+   "con",
+   "sid",
+   "er",
+   "ate"
+  ],
+  "st": 1,
+  "en": "It was *considerate* of you to bring me an umbrella.",
+  "zh": "你给我送伞来，真是体贴。"
+ },
+ "09-004": {
+  "syl": [
+   "con",
+   "sist"
+  ],
+  "st": 1,
+  "en": "Breakfast *consists* of eggs, toast, and coffee.",
+  "zh": "早餐有鸡蛋、吐司和咖啡。"
+ },
+ "09-005": {
+  "syl": [
+   "con",
+   "sis",
+   "tent"
+  ],
+  "st": 1,
+  "en": "She is a *consistent* archer who rarely misses.",
+  "zh": "她是一位发挥稳定的射箭手，很少射偏。"
+ },
+ "09-006": {
+  "syl": [
+   "con",
+   "sole"
+  ],
+  "st": 1,
+  "en": "She *consoled* the crying boy with a hug.",
+  "zh": "她抱了抱哭泣的男孩，安慰他。"
+ },
+ "09-007": {
+  "syl": [
+   "con",
+   "sol",
+   "i",
+   "date"
+  ],
+  "st": 1,
+  "en": "The two small shops *consolidated* into one big store.",
+  "zh": "两家小店合并成了一家大商店。"
+ },
+ "09-008": {
+  "syl": [
+   "con",
+   "spic",
+   "u",
+   "ous"
+  ],
+  "st": 1,
+  "en": "His yellow hat was *conspicuous* in the crowd.",
+  "zh": "他的黄帽子在人群中很显眼。",
+  "act": "shine"
+ },
+ "09-009": {
+  "syl": [
+   "con",
+   "stant"
+  ],
+  "st": 0,
+  "en": "The baby needs *constant* attention.",
+  "zh": "这个婴儿时刻需要人照看。"
+ },
+ "09-010": {
+  "syl": [
+   "con",
+   "stit",
+   "u",
+   "ent"
+  ],
+  "st": 1,
+  "en": "Flour is the main *constituent* of bread.",
+  "zh": "面粉是面包的主要成分。"
+ },
+ "09-011": {
+  "syl": [
+   "con",
+   "sti",
+   "tute"
+  ],
+  "st": 0,
+  "en": "Twelve months *constitute* a year.",
+  "zh": "十二个月构成一年。"
+ },
+ "09-012": {
+  "syl": [
+   "con",
+   "sti",
+   "tu",
+   "tion"
+  ],
+  "st": 2,
+  "en": "The *constitution* protects the rights of all citizens.",
+  "zh": "宪法保护所有公民的权利。"
+ },
+ "09-013": {
+  "syl": [
+   "con",
+   "strain"
+  ],
+  "st": 1,
+  "en": "Lack of money *constrained* his travel plans.",
+  "zh": "缺钱限制了他的旅行计划。"
+ },
+ "09-014": {
+  "syl": [
+   "con",
+   "struct"
+  ],
+  "st": 1,
+  "en": "Beavers *construct* dams from sticks and mud.",
+  "zh": "河狸用树枝和泥巴筑坝。"
+ },
+ "09-015": {
+  "syl": [
+   "con",
+   "struct"
+  ],
+  "st": 0,
+  "en": "Money is a social *construct*.",
+  "zh": "货币是一种社会构想。"
+ },
+ "09-016": {
+  "syl": [
+   "con",
+   "sult"
+  ],
+  "st": 1,
+  "en": "*Consult* a map before you start walking.",
+  "zh": "出发步行之前先查一下地图。"
+ },
+ "09-017": {
+  "syl": [
+   "con",
+   "sul",
+   "tan",
+   "cy"
+  ],
+  "st": 1,
+  "en": "She runs a small design *consultancy*.",
+  "zh": "她经营着一家小型设计咨询公司。"
+ },
+ "09-018": {
+  "syl": [
+   "con",
+   "sul",
+   "tant"
+  ],
+  "st": 1,
+  "en": "We hired a *consultant* to improve our sales.",
+  "zh": "我们聘请了一位顾问来提高销量。"
+ },
+ "09-019": {
+  "syl": [
+   "con",
+   "sume"
+  ],
+  "st": 1,
+  "en": "The fire *consumed* the old wooden barn.",
+  "zh": "大火吞没了那座旧木谷仓。"
+ },
+ "09-020": {
+  "syl": [
+   "con",
+   "sum",
+   "er"
+  ],
+  "st": 1,
+  "en": "*Consumers* compare prices before they buy.",
+  "zh": "消费者购买之前会比较价格。"
+ },
+ "09-021": {
+  "syl": [
+   "con",
+   "sump",
+   "tion"
+  ],
+  "st": 1,
+  "en": "You should reduce your *consumption* of sugar.",
+  "zh": "你应该减少糖的摄入量。"
+ },
+ "09-022": {
+  "syl": [
+   "con",
+   "tact"
+  ],
+  "st": 0,
+  "en": "We stay in *contact* by video call.",
+  "zh": "我们通过视频通话保持联系。"
+ },
+ "09-023": {
+  "syl": [
+   "con",
+   "tam",
+   "i",
+   "nate"
+  ],
+  "st": 1,
+  "en": "Factory waste *contaminated* the river.",
+  "zh": "工厂的废物污染了河流。",
+  "act": "gloom"
+ },
+ "09-024": {
+  "syl": [
+   "con",
+   "tem",
+   "plate"
+  ],
+  "st": 0,
+  "en": "He sat by the lake, *contemplating* his future.",
+  "zh": "他坐在湖边，思考自己的未来。"
+ },
+ "09-025": {
+  "syl": [
+   "con",
+   "tem",
+   "po",
+   "rar",
+   "y"
+  ],
+  "st": 1,
+  "en": "The gallery shows *contemporary* art.",
+  "zh": "这家画廊展出当代艺术作品。"
+ },
+ "09-026": {
+  "syl": [
+   "con",
+   "tempt"
+  ],
+  "st": 1,
+  "en": "She looked at the liar with *contempt*.",
+  "zh": "她轻蔑地看着那个骗子。"
+ },
+ "09-027": {
+  "syl": [
+   "con",
+   "tend"
+  ],
+  "st": 1,
+  "en": "Two teams are *contending* for the gold cup.",
+  "zh": "两支队伍正在争夺金杯。"
+ },
+ "09-028": {
+  "syl": [
+   "con",
+   "ten",
+   "tion"
+  ],
+  "st": 1,
+  "en": "The fence was a source of *contention* between the neighbors.",
+  "zh": "那道篱笆是邻居之间争执的起因。"
+ },
+ "09-029": {
+  "syl": [
+   "con",
+   "test"
+  ],
+  "st": 0,
+  "en": "She won first prize in a pie-eating *contest*.",
+  "zh": "她在吃馅饼比赛中得了第一名。"
+ },
+ "09-030": {
+  "syl": [
+   "con",
+   "test"
+  ],
+  "st": 1,
+  "en": "He *contested* the parking fine in court.",
+  "zh": "他在法庭上对停车罚款提出了异议。"
+ },
+ "09-031": {
+  "syl": [
+   "con",
+   "tin",
+   "u",
+   "al"
+  ],
+  "st": 1,
+  "en": "The *continual* ringing of the phone annoyed me.",
+  "zh": "电话铃响个不停，让我很烦。",
+  "act": "shake"
+ },
+ "09-032": {
+  "syl": [
+   "con",
+   "ti",
+   "nu",
+   "i",
+   "ty"
+  ],
+  "st": 2,
+  "en": "The old tree gives the village a sense of *continuity*.",
+  "zh": "那棵老树让村子有一种延续感。"
+ },
+ "09-033": {
+  "syl": [
+   "con",
+   "tract"
+  ],
+  "st": 0,
+  "en": "Read the *contract* before you sign it.",
+  "zh": "签字之前先把合同看一遍。"
+ },
+ "09-034": {
+  "syl": [
+   "con",
+   "tract"
+  ],
+  "st": 1,
+  "en": "Metal *contracts* when it gets cold.",
+  "zh": "金属遇冷会收缩。"
+ },
+ "09-035": {
+  "syl": [
+   "con",
+   "tra",
+   "dict"
+  ],
+  "st": 2,
+  "en": "The two witnesses *contradicted* each other.",
+  "zh": "两个证人的说法互相矛盾。"
+ },
+ "09-036": {
+  "syl": [
+   "con",
+   "tra",
+   "dic",
+   "tion"
+  ],
+  "st": 2,
+  "en": "There is a *contradiction* between his words and actions.",
+  "zh": "他的言行自相矛盾。"
+ },
+ "09-037": {
+  "syl": [
+   "con",
+   "trast"
+  ],
+  "st": 0,
+  "en": "The black cat makes a sharp *contrast* with the snow.",
+  "zh": "黑猫和白雪形成鲜明的对比。"
+ },
+ "09-038": {
+  "syl": [
+   "con",
+   "trib",
+   "ute"
+  ],
+  "st": 1,
+  "en": "Everyone *contributed* a dish to the party.",
+  "zh": "每个人都为聚会带来了一道菜。"
+ },
+ "09-039": {
+  "syl": [
+   "con",
+   "tri",
+   "bu",
+   "tion"
+  ],
+  "st": 2,
+  "en": "Her *contribution* to science won her a big prize.",
+  "zh": "她对科学的贡献为她赢得了大奖。",
+  "act": "shine"
+ },
+ "09-040": {
+  "syl": [
+   "con",
+   "trive"
+  ],
+  "st": 1,
+  "en": "The boy *contrived* to reach the cookie jar.",
+  "zh": "男孩想方设法够到了饼干罐。"
+ },
+ "09-041": {
+  "syl": [
+   "con",
+   "tro",
+   "ver",
+   "sial"
+  ],
+  "st": 2,
+  "en": "The *controversial* new building divided the town.",
+  "zh": "那栋有争议的新楼让全镇人意见不一。"
+ },
+ "09-042": {
+  "syl": [
+   "con",
+   "tro",
+   "ver",
+   "sy"
+  ],
+  "st": 0,
+  "en": "The referee's decision caused a lot of *controversy*.",
+  "zh": "裁判的判罚引起了很大争议。"
+ },
+ "09-043": {
+  "syl": [
+   "con",
+   "vene"
+  ],
+  "st": 1,
+  "en": "The teachers *convened* a meeting after school.",
+  "zh": "老师们放学后召开了会议。"
+ },
+ "09-044": {
+  "syl": [
+   "con",
+   "ve",
+   "nience"
+  ],
+  "st": 1,
+  "en": "The shop stays open all night for your *convenience*.",
+  "zh": "为了方便顾客，这家店通宵营业。"
+ },
+ "09-045": {
+  "syl": [
+   "con",
+   "ven",
+   "tion"
+  ],
+  "st": 1,
+  "en": "Thousands of fans attended the comic *convention*.",
+  "zh": "数千名粉丝参加了漫画大会。"
+ },
+ "09-046": {
+  "syl": [
+   "con",
+   "ven",
+   "tion",
+   "al"
+  ],
+  "st": 1,
+  "en": "She chose a *conventional* white wedding dress.",
+  "zh": "她选了一件传统的白色婚纱。"
+ },
+ "09-047": {
+  "syl": [
+   "con",
+   "verge"
+  ],
+  "st": 1,
+  "en": "Three roads *converge* at the old bridge.",
+  "zh": "三条路在老桥处会合。"
+ },
+ "09-048": {
+  "syl": [
+   "con",
+   "ver",
+   "sion"
+  ],
+  "st": 1,
+  "en": "The *conversion* of the barn into a house took a year.",
+  "zh": "把谷仓改建成住宅花了一年时间。"
+ },
+ "09-049": {
+  "syl": [
+   "con",
+   "vert"
+  ],
+  "st": 1,
+  "en": "Solar panels *convert* sunlight into electricity.",
+  "zh": "太阳能板把阳光转化成电能。",
+  "act": "glow"
+ },
+ "09-050": {
+  "syl": [
+   "con",
+   "vey"
+  ],
+  "st": 1,
+  "en": "A smile can *convey* more than words.",
+  "zh": "一个微笑能表达的比言语更多。"
+ },
+ "09-051": {
+  "syl": [
+   "con",
+   "vict"
+  ],
+  "st": 1,
+  "en": "The jury *convicted* him of robbery.",
+  "zh": "陪审团判定他犯有抢劫罪。"
+ },
+ "09-052": {
+  "syl": [
+   "con",
+   "vict"
+  ],
+  "st": 0,
+  "en": "The escaped *convict* hid in a forest.",
+  "zh": "逃犯躲在一片森林里。"
+ },
+ "09-053": {
+  "syl": [
+   "con",
+   "vince"
+  ],
+  "st": 1,
+  "en": "The salesman *convinced* her to buy the red car.",
+  "zh": "推销员说服她买下了那辆红色的车。"
+ },
+ "09-054": {
+  "syl": [
+   "co",
+   "op",
+   "er",
+   "a",
+   "tive"
+  ],
+  "st": 1,
+  "en": "The ants are very *cooperative* when they carry food.",
+  "zh": "蚂蚁搬食物时非常齐心协力。"
+ },
+ "09-055": {
+  "syl": [
+   "cope"
+  ],
+  "st": 0,
+  "en": "How do you *cope* with so much work?",
+  "zh": "这么多工作，你是怎么应付的？"
+ },
+ "09-056": {
+  "syl": [
+   "cord"
+  ],
+  "st": 0,
+  "en": "Don't trip over the power *cord*.",
+  "zh": "小心别被电线绊倒。"
+ },
+ "09-057": {
+  "syl": [
+   "cor",
+   "dial"
+  ],
+  "st": 0,
+  "en": "The two presidents had a *cordial* meeting.",
+  "zh": "两位总统进行了友好的会晤。"
+ },
+ "09-058": {
+  "syl": [
+   "cork"
+  ],
+  "st": 0,
+  "en": "The *cork* flew out of the bottle.",
+  "zh": "软木塞从瓶子里飞了出来。",
+  "act": "pop"
+ },
+ "09-059": {
+  "syl": [
+   "cor",
+   "po",
+   "rate"
+  ],
+  "st": 0,
+  "en": "She climbed the *corporate* ladder to the top.",
+  "zh": "她在公司里一步步升到了最高层。"
+ },
+ "09-060": {
+  "syl": [
+   "corpse"
+  ],
+  "st": 0,
+  "en": "The police found a *corpse* by the lake.",
+  "zh": "警方在湖边发现了一具尸体。",
+  "act": "gloom"
+ },
+ "09-061": {
+  "syl": [
+   "cor",
+   "re",
+   "late"
+  ],
+  "st": 0,
+  "en": "Height often *correlates* with weight.",
+  "zh": "身高往往和体重相关。"
+ },
+ "09-062": {
+  "syl": [
+   "cor",
+   "re",
+   "spon",
+   "dence"
+  ],
+  "st": 2,
+  "en": "Their *correspondence* lasted over forty years.",
+  "zh": "他们通信四十多年。"
+ },
+ "09-063": {
+  "syl": [
+   "cor",
+   "re",
+   "spon",
+   "ding"
+  ],
+  "st": 2,
+  "en": "Match each word with its *corresponding* picture.",
+  "zh": "把每个单词和对应的图片连起来。"
+ }
+}
