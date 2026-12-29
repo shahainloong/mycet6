@@ -1,0 +1,479 @@
+{
+ "03-001": {
+  "syl": [
+   "apt"
+  ],
+  "st": 0,
+  "en": "Red is an *apt* color for a wedding in China.",
+  "zh": "在中国，红色很适合婚礼。"
+ },
+ "03-002": {
+  "syl": [
+   "ar",
+   "bi",
+   "trar",
+   "y"
+  ],
+  "st": 0,
+  "en": "He made an *arbitrary* choice by tossing a coin.",
+  "zh": "他抛硬币随便做了个决定。"
+ },
+ "03-003": {
+  "syl": [
+   "arc"
+  ],
+  "st": 0,
+  "en": "The ball flew in a perfect *arc* into the basket.",
+  "zh": "球划出一道完美的弧线，飞进了篮筐。"
+ },
+ "03-004": {
+  "syl": [
+   "a",
+   "re",
+   "na"
+  ],
+  "st": 1,
+  "en": "Ten thousand fans filled the sports *arena*.",
+  "zh": "一万名球迷坐满了体育馆。"
+ },
+ "03-005": {
+  "syl": [
+   "ar",
+   "gue"
+  ],
+  "st": 0,
+  "en": "They *argue* about whose turn it is to wash up.",
+  "zh": "他们为该谁洗碗争论不休。",
+  "act": "shake"
+ },
+ "03-006": {
+  "syl": [
+   "ar",
+   "mor"
+  ],
+  "st": 0,
+  "en": "The knight could hardly move in his heavy *armor*.",
+  "zh": "骑士穿着沉重的盔甲，几乎动不了。"
+ },
+ "03-007": {
+  "syl": [
+   "a",
+   "rouse"
+  ],
+  "st": 1,
+  "en": "The strange box *aroused* the cat's curiosity.",
+  "zh": "那个奇怪的盒子引起了猫的好奇心。"
+ },
+ "03-008": {
+  "syl": [
+   "ar",
+   "range"
+  ],
+  "st": 1,
+  "en": "She *arranged* the flowers in a blue vase.",
+  "zh": "她把花插在一个蓝色花瓶里。"
+ },
+ "03-009": {
+  "syl": [
+   "ar",
+   "range",
+   "ment"
+  ],
+  "st": 1,
+  "en": "We changed the seating *arrangement* for the dinner.",
+  "zh": "我们改了晚宴的座位安排。"
+ },
+ "03-010": {
+  "syl": [
+   "ar",
+   "ray"
+  ],
+  "st": 1,
+  "en": "The market sells a dazzling *array* of spices.",
+  "zh": "市场上卖各种各样的香料，看得人眼花缭乱。",
+  "act": "shine"
+ },
+ "03-011": {
+  "syl": [
+   "ar",
+   "rest"
+  ],
+  "st": 1,
+  "en": "The police *arrested* the thief on the roof.",
+  "zh": "警察在屋顶上逮捕了那个小偷。"
+ },
+ "03-012": {
+  "syl": [
+   "ar",
+   "ro",
+   "gant"
+  ],
+  "st": 0,
+  "en": "The *arrogant* hare laughed at the slow tortoise.",
+  "zh": "傲慢的兔子嘲笑慢吞吞的乌龟。"
+ },
+ "03-013": {
+  "syl": [
+   "ar",
+   "ter",
+   "y"
+  ],
+  "st": 0,
+  "en": "This road is the main *artery* of the city.",
+  "zh": "这条路是城市的主干道。"
+ },
+ "03-014": {
+  "syl": [
+   "ar",
+   "tic",
+   "u",
+   "late"
+  ],
+  "st": 1,
+  "en": "She is an *articulate* speaker who never needs notes.",
+  "zh": "她口才很好，讲话从来不用稿子。"
+ },
+ "03-015": {
+  "syl": [
+   "ar",
+   "tic",
+   "u",
+   "late"
+  ],
+  "st": 1,
+  "en": "The baby cannot *articulate* what he wants.",
+  "zh": "宝宝还说不清楚自己想要什么。"
+ },
+ "03-016": {
+  "syl": [
+   "ar",
+   "ti",
+   "fi",
+   "cial"
+  ],
+  "st": 2,
+  "en": "These flowers are *artificial*, so they never need water.",
+  "zh": "这些花是假的，所以不用浇水。"
+ },
+ "03-017": {
+  "syl": [
+   "ar",
+   "til",
+   "ler",
+   "y"
+  ],
+  "st": 1,
+  "en": "The *artillery* fired at the hill all night.",
+  "zh": "炮兵整夜向山头开炮。",
+  "act": "shake"
+ },
+ "03-018": {
+  "syl": [
+   "as",
+   "cend"
+  ],
+  "st": 1,
+  "en": "The balloon slowly *ascended* into the sky.",
+  "zh": "热气球慢慢升上了天空。",
+  "act": "float"
+ },
+ "03-019": {
+  "syl": [
+   "as",
+   "cer",
+   "tain"
+  ],
+  "st": 2,
+  "en": "Divers are trying to *ascertain* why the ship sank.",
+  "zh": "潜水员正设法查明那艘船为什么沉没。"
+ },
+ "03-020": {
+  "syl": [
+   "as",
+   "cribe"
+  ],
+  "st": 1,
+  "en": "She *ascribes* her long life to green tea.",
+  "zh": "她把自己长寿归功于绿茶。"
+ },
+ "03-021": {
+  "syl": [
+   "as",
+   "pect"
+  ],
+  "st": 0,
+  "en": "The photos show every *aspect* of village life.",
+  "zh": "这些照片展现了乡村生活的方方面面。"
+ },
+ "03-022": {
+  "syl": [
+   "as",
+   "pi",
+   "ra",
+   "tion"
+  ],
+  "st": 2,
+  "en": "Her *aspiration* is to walk on the moon.",
+  "zh": "她的志向是在月球上行走。",
+  "act": "glow"
+ },
+ "03-023": {
+  "syl": [
+   "as",
+   "sas",
+   "si",
+   "na",
+   "tion"
+  ],
+  "st": 3,
+  "en": "The *assassination* of the president shocked the world.",
+  "zh": "总统遇刺震惊了世界。",
+  "act": "gloom"
+ },
+ "03-024": {
+  "syl": [
+   "as",
+   "sault"
+  ],
+  "st": 1,
+  "en": "The soldiers launched an *assault* on the fortress.",
+  "zh": "士兵们向堡垒发起了进攻。"
+ },
+ "03-025": {
+  "syl": [
+   "as",
+   "sem",
+   "ble"
+  ],
+  "st": 1,
+  "en": "It took us two hours to *assemble* the wardrobe.",
+  "zh": "我们花了两个小时才把衣柜组装好。"
+ },
+ "03-026": {
+  "syl": [
+   "as",
+   "sert"
+  ],
+  "st": 1,
+  "en": "The little dog barked to *assert* itself.",
+  "zh": "小狗汪汪叫，不肯示弱。"
+ },
+ "03-027": {
+  "syl": [
+   "as",
+   "ser",
+   "tive"
+  ],
+  "st": 1,
+  "en": "Be *assertive* and say no when you mean it.",
+  "zh": "要果断，该拒绝时就说不。"
+ },
+ "03-028": {
+  "syl": [
+   "as",
+   "sess"
+  ],
+  "st": 1,
+  "en": "The mechanic *assessed* the damage to the car.",
+  "zh": "修理工评估了车的损坏情况。"
+ },
+ "03-029": {
+  "syl": [
+   "as",
+   "set"
+  ],
+  "st": 0,
+  "en": "Her sense of humor is her greatest *asset*.",
+  "zh": "幽默感是她最大的优点。",
+  "act": "shine"
+ },
+ "03-030": {
+  "syl": [
+   "as",
+   "sign"
+  ],
+  "st": 1,
+  "en": "The teacher *assigned* each pupil a plant to water.",
+  "zh": "老师给每个学生分配了一盆要浇水的植物。"
+ },
+ "03-031": {
+  "syl": [
+   "as",
+   "sign",
+   "ment"
+  ],
+  "st": 1,
+  "en": "I finished my history *assignment* just before midnight.",
+  "zh": "我赶在午夜前写完了历史作业。"
+ },
+ "03-032": {
+  "syl": [
+   "as",
+   "sim",
+   "i",
+   "late"
+  ],
+  "st": 1,
+  "en": "The newcomers quickly *assimilated* into village life.",
+  "zh": "新来的人很快融入了村里的生活。"
+ },
+ "03-033": {
+  "syl": [
+   "as",
+   "sim",
+   "i",
+   "la",
+   "tion"
+  ],
+  "st": 3,
+  "en": "Language classes help the *assimilation* of new immigrants.",
+  "zh": "语言课有助于新移民融入社会。"
+ },
+ "03-034": {
+  "syl": [
+   "as",
+   "sis",
+   "tance"
+  ],
+  "st": 1,
+  "en": "The firefighter gave *assistance* to a cat in a tree.",
+  "zh": "消防员帮助了一只困在树上的猫。"
+ },
+ "03-035": {
+  "syl": [
+   "as",
+   "so",
+   "ci",
+   "ate"
+  ],
+  "st": 1,
+  "en": "Most people *associate* Paris with the Eiffel Tower.",
+  "zh": "大多数人一说巴黎就会想到埃菲尔铁塔。"
+ },
+ "03-036": {
+  "syl": [
+   "as",
+   "so",
+   "ci",
+   "ate"
+  ],
+  "st": 1,
+  "en": "He introduced his business *associate* to me at lunch.",
+  "zh": "午饭时他把他的生意伙伴介绍给了我。"
+ },
+ "03-037": {
+  "syl": [
+   "as",
+   "so",
+   "ci",
+   "a",
+   "tion"
+  ],
+  "st": 3,
+  "en": "The beekeepers' *association* meets every Thursday.",
+  "zh": "养蜂人协会每星期四聚会。"
+ },
+ "03-038": {
+  "syl": [
+   "as",
+   "sume"
+  ],
+  "st": 1,
+  "en": "Don't *assume* that every quiet dog is friendly.",
+  "zh": "不要以为不叫的狗都很友好。"
+ },
+ "03-039": {
+  "syl": [
+   "as",
+   "sump",
+   "tion"
+  ],
+  "st": 1,
+  "en": "His *assumption* that the ice was thick was wrong.",
+  "zh": "他以为冰很厚，结果想错了。"
+ },
+ "03-040": {
+  "syl": [
+   "as",
+   "sur",
+   "ance"
+  ],
+  "st": 1,
+  "en": "He gave me his *assurance* that the rope was safe.",
+  "zh": "他向我保证绳子是安全的。"
+ },
+ "03-041": {
+  "syl": [
+   "as",
+   "sure"
+  ],
+  "st": 1,
+  "en": "The pilot *assured* us that the shaking was normal.",
+  "zh": "机长向我们保证，颠簸是正常的。"
+ },
+ "03-042": {
+  "syl": [
+   "ath",
+   "lete"
+  ],
+  "st": 0,
+  "en": "The *athlete* jumped over the bar easily.",
+  "zh": "那名运动员轻松跃过了横杆。"
+ },
+ "03-043": {
+  "syl": [
+   "at",
+   "las"
+  ],
+  "st": 0,
+  "en": "We found the tiny island in an old *atlas*.",
+  "zh": "我们在一本旧地图册里找到了那个小岛。"
+ },
+ "03-044": {
+  "syl": [
+   "at",
+   "mos",
+   "phere"
+  ],
+  "st": 0,
+  "en": "The *atmosphere* protects the earth from space rocks.",
+  "zh": "大气层保护地球不受太空岩石撞击。"
+ },
+ "03-045": {
+  "syl": [
+   "at",
+   "tach"
+  ],
+  "st": 1,
+  "en": "He *attached* a note to the balloon's string.",
+  "zh": "他在气球的绳子上系了一张字条。"
+ },
+ "03-046": {
+  "syl": [
+   "at",
+   "tack"
+  ],
+  "st": 1,
+  "en": "A shark *attacked* the small boat.",
+  "zh": "一条鲨鱼袭击了那艘小船。",
+  "act": "shake"
+ },
+ "03-047": {
+  "syl": [
+   "at",
+   "tain"
+  ],
+  "st": 1,
+  "en": "After years of training, she *attained* a black belt.",
+  "zh": "经过多年训练，她拿到了黑带。"
+ },
+ "03-048": {
+  "syl": [
+   "at",
+   "tempt"
+  ],
+  "st": 1,
+  "en": "The penguin made another *attempt* to fly.",
+  "zh": "那只企鹅又试着飞了一次。"
+ }
+}

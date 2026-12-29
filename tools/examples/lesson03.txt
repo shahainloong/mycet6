@@ -1,0 +1,50 @@
+# 例句：序号 | 音节（' 在重读音节前） | 动画（可空） | 例句（*…* 是目标词） | 翻译
+# 由 tools/build_examples.py 生成 pwa/examples/lessonNN.json。例句为原创，不抄词典。
+001 | 'apt |  | Red is an *apt* color for a wedding in China. | 在中国，红色很适合婚礼。
+002 | 'ar-bi-trar-y |  | He made an *arbitrary* choice by tossing a coin. | 他抛硬币随便做了个决定。
+003 | 'arc |  | The ball flew in a perfect *arc* into the basket. | 球划出一道完美的弧线，飞进了篮筐。
+004 | a-'re-na |  | Ten thousand fans filled the sports *arena*. | 一万名球迷坐满了体育馆。
+005 | 'ar-gue | shake | They *argue* about whose turn it is to wash up. | 他们为该谁洗碗争论不休。
+006 | 'ar-mor |  | The knight could hardly move in his heavy *armor*. | 骑士穿着沉重的盔甲，几乎动不了。
+007 | a-'rouse |  | The strange box *aroused* the cat's curiosity. | 那个奇怪的盒子引起了猫的好奇心。
+008 | ar-'range |  | She *arranged* the flowers in a blue vase. | 她把花插在一个蓝色花瓶里。
+009 | ar-'range-ment |  | We changed the seating *arrangement* for the dinner. | 我们改了晚宴的座位安排。
+010 | ar-'ray | shine | The market sells a dazzling *array* of spices. | 市场上卖各种各样的香料，看得人眼花缭乱。
+011 | ar-'rest |  | The police *arrested* the thief on the roof. | 警察在屋顶上逮捕了那个小偷。
+012 | 'ar-ro-gant |  | The *arrogant* hare laughed at the slow tortoise. | 傲慢的兔子嘲笑慢吞吞的乌龟。
+013 | 'ar-ter-y |  | This road is the main *artery* of the city. | 这条路是城市的主干道。
+014 | ar-'tic-u-late |  | She is an *articulate* speaker who never needs notes. | 她口才很好，讲话从来不用稿子。
+015 | ar-'tic-u-late |  | The baby cannot *articulate* what he wants. | 宝宝还说不清楚自己想要什么。
+016 | ar-ti-'fi-cial |  | These flowers are *artificial*, so they never need water. | 这些花是假的，所以不用浇水。
+017 | ar-'til-ler-y | shake | The *artillery* fired at the hill all night. | 炮兵整夜向山头开炮。
+018 | as-'cend | float | The balloon slowly *ascended* into the sky. | 热气球慢慢升上了天空。
+019 | as-cer-'tain |  | Divers are trying to *ascertain* why the ship sank. | 潜水员正设法查明那艘船为什么沉没。
+020 | as-'cribe |  | She *ascribes* her long life to green tea. | 她把自己长寿归功于绿茶。
+021 | 'as-pect |  | The photos show every *aspect* of village life. | 这些照片展现了乡村生活的方方面面。
+022 | as-pi-'ra-tion | glow | Her *aspiration* is to walk on the moon. | 她的志向是在月球上行走。
+023 | as-sas-si-'na-tion | gloom | The *assassination* of the president shocked the world. | 总统遇刺震惊了世界。
+024 | as-'sault |  | The soldiers launched an *assault* on the fortress. | 士兵们向堡垒发起了进攻。
+025 | as-'sem-ble |  | It took us two hours to *assemble* the wardrobe. | 我们花了两个小时才把衣柜组装好。
+026 | as-'sert |  | The little dog barked to *assert* itself. | 小狗汪汪叫，不肯示弱。
+027 | as-'ser-tive |  | Be *assertive* and say no when you mean it. | 要果断，该拒绝时就说不。
+028 | as-'sess |  | The mechanic *assessed* the damage to the car. | 修理工评估了车的损坏情况。
+029 | 'as-set | shine | Her sense of humor is her greatest *asset*. | 幽默感是她最大的优点。
+030 | as-'sign |  | The teacher *assigned* each pupil a plant to water. | 老师给每个学生分配了一盆要浇水的植物。
+031 | as-'sign-ment |  | I finished my history *assignment* just before midnight. | 我赶在午夜前写完了历史作业。
+032 | as-'sim-i-late |  | The newcomers quickly *assimilated* into village life. | 新来的人很快融入了村里的生活。
+033 | as-sim-i-'la-tion |  | Language classes help the *assimilation* of new immigrants. | 语言课有助于新移民融入社会。
+034 | as-'sis-tance |  | The firefighter gave *assistance* to a cat in a tree. | 消防员帮助了一只困在树上的猫。
+035 | as-'so-ci-ate |  | Most people *associate* Paris with the Eiffel Tower. | 大多数人一说巴黎就会想到埃菲尔铁塔。
+036 | as-'so-ci-ate |  | He introduced his business *associate* to me at lunch. | 午饭时他把他的生意伙伴介绍给了我。
+037 | as-so-ci-'a-tion |  | The beekeepers' *association* meets every Thursday. | 养蜂人协会每星期四聚会。
+038 | as-'sume |  | Don't *assume* that every quiet dog is friendly. | 不要以为不叫的狗都很友好。
+039 | as-'sump-tion |  | His *assumption* that the ice was thick was wrong. | 他以为冰很厚，结果想错了。
+040 | as-'sur-ance |  | He gave me his *assurance* that the rope was safe. | 他向我保证绳子是安全的。
+041 | as-'sure |  | The pilot *assured* us that the shaking was normal. | 机长向我们保证，颠簸是正常的。
+042 | 'ath-lete |  | The *athlete* jumped over the bar easily. | 那名运动员轻松跃过了横杆。
+043 | 'at-las |  | We found the tiny island in an old *atlas*. | 我们在一本旧地图册里找到了那个小岛。
+044 | 'at-mos-phere |  | The *atmosphere* protects the earth from space rocks. | 大气层保护地球不受太空岩石撞击。
+045 | at-'tach |  | He *attached* a note to the balloon's string. | 他在气球的绳子上系了一张字条。
+046 | at-'tack | shake | A shark *attacked* the small boat. | 一条鲨鱼袭击了那艘小船。
+047 | at-'tain |  | After years of training, she *attained* a black belt. | 经过多年训练，她拿到了黑带。
+048 | at-'tempt |  | The penguin made another *attempt* to fly. | 那只企鹅又试着飞了一次。

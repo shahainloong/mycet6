@@ -1,0 +1,60 @@
+# 例句：序号 | 音节（' 在重读音节前） | 动画（可空） | 例句（*…* 是目标词） | 翻译
+# 由 tools/build_examples.py 生成 pwa/examples/lessonNN.json。例句为原创，不抄词典。
+001 | at-'ten-dant |  | The flight *attendant* served us drinks. | 空乘人员给我们送来了饮料。
+002 | 'at-ti-tude |  | Her positive *attitude* cheers everyone up. | 她积极的态度让大家都振作起来。
+003 | at-'tract |  | The bright flowers *attract* bees and butterflies. | 鲜艳的花吸引来蜜蜂和蝴蝶。
+004 | at-'trac-tive | shine | They made the old garden more *attractive*. | 他们把旧花园变得更漂亮了。
+005 | 'at-tri-bute |  | Patience is an important *attribute* of a good teacher. | 耐心是好老师的重要品质。
+006 | 'at-tri-bute |  | Speed is the cheetah's most famous *attribute*. | 速度是猎豹最出名的特点。
+007 | 'auc-tion |  | The painting sold for a million dollars at *auction*. | 那幅画在拍卖会上卖了一百万美元。
+008 | 'au-di-ence |  | The *audience* clapped for ten minutes. | 观众鼓了十分钟的掌。
+009 | au-'then-tic |  | This restaurant serves *authentic* Italian pizza. | 这家餐馆供应正宗的意大利披萨。
+010 | 'au-thor |  | The *author* signed copies of her new book. | 作者为自己的新书签名。
+011 | au-'thor-i-ta-tive |  | This is the most *authoritative* dictionary of English. | 这是最权威的英语词典。
+012 | au-'thor-i-ty |  | The captain has full *authority* on the ship. | 船长在船上拥有全部权力。
+013 | 'au-thor-ize |  | Only the manager can *authorize* a refund. | 只有经理才能批准退款。
+014 | au-to-'mat-ic |  | The *automatic* doors opened as she came near. | 她走近时，自动门打开了。
+015 | au-'ton-o-mous |  | *Autonomous* cars drive themselves through the city. | 自动驾驶汽车自己在城市里行驶。
+016 | au-'ton-o-my |  | Teenagers want more *autonomy* from their parents. | 青少年希望父母给他们更多自主权。
+017 | a-'vail |  | He pulled the door with all his strength, but to no *avail*. | 他使出全身力气拉门，但毫无用处。
+018 | a-'vail-a-ble |  | There is only one seat *available* on the bus. | 公交车上只剩一个空座位了。
+019 | a-'vert |  | The driver braked hard and *averted* a crash. | 司机猛踩刹车，避免了一场车祸。
+020 | a-vi-'a-tion | float | The Wright brothers changed the history of *aviation*. | 莱特兄弟改变了航空史。
+021 | a-'void |  | She jumped aside to *avoid* the puddle. | 她跳到一边躲开水坑。
+022 | a-'ward | shine | The film won an *award* for best music. | 那部电影获得了最佳音乐奖。
+023 | a-'ware |  | The mouse was not *aware* of the cat behind it. | 老鼠没有发觉身后的猫。
+024 | 'awk-ward |  | There was an *awkward* silence in the elevator. | 电梯里一阵尴尬的沉默。
+025 | 'ax-is |  | The earth turns on its *axis* once a day. | 地球每天绕地轴自转一周。
+026 | 'back-ground |  | There is a castle in the *background* of the photo. | 照片的背景里有一座城堡。
+027 | bac-'te-ri-a |  | Washing your hands kills most *bacteria*. | 洗手能杀死大部分细菌。
+028 | 'bal-let |  | She has danced *ballet* since she was four. | 她从四岁起就跳芭蕾舞。
+029 | bam-'boo |  | Pandas eat *bamboo* for most of the day. | 大熊猫一天里大部分时间都在吃竹子。
+030 | 'band |  | The *band* played until midnight. | 乐队一直演奏到午夜。
+031 | 'ban-dage |  | The nurse wrapped a *bandage* around his arm. | 护士在他手臂上缠了绷带。
+032 | 'bang | shake | The door closed with a loud *bang*. | 门砰的一声关上了。
+033 | 'ban-quet |  | The king held a *banquet* for two hundred guests. | 国王设宴招待了两百位宾客。
+034 | 'bare-ly |  | The boy could *barely* reach the doorbell. | 小男孩勉强够得着门铃。
+035 | 'bar-gain |  | These boots were a real *bargain* at ten dollars. | 这双靴子只要十美元，真是捡了便宜。
+036 | 'bar-ren | gloom | Nothing grows on this *barren* island. | 这座荒岛上什么都不长。
+037 | 'bar-ri-cade |  | Protesters built a *barricade* out of old tires. | 抗议者用旧轮胎筑起了路障。
+038 | 'bar-ri-er |  | The high wall is a *barrier* against the sea. | 高墙是抵挡海水的屏障。
+039 | 'ba-sis |  | Trust is the *basis* of a strong marriage. | 信任是美满婚姻的基础。
+040 | 'batch |  | A fresh *batch* of cookies came out of the oven. | 一炉新鲜的饼干出炉了。
+041 | 'bat-ter | shake | Huge waves *battered* the old lighthouse. | 巨浪不断拍打着老灯塔。
+042 | 'beam | glow | A *beam* of light came through the hole in the roof. | 一束光从屋顶的洞里照进来。
+043 | be-'fore-hand |  | Call the restaurant *beforehand* to book a table. | 事先给餐馆打电话订位。
+044 | be-'have |  | *Behave* yourself at the dinner table. | 吃饭时要规矩点。
+045 | be-'hav-ior |  | The scientist studies the *behavior* of monkeys. | 那位科学家研究猴子的行为。
+046 | 'bel-ly | giggle | The puppy loves to have its *belly* rubbed. | 小狗喜欢让人揉肚子。
+047 | ben-e-'fi-cial |  | Walking every day is *beneficial* to your health. | 每天散步对健康有益。
+048 | 'ben-e-fit |  | The new park *benefits* everyone in the town. | 新公园让全镇的人都受益。
+049 | be-'tray | gloom | He *betrayed* his friends for a bag of gold. | 他为了一袋金子出卖了朋友。
+050 | 'bev-er-age |  | Hot *beverages* are served on the second floor. | 二楼供应热饮。
+051 | be-'wil-der | wave | The huge subway map *bewildered* the tourists. | 巨大的地铁图把游客看糊涂了。
+052 | be-'yond |  | The village lies just *beyond* the hills. | 村子就在山的那一边。
+053 | bib-li-'og-ra-phy |  | Put all your sources in the *bibliography*. | 把所有资料来源列在参考书目里。
+054 | bi-'og-ra-phy |  | I'm reading a *biography* of Albert Einstein. | 我正在读爱因斯坦的传记。
+055 | bi-'zarre | wave | I had a *bizarre* dream about a flying fish. | 我做了个怪梦，梦见一条会飞的鱼。
+056 | 'blank |  | He stared at the *blank* page for an hour. | 他盯着空白的纸看了一个小时。
+057 | 'blaze | shake | Firefighters fought the *blaze* all night. | 消防员整夜与大火搏斗。
+058 | 'bleed |  | My nose started to *bleed* during class. | 上课时我流鼻血了。
