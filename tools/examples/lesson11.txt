@@ -1,0 +1,76 @@
+# 例句：序号 | 音节（' 在重读音节前） | 动画（可空） | 例句（*…* 是目标词） | 翻译
+# 由 tools/build_examples.py 生成 pwa/examples/lessonNN.json。例句为原创，不抄词典。
+001 | de-'fin-i-tive |  | This is the *definitive* guide to wild birds. | 这是最权威的野鸟指南。
+002 | de-'fy |  | The girl *defied* her father and dyed her hair green. | 女孩不听父亲的话，把头发染成了绿色。
+003 | de-'gen-er-ate |  | The peaceful talk soon *degenerated* into a fight. | 和平的谈话很快就变成了一场争吵。
+004 | de-'grade |  | Years of heavy farming have *degraded* the soil. | 多年的过度耕作使土壤退化了。
+005 | de-'lib-er-ate |  | The fire was *deliberate*, not an accident. | 这场火是有人故意放的，不是意外。
+006 | 'del-i-cate | shake | These *delicate* glasses break very easily. | 这些精致的玻璃杯很容易碎。
+007 | de-'lu-sion | float | He is under the *delusion* that he can fly. | 他幻想自己会飞。
+008 | de-'mand |  | The workers *demanded* higher pay. | 工人们要求提高工资。
+009 | 'dem-on-strate |  | The chef *demonstrated* how to cut an onion. | 厨师演示了怎样切洋葱。
+010 | de-'ni-al |  | His *denial* convinced nobody, with paint all over his hands. | 他满手都是颜料，他的否认没人相信。
+011 | de-'note |  | On this map, blue lines *denote* rivers. | 在这张地图上，蓝线表示河流。
+012 | de-'nounce |  | The newspaper *denounced* the mayor as a thief. | 报纸谴责市长是个窃贼。
+013 | 'den-tist |  | The *dentist* told me to open my mouth wide. | 牙医叫我把嘴张大。
+014 | de-'ny |  | The guard *denied* us entry to the club. | 保安不让我们进俱乐部。
+015 | de-'pict |  | The cave paintings *depict* hunters and deer. | 洞穴壁画描绘了猎人和鹿。
+016 | de-'port |  | He was *deported* for entering the country illegally. | 他因非法入境被驱逐出境。
+017 | de-'press | gloom | Rainy Mondays always *depress* me. | 下雨的星期一总是让我心情低落。
+018 | de-'pres-sion | gloom | She talked to a doctor about her *depression*. | 她和医生谈了自己的抑郁症。
+019 | de-'prive |  | The barking dog *deprived* us of sleep. | 狗叫个不停，害得我们没法睡觉。
+020 | de-'rive |  | Many English words are *derived* from Latin. | 许多英语单词源自拉丁语。
+021 | de-'scend |  | The plane began to *descend* toward the city. | 飞机开始向城市下降。
+022 | de-'scen-dant |  | He claims to be a *descendant* of a king. | 他自称是一位国王的后代。
+023 | de-'scent |  | She is an American of Irish *descent*. | 她是爱尔兰裔美国人。
+024 | de-'scribe |  | Can you *describe* the man you saw? | 你能描述一下你看到的那个男人吗？
+025 | de-'serve |  | You *deserve* a good rest after all that work. | 干了那么多活，你应该好好休息一下。
+026 | de-'sign |  | She *designs* shoes for a famous brand. | 她为一个著名品牌设计鞋子。
+027 | 'des-ig-nate |  | This area is *designated* as a no-smoking zone. | 这个区域被划为禁烟区。
+028 | de-'sir-a-ble | shine | The house is in a highly *desirable* area. | 这所房子位于人人向往的地段。
+029 | de-'sire |  | He has a strong *desire* to travel the world. | 他非常渴望环游世界。
+030 | de-'spise |  | The two rivals *despise* each other. | 这两个对手互相看不起。
+031 | de-'spite |  | They played football *despite* the heavy rain. | 尽管下着大雨，他们还是踢了足球。
+032 | des-ti-'na-tion |  | The train reached its *destination* on time. | 火车准时到达了目的地。
+033 | 'des-tined |  | These boxes are *destined* for London. | 这些箱子是发往伦敦的。
+034 | 'des-ti-ny | glow | She believed it was her *destiny* to become a star. | 她相信自己命中注定会成为明星。
+035 | de-'struc-tion | shake | The earthquake caused widespread *destruction*. | 地震造成了大面积的破坏。
+036 | de-'struc-tive |  | Insects can be very *destructive* to crops. | 昆虫对庄稼的破坏可能非常大。
+037 | de-'tach |  | *Detach* the form below and mail it back. | 请撕下下面的表格寄回来。
+038 | 'de-tail |  | The painting shows every *detail* of her dress. | 这幅画画出了她裙子上的每一个细节。
+039 | de-'tain |  | Police *detained* two men for questioning. | 警方拘留了两名男子问话。
+040 | de-'tect |  | The dog can *detect* drugs hidden in bags. | 这只狗能发现藏在包里的毒品。
+041 | de-'tec-tion |  | Early *detection* of cancer saves many lives. | 癌症早发现能挽救许多生命。
+042 | de-'tec-tive |  | The *detective* followed the footprints into the garden. | 侦探顺着脚印走进了花园。
+043 | de-'te-ri-o-rate | gloom | The weather *deteriorated* quickly in the afternoon. | 下午天气迅速变坏了。
+044 | 'de-vi-ate |  | The ship *deviated* from its planned route. | 那艘船偏离了计划的航线。
+045 | de-'vice |  | This small *device* measures your heart rate. | 这个小装置可以测量你的心率。
+046 | de-'vise |  | The prisoners *devised* a clever escape plan. | 囚犯们想出了一个巧妙的越狱计划。
+047 | de-'vote |  | She *devoted* her life to helping animals. | 她一生都致力于帮助动物。
+048 | 'di-ag-nose |  | The doctor *diagnosed* him with the flu. | 医生诊断他得了流感。
+049 | dic-'tate |  | The boss *dictated* a letter to his assistant. | 老板口述了一封信，让助理记下来。
+050 | 'dic-tate |  | Always follow the *dictates* of your conscience. | 永远听从良心的指引。
+051 | dif-fer-'en-ti-ate |  | Can you *differentiate* between the twins? | 你能分清这对双胞胎吗？
+052 | dif-fer-en-ti-'a-tion |  | Product *differentiation* helps a brand stand out. | 产品差异化能让品牌脱颖而出。
+053 | dif-'fuse |  | The ink slowly *diffused* through the water. | 墨水慢慢地在水中扩散开来。
+054 | di-'gest |  | Snakes need days to *digest* a big meal. | 蛇吃一顿大餐要好几天才能消化。
+055 | 'di-gest |  | The magazine publishes a *digest* of the week's news. | 这本杂志刊登一周新闻摘要。
+056 | 'dig-ni-ty |  | The old king faced defeat with *dignity*. | 老国王有尊严地面对失败。
+057 | di-'lem-ma |  | He faced a *dilemma*: stay or leave? | 他左右为难：留下还是离开？
+058 | 'dil-i-gent |  | *Diligent* ants store food for the winter. | 勤劳的蚂蚁为过冬储存食物。
+059 | di-'lute |  | *Dilute* the juice with a little water. | 加一点水把果汁稀释一下。
+060 | 'dim | gloom | The *dim* light made it hard to read. | 灯光昏暗，很难看清书上的字。
+061 | di-'men-sion |  | We measured the *dimensions* of the room. | 我们量了房间的尺寸。
+062 | di-'min-ish |  | The pain will *diminish* in a few days. | 过几天疼痛就会减轻。
+063 | 'dine |  | We *dined* by candlelight on our anniversary. | 结婚纪念日那天，我们在烛光下共进晚餐。
+064 | di-'plo-ma |  | She hung her *diploma* on the office wall. | 她把学位证书挂在办公室的墙上。
+065 | 'dip-lo-mat |  | *Diplomats* from both countries signed the agreement. | 两国外交官签署了协议。
+066 | di-'rec-to-ry |  | Look up his number in the telephone *directory*. | 在电话簿里查一下他的号码。
+067 | dis-'a-ble |  | *Disable* the alarm before you open the door. | 开门之前先把警报器关掉。
+068 | dis-ap-'prov-al |  | He shook his head in *disapproval*. | 他摇摇头表示不赞成。
+069 | dis-'as-ter | shake | The flood was a terrible *disaster* for the village. | 那场洪水对村子来说是一场可怕的灾难。
+070 | dis-'as-trous |  | His first attempt at baking was *disastrous*. | 他第一次烤蛋糕，结果一塌糊涂。
+071 | dis-'card |  | *Discard* any eggs that are cracked. | 把有裂缝的鸡蛋都扔掉。
+072 | dis-'cern |  | I could just *discern* a ship in the fog. | 我勉强能看出雾中有一艘船。
+073 | dis-'charge |  | She was *discharged* from the hospital this morning. | 她今天早上出院了。
+074 | 'dis-ci-pline |  | Soldiers learn *discipline* through daily training. | 士兵通过日常训练学会遵守纪律。

@@ -8,19 +8,9 @@ addScenes(`
 @keyframes u-swapl{0%,18%{transform:none}60%,100%{transform:translateX(136px)}}
 @keyframes u-swapr{0%,18%{transform:none}60%,100%{transform:translateX(-136px)}}
 @keyframes u-lava{0%,18%{transform:scaleY(0)}35%{transform:scaleY(1.15)}50%,100%{transform:none}}
-`, ({ k, at, ground, range, SKIN, LINE, eyes, carShape, person, house, star, night, put, txt, flame, bill, coin, sun, waves, plane, glass, gown }) => {
-  const arm = (d) => `<path d="${d}" fill="none" stroke="${SKIN}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>`;
-  const pop = (d, x, y, s = 3.2) => k(`s-popin ${s}s cubic-bezier(.3,1.4,.5,1) ${d}s 1 both`, at(x, y));
-  const tick = (x, y, c = "var(--acc)", s = 1) => `<path d="M${x - 9 * s} ${y}l${7 * s} ${8 * s} ${13 * s}-${16 * s}" fill="none" stroke="${c}" stroke-width="${5 * s}" stroke-linecap="round" stroke-linejoin="round"/>`;
-  const cross = (x, y, s = 9, c = "var(--you)") => `<path d="M${x - s} ${y - s}l${2 * s} ${2 * s}m0-${2 * s}l-${2 * s} ${2 * s}" fill="none" stroke="${c}" stroke-width="5" stroke-linecap="round"/>`;
-  const heart = (x, y, s = 1, c = "var(--you)") => put(x, y, s, `<path d="M0 12q-22-14-11-25 8-6 11 4 3-10 11-4 11 11-11 25z" fill="${c}"/>`);
-  const say = (x, y, w, h, tx, c = "var(--panel)") => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="9" fill="${c}" stroke="var(--ink)" stroke-width="3"/><path d="M${tx - 6} ${y + h - 1.5}l-3 13 15-13z" fill="${c}" stroke="var(--ink)" stroke-width="3" stroke-linejoin="round"/><path d="M${tx - 6} ${y + h - 3}h15" stroke="${c}" stroke-width="4"/>`;
-  const tree = (x, y, s = 1, c = "#3E8E5A") => put(x, y, s, `<path d="M0 0v-26" stroke="#8A5A33" stroke-width="7"/><circle cy="-40" r="19" fill="${c}"/><circle cx="-12" cy="-30" r="12" fill="${c}"/><circle cx="12" cy="-30" r="12" fill="${c}"/>`);
-  const cloud = (x, y, c = "var(--mute)", s = 1) => put(x, y, s, `<path d="M-44 14q-8-22 14-22 8-20 30-14 20-10 28 10 20 0 16 26z" fill="${c}"/>`);
-  const face = (x, y, r, m, c = SKIN) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/><circle cx="${x - r * 0.36}" cy="${y - r * 0.12}" r="${r * 0.11}" fill="var(--deep)"/><circle cx="${x + r * 0.36}" cy="${y - r * 0.12}" r="${r * 0.11}" fill="var(--deep)"/><path d="M${x - r * 0.36} ${y + r * (m < 0 ? 0.5 : 0.32)}q${r * 0.36} ${r * 0.4 * m} ${r * 0.72} 0" fill="none" stroke="var(--deep)" stroke-width="${Math.max(2, r * 0.09)}" stroke-linecap="round"/>`;
+`, ({ k, at, ground, range, SKIN, LINE, eyes, carShape, person, house, star, night, put, txt, flame, bill, coin, sun, waves, plane, glass, gown, arm, pop, tick, cross, heart, say, tree, cloud, face, notes }) => {
   const statue = `<path d="M-26 0h52v-18h-52z" fill="var(--mute)"/><path d="M-13-18q-4-34 0-44 13-10 26 0 4 10 0 44z" fill="#4F9C8B"/><circle cy="-76" r="10" fill="#4F9C8B"/><path d="M10-58l12-30" stroke="#4F9C8B" stroke-width="7" stroke-linecap="round"/><path d="M-9-84l3-8 6 5 6-5 3 8z" fill="#4F9C8B"/>`;
   const bigben = (x, y) => `<path d="M${x} ${y - 50}h70v50h-70z" fill="var(--mute)"/><path d="M${x - 6} ${y - 50}l41-24 41 24z" fill="var(--ink)"/>`;
-  const notes = (l) => l.map(([x, y, d]) => txt(x, y, 30, "♪", "var(--acc)", k(`s-bubble 1.7s ease-out ${d}s 3 both`, at(x, y)))).join("");
   return {
     // The stage was elevated so that everyone could see.
     elevate: `${ground(144)}<g ${k("t-in 3s ease-in-out 2 both", "--y:44px;")}><path d="M96 78h128v14H96z" fill="#8A5A33"/><path d="M112 92v70M208 92v70M112 96l96 40M208 96l-96 40" stroke="var(--mute)" stroke-width="6"/>${person(160, 78, "var(--you)", 1)}<path d="M174 50v28" stroke="var(--ink)" stroke-width="3"/><circle cx="174" cy="46" r="5" fill="var(--ink)"/></g>${range(7, (i) => i === 3 ? "" : person(28 + i * 44, 156, `var(--${["acc", "sun", "ink"][i % 3]})`, 0.85))}`,
