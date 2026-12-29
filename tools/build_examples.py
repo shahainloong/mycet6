@@ -50,6 +50,10 @@ def build(n):
         if not re.search(r"[.?!]$", en) or not re.search(r"[\u4e00-\u9fff].*[。？！]$", zh): bad("句末标点或翻译不对")
         if act and act not in acts: bad(f"styles.css 里没有动画 act-{act}")
         if wid in out: bad("重复")
+        done = 0
+        for i, s in enumerate(ss):                       # air-conditioning: the page cuts the word by syllable lengths, so its hyphen belongs to a syllable
+            done += len(s)
+            if w["word"][done:done + 1] == "-": ss[i] += "-"; done += 1
         out[wid] = {"syl": ss, "st": st[0] if st else 0, "en": en, "zh": zh, **({"act": act} if act else {})}
     miss = [f"{i} {w['word']}" for i, w in words.items() if i not in out]
     if miss: errs.append("缺少例句：" + "，".join(miss))

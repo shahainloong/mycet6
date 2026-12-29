@@ -6,7 +6,7 @@
  *  - one example sentence per word: read aloud by the browser's English voice, or taken to 录音练习
  * app.js calls EX.load / EX.word / EX.beat; lessons without a file simply show the plain word. */
 const EX = (() => {
-  const HAVE = ["lesson03", "lesson04", "lesson05", "lesson06", "lesson07", "lesson08", "lesson09", "lesson10", "lesson11", "lesson12", "lesson13", "lesson14", "lesson15"];   // lessons with examples (examples/NAME.json and scenes/NAME.js)
+  const HAVE = ["lesson01", "lesson02", "lesson03", "lesson04", "lesson05", "lesson06", "lesson07", "lesson08", "lesson09", "lesson10", "lesson11", "lesson12", "lesson13", "lesson14", "lesson15"];   // lessons with examples (examples/NAME.json and scenes/NAME.js)
   const V = (document.currentScript.src.match(/\?v=.*/) || [""])[0];   // same version as the page
   const LETTERS = new Set(["float", "wave", "flutter", "giggle", "pop"]);   // motions that move single letters
   const q = (s) => document.querySelector(s);

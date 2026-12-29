@@ -1,0 +1,704 @@
+{
+ "01-001": {
+  "syl": [
+   "a",
+   "ban",
+   "don"
+  ],
+  "st": 1,
+  "en": "They had to *abandon* the sinking ship.",
+  "zh": "他们不得不弃船逃生。"
+ },
+ "01-002": {
+  "syl": [
+   "ab",
+   "nor",
+   "mal"
+  ],
+  "st": 1,
+  "en": "Snow in July is highly *abnormal*.",
+  "zh": "七月下雪非常反常。"
+ },
+ "01-003": {
+  "syl": [
+   "a",
+   "bol",
+   "ish"
+  ],
+  "st": 1,
+  "en": "The school will *abolish* its uniform rule.",
+  "zh": "学校将取消穿校服的规定。"
+ },
+ "01-004": {
+  "syl": [
+   "a",
+   "bor",
+   "tion"
+  ],
+  "st": 1,
+  "en": "She talked with a doctor about having an *abortion*.",
+  "zh": "她和医生谈了人工流产的事。"
+ },
+ "01-005": {
+  "syl": [
+   "a",
+   "brupt"
+  ],
+  "st": 1,
+  "en": "The bus came to an *abrupt* stop.",
+  "zh": "公交车突然停了下来。",
+  "act": "shake"
+ },
+ "01-006": {
+  "syl": [
+   "ab",
+   "sence"
+  ],
+  "st": 0,
+  "en": "Nobody noticed his *absence* until lunch.",
+  "zh": "直到午饭时才有人发现他不在。"
+ },
+ "01-007": {
+  "syl": [
+   "ab",
+   "sorb"
+  ],
+  "st": 1,
+  "en": "The sponge will *absorb* all the water.",
+  "zh": "海绵会把水全部吸干。"
+ },
+ "01-008": {
+  "syl": [
+   "ab",
+   "stract"
+  ],
+  "st": 0,
+  "en": "Time is an *abstract* idea you cannot touch.",
+  "zh": "时间是个摸不着的抽象概念。"
+ },
+ "01-009": {
+  "syl": [
+   "ab",
+   "stract"
+  ],
+  "st": 0,
+  "en": "The gallery is full of *abstract* paintings.",
+  "zh": "画廊里全是抽象画。"
+ },
+ "01-010": {
+  "syl": [
+   "ab",
+   "surd"
+  ],
+  "st": 1,
+  "en": "A fish riding a bicycle is an *absurd* idea.",
+  "zh": "鱼骑自行车真是个荒唐的想法。",
+  "act": "giggle"
+ },
+ "01-011": {
+  "syl": [
+   "a",
+   "bun",
+   "dance"
+  ],
+  "st": 1,
+  "en": "The farm produced an *abundance* of apples.",
+  "zh": "农场收获了大量苹果。",
+  "act": "grow"
+ },
+ "01-012": {
+  "syl": [
+   "a",
+   "bun",
+   "dant"
+  ],
+  "st": 1,
+  "en": "This beach has *abundant* sunshine all year.",
+  "zh": "这片海滩全年阳光充足。",
+  "act": "glow"
+ },
+ "01-013": {
+  "syl": [
+   "a",
+   "buse"
+  ],
+  "st": 1,
+  "en": "Bad kings *abuse* their power.",
+  "zh": "坏国王滥用权力。"
+ },
+ "01-014": {
+  "syl": [
+   "a",
+   "buse"
+  ],
+  "st": 1,
+  "en": "The dog was rescued from years of *abuse*.",
+  "zh": "这只狗被救出来，结束了多年受虐的日子。"
+ },
+ "01-015": {
+  "syl": [
+   "ac",
+   "a",
+   "dem",
+   "ic"
+  ],
+  "st": 2,
+  "en": "Her *academic* record is excellent.",
+  "zh": "她的学习成绩非常优秀。"
+ },
+ "01-016": {
+  "syl": [
+   "ac",
+   "cel",
+   "er",
+   "ate"
+  ],
+  "st": 1,
+  "en": "The sports car can *accelerate* very quickly.",
+  "zh": "这辆跑车加速非常快。",
+  "act": "glide"
+ },
+ "01-017": {
+  "syl": [
+   "ac",
+   "cept",
+   "ance"
+  ],
+  "st": 1,
+  "en": "She jumped for joy at her letter of *acceptance*.",
+  "zh": "她收到录取信，高兴得跳了起来。",
+  "act": "pop"
+ },
+ "01-018": {
+  "syl": [
+   "ac",
+   "cess"
+  ],
+  "st": 0,
+  "en": "You need a card to *access* this room.",
+  "zh": "进这个房间需要刷卡。"
+ },
+ "01-019": {
+  "syl": [
+   "ac",
+   "ces",
+   "so",
+   "ry"
+  ],
+  "st": 1,
+  "en": "A red scarf is her favorite *accessory*.",
+  "zh": "红围巾是她最喜欢的配饰。"
+ },
+ "01-020": {
+  "syl": [
+   "ac",
+   "ci",
+   "dent"
+  ],
+  "st": 0,
+  "en": "He broke the vase by *accident*.",
+  "zh": "他不小心打碎了花瓶。",
+  "act": "shake"
+ },
+ "01-021": {
+  "syl": [
+   "ac",
+   "com",
+   "mo",
+   "date"
+  ],
+  "st": 1,
+  "en": "The hotel can *accommodate* 500 guests.",
+  "zh": "这家酒店能接待五百位客人。"
+ },
+ "01-022": {
+  "syl": [
+   "ac",
+   "com",
+   "mo",
+   "da",
+   "tion"
+  ],
+  "st": 3,
+  "en": "The price includes flights and *accommodation*.",
+  "zh": "价格包含机票和住宿。"
+ },
+ "01-023": {
+  "syl": [
+   "ac",
+   "com",
+   "pa",
+   "ny"
+  ],
+  "st": 1,
+  "en": "Dad will *accompany* me to the dentist.",
+  "zh": "爸爸会陪我去看牙医。"
+ },
+ "01-024": {
+  "syl": [
+   "ac",
+   "com",
+   "plish"
+  ],
+  "st": 1,
+  "en": "Working together, ants *accomplish* amazing things.",
+  "zh": "蚂蚁齐心协力，能完成惊人的事。"
+ },
+ "01-025": {
+  "syl": [
+   "ac",
+   "cord"
+  ],
+  "st": 1,
+  "en": "The two countries signed a peace *accord*.",
+  "zh": "两国签署了和平协议。"
+ },
+ "01-026": {
+  "syl": [
+   "ac",
+   "cord",
+   "ance"
+  ],
+  "st": 1,
+  "en": "The game was played in *accordance* with the rules.",
+  "zh": "比赛按照规则进行。"
+ },
+ "01-027": {
+  "syl": [
+   "ac",
+   "count"
+  ],
+  "st": 1,
+  "en": "She opened a bank *account* for her son.",
+  "zh": "她给儿子开了一个银行账户。"
+ },
+ "01-028": {
+  "syl": [
+   "ac",
+   "cu",
+   "mu",
+   "late"
+  ],
+  "st": 1,
+  "en": "Dust began to *accumulate* on the old piano.",
+  "zh": "旧钢琴上开始积灰。",
+  "act": "grow"
+ },
+ "01-029": {
+  "syl": [
+   "ac",
+   "cu",
+   "rate"
+  ],
+  "st": 0,
+  "en": "The old tower clock is still *accurate*.",
+  "zh": "那座旧钟楼的钟依然很准。"
+ },
+ "01-030": {
+  "syl": [
+   "ac",
+   "cuse"
+  ],
+  "st": 1,
+  "en": "Don't *accuse* the dog without proof.",
+  "zh": "没有证据就别怪狗。"
+ },
+ "01-031": {
+  "syl": [
+   "ac",
+   "cus",
+   "tomed"
+  ],
+  "st": 1,
+  "en": "My eyes soon grew *accustomed* to the dark.",
+  "zh": "我的眼睛很快适应了黑暗。"
+ },
+ "01-032": {
+  "syl": [
+   "a",
+   "chieve",
+   "ment"
+  ],
+  "st": 1,
+  "en": "Climbing that mountain was a great *achievement*.",
+  "zh": "登上那座山是一项了不起的成就。"
+ },
+ "01-033": {
+  "syl": [
+   "ac",
+   "id"
+  ],
+  "st": 0,
+  "en": "The *acid* burned a hole in the table.",
+  "zh": "酸液在桌子上烧出了一个洞。"
+ },
+ "01-034": {
+  "syl": [
+   "ac",
+   "knowl",
+   "edge"
+  ],
+  "st": 1,
+  "en": "He refused to *acknowledge* his mistake.",
+  "zh": "他拒绝承认自己的错误。"
+ },
+ "01-035": {
+  "syl": [
+   "ac",
+   "quaint"
+  ],
+  "st": 1,
+  "en": "This bus tour will *acquaint* you with the city.",
+  "zh": "这趟巴士游会让你了解这座城市。"
+ },
+ "01-036": {
+  "syl": [
+   "ac",
+   "quaint",
+   "ance"
+  ],
+  "st": 1,
+  "en": "He is only an *acquaintance*, not a close friend.",
+  "zh": "他只是个熟人，不是好朋友。"
+ },
+ "01-037": {
+  "syl": [
+   "ac",
+   "quire"
+  ],
+  "st": 1,
+  "en": "Young children *acquire* languages with ease.",
+  "zh": "小孩子学语言毫不费力。"
+ },
+ "01-038": {
+  "syl": [
+   "ac",
+   "ti",
+   "vate"
+  ],
+  "st": 0,
+  "en": "Press this button to *activate* the robot.",
+  "zh": "按这个按钮启动机器人。",
+  "act": "glow"
+ },
+ "01-039": {
+  "syl": [
+   "a",
+   "cute"
+  ],
+  "st": 1,
+  "en": "Dogs have an *acute* sense of smell.",
+  "zh": "狗的嗅觉很灵敏。"
+ },
+ "01-040": {
+  "syl": [
+   "a",
+   "dapt"
+  ],
+  "st": 1,
+  "en": "Camels *adapt* well to life in the desert.",
+  "zh": "骆驼很能适应沙漠生活。"
+ },
+ "01-041": {
+  "syl": [
+   "ad",
+   "dict"
+  ],
+  "st": 0,
+  "en": "The TV *addict* hardly ever leaves his sofa.",
+  "zh": "那个电视迷几乎从不离开沙发。"
+ },
+ "01-042": {
+  "syl": [
+   "ad",
+   "dict"
+  ],
+  "st": 0,
+  "en": "My sister is a chocolate *addict*.",
+  "zh": "我妹妹是个巧克力迷。"
+ },
+ "01-043": {
+  "syl": [
+   "ad",
+   "di",
+   "tion"
+  ],
+  "st": 1,
+  "en": "The baby is a lovely *addition* to the family.",
+  "zh": "宝宝是家里可爱的新成员。",
+  "act": "pop"
+ },
+ "01-044": {
+  "syl": [
+   "ad",
+   "di",
+   "tion",
+   "al"
+  ],
+  "st": 1,
+  "en": "An *additional* blanket kept him warm.",
+  "zh": "多加一条毯子，他就暖和了。"
+ },
+ "01-045": {
+  "syl": [
+   "ad",
+   "e",
+   "quate"
+  ],
+  "st": 0,
+  "en": "One small tent is not *adequate* for six people.",
+  "zh": "一顶小帐篷不够六个人住。"
+ },
+ "01-046": {
+  "syl": [
+   "ad",
+   "here"
+  ],
+  "st": 1,
+  "en": "Wet leaves *adhere* to the window.",
+  "zh": "湿树叶粘在窗户上。",
+  "act": "join"
+ },
+ "01-047": {
+  "syl": [
+   "ad",
+   "ja",
+   "cent"
+  ],
+  "st": 1,
+  "en": "Our hotel is *adjacent* to the beach.",
+  "zh": "我们的酒店紧挨着海滩。"
+ },
+ "01-048": {
+  "syl": [
+   "ad",
+   "join"
+  ],
+  "st": 1,
+  "en": "The kitchen and the dining room *adjoin*.",
+  "zh": "厨房和餐厅相邻。"
+ },
+ "01-049": {
+  "syl": [
+   "ad",
+   "just"
+  ],
+  "st": 1,
+  "en": "He stopped to *adjust* his tie before the interview.",
+  "zh": "面试前他停下来整了整领带。"
+ },
+ "01-050": {
+  "syl": [
+   "ad",
+   "min",
+   "is",
+   "tra",
+   "tion"
+  ],
+  "st": 3,
+  "en": "The hospital *administration* hired more nurses.",
+  "zh": "医院管理部门招了更多护士。"
+ },
+ "01-051": {
+  "syl": [
+   "ad",
+   "mit"
+  ],
+  "st": 1,
+  "en": "I *admit* that I ate the last cookie.",
+  "zh": "我承认最后一块饼干是我吃的。"
+ },
+ "01-052": {
+  "syl": [
+   "ad",
+   "o",
+   "les",
+   "cent"
+  ],
+  "st": 2,
+  "en": "The *adolescent* grew ten centimeters in one year.",
+  "zh": "这个少年一年长了十厘米。"
+ },
+ "01-053": {
+  "syl": [
+   "a",
+   "dopt"
+  ],
+  "st": 1,
+  "en": "They decided to *adopt* a puppy from the shelter.",
+  "zh": "他们决定从收容所领养一只小狗。"
+ },
+ "01-054": {
+  "syl": [
+   "a",
+   "dore"
+  ],
+  "st": 1,
+  "en": "The twins *adore* their grandfather.",
+  "zh": "这对双胞胎非常爱爷爷。",
+  "act": "pulse"
+ },
+ "01-055": {
+  "syl": [
+   "ad",
+   "van",
+   "tage"
+  ],
+  "st": 1,
+  "en": "Her height is an *advantage* in volleyball.",
+  "zh": "她的身高在排球中是个优势。"
+ },
+ "01-056": {
+  "syl": [
+   "ad",
+   "verse"
+  ],
+  "st": 1,
+  "en": "The plane landed safely in *adverse* weather.",
+  "zh": "飞机在恶劣天气中安全降落。",
+  "act": "shake"
+ },
+ "01-057": {
+  "syl": [
+   "ad",
+   "vis",
+   "a",
+   "ble"
+  ],
+  "st": 1,
+  "en": "It is *advisable* to wear a helmet.",
+  "zh": "最好戴上头盔。"
+ },
+ "01-058": {
+  "syl": [
+   "ad",
+   "vo",
+   "cate"
+  ],
+  "st": 0,
+  "en": "Many doctors *advocate* eating less sugar.",
+  "zh": "许多医生主张少吃糖。"
+ },
+ "01-059": {
+  "syl": [
+   "ad",
+   "vo",
+   "cate"
+  ],
+  "st": 0,
+  "en": "She is a strong *advocate* of clean rivers.",
+  "zh": "她大力提倡保护河流清洁。"
+ },
+ "01-060": {
+  "syl": [
+   "aer",
+   "i",
+   "al"
+  ],
+  "st": 0,
+  "en": "The drone took *aerial* photos of the village.",
+  "zh": "无人机拍下了村子的航拍照片。"
+ },
+ "01-061": {
+  "syl": [
+   "aes",
+   "thet",
+   "ic"
+  ],
+  "st": 1,
+  "en": "The old bridge has great *aesthetic* value.",
+  "zh": "这座老桥有很高的审美价值。"
+ },
+ "01-071": {
+  "syl": [
+   "af",
+   "fec",
+   "tion"
+  ],
+  "st": 1,
+  "en": "The old couple still show great *affection* for each other.",
+  "zh": "这对老夫妻依然十分恩爱。",
+  "act": "pulse"
+ },
+ "01-063": {
+  "syl": [
+   "af",
+   "fil",
+   "i",
+   "ate"
+  ],
+  "st": 1,
+  "en": "The small clinic will *affiliate* with a big hospital.",
+  "zh": "这家小诊所将并入一家大医院。",
+  "act": "join"
+ },
+ "01-064": {
+  "syl": [
+   "af",
+   "fil",
+   "i",
+   "ate"
+  ],
+  "st": 1,
+  "en": "Our local TV station is an *affiliate* of a national network.",
+  "zh": "我们本地的电视台隶属于一家全国电视网。"
+ },
+ "01-065": {
+  "syl": [
+   "af",
+   "firm"
+  ],
+  "st": 1,
+  "en": "The witness could *affirm* that the story was true.",
+  "zh": "证人可以证实这件事是真的。"
+ },
+ "01-066": {
+  "syl": [
+   "af",
+   "flict"
+  ],
+  "st": 1,
+  "en": "Headaches *afflict* millions of office workers.",
+  "zh": "头痛折磨着数百万上班族。",
+  "act": "gloom"
+ },
+ "01-067": {
+  "syl": [
+   "af",
+   "ford"
+  ],
+  "st": 1,
+  "en": "The tower windows *afford* a fine view of the city.",
+  "zh": "从塔楼的窗户能看到城市美景。"
+ },
+ "01-068": {
+  "syl": [
+   "a",
+   "gen",
+   "da"
+  ],
+  "st": 1,
+  "en": "The first item on the *agenda* is lunch.",
+  "zh": "议程上的第一项是午饭。"
+ },
+ "01-069": {
+  "syl": [
+   "a",
+   "gent"
+  ],
+  "st": 0,
+  "en": "The secret *agent* hid behind a newspaper.",
+  "zh": "那名特工躲在报纸后面。"
+ },
+ "01-070": {
+  "syl": [
+   "ag",
+   "gra",
+   "vate"
+  ],
+  "st": 0,
+  "en": "Scratching will only *aggravate* the itch.",
+  "zh": "抓挠只会让痒得更厉害。",
+  "act": "shake"
+ }
+}

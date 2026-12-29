@@ -1,0 +1,72 @@
+# 例句：序号 | 音节（' 在重读音节前） | 动画（可空） | 例句（*…* 是目标词） | 翻译
+# 由 tools/build_examples.py 生成 pwa/examples/lessonNN.json。例句为原创，不抄词典。
+001 | a-'ban-don |  | They had to *abandon* the sinking ship. | 他们不得不弃船逃生。
+002 | ab-'nor-mal |  | Snow in July is highly *abnormal*. | 七月下雪非常反常。
+003 | a-'bol-ish |  | The school will *abolish* its uniform rule. | 学校将取消穿校服的规定。
+004 | a-'bor-tion |  | She talked with a doctor about having an *abortion*. | 她和医生谈了人工流产的事。
+005 | a-'brupt | shake | The bus came to an *abrupt* stop. | 公交车突然停了下来。
+006 | 'ab-sence |  | Nobody noticed his *absence* until lunch. | 直到午饭时才有人发现他不在。
+007 | ab-'sorb |  | The sponge will *absorb* all the water. | 海绵会把水全部吸干。
+008 | 'ab-stract |  | Time is an *abstract* idea you cannot touch. | 时间是个摸不着的抽象概念。
+009 | 'ab-stract |  | The gallery is full of *abstract* paintings. | 画廊里全是抽象画。
+010 | ab-'surd | giggle | A fish riding a bicycle is an *absurd* idea. | 鱼骑自行车真是个荒唐的想法。
+011 | a-'bun-dance | grow | The farm produced an *abundance* of apples. | 农场收获了大量苹果。
+012 | a-'bun-dant | glow | This beach has *abundant* sunshine all year. | 这片海滩全年阳光充足。
+013 | a-'buse |  | Bad kings *abuse* their power. | 坏国王滥用权力。
+014 | a-'buse |  | The dog was rescued from years of *abuse*. | 这只狗被救出来，结束了多年受虐的日子。
+015 | ac-a-'dem-ic |  | Her *academic* record is excellent. | 她的学习成绩非常优秀。
+016 | ac-'cel-er-ate | glide | The sports car can *accelerate* very quickly. | 这辆跑车加速非常快。
+017 | ac-'cept-ance | pop | She jumped for joy at her letter of *acceptance*. | 她收到录取信，高兴得跳了起来。
+018 | 'ac-cess |  | You need a card to *access* this room. | 进这个房间需要刷卡。
+019 | ac-'ces-so-ry |  | A red scarf is her favorite *accessory*. | 红围巾是她最喜欢的配饰。
+020 | 'ac-ci-dent | shake | He broke the vase by *accident*. | 他不小心打碎了花瓶。
+021 | ac-'com-mo-date |  | The hotel can *accommodate* 500 guests. | 这家酒店能接待五百位客人。
+022 | ac-com-mo-'da-tion |  | The price includes flights and *accommodation*. | 价格包含机票和住宿。
+023 | ac-'com-pa-ny |  | Dad will *accompany* me to the dentist. | 爸爸会陪我去看牙医。
+024 | ac-'com-plish |  | Working together, ants *accomplish* amazing things. | 蚂蚁齐心协力，能完成惊人的事。
+025 | ac-'cord |  | The two countries signed a peace *accord*. | 两国签署了和平协议。
+026 | ac-'cord-ance |  | The game was played in *accordance* with the rules. | 比赛按照规则进行。
+027 | ac-'count |  | She opened a bank *account* for her son. | 她给儿子开了一个银行账户。
+028 | ac-'cu-mu-late | grow | Dust began to *accumulate* on the old piano. | 旧钢琴上开始积灰。
+029 | 'ac-cu-rate |  | The old tower clock is still *accurate*. | 那座旧钟楼的钟依然很准。
+030 | ac-'cuse |  | Don't *accuse* the dog without proof. | 没有证据就别怪狗。
+031 | ac-'cus-tomed |  | My eyes soon grew *accustomed* to the dark. | 我的眼睛很快适应了黑暗。
+032 | a-'chieve-ment |  | Climbing that mountain was a great *achievement*. | 登上那座山是一项了不起的成就。
+033 | 'ac-id |  | The *acid* burned a hole in the table. | 酸液在桌子上烧出了一个洞。
+034 | ac-'knowl-edge |  | He refused to *acknowledge* his mistake. | 他拒绝承认自己的错误。
+035 | ac-'quaint |  | This bus tour will *acquaint* you with the city. | 这趟巴士游会让你了解这座城市。
+036 | ac-'quaint-ance |  | He is only an *acquaintance*, not a close friend. | 他只是个熟人，不是好朋友。
+037 | ac-'quire |  | Young children *acquire* languages with ease. | 小孩子学语言毫不费力。
+038 | 'ac-ti-vate | glow | Press this button to *activate* the robot. | 按这个按钮启动机器人。
+039 | a-'cute |  | Dogs have an *acute* sense of smell. | 狗的嗅觉很灵敏。
+040 | a-'dapt |  | Camels *adapt* well to life in the desert. | 骆驼很能适应沙漠生活。
+041 | 'ad-dict |  | The TV *addict* hardly ever leaves his sofa. | 那个电视迷几乎从不离开沙发。
+042 | 'ad-dict |  | My sister is a chocolate *addict*. | 我妹妹是个巧克力迷。
+043 | ad-'di-tion | pop | The baby is a lovely *addition* to the family. | 宝宝是家里可爱的新成员。
+044 | ad-'di-tion-al |  | An *additional* blanket kept him warm. | 多加一条毯子，他就暖和了。
+045 | 'ad-e-quate |  | One small tent is not *adequate* for six people. | 一顶小帐篷不够六个人住。
+046 | ad-'here | join | Wet leaves *adhere* to the window. | 湿树叶粘在窗户上。
+047 | ad-'ja-cent |  | Our hotel is *adjacent* to the beach. | 我们的酒店紧挨着海滩。
+048 | ad-'join |  | The kitchen and the dining room *adjoin*. | 厨房和餐厅相邻。
+049 | ad-'just |  | He stopped to *adjust* his tie before the interview. | 面试前他停下来整了整领带。
+050 | ad-min-is-'tra-tion |  | The hospital *administration* hired more nurses. | 医院管理部门招了更多护士。
+051 | ad-'mit |  | I *admit* that I ate the last cookie. | 我承认最后一块饼干是我吃的。
+052 | ad-o-'les-cent |  | The *adolescent* grew ten centimeters in one year. | 这个少年一年长了十厘米。
+053 | a-'dopt |  | They decided to *adopt* a puppy from the shelter. | 他们决定从收容所领养一只小狗。
+054 | a-'dore | pulse | The twins *adore* their grandfather. | 这对双胞胎非常爱爷爷。
+055 | ad-'van-tage |  | Her height is an *advantage* in volleyball. | 她的身高在排球中是个优势。
+056 | ad-'verse | shake | The plane landed safely in *adverse* weather. | 飞机在恶劣天气中安全降落。
+057 | ad-'vis-a-ble |  | It is *advisable* to wear a helmet. | 最好戴上头盔。
+058 | 'ad-vo-cate |  | Many doctors *advocate* eating less sugar. | 许多医生主张少吃糖。
+059 | 'ad-vo-cate |  | She is a strong *advocate* of clean rivers. | 她大力提倡保护河流清洁。
+060 | 'aer-i-al |  | The drone took *aerial* photos of the village. | 无人机拍下了村子的航拍照片。
+061 | aes-'thet-ic |  | The old bridge has great *aesthetic* value. | 这座老桥有很高的审美价值。
+071 | af-'fec-tion | pulse | The old couple still show great *affection* for each other. | 这对老夫妻依然十分恩爱。
+063 | af-'fil-i-ate | join | The small clinic will *affiliate* with a big hospital. | 这家小诊所将并入一家大医院。
+064 | af-'fil-i-ate |  | Our local TV station is an *affiliate* of a national network. | 我们本地的电视台隶属于一家全国电视网。
+065 | af-'firm |  | The witness could *affirm* that the story was true. | 证人可以证实这件事是真的。
+066 | af-'flict | gloom | Headaches *afflict* millions of office workers. | 头痛折磨着数百万上班族。
+067 | af-'ford |  | The tower windows *afford* a fine view of the city. | 从塔楼的窗户能看到城市美景。
+068 | a-'gen-da |  | The first item on the *agenda* is lunch. | 议程上的第一项是午饭。
+069 | 'a-gent |  | The secret *agent* hid behind a newspaper. | 那名特工躲在报纸后面。
+070 | 'ag-gra-vate | shake | Scratching will only *aggravate* the itch. | 抓挠只会让痒得更厉害。
