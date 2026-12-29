@@ -1,0 +1,999 @@
+{
+ "12-001": {
+  "syl": [
+   "dis",
+   "close"
+  ],
+  "st": 1,
+  "en": "The company refused to *disclose* the price.",
+  "zh": "公司拒绝透露价格。"
+ },
+ "12-002": {
+  "syl": [
+   "dis",
+   "count"
+  ],
+  "st": 0,
+  "en": "Students get a ten percent *discount* here.",
+  "zh": "学生在这里可以打九折。"
+ },
+ "12-003": {
+  "syl": [
+   "dis",
+   "count"
+  ],
+  "st": 1,
+  "en": "Don't *discount* his advice just because he's young.",
+  "zh": "不要因为他年轻就不重视他的建议。"
+ },
+ "12-004": {
+  "syl": [
+   "dis",
+   "creet"
+  ],
+  "st": 1,
+  "en": "He gave me a *discreet* nod across the table.",
+  "zh": "他隔着桌子悄悄地向我点了点头。"
+ },
+ "12-005": {
+  "syl": [
+   "dis",
+   "crep",
+   "an",
+   "cy"
+  ],
+  "st": 1,
+  "en": "There is a *discrepancy* between the two bills.",
+  "zh": "这两张账单对不上。"
+ },
+ "12-006": {
+  "syl": [
+   "dis",
+   "crete"
+  ],
+  "st": 1,
+  "en": "The course is divided into five *discrete* units.",
+  "zh": "这门课分为五个独立的单元。"
+ },
+ "12-007": {
+  "syl": [
+   "dis",
+   "crim",
+   "i",
+   "nate"
+  ],
+  "st": 1,
+  "en": "It is illegal to *discriminate* against women at work.",
+  "zh": "在工作中歧视女性是违法的。"
+ },
+ "12-008": {
+  "syl": [
+   "dis",
+   "ease"
+  ],
+  "st": 1,
+  "en": "The *disease* spreads through dirty water.",
+  "zh": "这种疾病通过脏水传播。"
+ },
+ "12-009": {
+  "syl": [
+   "dis",
+   "guise"
+  ],
+  "st": 1,
+  "en": "The spy *disguised* himself as a waiter.",
+  "zh": "间谍把自己伪装成服务员。"
+ },
+ "12-010": {
+  "syl": [
+   "dis",
+   "gust"
+  ],
+  "st": 1,
+  "en": "She looked at the rotten fish in *disgust*.",
+  "zh": "她厌恶地看着那条腐烂的鱼。"
+ },
+ "12-011": {
+  "syl": [
+   "dis",
+   "in",
+   "te",
+   "gra",
+   "tion"
+  ],
+  "st": 3,
+  "en": "The war led to the *disintegration* of the empire.",
+  "zh": "战争导致了帝国的解体。"
+ },
+ "12-012": {
+  "syl": [
+   "dis",
+   "man",
+   "tle"
+  ],
+  "st": 1,
+  "en": "He *dismantled* the clock to see how it worked.",
+  "zh": "他把钟拆开，想看看它是怎么运转的。"
+ },
+ "12-013": {
+  "syl": [
+   "dis",
+   "may"
+  ],
+  "st": 1,
+  "en": "To our *dismay*, the last bus had gone.",
+  "zh": "让我们沮丧的是，末班车已经开走了。",
+  "act": "gloom"
+ },
+ "12-014": {
+  "syl": [
+   "dis",
+   "miss"
+  ],
+  "st": 1,
+  "en": "The teacher *dismissed* the class early.",
+  "zh": "老师提前下课了。"
+ },
+ "12-015": {
+  "syl": [
+   "dis",
+   "or",
+   "der"
+  ],
+  "st": 1,
+  "en": "The room was in complete *disorder*.",
+  "zh": "房间里乱成一团。"
+ },
+ "12-016": {
+  "syl": [
+   "dis",
+   "patch"
+  ],
+  "st": 1,
+  "en": "The goods were *dispatched* by truck this morning.",
+  "zh": "货物今天早上已用卡车发出。"
+ },
+ "12-017": {
+  "syl": [
+   "dis",
+   "perse"
+  ],
+  "st": 1,
+  "en": "The crowd *dispersed* when it began to rain.",
+  "zh": "开始下雨时，人群散开了。"
+ },
+ "12-018": {
+  "syl": [
+   "dis",
+   "place"
+  ],
+  "st": 1,
+  "en": "The flood *displaced* thousands of families.",
+  "zh": "洪水使成千上万个家庭离开了家园。"
+ },
+ "12-019": {
+  "syl": [
+   "dis",
+   "play"
+  ],
+  "st": 1,
+  "en": "The shop *displays* its best cakes in the window.",
+  "zh": "这家店把最好的蛋糕陈列在橱窗里。"
+ },
+ "12-020": {
+  "syl": [
+   "dis",
+   "pos",
+   "a",
+   "ble"
+  ],
+  "st": 1,
+  "en": "Please avoid using *disposable* cups.",
+  "zh": "请不要使用一次性杯子。"
+ },
+ "12-102": {
+  "syl": [
+   "dis",
+   "pos",
+   "al"
+  ],
+  "st": 1,
+  "en": "Waste *disposal* is a problem for big cities.",
+  "zh": "垃圾处理是大城市的一个难题。"
+ },
+ "12-021": {
+  "syl": [
+   "dis",
+   "pose"
+  ],
+  "st": 1,
+  "en": "Please *dispose* of old batteries safely.",
+  "zh": "请安全地处理旧电池。"
+ },
+ "12-023": {
+  "syl": [
+   "dis",
+   "po",
+   "si",
+   "tion"
+  ],
+  "st": 2,
+  "en": "Our dog has a cheerful *disposition*.",
+  "zh": "我们家的狗性格很活泼。",
+  "act": "giggle"
+ },
+ "12-024": {
+  "syl": [
+   "dis",
+   "re",
+   "gard"
+  ],
+  "st": 2,
+  "en": "He *disregarded* the warning and swam anyway.",
+  "zh": "他不顾警告，还是下水游泳了。"
+ },
+ "12-025": {
+  "syl": [
+   "dis",
+   "rupt"
+  ],
+  "st": 1,
+  "en": "Heavy snow *disrupted* train services.",
+  "zh": "大雪使火车停运了。"
+ },
+ "12-026": {
+  "syl": [
+   "dis",
+   "si",
+   "pate"
+  ],
+  "st": 0,
+  "en": "The morning fog had *dissipated* by noon.",
+  "zh": "到中午时，晨雾已经散去。"
+ },
+ "12-027": {
+  "syl": [
+   "dis",
+   "tinct"
+  ],
+  "st": 1,
+  "en": "The two birds have very *distinct* songs.",
+  "zh": "这两只鸟的叫声明显不同。"
+ },
+ "12-028": {
+  "syl": [
+   "dis",
+   "tin",
+   "guish"
+  ],
+  "st": 1,
+  "en": "Can you *distinguish* butterflies from moths?",
+  "zh": "你能分清蝴蝶和飞蛾吗？"
+ },
+ "12-103": {
+  "syl": [
+   "dis",
+   "tort"
+  ],
+  "st": 1,
+  "en": "The funny mirror *distorted* my face.",
+  "zh": "哈哈镜把我的脸照变形了。",
+  "act": "wave"
+ },
+ "12-030": {
+  "syl": [
+   "dis",
+   "tract"
+  ],
+  "st": 1,
+  "en": "Don't let your phone *distract* you while studying.",
+  "zh": "学习时别让手机分散你的注意力。"
+ },
+ "12-031": {
+  "syl": [
+   "dis",
+   "tri",
+   "bu",
+   "tion"
+  ],
+  "st": 2,
+  "en": "Volunteers organized the *distribution* of food.",
+  "zh": "志愿者们组织了食物的分发。"
+ },
+ "12-032": {
+  "syl": [
+   "dis",
+   "tur",
+   "bance"
+  ],
+  "st": 1,
+  "en": "The police were called to a *disturbance* in the street.",
+  "zh": "街上发生骚乱，有人报了警。",
+  "act": "shake"
+ },
+ "12-033": {
+  "syl": [
+   "di",
+   "verse"
+  ],
+  "st": 1,
+  "en": "The rainforest is home to *diverse* animals.",
+  "zh": "雨林里生活着各种各样的动物。"
+ },
+ "12-034": {
+  "syl": [
+   "di",
+   "ver",
+   "sion"
+  ],
+  "st": 1,
+  "en": "The road was closed, so we took a *diversion*.",
+  "zh": "道路封闭了，所以我们绕道而行。"
+ },
+ "12-035": {
+  "syl": [
+   "di",
+   "vert"
+  ],
+  "st": 1,
+  "en": "The flight was *diverted* because of the storm.",
+  "zh": "因为暴风雨，航班改飞了别处。"
+ },
+ "12-036": {
+  "syl": [
+   "di",
+   "vine"
+  ],
+  "st": 1,
+  "en": "The chocolate cake tasted absolutely *divine*.",
+  "zh": "这个巧克力蛋糕好吃极了。",
+  "act": "shine"
+ },
+ "12-037": {
+  "syl": [
+   "di",
+   "vi",
+   "sion"
+  ],
+  "st": 1,
+  "en": "The *division* of the pizza was not fair.",
+  "zh": "披萨分得不公平。"
+ },
+ "12-038": {
+  "syl": [
+   "di",
+   "vorce"
+  ],
+  "st": 1,
+  "en": "Their marriage ended in *divorce* last year.",
+  "zh": "他们的婚姻去年以离婚告终。"
+ },
+ "12-039": {
+  "syl": [
+   "diz",
+   "zy"
+  ],
+  "st": 0,
+  "en": "I felt *dizzy* after riding the merry-go-round.",
+  "zh": "坐完旋转木马，我觉得头晕。",
+  "act": "wave"
+ },
+ "12-040": {
+  "syl": [
+   "dock"
+  ],
+  "st": 0,
+  "en": "The ferry *docks* at six every morning.",
+  "zh": "渡轮每天早上六点靠岸。"
+ },
+ "12-041": {
+  "syl": [
+   "doc",
+   "trine"
+  ],
+  "st": 0,
+  "en": "The monks study the *doctrine* of their faith.",
+  "zh": "僧侣们研习他们信仰的教义。"
+ },
+ "12-042": {
+  "syl": [
+   "dodge"
+  ],
+  "st": 0,
+  "en": "He *dodged* the snowball just in time.",
+  "zh": "他及时躲开了雪球。"
+ },
+ "12-043": {
+  "syl": [
+   "dole"
+  ],
+  "st": 0,
+  "en": "He lived on the *dole* after losing his job.",
+  "zh": "失业后，他靠救济金生活。"
+ },
+ "12-044": {
+  "syl": [
+   "dol",
+   "phin"
+  ],
+  "st": 0,
+  "en": "A *dolphin* jumped out of the water.",
+  "zh": "一只海豚跃出水面。",
+  "act": "float"
+ },
+ "12-045": {
+  "syl": [
+   "do",
+   "main"
+  ],
+  "st": 1,
+  "en": "The kitchen is my grandmother's *domain*.",
+  "zh": "厨房是我奶奶的地盘。"
+ },
+ "12-046": {
+  "syl": [
+   "dome"
+  ],
+  "st": 0,
+  "en": "The *dome* of the church shines in the sun.",
+  "zh": "教堂的穹顶在阳光下闪闪发光。",
+  "act": "shine"
+ },
+ "12-047": {
+  "syl": [
+   "do",
+   "mes",
+   "tic"
+  ],
+  "st": 1,
+  "en": "*Domestic* flights leave from Terminal Two.",
+  "zh": "国内航班从二号航站楼出发。"
+ },
+ "12-048": {
+  "syl": [
+   "dom",
+   "i",
+   "nant"
+  ],
+  "st": 0,
+  "en": "The *dominant* wolf always eats first.",
+  "zh": "占主导地位的狼总是先吃。"
+ },
+ "12-049": {
+  "syl": [
+   "dom",
+   "i",
+   "nate"
+  ],
+  "st": 0,
+  "en": "The tower *dominates* the city skyline.",
+  "zh": "这座塔在城市的天际线上格外突出。"
+ },
+ "12-050": {
+  "syl": [
+   "do",
+   "nate"
+  ],
+  "st": 1,
+  "en": "He *donates* blood twice a year.",
+  "zh": "他每年献血两次。"
+ },
+ "12-051": {
+  "syl": [
+   "do",
+   "na",
+   "tion"
+  ],
+  "st": 1,
+  "en": "Every small *donation* helps feed the homeless.",
+  "zh": "每一笔小小的捐款都能帮无家可归的人吃上饭。"
+ },
+ "12-052": {
+  "syl": [
+   "doom"
+  ],
+  "st": 0,
+  "en": "The ship sailed straight toward its *doom*.",
+  "zh": "那艘船径直驶向了毁灭。",
+  "act": "gloom"
+ },
+ "12-053": {
+  "syl": [
+   "doubt",
+   "less"
+  ],
+  "st": 0,
+  "en": "She will *doubtless* win the race.",
+  "zh": "她肯定会赢得比赛。"
+ },
+ "12-054": {
+  "syl": [
+   "draft"
+  ],
+  "st": 0,
+  "en": "This is only the first *draft* of my novel.",
+  "zh": "这只是我小说的初稿。"
+ },
+ "12-055": {
+  "syl": [
+   "drag"
+  ],
+  "st": 0,
+  "en": "The child *dragged* his teddy bear up the stairs.",
+  "zh": "孩子拖着泰迪熊上了楼梯。"
+ },
+ "12-056": {
+  "syl": [
+   "drain"
+  ],
+  "st": 0,
+  "en": "*Drain* the pasta before you add the sauce.",
+  "zh": "加酱之前先把意大利面的水沥干。"
+ },
+ "12-057": {
+  "syl": [
+   "drain",
+   "age"
+  ],
+  "st": 0,
+  "en": "Poor *drainage* turned the field into a pond.",
+  "zh": "排水不畅，田地变成了池塘。"
+ },
+ "12-058": {
+  "syl": [
+   "dra",
+   "mat",
+   "ic"
+  ],
+  "st": 1,
+  "en": "The play ended with a *dramatic* sword fight.",
+  "zh": "那出戏以一场激动人心的斗剑收尾。",
+  "act": "shake"
+ },
+ "12-059": {
+  "syl": [
+   "dras",
+   "tic"
+  ],
+  "st": 0,
+  "en": "The barber made a *drastic* change to my hair.",
+  "zh": "理发师给我的发型来了个大改变。"
+ },
+ "12-060": {
+  "syl": [
+   "draw",
+   "back"
+  ],
+  "st": 0,
+  "en": "The only *drawback* of the flat is the noise.",
+  "zh": "这套公寓唯一的缺点就是吵。"
+ },
+ "12-061": {
+  "syl": [
+   "dread"
+  ],
+  "st": 0,
+  "en": "I *dread* speaking in front of a crowd.",
+  "zh": "我害怕在众人面前讲话。",
+  "act": "shake"
+ },
+ "12-062": {
+  "syl": [
+   "dread",
+   "ful"
+  ],
+  "st": 0,
+  "en": "We had *dreadful* weather on our camping trip.",
+  "zh": "我们露营时天气糟透了。"
+ },
+ "12-063": {
+  "syl": [
+   "drill"
+  ],
+  "st": 0,
+  "en": "He *drilled* a small hole in the wall.",
+  "zh": "他在墙上钻了一个小孔。",
+  "act": "shake"
+ },
+ "12-064": {
+  "syl": [
+   "drought"
+  ],
+  "st": 0,
+  "en": "The *drought* killed most of the crops.",
+  "zh": "旱灾使大部分庄稼枯死了。"
+ },
+ "12-065": {
+  "syl": [
+   "du",
+   "al"
+  ],
+  "st": 0,
+  "en": "This sofa has a *dual* purpose: seat and bed.",
+  "zh": "这张沙发有双重用途：当座位，也当床。"
+ },
+ "12-066": {
+  "syl": [
+   "dub"
+  ],
+  "st": 0,
+  "en": "Fans *dubbed* him the King of Speed.",
+  "zh": "车迷们称他为“速度之王”。"
+ },
+ "12-067": {
+  "syl": [
+   "du",
+   "bi",
+   "ous"
+  ],
+  "st": 0,
+  "en": "That email offering free money looks *dubious*.",
+  "zh": "那封说要白送钱的邮件看起来很可疑。"
+ },
+ "12-068": {
+  "syl": [
+   "du",
+   "pli",
+   "cate"
+  ],
+  "st": 0,
+  "en": "Press this button to *duplicate* the page.",
+  "zh": "按这个按钮就能复印这一页。"
+ },
+ "12-069": {
+  "syl": [
+   "du",
+   "pli",
+   "cate"
+  ],
+  "st": 0,
+  "en": "I keep a *duplicate* key under the mat.",
+  "zh": "我在门垫下放了一把备用钥匙。"
+ },
+ "12-070": {
+  "syl": [
+   "du",
+   "ti",
+   "ful"
+  ],
+  "st": 0,
+  "en": "The *dutiful* son calls his mother every Sunday.",
+  "zh": "这个孝顺的儿子每个星期天都给妈妈打电话。"
+ },
+ "12-071": {
+  "syl": [
+   "dwarf"
+  ],
+  "st": 0,
+  "en": "The new skyscraper *dwarfs* the old church.",
+  "zh": "新的摩天大楼让老教堂显得很矮小。"
+ },
+ "12-072": {
+  "syl": [
+   "dwell"
+  ],
+  "st": 0,
+  "en": "Strange fish *dwell* at the bottom of the sea.",
+  "zh": "海底栖息着奇怪的鱼。"
+ },
+ "12-073": {
+  "syl": [
+   "dy",
+   "nam",
+   "ic"
+  ],
+  "st": 1,
+  "en": "She is a *dynamic* dancer, full of energy.",
+  "zh": "她是一位充满活力的舞者。",
+  "act": "wave"
+ },
+ "12-074": {
+  "syl": [
+   "ea",
+   "gle"
+  ],
+  "st": 0,
+  "en": "An *eagle* circled high above the valley.",
+  "zh": "一只鹰在山谷上空高高盘旋。",
+  "act": "float"
+ },
+ "12-075": {
+  "syl": [
+   "Eas",
+   "ter"
+  ],
+  "st": 0,
+  "en": "Children hunt for painted eggs at *Easter*.",
+  "zh": "复活节时，孩子们到处寻找彩蛋。"
+ },
+ "12-076": {
+  "syl": [
+   "ec",
+   "cen",
+   "tric"
+  ],
+  "st": 1,
+  "en": "My *eccentric* uncle keeps a duck in his bath.",
+  "zh": "我那古怪的叔叔在浴缸里养了一只鸭子。"
+ },
+ "12-077": {
+  "syl": [
+   "e",
+   "clipse"
+  ],
+  "st": 1,
+  "en": "Thousands gathered to watch the solar *eclipse*.",
+  "zh": "成千上万的人聚在一起观看日食。",
+  "act": "gloom"
+ },
+ "12-078": {
+  "syl": [
+   "e",
+   "col",
+   "o",
+   "gy"
+  ],
+  "st": 1,
+  "en": "Oil spills damage the *ecology* of the coast.",
+  "zh": "石油泄漏破坏海岸的生态。"
+ },
+ "12-079": {
+  "syl": [
+   "ec",
+   "o",
+   "nom",
+   "ic"
+  ],
+  "st": 2,
+  "en": "The country is enjoying rapid *economic* growth.",
+  "zh": "这个国家的经济正在快速增长。"
+ },
+ "12-080": {
+  "syl": [
+   "ec",
+   "o",
+   "nom",
+   "i",
+   "cal"
+  ],
+  "st": 2,
+  "en": "A small car is more *economical* to run.",
+  "zh": "小型车开起来更省钱。"
+ },
+ "12-081": {
+  "syl": [
+   "e",
+   "con",
+   "o",
+   "my"
+  ],
+  "st": 1,
+  "en": "Tourism is vital to the island's *economy*.",
+  "zh": "旅游业对这个岛的经济至关重要。"
+ },
+ "12-082": {
+  "syl": [
+   "ed",
+   "i",
+   "ble"
+  ],
+  "st": 0,
+  "en": "Not all wild mushrooms are *edible*.",
+  "zh": "并不是所有的野蘑菇都能吃。"
+ },
+ "12-083": {
+  "syl": [
+   "ed",
+   "u",
+   "ca",
+   "tion",
+   "al"
+  ],
+  "st": 2,
+  "en": "This *educational* game teaches children to count.",
+  "zh": "这个益智游戏教孩子数数。"
+ },
+ "12-084": {
+  "syl": [
+   "ef",
+   "fec",
+   "tive"
+  ],
+  "st": 1,
+  "en": "This medicine is *effective* against headaches.",
+  "zh": "这种药治头痛很有效。"
+ },
+ "12-085": {
+  "syl": [
+   "ef",
+   "fi",
+   "cien",
+   "cy"
+  ],
+  "st": 1,
+  "en": "New robots improved the *efficiency* of the factory.",
+  "zh": "新机器人提高了工厂的效率。"
+ },
+ "12-086": {
+  "syl": [
+   "ef",
+   "fi",
+   "cient"
+  ],
+  "st": 1,
+  "en": "An *efficient* waiter can serve ten tables.",
+  "zh": "一个干活麻利的服务员能照顾十张桌子。"
+ },
+ "12-087": {
+  "syl": [
+   "e",
+   "go"
+  ],
+  "st": 0,
+  "en": "His *ego* is much bigger than his talent.",
+  "zh": "他的自负远远大过他的才华。",
+  "act": "grow"
+ },
+ "12-088": {
+  "syl": [
+   "e",
+   "ject"
+  ],
+  "st": 1,
+  "en": "The pilot *ejected* seconds before the crash.",
+  "zh": "飞行员在坠机前几秒弹射了出来。",
+  "act": "pop"
+ },
+ "12-089": {
+  "syl": [
+   "e",
+   "lab",
+   "o",
+   "rate"
+  ],
+  "st": 1,
+  "en": "She wore an *elaborate* hat to the wedding.",
+  "zh": "她戴了一顶精心制作的帽子去参加婚礼。"
+ },
+ "12-090": {
+  "syl": [
+   "e",
+   "lab",
+   "o",
+   "rate"
+  ],
+  "st": 1,
+  "en": "Could you *elaborate* on your plan?",
+  "zh": "你能详细说说你的计划吗？"
+ },
+ "12-091": {
+  "syl": [
+   "e",
+   "lapse"
+  ],
+  "st": 1,
+  "en": "Ten minutes *elapsed* before the bus came.",
+  "zh": "过了十分钟公交车才来。"
+ },
+ "12-092": {
+  "syl": [
+   "e",
+   "las",
+   "tic"
+  ],
+  "st": 1,
+  "en": "An *elastic* waist is great after a big dinner.",
+  "zh": "吃完一顿大餐，松紧腰带就太舒服了。"
+ },
+ "12-093": {
+  "syl": [
+   "e",
+   "lec",
+   "tric"
+  ],
+  "st": 1,
+  "en": "My neighbor drives an *electric* car.",
+  "zh": "我的邻居开一辆电动汽车。",
+  "act": "glow"
+ },
+ "12-094": {
+  "syl": [
+   "e",
+   "lec",
+   "tri",
+   "cal"
+  ],
+  "st": 1,
+  "en": "The fire was caused by an *electrical* fault.",
+  "zh": "火灾是由电路故障引起的。"
+ },
+ "12-095": {
+  "syl": [
+   "e",
+   "lec",
+   "tri",
+   "cian"
+  ],
+  "st": 2,
+  "en": "The *electrician* repaired the light in the kitchen.",
+  "zh": "电工修好了厨房的灯。"
+ },
+ "12-096": {
+  "syl": [
+   "e",
+   "lec",
+   "tric",
+   "i",
+   "ty"
+  ],
+  "st": 2,
+  "en": "The storm left the town without *electricity*.",
+  "zh": "暴风雨使全镇停电了。"
+ },
+ "12-097": {
+  "syl": [
+   "e",
+   "lec",
+   "tri",
+   "fy"
+  ],
+  "st": 1,
+  "en": "The singer *electrified* the crowd with her voice.",
+  "zh": "歌手的歌声让全场观众激动不已。",
+  "act": "shake"
+ },
+ "12-104": {
+  "syl": [
+   "e",
+   "lec",
+   "tron"
+  ],
+  "st": 1,
+  "en": "*Electrons* move around the center of an atom.",
+  "zh": "电子围绕原子的中心运动。"
+ },
+ "12-098": {
+  "syl": [
+   "e",
+   "lec",
+   "tron",
+   "ic"
+  ],
+  "st": 2,
+  "en": "Please turn off all *electronic* devices.",
+  "zh": "请关闭所有电子设备。"
+ },
+ "12-099": {
+  "syl": [
+   "el",
+   "e",
+   "gant"
+  ],
+  "st": 0,
+  "en": "She looked *elegant* in a long black dress.",
+  "zh": "她穿着黑色长裙，看上去很优雅。",
+  "act": "shine"
+ },
+ "12-100": {
+  "syl": [
+   "el",
+   "e",
+   "ment"
+  ],
+  "st": 0,
+  "en": "Trust is a key *element* of friendship.",
+  "zh": "信任是友谊的关键要素。"
+ },
+ "12-101": {
+  "syl": [
+   "el",
+   "e",
+   "men",
+   "ta",
+   "ry"
+  ],
+  "st": 2,
+  "en": "She teaches *elementary* math to young children.",
+  "zh": "她教小朋友基础数学。"
+ }
+}

@@ -1,0 +1,725 @@
+{
+ "11-001": {
+  "syl": [
+   "de",
+   "fin",
+   "i",
+   "tive"
+  ],
+  "st": 1,
+  "en": "This is the *definitive* guide to wild birds.",
+  "zh": "这是最权威的野鸟指南。"
+ },
+ "11-002": {
+  "syl": [
+   "de",
+   "fy"
+  ],
+  "st": 1,
+  "en": "The girl *defied* her father and dyed her hair green.",
+  "zh": "女孩不听父亲的话，把头发染成了绿色。"
+ },
+ "11-003": {
+  "syl": [
+   "de",
+   "gen",
+   "er",
+   "ate"
+  ],
+  "st": 1,
+  "en": "The peaceful talk soon *degenerated* into a fight.",
+  "zh": "和平的谈话很快就变成了一场争吵。"
+ },
+ "11-004": {
+  "syl": [
+   "de",
+   "grade"
+  ],
+  "st": 1,
+  "en": "Years of heavy farming have *degraded* the soil.",
+  "zh": "多年的过度耕作使土壤退化了。"
+ },
+ "11-005": {
+  "syl": [
+   "de",
+   "lib",
+   "er",
+   "ate"
+  ],
+  "st": 1,
+  "en": "The fire was *deliberate*, not an accident.",
+  "zh": "这场火是有人故意放的，不是意外。"
+ },
+ "11-006": {
+  "syl": [
+   "del",
+   "i",
+   "cate"
+  ],
+  "st": 0,
+  "en": "These *delicate* glasses break very easily.",
+  "zh": "这些精致的玻璃杯很容易碎。",
+  "act": "shake"
+ },
+ "11-007": {
+  "syl": [
+   "de",
+   "lu",
+   "sion"
+  ],
+  "st": 1,
+  "en": "He is under the *delusion* that he can fly.",
+  "zh": "他幻想自己会飞。",
+  "act": "float"
+ },
+ "11-008": {
+  "syl": [
+   "de",
+   "mand"
+  ],
+  "st": 1,
+  "en": "The workers *demanded* higher pay.",
+  "zh": "工人们要求提高工资。"
+ },
+ "11-009": {
+  "syl": [
+   "dem",
+   "on",
+   "strate"
+  ],
+  "st": 0,
+  "en": "The chef *demonstrated* how to cut an onion.",
+  "zh": "厨师演示了怎样切洋葱。"
+ },
+ "11-010": {
+  "syl": [
+   "de",
+   "ni",
+   "al"
+  ],
+  "st": 1,
+  "en": "His *denial* convinced nobody, with paint all over his hands.",
+  "zh": "他满手都是颜料，他的否认没人相信。"
+ },
+ "11-011": {
+  "syl": [
+   "de",
+   "note"
+  ],
+  "st": 1,
+  "en": "On this map, blue lines *denote* rivers.",
+  "zh": "在这张地图上，蓝线表示河流。"
+ },
+ "11-012": {
+  "syl": [
+   "de",
+   "nounce"
+  ],
+  "st": 1,
+  "en": "The newspaper *denounced* the mayor as a thief.",
+  "zh": "报纸谴责市长是个窃贼。"
+ },
+ "11-013": {
+  "syl": [
+   "den",
+   "tist"
+  ],
+  "st": 0,
+  "en": "The *dentist* told me to open my mouth wide.",
+  "zh": "牙医叫我把嘴张大。"
+ },
+ "11-014": {
+  "syl": [
+   "de",
+   "ny"
+  ],
+  "st": 1,
+  "en": "The guard *denied* us entry to the club.",
+  "zh": "保安不让我们进俱乐部。"
+ },
+ "11-015": {
+  "syl": [
+   "de",
+   "pict"
+  ],
+  "st": 1,
+  "en": "The cave paintings *depict* hunters and deer.",
+  "zh": "洞穴壁画描绘了猎人和鹿。"
+ },
+ "11-016": {
+  "syl": [
+   "de",
+   "port"
+  ],
+  "st": 1,
+  "en": "He was *deported* for entering the country illegally.",
+  "zh": "他因非法入境被驱逐出境。"
+ },
+ "11-017": {
+  "syl": [
+   "de",
+   "press"
+  ],
+  "st": 1,
+  "en": "Rainy Mondays always *depress* me.",
+  "zh": "下雨的星期一总是让我心情低落。",
+  "act": "gloom"
+ },
+ "11-018": {
+  "syl": [
+   "de",
+   "pres",
+   "sion"
+  ],
+  "st": 1,
+  "en": "She talked to a doctor about her *depression*.",
+  "zh": "她和医生谈了自己的抑郁症。",
+  "act": "gloom"
+ },
+ "11-019": {
+  "syl": [
+   "de",
+   "prive"
+  ],
+  "st": 1,
+  "en": "The barking dog *deprived* us of sleep.",
+  "zh": "狗叫个不停，害得我们没法睡觉。"
+ },
+ "11-020": {
+  "syl": [
+   "de",
+   "rive"
+  ],
+  "st": 1,
+  "en": "Many English words are *derived* from Latin.",
+  "zh": "许多英语单词源自拉丁语。"
+ },
+ "11-021": {
+  "syl": [
+   "de",
+   "scend"
+  ],
+  "st": 1,
+  "en": "The plane began to *descend* toward the city.",
+  "zh": "飞机开始向城市下降。"
+ },
+ "11-022": {
+  "syl": [
+   "de",
+   "scen",
+   "dant"
+  ],
+  "st": 1,
+  "en": "He claims to be a *descendant* of a king.",
+  "zh": "他自称是一位国王的后代。"
+ },
+ "11-023": {
+  "syl": [
+   "de",
+   "scent"
+  ],
+  "st": 1,
+  "en": "She is an American of Irish *descent*.",
+  "zh": "她是爱尔兰裔美国人。"
+ },
+ "11-024": {
+  "syl": [
+   "de",
+   "scribe"
+  ],
+  "st": 1,
+  "en": "Can you *describe* the man you saw?",
+  "zh": "你能描述一下你看到的那个男人吗？"
+ },
+ "11-025": {
+  "syl": [
+   "de",
+   "serve"
+  ],
+  "st": 1,
+  "en": "You *deserve* a good rest after all that work.",
+  "zh": "干了那么多活，你应该好好休息一下。"
+ },
+ "11-026": {
+  "syl": [
+   "de",
+   "sign"
+  ],
+  "st": 1,
+  "en": "She *designs* shoes for a famous brand.",
+  "zh": "她为一个著名品牌设计鞋子。"
+ },
+ "11-027": {
+  "syl": [
+   "des",
+   "ig",
+   "nate"
+  ],
+  "st": 0,
+  "en": "This area is *designated* as a no-smoking zone.",
+  "zh": "这个区域被划为禁烟区。"
+ },
+ "11-028": {
+  "syl": [
+   "de",
+   "sir",
+   "a",
+   "ble"
+  ],
+  "st": 1,
+  "en": "The house is in a highly *desirable* area.",
+  "zh": "这所房子位于人人向往的地段。",
+  "act": "shine"
+ },
+ "11-029": {
+  "syl": [
+   "de",
+   "sire"
+  ],
+  "st": 1,
+  "en": "He has a strong *desire* to travel the world.",
+  "zh": "他非常渴望环游世界。"
+ },
+ "11-030": {
+  "syl": [
+   "de",
+   "spise"
+  ],
+  "st": 1,
+  "en": "The two rivals *despise* each other.",
+  "zh": "这两个对手互相看不起。"
+ },
+ "11-031": {
+  "syl": [
+   "de",
+   "spite"
+  ],
+  "st": 1,
+  "en": "They played football *despite* the heavy rain.",
+  "zh": "尽管下着大雨，他们还是踢了足球。"
+ },
+ "11-032": {
+  "syl": [
+   "des",
+   "ti",
+   "na",
+   "tion"
+  ],
+  "st": 2,
+  "en": "The train reached its *destination* on time.",
+  "zh": "火车准时到达了目的地。"
+ },
+ "11-033": {
+  "syl": [
+   "des",
+   "tined"
+  ],
+  "st": 0,
+  "en": "These boxes are *destined* for London.",
+  "zh": "这些箱子是发往伦敦的。"
+ },
+ "11-034": {
+  "syl": [
+   "des",
+   "ti",
+   "ny"
+  ],
+  "st": 0,
+  "en": "She believed it was her *destiny* to become a star.",
+  "zh": "她相信自己命中注定会成为明星。",
+  "act": "glow"
+ },
+ "11-035": {
+  "syl": [
+   "de",
+   "struc",
+   "tion"
+  ],
+  "st": 1,
+  "en": "The earthquake caused widespread *destruction*.",
+  "zh": "地震造成了大面积的破坏。",
+  "act": "shake"
+ },
+ "11-036": {
+  "syl": [
+   "de",
+   "struc",
+   "tive"
+  ],
+  "st": 1,
+  "en": "Insects can be very *destructive* to crops.",
+  "zh": "昆虫对庄稼的破坏可能非常大。"
+ },
+ "11-037": {
+  "syl": [
+   "de",
+   "tach"
+  ],
+  "st": 1,
+  "en": "*Detach* the form below and mail it back.",
+  "zh": "请撕下下面的表格寄回来。"
+ },
+ "11-038": {
+  "syl": [
+   "de",
+   "tail"
+  ],
+  "st": 0,
+  "en": "The painting shows every *detail* of her dress.",
+  "zh": "这幅画画出了她裙子上的每一个细节。"
+ },
+ "11-039": {
+  "syl": [
+   "de",
+   "tain"
+  ],
+  "st": 1,
+  "en": "Police *detained* two men for questioning.",
+  "zh": "警方拘留了两名男子问话。"
+ },
+ "11-040": {
+  "syl": [
+   "de",
+   "tect"
+  ],
+  "st": 1,
+  "en": "The dog can *detect* drugs hidden in bags.",
+  "zh": "这只狗能发现藏在包里的毒品。"
+ },
+ "11-041": {
+  "syl": [
+   "de",
+   "tec",
+   "tion"
+  ],
+  "st": 1,
+  "en": "Early *detection* of cancer saves many lives.",
+  "zh": "癌症早发现能挽救许多生命。"
+ },
+ "11-042": {
+  "syl": [
+   "de",
+   "tec",
+   "tive"
+  ],
+  "st": 1,
+  "en": "The *detective* followed the footprints into the garden.",
+  "zh": "侦探顺着脚印走进了花园。"
+ },
+ "11-043": {
+  "syl": [
+   "de",
+   "te",
+   "ri",
+   "o",
+   "rate"
+  ],
+  "st": 1,
+  "en": "The weather *deteriorated* quickly in the afternoon.",
+  "zh": "下午天气迅速变坏了。",
+  "act": "gloom"
+ },
+ "11-044": {
+  "syl": [
+   "de",
+   "vi",
+   "ate"
+  ],
+  "st": 0,
+  "en": "The ship *deviated* from its planned route.",
+  "zh": "那艘船偏离了计划的航线。"
+ },
+ "11-045": {
+  "syl": [
+   "de",
+   "vice"
+  ],
+  "st": 1,
+  "en": "This small *device* measures your heart rate.",
+  "zh": "这个小装置可以测量你的心率。"
+ },
+ "11-046": {
+  "syl": [
+   "de",
+   "vise"
+  ],
+  "st": 1,
+  "en": "The prisoners *devised* a clever escape plan.",
+  "zh": "囚犯们想出了一个巧妙的越狱计划。"
+ },
+ "11-047": {
+  "syl": [
+   "de",
+   "vote"
+  ],
+  "st": 1,
+  "en": "She *devoted* her life to helping animals.",
+  "zh": "她一生都致力于帮助动物。"
+ },
+ "11-048": {
+  "syl": [
+   "di",
+   "ag",
+   "nose"
+  ],
+  "st": 0,
+  "en": "The doctor *diagnosed* him with the flu.",
+  "zh": "医生诊断他得了流感。"
+ },
+ "11-049": {
+  "syl": [
+   "dic",
+   "tate"
+  ],
+  "st": 1,
+  "en": "The boss *dictated* a letter to his assistant.",
+  "zh": "老板口述了一封信，让助理记下来。"
+ },
+ "11-050": {
+  "syl": [
+   "dic",
+   "tate"
+  ],
+  "st": 0,
+  "en": "Always follow the *dictates* of your conscience.",
+  "zh": "永远听从良心的指引。"
+ },
+ "11-051": {
+  "syl": [
+   "dif",
+   "fer",
+   "en",
+   "ti",
+   "ate"
+  ],
+  "st": 2,
+  "en": "Can you *differentiate* between the twins?",
+  "zh": "你能分清这对双胞胎吗？"
+ },
+ "11-052": {
+  "syl": [
+   "dif",
+   "fer",
+   "en",
+   "ti",
+   "a",
+   "tion"
+  ],
+  "st": 4,
+  "en": "Product *differentiation* helps a brand stand out.",
+  "zh": "产品差异化能让品牌脱颖而出。"
+ },
+ "11-053": {
+  "syl": [
+   "dif",
+   "fuse"
+  ],
+  "st": 1,
+  "en": "The ink slowly *diffused* through the water.",
+  "zh": "墨水慢慢地在水中扩散开来。"
+ },
+ "11-054": {
+  "syl": [
+   "di",
+   "gest"
+  ],
+  "st": 1,
+  "en": "Snakes need days to *digest* a big meal.",
+  "zh": "蛇吃一顿大餐要好几天才能消化。"
+ },
+ "11-055": {
+  "syl": [
+   "di",
+   "gest"
+  ],
+  "st": 0,
+  "en": "The magazine publishes a *digest* of the week's news.",
+  "zh": "这本杂志刊登一周新闻摘要。"
+ },
+ "11-056": {
+  "syl": [
+   "dig",
+   "ni",
+   "ty"
+  ],
+  "st": 0,
+  "en": "The old king faced defeat with *dignity*.",
+  "zh": "老国王有尊严地面对失败。"
+ },
+ "11-057": {
+  "syl": [
+   "di",
+   "lem",
+   "ma"
+  ],
+  "st": 1,
+  "en": "He faced a *dilemma*: stay or leave?",
+  "zh": "他左右为难：留下还是离开？"
+ },
+ "11-058": {
+  "syl": [
+   "dil",
+   "i",
+   "gent"
+  ],
+  "st": 0,
+  "en": "*Diligent* ants store food for the winter.",
+  "zh": "勤劳的蚂蚁为过冬储存食物。"
+ },
+ "11-059": {
+  "syl": [
+   "di",
+   "lute"
+  ],
+  "st": 1,
+  "en": "*Dilute* the juice with a little water.",
+  "zh": "加一点水把果汁稀释一下。"
+ },
+ "11-060": {
+  "syl": [
+   "dim"
+  ],
+  "st": 0,
+  "en": "The *dim* light made it hard to read.",
+  "zh": "灯光昏暗，很难看清书上的字。",
+  "act": "gloom"
+ },
+ "11-061": {
+  "syl": [
+   "di",
+   "men",
+   "sion"
+  ],
+  "st": 1,
+  "en": "We measured the *dimensions* of the room.",
+  "zh": "我们量了房间的尺寸。"
+ },
+ "11-062": {
+  "syl": [
+   "di",
+   "min",
+   "ish"
+  ],
+  "st": 1,
+  "en": "The pain will *diminish* in a few days.",
+  "zh": "过几天疼痛就会减轻。"
+ },
+ "11-063": {
+  "syl": [
+   "dine"
+  ],
+  "st": 0,
+  "en": "We *dined* by candlelight on our anniversary.",
+  "zh": "结婚纪念日那天，我们在烛光下共进晚餐。"
+ },
+ "11-064": {
+  "syl": [
+   "di",
+   "plo",
+   "ma"
+  ],
+  "st": 1,
+  "en": "She hung her *diploma* on the office wall.",
+  "zh": "她把学位证书挂在办公室的墙上。"
+ },
+ "11-065": {
+  "syl": [
+   "dip",
+   "lo",
+   "mat"
+  ],
+  "st": 0,
+  "en": "*Diplomats* from both countries signed the agreement.",
+  "zh": "两国外交官签署了协议。"
+ },
+ "11-066": {
+  "syl": [
+   "di",
+   "rec",
+   "to",
+   "ry"
+  ],
+  "st": 1,
+  "en": "Look up his number in the telephone *directory*.",
+  "zh": "在电话簿里查一下他的号码。"
+ },
+ "11-067": {
+  "syl": [
+   "dis",
+   "a",
+   "ble"
+  ],
+  "st": 1,
+  "en": "*Disable* the alarm before you open the door.",
+  "zh": "开门之前先把警报器关掉。"
+ },
+ "11-068": {
+  "syl": [
+   "dis",
+   "ap",
+   "prov",
+   "al"
+  ],
+  "st": 2,
+  "en": "He shook his head in *disapproval*.",
+  "zh": "他摇摇头表示不赞成。"
+ },
+ "11-069": {
+  "syl": [
+   "dis",
+   "as",
+   "ter"
+  ],
+  "st": 1,
+  "en": "The flood was a terrible *disaster* for the village.",
+  "zh": "那场洪水对村子来说是一场可怕的灾难。",
+  "act": "shake"
+ },
+ "11-070": {
+  "syl": [
+   "dis",
+   "as",
+   "trous"
+  ],
+  "st": 1,
+  "en": "His first attempt at baking was *disastrous*.",
+  "zh": "他第一次烤蛋糕，结果一塌糊涂。"
+ },
+ "11-071": {
+  "syl": [
+   "dis",
+   "card"
+  ],
+  "st": 1,
+  "en": "*Discard* any eggs that are cracked.",
+  "zh": "把有裂缝的鸡蛋都扔掉。"
+ },
+ "11-072": {
+  "syl": [
+   "dis",
+   "cern"
+  ],
+  "st": 1,
+  "en": "I could just *discern* a ship in the fog.",
+  "zh": "我勉强能看出雾中有一艘船。"
+ },
+ "11-073": {
+  "syl": [
+   "dis",
+   "charge"
+  ],
+  "st": 1,
+  "en": "She was *discharged* from the hospital this morning.",
+  "zh": "她今天早上出院了。"
+ },
+ "11-074": {
+  "syl": [
+   "dis",
+   "ci",
+   "pline"
+  ],
+  "st": 0,
+  "en": "Soldiers learn *discipline* through daily training.",
+  "zh": "士兵通过日常训练学会遵守纪律。"
+ }
+}

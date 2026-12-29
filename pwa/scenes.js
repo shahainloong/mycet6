@@ -38,7 +38,30 @@ const SCENE_KIT = (() => {
   const plane = (c) => `<path d="M0 0q34-8 62-6 12 2 12 7t-12 6H8L-6-12h8zM30 4L14 26h10L46 5z" fill="${c}"/>`;
   const glass = (x, y) => `<circle cx="${x}" cy="${y}" r="23" fill="var(--mark)" fill-opacity=".45" stroke="var(--ink)" stroke-width="6"/><path d="M${x + 17} ${y + 17}l22 23" stroke="var(--ink)" stroke-width="9" stroke-linecap="round"/>`;
   const gown = (x, y, c, s = 1) => person(x, y, c, s) + put(x, y - 52 * s, s, '<path d="M0-20l20 8-20 8-20-8z" fill="var(--ink)"/><path d="M16-11v12" stroke="var(--sun)" stroke-width="2.5"/>');
-  return { k, at, ground, range, eye, car, SKIN, LINE, eyes, carShape, furn, person, house, star, night, put, txt, flame, bill, coin, cactus, sun, waves, plane, glass, gown };
+  const arm = (d) => `<path d="${d}" fill="none" stroke="${SKIN}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>`;
+  const pop = (d, x, y, s = 3.2) => k(`s-popin ${s}s cubic-bezier(.3,1.4,.5,1) ${d}s 1 both`, at(x, y));
+  const tick = (x, y, c = "var(--acc)", s = 1) => `<path d="M${x - 9 * s} ${y}l${7 * s} ${8 * s} ${13 * s}-${16 * s}" fill="none" stroke="${c}" stroke-width="${5 * s}" stroke-linecap="round" stroke-linejoin="round"/>`;
+  const cross = (x, y, s = 9, c = "var(--you)") => `<path d="M${x - s} ${y - s}l${2 * s} ${2 * s}m0-${2 * s}l-${2 * s} ${2 * s}" fill="none" stroke="${c}" stroke-width="5" stroke-linecap="round"/>`;
+  const heart = (x, y, s = 1, c = "var(--you)") => put(x, y, s, `<path d="M0 12q-22-14-11-25 8-6 11 4 3-10 11-4 11 11-11 25z" fill="${c}"/>`);
+  const say = (x, y, w, h, tx, c = "var(--panel)") => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="9" fill="${c}" stroke="var(--ink)" stroke-width="3"/><path d="M${tx - 6} ${y + h - 1.5}l-3 13 15-13z" fill="${c}" stroke="var(--ink)" stroke-width="3" stroke-linejoin="round"/><path d="M${tx - 6} ${y + h - 3}h15" stroke="${c}" stroke-width="4"/>`;
+  const tree = (x, y, s = 1, c = "#3E8E5A") => put(x, y, s, `<path d="M0 0v-26" stroke="#8A5A33" stroke-width="7"/><circle cy="-40" r="19" fill="${c}"/><circle cx="-12" cy="-30" r="12" fill="${c}"/><circle cx="12" cy="-30" r="12" fill="${c}"/>`);
+  const cloud = (x, y, c = "var(--mute)", s = 1) => put(x, y, s, `<path d="M-44 14q-8-22 14-22 8-20 30-14 20-10 28 10 20 0 16 26z" fill="${c}"/>`);
+  const face = (x, y, r, m, c = SKIN) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/><circle cx="${x - r * 0.36}" cy="${y - r * 0.12}" r="${r * 0.11}" fill="var(--deep)"/><circle cx="${x + r * 0.36}" cy="${y - r * 0.12}" r="${r * 0.11}" fill="var(--deep)"/><path d="M${x - r * 0.36} ${y + r * (m < 0 ? 0.5 : 0.32)}q${r * 0.36} ${r * 0.4 * m} ${r * 0.72} 0" fill="none" stroke="var(--deep)" stroke-width="${Math.max(2, r * 0.09)}" stroke-linecap="round"/>`;
+  const notes = (l) => l.map(([x, y, d]) => txt(x, y, 30, "♪", "var(--acc)", k(`s-bubble 1.7s ease-out ${d}s 3 both`, at(x, y)))).join("");
+  const paper = (x, y, w, h, n = 0) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="4" fill="var(--panel)" stroke="var(--ink)" stroke-width="3.5"/>${range(n, (i) => `<path d="M${x + 12} ${y + 18 + i * 15}h${(w - 24) * (i % 3 === 2 ? 0.6 : 1)}" stroke="var(--line)" stroke-width="5" stroke-linecap="round"/>`)}`;
+  const hair = (x, y, c, s = 1) => put(x, y - 52 * s, s / 0.85, `<path d="M-11 2q0-14 11-14t11 14l3 14h-6V0q-8 0-12-4-1 4-4 5v15h-6z" fill="${c}"/>`);   // on a person(x, y, …, s)
+  const girl = (x, y, c, s = 1, h = "#6B4A2F") => person(x, y, c, s) + hair(x, y, h, s);
+  const cop = (x, y, s = 1) => person(x, y, "#1E4A7A", s) + put(x, y, s, '<path d="M-12-54q0-10 12-10t12 10l3 4h-30z" fill="#0F2A3A"/><circle cy="-58" r="2.4" fill="#F0B94F"/>');
+  const arrow = (x, y, l = 30, c = "var(--ink)") => `<path d="M${x} ${y}h${l}m-10-10l10 10-10 10" fill="none" stroke="${c}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>`;
+  const sweat = (x, y, d = 0) => `<path d="M${x} ${y}q8 12 0 17-8-5 0-17z" fill="#5BB7D9" ${k(`s-blink .8s linear ${d}s 6`)}/>`;
+  const bolt = (x, y, s = 1, c = "var(--sun)") => put(x, y, s, `<path d="M4-24l-16 28h11L-6 24 14-6H3z" fill="${c}"/>`);
+  const rain = (n = 16, d = 1, c = 6) => range(n, (i) => `<path d="M${30 + (i * 330) / n} -10l-4 12" stroke="#5BB7D9" stroke-width="3" stroke-linecap="round" ${k(`s-rain ${d}s linear ${((i * 7) % 10) / 10}s ${c} both`)}/>`);
+  const sky = (c) => `<rect width="320" height="150" rx="10" fill="${c}"/>`;
+  const bird = (x, y, c, s = 1) => put(x, y, s, `<path d="M-14-4l-20-6 4 14z" fill="${c}"/><ellipse rx="20" ry="13" fill="${c}"/><circle cx="16" cy="-13" r="10" fill="${c}"/><path d="M25-16l11 4-11 4z" fill="var(--sun)"/><path d="M-12-3q12 15 22 0z" fill="var(--deep)" opacity=".35"/><circle cx="19" cy="-15" r="2" fill="var(--deep)"/>`);
+  const dog = (x, y, c, s = 1) => put(x, y, s, `<path d="M-27-24q-12-6-10-18" fill="none" stroke="${c}" stroke-width="6" stroke-linecap="round" ${k("s-sway .3s linear 16", at(-27, -24))}/><rect x="-30" y="-33" width="52" height="20" rx="9" fill="${c}"/><path d="M-24-18V-3M-13-18V-3M7-18V-3M16-18V-3" stroke="${c}" stroke-width="7" stroke-linecap="round"/><circle cx="24" cy="-40" r="12" fill="${c}"/><rect x="25" y="-42" width="21" height="11" rx="5" fill="${c}"/><circle cx="45" cy="-40" r="3" fill="var(--deep)"/><circle cx="28" cy="-44" r="2" fill="var(--deep)"/><path d="M20-51q-10 4-8 19 9 2 11-9z" fill="var(--deep)" opacity=".6"/>`);
+  const think = (inner) => `<circle cx="84" cy="62" r="4" fill="var(--mark)" stroke="var(--ink)" stroke-width="2"/><circle cx="98" cy="50" r="7" fill="var(--mark)" stroke="var(--ink)" stroke-width="2"/><path d="M120 120q-22-14-10-42-4-36 32-40 14-32 56-26 36-10 54 16 42 4 36 42 14 34-20 46-10 18-40 12H156q-22 10-36-8z" fill="var(--mark)" stroke="var(--ink)" stroke-width="3"/>${inner}`;   // thought of a person at (48, 148) scale 1.5
+  return { k, at, ground, range, eye, car, SKIN, LINE, eyes, carShape, furn, person, house, star, night, put, txt, flame, bill, coin, cactus, sun, waves, plane, glass, gown,
+    arm, pop, tick, cross, heart, say, tree, cloud, face, notes, paper, hair, girl, cop, arrow, sweat, bolt, rain, sky, bird, dog, think };
 })();
 function addScenes(css, make) {
   if (css) { const s = document.createElement("style"); s.textContent = css; document.head.append(s); }

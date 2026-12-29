@@ -256,6 +256,8 @@ body.hide-zh .exzh:not(.show){color:transparent;background:var(--soft);border-ra
 @keyframes t-flare{0%,18%{transform:scale(.1)}30%{transform:scale(1.5)}42%{transform:scale(1.15)}55%{transform:scale(1.35)}100%{transform:scale(1)}}
 @keyframes t-tug{0%,45%{transform:none}10%,25%{transform:translateY(-5px)}18%,33%{transform:translateY(2px)}75%,100%{transform:translateY(-42px)}}
 @keyframes t-nose{0%,20%{transform:scaleX(.2)}40%,48%{transform:scaleX(.55)}75%,100%{transform:none}}
+@keyframes t-go{0%,25%{transform:none}65%,100%{transform:translate(var(--x,0px),var(--y,0px)) rotate(var(--r,0deg))}}
+@keyframes t-no{25%{transform:translateX(-9px)}75%{transform:translateX(9px)}}
 @keyframes t-meteor{0%{transform:translate(130px,-110px);opacity:1}42%{transform:none;opacity:1}48%,100%{transform:none;opacity:0}}
 @keyframes a-join{from{letter-spacing:.35em;opacity:.4}}
 @keyframes a-shine{from{background-position:100% 0}to{background-position:0 0}}

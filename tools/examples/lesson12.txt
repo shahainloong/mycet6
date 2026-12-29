@@ -1,0 +1,104 @@
+# 例句：序号 | 音节（' 在重读音节前） | 动画（可空） | 例句（*…* 是目标词） | 翻译
+# 由 tools/build_examples.py 生成 pwa/examples/lessonNN.json。例句为原创，不抄词典。
+001 | dis-'close |  | The company refused to *disclose* the price. | 公司拒绝透露价格。
+002 | 'dis-count |  | Students get a ten percent *discount* here. | 学生在这里可以打九折。
+003 | dis-'count |  | Don't *discount* his advice just because he's young. | 不要因为他年轻就不重视他的建议。
+004 | dis-'creet |  | He gave me a *discreet* nod across the table. | 他隔着桌子悄悄地向我点了点头。
+005 | dis-'crep-an-cy |  | There is a *discrepancy* between the two bills. | 这两张账单对不上。
+006 | dis-'crete |  | The course is divided into five *discrete* units. | 这门课分为五个独立的单元。
+007 | dis-'crim-i-nate |  | It is illegal to *discriminate* against women at work. | 在工作中歧视女性是违法的。
+008 | dis-'ease |  | The *disease* spreads through dirty water. | 这种疾病通过脏水传播。
+009 | dis-'guise |  | The spy *disguised* himself as a waiter. | 间谍把自己伪装成服务员。
+010 | dis-'gust |  | She looked at the rotten fish in *disgust*. | 她厌恶地看着那条腐烂的鱼。
+011 | dis-in-te-'gra-tion |  | The war led to the *disintegration* of the empire. | 战争导致了帝国的解体。
+012 | dis-'man-tle |  | He *dismantled* the clock to see how it worked. | 他把钟拆开，想看看它是怎么运转的。
+013 | dis-'may | gloom | To our *dismay*, the last bus had gone. | 让我们沮丧的是，末班车已经开走了。
+014 | dis-'miss |  | The teacher *dismissed* the class early. | 老师提前下课了。
+015 | dis-'or-der |  | The room was in complete *disorder*. | 房间里乱成一团。
+016 | dis-'patch |  | The goods were *dispatched* by truck this morning. | 货物今天早上已用卡车发出。
+017 | dis-'perse |  | The crowd *dispersed* when it began to rain. | 开始下雨时，人群散开了。
+018 | dis-'place |  | The flood *displaced* thousands of families. | 洪水使成千上万个家庭离开了家园。
+019 | dis-'play |  | The shop *displays* its best cakes in the window. | 这家店把最好的蛋糕陈列在橱窗里。
+020 | dis-'pos-a-ble |  | Please avoid using *disposable* cups. | 请不要使用一次性杯子。
+102 | dis-'pos-al |  | Waste *disposal* is a problem for big cities. | 垃圾处理是大城市的一个难题。
+021 | dis-'pose |  | Please *dispose* of old batteries safely. | 请安全地处理旧电池。
+023 | dis-po-'si-tion | giggle | Our dog has a cheerful *disposition*. | 我们家的狗性格很活泼。
+024 | dis-re-'gard |  | He *disregarded* the warning and swam anyway. | 他不顾警告，还是下水游泳了。
+025 | dis-'rupt |  | Heavy snow *disrupted* train services. | 大雪使火车停运了。
+026 | 'dis-si-pate |  | The morning fog had *dissipated* by noon. | 到中午时，晨雾已经散去。
+027 | dis-'tinct |  | The two birds have very *distinct* songs. | 这两只鸟的叫声明显不同。
+028 | dis-'tin-guish |  | Can you *distinguish* butterflies from moths? | 你能分清蝴蝶和飞蛾吗？
+103 | dis-'tort | wave | The funny mirror *distorted* my face. | 哈哈镜把我的脸照变形了。
+030 | dis-'tract |  | Don't let your phone *distract* you while studying. | 学习时别让手机分散你的注意力。
+031 | dis-tri-'bu-tion |  | Volunteers organized the *distribution* of food. | 志愿者们组织了食物的分发。
+032 | dis-'tur-bance | shake | The police were called to a *disturbance* in the street. | 街上发生骚乱，有人报了警。
+033 | di-'verse |  | The rainforest is home to *diverse* animals. | 雨林里生活着各种各样的动物。
+034 | di-'ver-sion |  | The road was closed, so we took a *diversion*. | 道路封闭了，所以我们绕道而行。
+035 | di-'vert |  | The flight was *diverted* because of the storm. | 因为暴风雨，航班改飞了别处。
+036 | di-'vine | shine | The chocolate cake tasted absolutely *divine*. | 这个巧克力蛋糕好吃极了。
+037 | di-'vi-sion |  | The *division* of the pizza was not fair. | 披萨分得不公平。
+038 | di-'vorce |  | Their marriage ended in *divorce* last year. | 他们的婚姻去年以离婚告终。
+039 | 'diz-zy | wave | I felt *dizzy* after riding the merry-go-round. | 坐完旋转木马，我觉得头晕。
+040 | 'dock |  | The ferry *docks* at six every morning. | 渡轮每天早上六点靠岸。
+041 | 'doc-trine |  | The monks study the *doctrine* of their faith. | 僧侣们研习他们信仰的教义。
+042 | 'dodge |  | He *dodged* the snowball just in time. | 他及时躲开了雪球。
+043 | 'dole |  | He lived on the *dole* after losing his job. | 失业后，他靠救济金生活。
+044 | 'dol-phin | float | A *dolphin* jumped out of the water. | 一只海豚跃出水面。
+045 | do-'main |  | The kitchen is my grandmother's *domain*. | 厨房是我奶奶的地盘。
+046 | 'dome | shine | The *dome* of the church shines in the sun. | 教堂的穹顶在阳光下闪闪发光。
+047 | do-'mes-tic |  | *Domestic* flights leave from Terminal Two. | 国内航班从二号航站楼出发。
+048 | 'dom-i-nant |  | The *dominant* wolf always eats first. | 占主导地位的狼总是先吃。
+049 | 'dom-i-nate |  | The tower *dominates* the city skyline. | 这座塔在城市的天际线上格外突出。
+050 | do-'nate |  | He *donates* blood twice a year. | 他每年献血两次。
+051 | do-'na-tion |  | Every small *donation* helps feed the homeless. | 每一笔小小的捐款都能帮无家可归的人吃上饭。
+052 | 'doom | gloom | The ship sailed straight toward its *doom*. | 那艘船径直驶向了毁灭。
+053 | 'doubt-less |  | She will *doubtless* win the race. | 她肯定会赢得比赛。
+054 | 'draft |  | This is only the first *draft* of my novel. | 这只是我小说的初稿。
+055 | 'drag |  | The child *dragged* his teddy bear up the stairs. | 孩子拖着泰迪熊上了楼梯。
+056 | 'drain |  | *Drain* the pasta before you add the sauce. | 加酱之前先把意大利面的水沥干。
+057 | 'drain-age |  | Poor *drainage* turned the field into a pond. | 排水不畅，田地变成了池塘。
+058 | dra-'mat-ic | shake | The play ended with a *dramatic* sword fight. | 那出戏以一场激动人心的斗剑收尾。
+059 | 'dras-tic |  | The barber made a *drastic* change to my hair. | 理发师给我的发型来了个大改变。
+060 | 'draw-back |  | The only *drawback* of the flat is the noise. | 这套公寓唯一的缺点就是吵。
+061 | 'dread | shake | I *dread* speaking in front of a crowd. | 我害怕在众人面前讲话。
+062 | 'dread-ful |  | We had *dreadful* weather on our camping trip. | 我们露营时天气糟透了。
+063 | 'drill | shake | He *drilled* a small hole in the wall. | 他在墙上钻了一个小孔。
+064 | 'drought |  | The *drought* killed most of the crops. | 旱灾使大部分庄稼枯死了。
+065 | 'du-al |  | This sofa has a *dual* purpose: seat and bed. | 这张沙发有双重用途：当座位，也当床。
+066 | 'dub |  | Fans *dubbed* him the King of Speed. | 车迷们称他为“速度之王”。
+067 | 'du-bi-ous |  | That email offering free money looks *dubious*. | 那封说要白送钱的邮件看起来很可疑。
+068 | 'du-pli-cate |  | Press this button to *duplicate* the page. | 按这个按钮就能复印这一页。
+069 | 'du-pli-cate |  | I keep a *duplicate* key under the mat. | 我在门垫下放了一把备用钥匙。
+070 | 'du-ti-ful |  | The *dutiful* son calls his mother every Sunday. | 这个孝顺的儿子每个星期天都给妈妈打电话。
+071 | 'dwarf |  | The new skyscraper *dwarfs* the old church. | 新的摩天大楼让老教堂显得很矮小。
+072 | 'dwell |  | Strange fish *dwell* at the bottom of the sea. | 海底栖息着奇怪的鱼。
+073 | dy-'nam-ic | wave | She is a *dynamic* dancer, full of energy. | 她是一位充满活力的舞者。
+074 | 'ea-gle | float | An *eagle* circled high above the valley. | 一只鹰在山谷上空高高盘旋。
+075 | 'Eas-ter |  | Children hunt for painted eggs at *Easter*. | 复活节时，孩子们到处寻找彩蛋。
+076 | ec-'cen-tric |  | My *eccentric* uncle keeps a duck in his bath. | 我那古怪的叔叔在浴缸里养了一只鸭子。
+077 | e-'clipse | gloom | Thousands gathered to watch the solar *eclipse*. | 成千上万的人聚在一起观看日食。
+078 | e-'col-o-gy |  | Oil spills damage the *ecology* of the coast. | 石油泄漏破坏海岸的生态。
+079 | ec-o-'nom-ic |  | The country is enjoying rapid *economic* growth. | 这个国家的经济正在快速增长。
+080 | ec-o-'nom-i-cal |  | A small car is more *economical* to run. | 小型车开起来更省钱。
+081 | e-'con-o-my |  | Tourism is vital to the island's *economy*. | 旅游业对这个岛的经济至关重要。
+082 | 'ed-i-ble |  | Not all wild mushrooms are *edible*. | 并不是所有的野蘑菇都能吃。
+083 | ed-u-'ca-tion-al |  | This *educational* game teaches children to count. | 这个益智游戏教孩子数数。
+084 | ef-'fec-tive |  | This medicine is *effective* against headaches. | 这种药治头痛很有效。
+085 | ef-'fi-cien-cy |  | New robots improved the *efficiency* of the factory. | 新机器人提高了工厂的效率。
+086 | ef-'fi-cient |  | An *efficient* waiter can serve ten tables. | 一个干活麻利的服务员能照顾十张桌子。
+087 | 'e-go | grow | His *ego* is much bigger than his talent. | 他的自负远远大过他的才华。
+088 | e-'ject | pop | The pilot *ejected* seconds before the crash. | 飞行员在坠机前几秒弹射了出来。
+089 | e-'lab-o-rate |  | She wore an *elaborate* hat to the wedding. | 她戴了一顶精心制作的帽子去参加婚礼。
+090 | e-'lab-o-rate |  | Could you *elaborate* on your plan? | 你能详细说说你的计划吗？
+091 | e-'lapse |  | Ten minutes *elapsed* before the bus came. | 过了十分钟公交车才来。
+092 | e-'las-tic |  | An *elastic* waist is great after a big dinner. | 吃完一顿大餐，松紧腰带就太舒服了。
+093 | e-'lec-tric | glow | My neighbor drives an *electric* car. | 我的邻居开一辆电动汽车。
+094 | e-'lec-tri-cal |  | The fire was caused by an *electrical* fault. | 火灾是由电路故障引起的。
+095 | e-lec-'tri-cian |  | The *electrician* repaired the light in the kitchen. | 电工修好了厨房的灯。
+096 | e-lec-'tric-i-ty |  | The storm left the town without *electricity*. | 暴风雨使全镇停电了。
+097 | e-'lec-tri-fy | shake | The singer *electrified* the crowd with her voice. | 歌手的歌声让全场观众激动不已。
+104 | e-'lec-tron |  | *Electrons* move around the center of an atom. | 电子围绕原子的中心运动。
+098 | e-lec-'tron-ic |  | Please turn off all *electronic* devices. | 请关闭所有电子设备。
+099 | 'el-e-gant | shine | She looked *elegant* in a long black dress. | 她穿着黑色长裙，看上去很优雅。
+100 | 'el-e-ment |  | Trust is a key *element* of friendship. | 信任是友谊的关键要素。
+101 | el-e-'men-ta-ry |  | She teaches *elementary* math to young children. | 她教小朋友基础数学。
