@@ -1,0 +1,739 @@
+{
+ "10-001": {
+  "syl": [
+   "cor",
+   "rode"
+  ],
+  "st": 1,
+  "en": "Salt water *corrodes* metal quickly.",
+  "zh": "盐水会很快腐蚀金属。"
+ },
+ "10-002": {
+  "syl": [
+   "cor",
+   "rupt"
+  ],
+  "st": 1,
+  "en": "The *corrupt* official took money under the table.",
+  "zh": "那个腐败的官员私下收钱。"
+ },
+ "10-003": {
+  "syl": [
+   "cos",
+   "tume"
+  ],
+  "st": 0,
+  "en": "He wore a pirate *costume* to the party.",
+  "zh": "他穿着海盗服装去参加聚会。"
+ },
+ "10-004": {
+  "syl": [
+   "coun",
+   "cil"
+  ],
+  "st": 0,
+  "en": "The city *council* voted to build a park.",
+  "zh": "市议会投票决定建一座公园。"
+ },
+ "10-005": {
+  "syl": [
+   "coun",
+   "sel"
+  ],
+  "st": 0,
+  "en": "My grandfather always gives me wise *counsel*.",
+  "zh": "我爷爷总是给我明智的忠告。"
+ },
+ "10-006": {
+  "syl": [
+   "coun",
+   "ter"
+  ],
+  "st": 0,
+  "en": "Please pay at the *counter*.",
+  "zh": "请到柜台付款。"
+ },
+ "10-007": {
+  "syl": [
+   "coun",
+   "ter",
+   "part"
+  ],
+  "st": 0,
+  "en": "Our boss called her *counterpart* in Paris.",
+  "zh": "我们老板给巴黎那边的负责人打了电话。"
+ },
+ "10-008": {
+  "syl": [
+   "cou",
+   "pon"
+  ],
+  "st": 0,
+  "en": "She cut the *coupon* out of the newspaper.",
+  "zh": "她从报纸上剪下了那张优惠券。"
+ },
+ "10-009": {
+  "syl": [
+   "court"
+  ],
+  "st": 0,
+  "en": "The judge asked for silence in *court*.",
+  "zh": "法官要求法庭上保持安静。"
+ },
+ "10-010": {
+  "syl": [
+   "cour",
+   "te",
+   "sy"
+  ],
+  "st": 0,
+  "en": "He held the door open out of *courtesy*.",
+  "zh": "他出于礼貌扶着门。"
+ },
+ "10-011": {
+  "syl": [
+   "cov",
+   "er",
+   "age"
+  ],
+  "st": 0,
+  "en": "The match had live *coverage* on TV.",
+  "zh": "那场比赛有电视直播。"
+ },
+ "10-012": {
+  "syl": [
+   "cow",
+   "ard"
+  ],
+  "st": 0,
+  "en": "The *coward* hid under the bed.",
+  "zh": "那个胆小鬼躲到了床底下。",
+  "act": "shake"
+ },
+ "10-013": {
+  "syl": [
+   "co",
+   "zy"
+  ],
+  "st": 0,
+  "en": "It's *cozy* by the fire on a winter night.",
+  "zh": "冬夜坐在炉火旁，温暖又舒适。",
+  "act": "glow"
+ },
+ "10-014": {
+  "syl": [
+   "cra",
+   "dle"
+  ],
+  "st": 0,
+  "en": "The baby fell asleep in the *cradle*.",
+  "zh": "宝宝在摇篮里睡着了。",
+  "act": "wave"
+ },
+ "10-015": {
+  "syl": [
+   "crash"
+  ],
+  "st": 0,
+  "en": "The car *crashed* into a tree.",
+  "zh": "汽车撞上了一棵树。",
+  "act": "shake"
+ },
+ "10-016": {
+  "syl": [
+   "crawl"
+  ],
+  "st": 0,
+  "en": "The baby *crawled* across the floor to his toy.",
+  "zh": "宝宝爬过地板去拿玩具。"
+ },
+ "10-017": {
+  "syl": [
+   "cre",
+   "a",
+   "tion"
+  ],
+  "st": 1,
+  "en": "The chef's latest *creation* is a chocolate castle.",
+  "zh": "大厨的最新作品是一座巧克力城堡。"
+ },
+ "10-018": {
+  "syl": [
+   "cred",
+   "i",
+   "ble"
+  ],
+  "st": 0,
+  "en": "Her story was *credible* because she had photos.",
+  "zh": "她的话可信，因为她有照片。"
+ },
+ "10-019": {
+  "syl": [
+   "cred",
+   "it"
+  ],
+  "st": 0,
+  "en": "He got all the *credit* for her idea.",
+  "zh": "主意是她出的，功劳却全归了他。"
+ },
+ "10-020": {
+  "syl": [
+   "crew"
+  ],
+  "st": 0,
+  "en": "The ship's *crew* raised the sails.",
+  "zh": "船员们升起了船帆。"
+ },
+ "10-021": {
+  "syl": [
+   "crime"
+  ],
+  "st": 0,
+  "en": "Stealing a bike is a *crime*.",
+  "zh": "偷自行车是犯罪。"
+ },
+ "10-022": {
+  "syl": [
+   "crim",
+   "i",
+   "nal"
+  ],
+  "st": 0,
+  "en": "The *criminal* left his fingerprints on the glass.",
+  "zh": "罪犯在玻璃杯上留下了指纹。"
+ },
+ "10-023": {
+  "syl": [
+   "crip",
+   "ple"
+  ],
+  "st": 0,
+  "en": "The strike *crippled* the whole railway system.",
+  "zh": "罢工使整个铁路系统瘫痪了。"
+ },
+ "10-024": {
+  "syl": [
+   "cri",
+   "sis"
+  ],
+  "st": 0,
+  "en": "The country is facing an energy *crisis*.",
+  "zh": "这个国家正面临能源危机。",
+  "act": "shake"
+ },
+ "10-025": {
+  "syl": [
+   "crisp"
+  ],
+  "st": 0,
+  "en": "I love *crisp* apples in the autumn.",
+  "zh": "我喜欢秋天脆生生的苹果。"
+ },
+ "10-026": {
+  "syl": [
+   "cri",
+   "te",
+   "ri",
+   "on"
+  ],
+  "st": 1,
+  "en": "Price is not the only *criterion* for choosing a phone.",
+  "zh": "价格不是选手机的唯一标准。"
+ },
+ "10-027": {
+  "syl": [
+   "crit",
+   "ic"
+  ],
+  "st": 0,
+  "en": "The food *critic* gave the restaurant five stars.",
+  "zh": "美食评论家给了这家餐馆五颗星。"
+ },
+ "10-028": {
+  "syl": [
+   "crit",
+   "i",
+   "cal"
+  ],
+  "st": 0,
+  "en": "The next hour is *critical* for the patient.",
+  "zh": "接下来的一小时对病人至关重要。"
+ },
+ "10-029": {
+  "syl": [
+   "crit",
+   "i",
+   "cism"
+  ],
+  "st": 0,
+  "en": "He cannot take *criticism* of his singing.",
+  "zh": "他听不得别人批评他唱歌。"
+ },
+ "10-030": {
+  "syl": [
+   "crit",
+   "i",
+   "cize"
+  ],
+  "st": 0,
+  "en": "My boss *criticizes* everything I do.",
+  "zh": "我做什么老板都要批评。"
+ },
+ "10-031": {
+  "syl": [
+   "crowd"
+  ],
+  "st": 0,
+  "en": "A huge *crowd* filled the square.",
+  "zh": "广场上挤满了人。"
+ },
+ "10-032": {
+  "syl": [
+   "cru",
+   "cial"
+  ],
+  "st": 0,
+  "en": "The last penalty kick was *crucial*.",
+  "zh": "最后一个点球至关重要。"
+ },
+ "10-033": {
+  "syl": [
+   "crum",
+   "ble"
+  ],
+  "st": 0,
+  "en": "The old castle walls are *crumbling*.",
+  "zh": "古堡的城墙正在坍塌。"
+ },
+ "10-034": {
+  "syl": [
+   "crush"
+  ],
+  "st": 0,
+  "en": "The machine *crushes* old cars into cubes.",
+  "zh": "这台机器把旧汽车压成方块。"
+ },
+ "10-035": {
+  "syl": [
+   "crys",
+   "tal",
+   "lize"
+  ],
+  "st": 0,
+  "en": "The salt *crystallized* as the water dried up.",
+  "zh": "水分蒸发后，盐结晶了。",
+  "act": "shine"
+ },
+ "10-036": {
+  "syl": [
+   "cu",
+   "cum",
+   "ber"
+  ],
+  "st": 0,
+  "en": "Slice the *cucumber* and add it to the salad.",
+  "zh": "把黄瓜切片，放进沙拉里。"
+ },
+ "10-037": {
+  "syl": [
+   "cul",
+   "mi",
+   "nate"
+  ],
+  "st": 0,
+  "en": "The festival *culminated* in a huge firework display.",
+  "zh": "节日以盛大的烟花表演达到高潮。"
+ },
+ "10-038": {
+  "syl": [
+   "cul",
+   "ture"
+  ],
+  "st": 0,
+  "en": "Food is an important part of Chinese *culture*.",
+  "zh": "饮食是中国文化的重要部分。"
+ },
+ "10-039": {
+  "syl": [
+   "cu",
+   "mu",
+   "la",
+   "tive"
+  ],
+  "st": 0,
+  "en": "Small savings have a *cumulative* effect over time.",
+  "zh": "小小的积蓄，时间久了会越积越多。",
+  "act": "grow"
+ },
+ "10-040": {
+  "syl": [
+   "curb"
+  ],
+  "st": 0,
+  "en": "The city wants to *curb* traffic in the center.",
+  "zh": "市政府想控制市中心的车流量。"
+ },
+ "10-041": {
+  "syl": [
+   "cur",
+   "rent"
+  ],
+  "st": 0,
+  "en": "The strong *current* carried the boat away.",
+  "zh": "湍急的水流把小船冲走了。"
+ },
+ "10-042": {
+  "syl": [
+   "curse"
+  ],
+  "st": 0,
+  "en": "The witch put a *curse* on the prince.",
+  "zh": "女巫对王子下了诅咒。",
+  "act": "gloom"
+ },
+ "10-043": {
+  "syl": [
+   "cus",
+   "tom",
+   "ar",
+   "y"
+  ],
+  "st": 0,
+  "en": "It is *customary* to take off your shoes here.",
+  "zh": "按照习惯，在这里要脱鞋。"
+ },
+ "10-044": {
+  "syl": [
+   "cute"
+  ],
+  "st": 0,
+  "en": "What a *cute* little puppy!",
+  "zh": "多可爱的小狗啊！",
+  "act": "giggle"
+ },
+ "10-045": {
+  "syl": [
+   "cy",
+   "cle"
+  ],
+  "st": 0,
+  "en": "The butterfly's life *cycle* has four stages.",
+  "zh": "蝴蝶的生命周期有四个阶段。"
+ },
+ "10-046": {
+  "syl": [
+   "cyl",
+   "in",
+   "der"
+  ],
+  "st": 0,
+  "en": "A tin can is shaped like a *cylinder*.",
+  "zh": "罐头是圆柱形的。"
+ },
+ "10-047": {
+  "syl": [
+   "cyn",
+   "i",
+   "cal"
+  ],
+  "st": 0,
+  "en": "He is too *cynical* to believe in true love.",
+  "zh": "他太愤世嫉俗，不相信真爱。"
+ },
+ "10-048": {
+  "syl": [
+   "dart"
+  ],
+  "st": 0,
+  "en": "He threw the *dart* straight at the center.",
+  "zh": "他把飞镖直直地投向靶心。"
+ },
+ "10-049": {
+  "syl": [
+   "da",
+   "ta",
+   "base"
+  ],
+  "st": 0,
+  "en": "The library keeps its records in a *database*.",
+  "zh": "图书馆把记录存在数据库里。"
+ },
+ "10-050": {
+  "syl": [
+   "daz",
+   "zle"
+  ],
+  "st": 0,
+  "en": "The bright headlights *dazzled* the deer.",
+  "zh": "明亮的车灯晃得那头鹿睁不开眼。",
+  "act": "shine"
+ },
+ "10-051": {
+  "syl": [
+   "dead",
+   "line"
+  ],
+  "st": 0,
+  "en": "The *deadline* for the essay is midnight.",
+  "zh": "论文的截止时间是午夜。"
+ },
+ "10-052": {
+  "syl": [
+   "dead",
+   "ly"
+  ],
+  "st": 0,
+  "en": "This snake's bite is *deadly*.",
+  "zh": "被这种蛇咬到会致命。"
+ },
+ "10-053": {
+  "syl": [
+   "dean"
+  ],
+  "st": 0,
+  "en": "The *dean* gave a speech at graduation.",
+  "zh": "院长在毕业典礼上讲了话。"
+ },
+ "10-054": {
+  "syl": [
+   "de",
+   "bate"
+  ],
+  "st": 1,
+  "en": "The students *debated* the topic for an hour.",
+  "zh": "学生们就这个话题辩论了一个小时。"
+ },
+ "10-055": {
+  "syl": [
+   "dec",
+   "ade"
+  ],
+  "st": 0,
+  "en": "The tree has grown a lot in a *decade*.",
+  "zh": "十年间，这棵树长大了很多。"
+ },
+ "10-056": {
+  "syl": [
+   "de",
+   "cay"
+  ],
+  "st": 1,
+  "en": "Too much sugar causes tooth *decay*.",
+  "zh": "吃太多糖会导致蛀牙。",
+  "act": "gloom"
+ },
+ "10-057": {
+  "syl": [
+   "de",
+   "ceive"
+  ],
+  "st": 1,
+  "en": "The wolf *deceived* the girl with a disguise.",
+  "zh": "狼用伪装骗过了小女孩。"
+ },
+ "10-058": {
+  "syl": [
+   "de",
+   "cen",
+   "cy"
+  ],
+  "st": 0,
+  "en": "He had the *decency* to return the wallet.",
+  "zh": "他为人正派，把钱包还了回来。"
+ },
+ "10-059": {
+  "syl": [
+   "de",
+   "cent"
+  ],
+  "st": 0,
+  "en": "You can get a *decent* meal here for ten dollars.",
+  "zh": "在这里花十美元就能吃到一顿像样的饭。"
+ },
+ "10-060": {
+  "syl": [
+   "dec",
+   "i",
+   "mal"
+  ],
+  "st": 0,
+  "en": "Round the number to two *decimal* places.",
+  "zh": "把这个数四舍五入到两位小数。"
+ },
+ "10-061": {
+  "syl": [
+   "de",
+   "ci",
+   "sive"
+  ],
+  "st": 1,
+  "en": "That was the *decisive* move of the chess game.",
+  "zh": "那是这盘棋决定胜负的一步。"
+ },
+ "10-062": {
+  "syl": [
+   "dec",
+   "o",
+   "rate"
+  ],
+  "st": 0,
+  "en": "We *decorated* the Christmas tree with lights.",
+  "zh": "我们用彩灯装饰了圣诞树。",
+  "act": "glow"
+ },
+ "10-063": {
+  "syl": [
+   "de",
+   "crease"
+  ],
+  "st": 1,
+  "en": "The number of tigers has *decreased* sharply.",
+  "zh": "老虎的数量急剧减少了。"
+ },
+ "10-064": {
+  "syl": [
+   "de",
+   "cree"
+  ],
+  "st": 1,
+  "en": "The king issued a *decree* banning bicycles.",
+  "zh": "国王颁布法令，禁止骑自行车。"
+ },
+ "10-065": {
+  "syl": [
+   "ded",
+   "i",
+   "cate"
+  ],
+  "st": 0,
+  "en": "He *dedicated* the song to his mother.",
+  "zh": "他把这首歌献给母亲。"
+ },
+ "10-066": {
+  "syl": [
+   "de",
+   "duce"
+  ],
+  "st": 1,
+  "en": "From the muddy shoes, she *deduced* he had gone out.",
+  "zh": "看到沾满泥的鞋，她推断他出去过。"
+ },
+ "10-067": {
+  "syl": [
+   "de",
+   "duct"
+  ],
+  "st": 1,
+  "en": "Ten points were *deducted* for the wrong answer.",
+  "zh": "答错一题扣了十分。"
+ },
+ "10-068": {
+  "syl": [
+   "deem"
+  ],
+  "st": 0,
+  "en": "The bridge was *deemed* unsafe for trucks.",
+  "zh": "这座桥被认为不适合卡车通行。"
+ },
+ "10-069": {
+  "syl": [
+   "de",
+   "fault"
+  ],
+  "st": 1,
+  "en": "The *default* password is 1234, so change it.",
+  "zh": "默认密码是 1234，所以要改掉。"
+ },
+ "10-070": {
+  "syl": [
+   "de",
+   "feat"
+  ],
+  "st": 1,
+  "en": "The small boy *defeated* the giant.",
+  "zh": "小男孩打败了巨人。"
+ },
+ "10-071": {
+  "syl": [
+   "de",
+   "fect"
+  ],
+  "st": 0,
+  "en": "The mug was cheap because of a small *defect*.",
+  "zh": "这个杯子有点小瑕疵，所以便宜。"
+ },
+ "10-072": {
+  "syl": [
+   "de",
+   "fen",
+   "dant"
+  ],
+  "st": 1,
+  "en": "The *defendant* stood up when the judge came in.",
+  "zh": "法官进来时，被告站了起来。"
+ },
+ "10-073": {
+  "syl": [
+   "def",
+   "er",
+   "en",
+   "tial"
+  ],
+  "st": 2,
+  "en": "The waiter gave a *deferential* bow.",
+  "zh": "服务员恭敬地鞠了一躬。"
+ },
+ "10-074": {
+  "syl": [
+   "de",
+   "fi",
+   "ance"
+  ],
+  "st": 1,
+  "en": "The child folded his arms in *defiance*.",
+  "zh": "那孩子抱着胳膊，一脸不服。"
+ },
+ "10-075": {
+  "syl": [
+   "de",
+   "fi",
+   "cien",
+   "cy"
+  ],
+  "st": 1,
+  "en": "A vitamin C *deficiency* can make you ill.",
+  "zh": "缺乏维生素 C 会让你生病。"
+ },
+ "10-076": {
+  "syl": [
+   "def",
+   "i",
+   "cit"
+  ],
+  "st": 0,
+  "en": "The company has a *deficit* of two million dollars.",
+  "zh": "这家公司亏损两百万美元。"
+ },
+ "10-077": {
+  "syl": [
+   "def",
+   "i",
+   "nite",
+   "ly"
+  ],
+  "st": 0,
+  "en": "That is *definitely* not a dog.",
+  "zh": "那肯定不是狗。"
+ },
+ "10-078": {
+  "syl": [
+   "def",
+   "i",
+   "ni",
+   "tion"
+  ],
+  "st": 2,
+  "en": "Look up the *definition* in a dictionary.",
+  "zh": "在词典里查一下定义。"
+ }
+}
